@@ -274,6 +274,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4586333,Mekhi Wingo,Detroit Lions,Active,2026-11-23T15:27Z,,,,,,,DT
 4038432,Amen Ogbongbemiga,Detroit Lions,Active,2026-11-23T15:27Z,,,,,,,LB
 4027919,Khalil Dorsey,Detroit Lions,Active,2026-11-22T19:14Z,,,,,,"Dorsey (wrist) has re-entered Sunday's matchup against Tampa Bay, Justin Rogers of DetroitFootball.net reports.",CB
+4248528,Christian Watson,Green Bay Packers,Questionable,2026-11-29T15:56Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Ian Rapoport of NFL Network reported Sunday that ""there's some hope"" that Watson (concussion) plays next Sunday at New Orleans.",WR
 4869461,Trey Smack,Green Bay Packers,Active,2026-11-26T16:23Z,,,,,,Smack made both of his field-goal tries and his lone extra-point attempt Wednesday in a loss to the Rams.,PK
 4430191,Skyy Moore,Green Bay Packers,Active,2026-11-26T16:17Z,,,,,,Moore returned three kickoffs for 48 yards and one punt for 11 yards Wednesday in a loss to the Rams.,WR
 4259305,Bo Melton,Green Bay Packers,Active,2026-11-26T16:08Z,,,,,,Melton finished Wednesday's Thanksgiving Eve loss to the Rams with one rush for three yards and two catches (on three targets) for 20 yards. He also returned two kickoffs for 31 yards.,WR
@@ -285,7 +286,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4701936,Matthew Golden,Green Bay Packers,Active,2026-11-26T05:11Z,,,,,,Golden secured one of five targets for 39 yards in the Packers' 26-13 loss to the Rams on Wednesday night.,WR
 4572680,Tucker Kraft,Green Bay Packers,Active,2026-11-26T05:04Z,,,,,,Kraft brought in three of five targets for 24 yards in the Packers' 26-13 loss to the Rams on Wednesday night. He also lost a fumble.,TE
 4683643,Barryn Sorrell,Green Bay Packers,Questionable,2026-11-26T03:45Z,Thumb,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Sorrell (thumb) is questionable to return to Wednesday night's game against the Rams.,DE
-4248528,Christian Watson,Green Bay Packers,Questionable,2026-11-26T03:09Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,Watson (concussion) has been ruled out for the rest of Wednesday's game against the Rams.,WR
 14931,Kevin Zeitler,Green Bay Packers,Active,2026-11-26T00:28Z,,,,,,"Zeitler (triceps/ankle) is active for Wednesday's game against the Rams, Mike Spofford of the Packers' official site reports.",G
 4361904,Travis Glover,Green Bay Packers,Active,2026-11-26T00:26Z,,,,,,"Glover (shoulder) is active for Wednesday's game against the Rams, Mike Spofford of the Packers' official site reports.",OT
 4426411,Sean Rhyan,Green Bay Packers,Active,2026-11-26T00:23Z,,,,,,"Rhyan (ankle) is active for Wednesday's game against the Rams, Mike Spofford of the Packers' official site reports.",G
@@ -349,6 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4050373,Quez Watkins,Indianapolis Colts,Active,2026-11-21T01:54Z,,,,,,Watkins caught one of his three targets for 26 yards during the Colts' 26-3 loss to the Texans on Thursday night.,WR
 4061956,Ashton Dulin,Indianapolis Colts,Active,2026-11-21T01:51Z,,,,,,Dulin caught two of his four targets for 30 yards and assisted on two tackles on kick coverage during the Colts' 26-3 loss to the Texans on Thursday night.,WR
 4683151,Deion Burks,Indianapolis Colts,Active,2026-11-21T01:48Z,,,,,,"Burks was targeted three times for zero catches, had one kick return for 10 yards and made one tackle on kick coverage during the Colts' 26-3 loss to the Texans on Thursday night.",WR
+4686361,Cam Little,Jacksonville Jaguars,Active,2026-11-29T15:50Z,,,,,,"Little is dealing with an illness, but the third-year kicker is still expected to be active for Sunday's game against the Titans.",PK
 4244856,Austin Trammell,Jacksonville Jaguars,Active,2026-11-29T00:53Z,,,,,,The Jaguars elevated Trammell from the practice squad Saturday.,WR
 4242554,Walker Little,Jacksonville Jaguars,Active,2026-11-28T02:25Z,,,,,,Little (knee) does not have an injury designation for Sunday's game against the Titans.,OT
 4242391,Robert Hainsey,Jacksonville Jaguars,Questionable,2026-11-28T02:21Z,Knee,Sprain,Not Specified,2026-11-29,QUESTIONABLE,Hainsey (knee) is questionable for Sunday's game against the Titans.,C
@@ -373,7 +374,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4917427,Tanner Koziol,Jacksonville Jaguars,Active,2026-11-23T17:54Z,,,,,,Koziol went without a target while playing four of the Jaguars' 72 snaps on offense in Sunday's 23-18 loss to the Giants.,TE
 4686248,Nate Boerkircher,Jacksonville Jaguars,Active,2026-11-23T17:49Z,,,,,,Boerkircher didn't draw a target while playing 22 of the Jaguars' 72 snaps on offense in Sunday's 23-18 loss to the Giants.,TE
 5085024,CJ Williams,Jacksonville Jaguars,Active,2026-11-23T15:34Z,,,,,,,WR
-4912185,Jalen Huskey,Jacksonville Jaguars,Active,2026-11-23T15:34Z,,,,,,,S
 3129310,Drue Tranquill,Kansas City Chiefs,Active,2026-11-29T03:26Z,,,,,,Tranquill registered eight tackles (seven solo) in Thursday's loss to the Bills.,LB
 4039413,Alohi Gilman,Kansas City Chiefs,Active,2026-11-29T03:20Z,,,,,,Gilman recorded six tackles (four solo) and an interception in a loss to the Bills on Thursday.,S
 4362759,Nick Bolton,Kansas City Chiefs,Active,2026-11-29T02:59Z,,,,,,"Bolton finished Thursday's Thanksgiving Day loss to the Bills with 14 tackles (eight solo), including 1.0 sacks.",LB
@@ -699,6 +699,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-11-24T00:33Z,,,,,,Pineiro made all five of his PATs in Sunday night's 35-10 win over the Vikings.,PK
 4691556,Enrique Cruz Jr.,San Francisco 49ers,Active,2026-11-23T15:50Z,,,,,,,OT
 4430431,Kurtis Rourke,San Francisco 49ers,Active,2026-11-23T15:50Z,,,,,,,QB
+3912547,Sam Darnold,Seattle Seahawks,Active,2026-11-29T15:32Z,,,,,,"The Seahawks have no intention to replace Darnold (quadriceps) with Drew Lock, despite how well Lock played during Darnold's two-game absence,  Adam Schefter of ESPN reports.",QB
 4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-11-29T01:06Z,,,,,,The Seahawks elevated Jones from the practice squad Saturday.,RB
 4429211,Anthony Bradford,Seattle Seahawks,Active,2026-11-28T02:34Z,,,,,,Bradford (knee) does not carry an official injury designation ahead of Sunday's game at San Francisco.,G
 3115312,Jarran Reed,Seattle Seahawks,Out,2026-11-28T01:49Z,Toe,Not Specified,Not Specified,2026-12-07,OUT,Reed (toe) has been ruled out for Sunday's game against the 49ers.,DT
@@ -709,7 +710,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3120358,Uchenna Nwosu,Seattle Seahawks,Active,2026-11-27T22:49Z,,,,,,,LB
 4432734,Jalen Milroe,Seattle Seahawks,Active,2026-11-27T22:48Z,,,,,,,QB
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-11-27T22:48Z,,,,,,,LB
-3912547,Sam Darnold,Seattle Seahawks,Active,2026-11-27T22:00Z,,,,,,"Darnold (quadriceps) doesn't have a designation for Sunday's game at San Francisco, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",QB
 4430878,Jaxon Smith-Njigba,Seattle Seahawks,Active,2026-11-27T21:53Z,,,,,,"Smith-Njigba (ankle) doesn't have a designation for Sunday's contest in San Francisco, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",WR
 4426376,Charles Cross,Seattle Seahawks,Active,2026-11-27T02:15Z,,,,,,"Cross (ankle) was listed as a full participant in Seattle's practice estimate Thursday, Bob Condotta of The Seattle Times reports.",OT
 4569547,Nick Kallerup,Seattle Seahawks,Active,2026-11-26T22:22Z,,,,,,,TE
