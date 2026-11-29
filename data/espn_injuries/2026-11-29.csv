@@ -1,10 +1,10 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
-4363408,Starling Thomas V,Arizona Cardinals,Out,2026-11-29T20:01Z,Coach's Decision,,,,INACTIVE,inactive,CB
+4363408,Starling Thomas V,Arizona Cardinals,Out,2026-11-29T20:01Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,CB
 4567410,Kingsley Eguakun,Arizona Cardinals,Out,2026-11-29T20:01Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,C
 4367199,Jon Gaines II,Arizona Cardinals,Out,2026-11-29T20:01Z,Ankle,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,G
 4429071,Cody Simon,Arizona Cardinals,Active,2026-11-29T20:01Z,,,,,,,LB
 4239944,Hunter Long,Arizona Cardinals,Active,2026-11-29T20:01Z,,,,,,,TE
-5151948,Joey Aguilar,Arizona Cardinals,Out,2026-11-29T20:01Z,Coach's Decision,,,,INACTIVE,inactive,QB
+5151948,Joey Aguilar,Arizona Cardinals,Out,2026-11-29T20:01Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,QB
 4430841,Carson Beck,Arizona Cardinals,Out,2026-11-29T20:01Z,Back,Spasms,Not Specified,2026-12-06,INACTIVE,inactive,QB
 3051775,Andrew Billings,Arizona Cardinals,Out,2026-11-29T20:01Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,DT
 4709695,Karson Sharar,Arizona Cardinals,Active,2026-11-29T20:01Z,,,,,,,LB
@@ -49,6 +49,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 14012,Andy Dalton,Atlanta Falcons,Active,2026-11-16T17:37Z,,,,,,,QB
 4360423,Michael Penix Jr.,Atlanta Falcons,Active,2026-11-15T23:30Z,,,,,,Penix completed 23 of 43 passes for 286 yards with no touchdowns and one interception and rushed four times for 29 yards in the Falcons' 35-13 loss to the Chiefs on Sunday. He also fumbled once but recovered.,QB
 4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-11-15T23:02Z,,,,,,Pitts brought in four of five targets for 50 yards in the Falcons' 35-13 loss to the Chiefs on Sunday. He also lost a fumble.,TE
+4683188,Mike Green,Baltimore Ravens,Questionable,2026-11-29T20:15Z,Undisclosed,Stinger,,2026-11-29,QUESTIONABLE,questionable,LB
 3126356,Marlon Humphrey,Baltimore Ravens,Active,2026-11-29T17:41Z,,,,,,"Humphrey is warming up with Ravens' starters at cornerback ahead of Sunday's matchup against the Texans, Jamison Hensley of ESPN.com reports.",CB
 5088338,Elijah Sarratt,Baltimore Ravens,Out,2026-11-29T17:00Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,Sarratt (coach's decision) is inactive for Sunday's game against the Texans.,WR
 4685526,Adam Randall,Baltimore Ravens,Out,2026-11-29T16:32Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,RB
@@ -61,7 +62,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4877203,Gage Larvadain,Baltimore Ravens,Active,2026-11-29T01:07Z,,,,,,"Baltimore signed Larvadain from the practice squad to the active roster Saturday, Ryan Mink of the team's official site reports.",WR
 3052101,Chidobe Awuzie,Baltimore Ravens,Active,2026-11-27T21:20Z,,,,,,,CB
 3043078,Derrick Henry,Baltimore Ravens,Active,2026-11-27T21:01Z,,,,,,"Henry (concussion) doesn't have an injury designation for Sunday's game against the Texans, per Adam Caplan of SiriusXM NFL Radio.",RB
-4683188,Mike Green,Baltimore Ravens,Active,2026-11-26T23:52Z,,,,,,Green (knee) was a full participant in Thursday's practice.,LB
 4360939,Rashod Bateman,Baltimore Ravens,Active,2026-11-26T22:03Z,,,,,,"Bateman (groin) was a full participant in Thursday's practice, Jonas Shaffer of TheBaltimoreBanner.com reports.",WR
 4429615,Zay Flowers,Baltimore Ravens,Active,2026-11-26T21:59Z,,,,,,Flowers (ankle) was listed as a full participant in Thursday's practice.,WR
 4035479,John Simpson,Baltimore Ravens,Active,2026-11-26T21:38Z,,,,,,,G
@@ -475,7 +475,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4598574,Darryl Peterson III,Los Angeles Rams,Out,2026-11-26T00:01Z,Coach's Decision,Not Specified,Not Specified,2026-12-03,INACTIVE,inactive,LB
 3052180,Coleman Shelton,Los Angeles Rams,Out,2026-11-26T00:01Z,Hamstring,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,C
 4271632,Austin Jackson,Miami Dolphins,Questionable,2026-11-29T20:04Z,Knee,Not Specified,Not Specified,2026-11-29,QUESTIONABLE,Jackson (knee) is questionable to return to Sunday's game against the Jets.,OT
-4569603,Malik Washington,Miami Dolphins,Questionable,2026-11-29T18:37Z,Knee,Not Specified,Not Specified,2026-11-29,QUESTIONABLE,Washington sustained a knee injury during Sunday's game against the Jets.,WR
+4569603,Malik Washington,Miami Dolphins,Out,2026-11-29T18:37Z,Knee,Not Specified,Not Specified,2026-12-06,OUT,Washington sustained a knee injury during Sunday's game against the Jets.,WR
 3859006,Ronnie Harrison Jr.,Miami Dolphins,Active,2026-11-29T17:09Z,,,,,,Harrison (hamstring) is active for Sunday's game against the Jets.,LB
 4912052,Justin Joly,Miami Dolphins,Out,2026-11-29T17:08Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,"Joly (coach's decision) is inactive for Sunday's matchup against the Jets, Alain Poupart of SI.com reports.",TE
 4567225,Jaylin Simpson,Miami Dolphins,Out,2026-11-29T16:41Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,S
@@ -550,7 +550,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4695193,Efton Chism III,New England Patriots,Active,2026-11-18T02:02Z,,,,,,Chism did not catch his only target during the Patriots' 35-10 loss against the Lions in Munich in Week 10.,WR
 4831959,Eli Raridon,New England Patriots,Active,2026-11-17T04:43Z,,,,,,Raridon caught his only target for six yards in Sunday's loss to the Lions in Munich.,TE
 4428350,Quincy Riley,New Orleans Saints,Questionable,2026-11-29T19:48Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Riley (back) has been ruled out for the remainder of Sunday's game against the Bengals, Matthew Paras of The New Orleans Times-Picayune reports.",CB
-4360689,Tyler Shough,New Orleans Saints,Questionable,2026-11-29T19:45Z,,,,,,"Shough exited Sunday's game at Cincinnati and went to the medical tent after landing awkwardly on his right throwing shoulder during a scramble, Luke Johnson of The New Orleans Times-Picayune reports.",QB
+4360689,Tyler Shough,New Orleans Saints,Active,2026-11-29T19:45Z,,,,,,"Shough exited Sunday's game at Cincinnati and went to the medical tent after landing awkwardly on his right throwing shoulder during a scramble, Luke Johnson of The New Orleans Times-Picayune reports.",QB
 4430379,Asim Richards,New Orleans Saints,Out,2026-11-29T17:09Z,Knee,Not Specified,Not Specified,2026-12-06,INACTIVE,Richards (knee) is inactive for Sunday's game against the Bengals.,OT
 4606711,Taliese Fuaga,New Orleans Saints,Out,2026-11-29T17:06Z,Knee,Sprain,Left,2026-12-06,INACTIVE,Fuaga (knee) is inactive for Sunday's game against the Bengals.,OT
 4569682,Audric Estime,New Orleans Saints,Active,2026-11-29T16:59Z,,,,,,"Estime is active for Sunday's game against the Bengals, Jeff Nowak of WWL Radio reports.",RB
@@ -678,9 +678,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916903,Dre Greenlaw,San Francisco 49ers,Active,2026-11-29T20:01Z,,,,,,,LB
 3057524,Siran Neal,San Francisco 49ers,Active,2026-11-29T20:01Z,,,,,,,S
 4431466,Jordan Watkins,San Francisco 49ers,Out,2026-11-29T20:00Z,Groin,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,WR
-4685523,Ephesians Prysock,San Francisco 49ers,Out,2026-11-29T20:00Z,Coach's Decision,,,,INACTIVE,inactive,CB
-4039029,Khalid Kareem,San Francisco 49ers,Out,2026-11-29T20:00Z,Coach's Decision,,,,INACTIVE,inactive,DE
-4691556,Enrique Cruz Jr.,San Francisco 49ers,Out,2026-11-29T20:00Z,Coach's Decision,,,,INACTIVE,inactive,OT
+4685523,Ephesians Prysock,San Francisco 49ers,Out,2026-11-29T20:00Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,CB
+4039029,Khalid Kareem,San Francisco 49ers,Out,2026-11-29T20:00Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,DE
+4691556,Enrique Cruz Jr.,San Francisco 49ers,Out,2026-11-29T20:00Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,OT
 16737,Mike Evans,San Francisco 49ers,Active,2026-11-29T19:58Z,,,,,,Evans (Achilles) is listed as active Sunday against the Seahawks.,WR
 4361741,Brock Purdy,San Francisco 49ers,Out,2026-11-29T15:14Z,Ankle,Not Specified,Not Specified,2026-12-06,INACTIVE,"Adam Schefter of ESPN reported on Sunday NFL Countdown that Purdy (ankle) ""is not guaranteed to make it back"" for a Week 13 road matchup with the Giants on Sunday, Dec. 6.",QB
 3920814,Austen Pleasants,San Francisco 49ers,Active,2026-11-29T01:50Z,,,,,,The 49ers activated Pleasants (knee) from injured reserve Saturday.,OT
@@ -699,22 +699,24 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685397,Jordan James,San Francisco 49ers,Active,2026-11-24T03:09Z,,,,,,James rushed twice for seven yards during Sunday night's 35-10 win over the Vikings.,RB
 16002,Kyle Juszczyk,San Francisco 49ers,Active,2026-11-24T02:40Z,,,,,,Juszczyk caught both of his targets for 13 yards during Sunday night's 35-10 win over the Vikings.,FB
 4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-11-24T00:33Z,,,,,,Pineiro made all five of his PATs in Sunday night's 35-10 win over the Vikings.,PK
+4887558,Emanuel Wilson,Seattle Seahawks,Out,2026-11-29T20:07Z,Coach's Decision,,Not Specified,2026-12-07,INACTIVE,"Wilson (coach's decision) is inactive for Sunday's Week 12 matchup against the 49ers, Brady Henderson of ESPN.com reports.",RB
+4432734,Jalen Milroe,Seattle Seahawks,Out,2026-11-29T20:03Z,Coach's Decision,Not Specified,Not Specified,2026-12-07,INACTIVE,inactive,QB
+3129308,Quenton Nelson,Seattle Seahawks,Out,2026-11-29T20:03Z,Knee,Surgery,Not Specified,2026-12-07,INACTIVE,inactive,G
+3115312,Jarran Reed,Seattle Seahawks,Out,2026-11-29T20:03Z,Toe,Not Specified,Not Specified,2026-12-07,INACTIVE,inactive,DT
+4245171,Abraham Lucas,Seattle Seahawks,Out,2026-11-29T20:03Z,Ankle,Sprain,Not Specified,2026-12-07,INACTIVE,inactive,OT
+4427843,Chase Lundt,Seattle Seahawks,Out,2026-11-29T20:03Z,Coach's Decision,Not Specified,Not Specified,2026-12-07,INACTIVE,inactive,OT
 3912547,Sam Darnold,Seattle Seahawks,Active,2026-11-29T15:32Z,,,,,,"The Seahawks have no intention to replace Darnold (quadriceps) with Drew Lock, despite how well Lock played during Darnold's two-game absence,  Adam Schefter of ESPN reports.",QB
 4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-11-29T01:06Z,,,,,,The Seahawks elevated Jones from the practice squad Saturday.,RB
 4429211,Anthony Bradford,Seattle Seahawks,Active,2026-11-28T02:34Z,,,,,,Bradford (knee) does not carry an official injury designation ahead of Sunday's game at San Francisco.,G
-3115312,Jarran Reed,Seattle Seahawks,Out,2026-11-28T01:49Z,Toe,Not Specified,Not Specified,2026-12-07,INACTIVE,Reed (toe) has been ruled out for Sunday's game against the 49ers.,DT
 2971622,Leonard Williams,Seattle Seahawks,Active,2026-11-28T01:47Z,,,,,,Williams (shoulder) doesn't have an injury designation for Sunday's game against the 49ers.,DT
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-11-28T01:43Z,,,,,,Jones (knee) doesn't have an injury designation for Sunday's game against the 49ers.,LB
 3924327,Drew Lock,Seattle Seahawks,Active,2026-11-27T22:57Z,,,,,,Lock (elbow) does not carry an injury designation into Sunday's game against the 49ers.,QB
 4364623,Patrick O'Connell,Seattle Seahawks,Active,2026-11-27T22:49Z,,,,,,,LB
 3120358,Uchenna Nwosu,Seattle Seahawks,Active,2026-11-27T22:49Z,,,,,,,LB
-4432734,Jalen Milroe,Seattle Seahawks,Active,2026-11-27T22:48Z,,,,,,,QB
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-11-27T22:48Z,,,,,,,LB
 4430878,Jaxon Smith-Njigba,Seattle Seahawks,Active,2026-11-27T21:53Z,,,,,,"Smith-Njigba (ankle) doesn't have a designation for Sunday's contest in San Francisco, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",WR
 4426376,Charles Cross,Seattle Seahawks,Active,2026-11-27T02:15Z,,,,,,"Cross (ankle) was listed as a full participant in Seattle's practice estimate Thursday, Bob Condotta of The Seattle Times reports.",OT
 4569547,Nick Kallerup,Seattle Seahawks,Active,2026-11-26T22:22Z,,,,,,,TE
-3129308,Quenton Nelson,Seattle Seahawks,Out,2026-11-26T00:47Z,Knee,Surgery,Not Specified,2026-12-07,INACTIVE,"Head coach Mike Macdonald told reporters Wednesday that Nelson (knee) will not play against the 49ers on Sunday, Brady Henderson of ESPN.com reports.",G
-4245171,Abraham Lucas,Seattle Seahawks,Out,2026-11-26T00:44Z,Ankle,Sprain,Not Specified,2026-12-07,INACTIVE,"Lucas (ankle) has been ruled out for Sunday's game against the 49ers, Brady Henderson of ESPN.com reports.",OT
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-11-23T23:11Z,Knee - MCL,Sprain,Not Specified,2026-12-25,IR,"The Seahawks placed Holani (knee) on injured reserve Monday, John Boyle of the team's official site reports.",RB
 4575431,Devon Witherspoon,Seattle Seahawks,Active,2026-11-19T03:07Z,,,,,,"Witherspoon logged four solo tackles, including 2.0 sacks, in the Seahawks' 21-13 win over the Raiders on Sunday.",CB
 2473037,Jason Myers,Seattle Seahawks,Active,2026-11-17T04:01Z,,,,,,Myers missed his sole field-goal attempt and made three PATs in the Seahawks' 21-13 win over the Raiders on Sunday.,PK
@@ -722,8 +724,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4597703,Tory Horton,Seattle Seahawks,Active,2026-11-17T02:47Z,,,,,,Horton failed to garner a target during Sunday's 21-13 win over the Raiders.,WR
 4609203,Deven Eastern,Seattle Seahawks,Active,2026-11-16T19:39Z,,,,,,,DT
 4576297,AJ Barner,Seattle Seahawks,Active,2026-11-16T05:29Z,,,,,,Barner caught all three targets for 19 yards in Sunday's 21-13 win over the Raiders.,TE
-4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-11-16T05:27Z,,,,,,Shaheed caught one pass for eight yards on two targets in Sunday's 21-13 win over the Raiders.,WR
-4685512,Jadarian Price,Seattle Seahawks,Active,2026-11-16T01:55Z,,,,,,Price posted nine carries for 36 yards and one touchdown and gathered in his only target for eight yards during Sunday's 21-13 victory at Las Vegas.,RB
 4248533,Josh Hayes,Tampa Bay Buccaneers,Injured Reserve,2026-11-29T01:35Z,Knee,Surgery,Not Specified,2026-12-06,IR-R,The Bucs have ruled out Hayes (knee) for Monday night's game against the Panthers.,CB
 4608810,Tez Johnson,Tampa Bay Buccaneers,Questionable,2026-11-29T00:33Z,Illness,Not Specified,Not Specified,2026-11-30,QUESTIONABLE,Johnson (illness) is questionable for Monday night's game against the Panthers.,WR
 4816107,Benjamin Morrison,Tampa Bay Buccaneers,Injured Reserve,2026-11-29T00:07Z,Hamstring,Not Specified,Not Specified,2026-12-27,IR,The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.,CB
@@ -774,12 +774,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431353,Xavier Restrepo,Tennessee Titans,Active,2026-11-24T03:17Z,,,,,,Restrepo caught his lone target for five yards in Sunday's 51-30 loss to the Cowboys.,WR
 4240657,Michael Carter,Tennessee Titans,Active,2026-11-24T01:19Z,,,,,,"Carter reverted to the Titans' practice squad Monday, per the NFL's transaction log.",RB
 4883647,Elic Ayomanor,Tennessee Titans,Active,2026-11-24T00:39Z,,,,,,Ayomanor caught all three of his targets for 27 yards in Sunday's loss to Dallas.,WR
+4432722,Athan Kaliakmanis,Washington Commanders,Out,2026-11-29T20:07Z,Coach's Decision,,Not Specified,2026-12-06,INACTIVE,Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Cardinals on Sunday.,QB
 4239694,Amik Robertson,Washington Commanders,Out,2026-11-29T19:59Z,Ankle,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,CB
-4605488,Tanoa Togiai,Washington Commanders,Out,2026-11-29T19:59Z,Coach's Decision,,,,INACTIVE,inactive,G
-4432722,Athan Kaliakmanis,Washington Commanders,Out,2026-11-29T19:59Z,Coach's Decision,,,,INACTIVE,inactive,QB
-5151317,Robert Henry Jr.,Washington Commanders,Out,2026-11-29T19:59Z,Coach's Decision,,,,INACTIVE,inactive,RB
-4428343,Ricky Barber,Washington Commanders,Out,2026-11-29T19:59Z,Coach's Decision,,,,INACTIVE,inactive,DT
-2576736,Lucas Patrick,Washington Commanders,Active,2026-11-29T19:59Z,,,,,,,G
+4605488,Tanoa Togiai,Washington Commanders,Out,2026-11-29T19:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,G
+5151317,Robert Henry Jr.,Washington Commanders,Out,2026-11-29T19:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,RB
+4428343,Ricky Barber,Washington Commanders,Out,2026-11-29T19:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,DT
+2576736,Lucas Patrick,Washington Commanders,Active,2026-11-29T17:15Z,,,,,,Patrick (back) is listed as questionable for Sunday's matchup against the Cardinals.,G
 3929865,Charles Omenihu,Washington Commanders,Active,2026-11-27T21:24Z,,,,,,,DE
 4567156,Treylon Burks,Washington Commanders,Active,2026-11-27T21:21Z,,,,,,Burks (foot) doesn't have a designation for Sunday's game in Arizona.,WR
 2976212,Stefon Diggs,Washington Commanders,Active,2026-11-26T20:42Z,,,,,,Diggs (personal) was removed from the Commanders' injury report Thursday.,WR
