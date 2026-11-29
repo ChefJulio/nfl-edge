@@ -24,8 +24,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427728,Bam Knight,Arizona Cardinals,Active,2026-11-22T23:51Z,,,,,,Knight carried the ball seven times for 35 yards and caught his only target for 10 yards in Sunday's 34-7 loss to Kansas City.,RB
 4373626,Tyler Allgeier,Arizona Cardinals,Active,2026-11-22T23:47Z,,,,,,Allgeier carried the ball seven times for 23 yards in Sunday's 34-7 loss to Kansas City.,RB
 4361307,Trey McBride,Arizona Cardinals,Active,2026-11-22T23:39Z,,,,,,McBride caught nine of 14 targets for 54 yards in Sunday's 34-7 loss to Kansas City. He added four yards on his only carry.,TE
+5344782,Jack Strand,Atlanta Falcons,Out,2026-11-29T17:02Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,Strand (coach's decision) is inactive as the emergency third quarterback for Sunday's game against the Vikings.,QB
 4685590,Cameron Williams,Atlanta Falcons,Out,2026-11-29T16:34Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,OL
-5344782,Jack Strand,Atlanta Falcons,Out,2026-11-29T16:34Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,QB
 4361409,Jahan Dotson,Atlanta Falcons,Out,2026-11-29T16:34Z,Hamstring,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,WR
 4567111,DeMarcco Hellams,Atlanta Falcons,Out,2026-11-29T16:34Z,Foot,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,S
 4568510,Matthew Bergeron,Atlanta Falcons,Out,2026-11-29T16:34Z,Back,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,G
@@ -49,9 +49,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-11-15T23:02Z,,,,,,Pitts brought in four of five targets for 50 yards in the Falcons' 35-13 loss to the Chiefs on Sunday. He also lost a fumble.,TE
 4430807,Bijan Robinson,Atlanta Falcons,Active,2026-11-15T22:00Z,,,,,,Robinson rushed 16 times for 71 yards and a touchdown and brought in four of five targets for six yards in the Chiefs' 35-13 win over the Falcons on Sunday.,RB
 3128303,Josh Woods,Atlanta Falcons,Active,2026-11-15T16:34Z,,,,,,,LB
+5088338,Elijah Sarratt,Baltimore Ravens,Out,2026-11-29T17:00Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,Sarratt (coach's decision) is inactive for Sunday's game against the Texans.,WR
 4685526,Adam Randall,Baltimore Ravens,Out,2026-11-29T16:32Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,RB
 4702918,Chandler Rivers,Baltimore Ravens,Out,2026-11-29T16:32Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,CB
-5088338,Elijah Sarratt,Baltimore Ravens,Out,2026-11-29T16:32Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,WR
 4035245,Nnamdi Madubuike,Baltimore Ravens,Out,2026-11-29T16:32Z,Hamstring,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,DT
 4565311,Aeneas Peebles,Baltimore Ravens,Out,2026-11-29T16:32Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,DT
 3858276,Jaylinn Hawkins,Baltimore Ravens,Out,2026-11-29T16:32Z,Knee,Not Specified,Left,2026-12-13,INACTIVE,inactive,S
@@ -399,7 +399,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4043041,Jaylon Moore,Kansas City Chiefs,Out,2026-11-26T02:51Z,Ankle,Not Specified,Right,2026-12-03,INACTIVE,Moore (ankle) has been ruled out ahead of Thursday night's game against the Bills.,OT
 4372070,Ben VanSumeren,Kansas City Chiefs,Injured Reserve,2026-11-24T21:28Z,Knee,Sprain,Not Specified,2026-12-27,IR,The Chiefs placed VanSumeren (knee) on the reserve/injured list Tuesday.,FB
 4426659,George Karlaftis,Kansas City Chiefs,Active,2026-11-24T03:32Z,,,,,,"Karlaftis recorded four total tackles (three solo), including 2.5 sacks, and a forced fumble during Sunday's 34-7 win over the Cardinals.",DE
-4432665,Brock Bowers,Las Vegas Raiders,Questionable,2026-11-29T15:58Z,Ankle,Not Specified,Not Specified,2026-11-29,QUESTIONABLE,"Bowers (ankle/quadriceps) is ""unlikely"" to play Sunday against the Browns, according to Ian Rapoport of NFL Network and ESPN.",TE
+4432665,Brock Bowers,Las Vegas Raiders,Questionable,2026-11-29T15:58Z,Ankle,Not Specified,Not Specified,2026-11-29,QUESTIONABLE,"Bowers (ankle/quadriceps) remains listed as questionable but is viewed as ""unlikely"" to play Sunday against the Browns, Ian Rapoport of NFL Network reports.",TE
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Out,2026-11-29T01:57Z,Knee,,,2026-12-13,OUT,"Luter (knee) has been ruled out for Sunday night's game against the Browns, Sam Warren of The Athletic reports.",CB
 4875295,Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,2026-11-29T01:48Z,Achilles,,,2027-01-03,IR,The Raiders placed Powers-Johnson (Achilles) on injured reserve Saturday.,G
 4431414,Tim Keenan III,Las Vegas Raiders,Injured Reserve,2026-11-29T01:46Z,Knee,Not Specified,Not Specified,2027-01-03,IR,The Raiders placed Keenan (knee) on injured reserve Saturday.,DT
@@ -549,14 +549,15 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431526,Dametrious Crownover,New England Patriots,Active,2026-11-16T19:30Z,,,,,,,OT
 4569923,Andy Borregales,New England Patriots,Active,2026-11-15T19:38Z,,,,,,Borregales made his sole field-goal attempt and one PAT in the Patriots' 35-10 loss to the Lions in Munich on Sunday.,PK
 3046439,Hunter Henry,New England Patriots,Active,2026-11-15T19:21Z,,,,,,Henry caught two of three passes for 22 yards during the Patriots' 35-10 loss to the Lions on Sunday in Munich.,TE
+4430379,Asim Richards,New Orleans Saints,Out,2026-11-29T17:09Z,Knee,Not Specified,Not Specified,2026-12-06,INACTIVE,Richards (knee) is inactive for Sunday's game against the Bengals.,OT
+4606711,Taliese Fuaga,New Orleans Saints,Out,2026-11-29T17:06Z,Knee,Sprain,Left,2026-12-06,INACTIVE,Fuaga (knee) is inactive for Sunday's game against the Bengals.,OT
+4569682,Audric Estime,New Orleans Saints,Active,2026-11-29T16:59Z,,,,,,"Estime is active for Sunday's game against the Bengals, Jeff Nowak of WWL Radio reports.",RB
 5081999,CJ Donaldson,New Orleans Saints,Out,2026-11-29T16:54Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,Donaldson (coach's decision) is inactive for Sunday's game against the Bengals.,RB
 4361259,Zach Wilson,New Orleans Saints,Out,2026-11-29T16:52Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,Wilson (coach's decision) is inactive but will operate as the Saints' emergency third quarterback against the Bengals on Sunday.,QB
 4775268,Mike Reid,New Orleans Saints,Active,2026-11-29T16:43Z,,,,,,,CB
 4036131,Noah Fant,New Orleans Saints,Active,2026-11-29T16:37Z,,,,,,Fant (calf) is listed as active Sunday at Cincinnati.,TE
-4430379,Asim Richards,New Orleans Saints,Out,2026-11-29T16:36Z,Knee,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,OT
 4076951,Nathan Shepherd,New Orleans Saints,Out,2026-11-29T16:36Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,DT
 3929645,Juwan Johnson,New Orleans Saints,Out,2026-11-29T16:36Z,Hamstring,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,TE
-4606711,Taliese Fuaga,New Orleans Saints,Out,2026-11-29T16:36Z,Knee,Sprain,Left,2026-12-06,INACTIVE,inactive,OT
 4430684,Treyton Welch,New Orleans Saints,Active,2026-11-29T00:51Z,,,,,,"The Saints elevated Welch from the practice squad Saturday, Mike Triplett of NewOrleans.Football reports",TE
 4429568,Martin Emerson Jr.,New Orleans Saints,Active,2026-11-28T00:24Z,,,,,,Emerson (concussion) does not carry an official injury designation ahead of Sunday's game at Cincinnati.,CB
 4241993,Pete Werner,New Orleans Saints,Active,2026-11-28T00:19Z,,,,,,Werner (hamstring) does not carry an official injury designation ahead of Sunday's game at Cincinnati.,LB
@@ -573,7 +574,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4880281,Jordyn Tyson,New Orleans Saints,Active,2026-11-22T23:33Z,,,,,,Tyson caught one of two targets for six yards and added four rushing yards on his only carry in Sunday's 21-13 loss to the Bears.,WR
 4239996,Travis Etienne Jr.,New Orleans Saints,Active,2026-11-22T23:30Z,,,,,,Etienne carried the ball 14 times for 76 yards and failed to catch his only target in Sunday's 21-13 loss to Chicago.,RB
 4360689,Tyler Shough,New Orleans Saints,Active,2026-11-22T23:23Z,,,,,,Shough completed 25 of 42 passes for 222 yards and one touchdown with one interception in Sunday's 21-13 loss to the Bears. He added 34 rushing yards on three carries.,QB
-4361370,Chris Olave,New Orleans Saints,Active,2026-11-22T23:19Z,,,,,,Olave caught nine of 15 targets for 102 yards in Sunday's 21-13 loss to the Bears.,WR
 4431321,Dru Phillips,New York Giants,Out,2026-11-29T16:54Z,Neck,Not Specified,Not Specified,2026-12-06,INACTIVE,"Phillips (neck) is inactive for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.",CB
 4429148,Theo Johnson,New York Giants,Out,2026-11-29T16:47Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,"Johnson (coach's decision) is a healthy inactive for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.",TE
 4240706,Jason Pinnock,New York Giants,Out,2026-11-29T16:38Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,S
