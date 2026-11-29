@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4363538,Chad Ryland,Arizona Cardinals,Active,2026-11-24T00:40Z,,,,,,Ryland made his lone extra-point attempt in Sunday's 34-7 loss to the Chiefs.,PK
 4374045,Teagan Quitoriano,Arizona Cardinals,Active,2026-11-23T16:31Z,,,,,,Quitoriano played all 13 of his snaps on special teams in Sunday's 34-7 loss to the Chiefs.,TE
 4427728,Bam Knight,Arizona Cardinals,Active,2026-11-22T23:51Z,,,,,,Knight carried the ball seven times for 35 yards and caught his only target for 10 yards in Sunday's 34-7 loss to Kansas City.,RB
+4360423,Michael Penix Jr.,Atlanta Falcons,Active,2026-11-29T22:38Z,,,,,,Penix completed 14 of 21 passes for 175 yards with no touchdowns and three interceptions and rushed six times for 17 yards and a touchdown in the Falcons' 28-14 loss to the Vikings on Sunday. He also lost a fumble.,QB
 4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-11-29T22:30Z,,,,,,Pitts brought in three of five targets for 19 yards in the Falcons' 28-14 loss to the Vikings on Sunday.,TE
 4426502,Drake London,Atlanta Falcons,Active,2026-11-29T21:27Z,,,,,,London secured six of 10 targets for 108 yards in the Falcons' 28-14 loss to the Vikings on Sunday.,WR
 4360287,Delarrin Turner-Yell,Atlanta Falcons,Doubtful,2026-11-29T21:24Z,Wrist,Surgery,Not Specified,2026-12-06,DOUBTFUL,"Head coach Kevin Stefanski said after Sunday's 28-14 loss to the Vikings that Turner-Yell will require surgery for a dislocated wrist, Marc Raimondi of ESPN.com reports.",S
@@ -48,7 +49,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3043275,Austin Hooper,Atlanta Falcons,Active,2026-11-16T18:51Z,,,,,,Hooper recorded an eight-yard reception on his lone target in Sunday's 35-13 loss to the Chiefs.,TE
 4575860,Robert Longerbeam,Atlanta Falcons,Active,2026-11-16T17:37Z,,,,,,,CB
 4870988,Avieon Terrell,Atlanta Falcons,Active,2026-11-16T17:37Z,,,,,,,CB
-14012,Andy Dalton,Atlanta Falcons,Active,2026-11-16T17:37Z,,,,,,,QB
 4360939,Rashod Bateman,Baltimore Ravens,Active,2026-11-29T20:57Z,,,,,,"Bateman (head/stinger) returned to Sunday's game against the Texans following his prior exit from the contest, Jeff Zrebiec of The Athletic reports.",WR
 4683188,Mike Green,Baltimore Ravens,Active,2026-11-29T20:33Z,,,,,,"Green (stinger) has been cleared to return to Sunday's game against the Texans, Jeff Zrebiec of The Athletic reports.",LB
 3126356,Marlon Humphrey,Baltimore Ravens,Active,2026-11-29T17:41Z,,,,,,"Humphrey is warming up with Ravens' starters at cornerback ahead of Sunday's matchup against the Texans, Jamison Hensley of ESPN.com reports.",CB
@@ -300,7 +300,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361423,Micah Parsons,Green Bay Packers,Active,2026-11-25T23:49Z,,,,,,"Parsons (knee) is active for Wednesday's game at the Rams, Mike Spofford of the Packers' official site reports.",DE
 5076652,Brandon Cisse,Green Bay Packers,Active,2026-11-24T00:13Z,,,,,,Cisse (ribs) practiced fully Monday.,CB
 4685724,Will Anderson Jr.,Houston Texans,Questionable,2026-11-29T21:49Z,Eye,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Anderson was sent to a local hospital for further evaluation for an eye injury that he sustained during the Texans' 26-23 overtime win over Ravens on Sunday, DJ Bien-Aime of ESPN.com reports.",DE
-4242227,Ed Ingram,Houston Texans,Questionable,2026-11-29T20:43Z,Shoulder,Not Specified,Right,2026-12-06,QUESTIONABLE,Ingram (shoulder) has been ruled out for the rest of Sunday's game against the Ravens.,G
+4242227,Ed Ingram,Houston Texans,Questionable,2026-11-29T20:43Z,Shoulder,Stinger,Right,2026-12-06,QUESTIONABLE,Ingram (shoulder) has been ruled out for the rest of Sunday's game against the Ravens.,G
 4033812,Jake Hansen,Houston Texans,Questionable,2026-11-29T19:43Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Hansen (back) has been ruled out for the remainder of Sunday's game against the Ravens.,LB
 4837286,Wade Woodaz,Houston Texans,Questionable,2026-11-29T19:41Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Woodaz (ankle) has been ruled out for the rest of Sunday's game against the Ravens.,LB
 4241250,Jake Hummel,Houston Texans,Active,2026-11-29T16:50Z,,,,,,Hummel (groin) is active for Sunday's game against the Ravens.,LB
