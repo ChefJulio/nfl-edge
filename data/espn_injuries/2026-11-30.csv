@@ -108,7 +108,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4678008,Jonathon Brooks,Carolina Panthers,Injured Reserve,2026-11-28T17:43Z,Groin,Surgery,Not Specified,2026-11-30,IR-R,"Brooks (groin) is listed as questionable for Monday's game against the Buccaneers, Sheena Quick of Fox Sports Radio 1340 reports.",RB
 4242975,Jaelan Phillips,Carolina Panthers,Active,2026-11-28T17:38Z,,,,,,,LB
 4685472,Tetairoa McMillan,Carolina Panthers,Active,2026-11-28T17:32Z,,,,,,"McMillan (foot) doesn't have an injury designation for Monday's game against Tampa Bay, Joe Person of The Athletic reports.",WR
-4875592,Jackson Kuwatch,Carolina Panthers,Questionable,2026-11-26T21:35Z,Illness,Not Specified,Not Specified,2026-11-30,QUESTIONABLE,questionable,LB
+4875592,Jackson Kuwatch,Carolina Panthers,Questionable,2026-11-26T21:35Z,,,,,,questionable,LB
 4714157,Thomas Incoom,Carolina Panthers,Injured Reserve,2026-11-26T02:55Z,Calf,Not Specified,Not Specified,2026-11-30,IR-R,"The Panthers designated Incoom (calf) to return from injured reserve Wednesday, Mike Kaye of ESPN.com reports.",LB
 4035232,Tyrel Dodson,Carolina Panthers,Active,2026-11-25T02:33Z,,,,,,"Dodson tallied eight tackles (five solo), an interception and a fumble recovery during Carolina's win over the Ravens on Sunday,",LB
 4256062,Brady Christensen,Carolina Panthers,Injured Reserve,2026-11-25T02:01Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,"Christensen (hamstring) reverted to season-ending injured reserve after his 21-day practice window closed Tuesday, Mike Kaye of ESPN.com reports.",G
@@ -474,6 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 12483,Matthew Stafford,Los Angeles Rams,Active,2026-11-26T05:24Z,,,,,,Stafford completed 16 of 23 passes for 141 yards with no touchdowns and one interception and rushed once for no gain in the Rams' 26-13 win over the Packers on Wednesday night. He also committed a fumble recovered by Los Angeles.,QB
 4430737,Kyren Williams,Los Angeles Rams,Active,2026-11-26T04:59Z,,,,,,Williams rushed 12 times for 46 yards and a touchdown and brought in four of five targets for 19 yards in the Rams' 26-13 win over the Packers on Wednesday night.,RB
 4429096,Blake Corum,Los Angeles Rams,Active,2026-11-26T04:53Z,,,,,,Corum rushed 32 times for 184 yards and a touchdown and brought in two of three targets for 21 yards in the Rams' 26-13 win over the Packers on Wednesday. He also recovered a fumble.,RB
+4569603,Malik Washington,Miami Dolphins,Out,2026-11-30T17:08Z,Knee - ACL,Surgery,Not Specified,2027-02-15,OUT,out,WR
 4430681,Jared Wayne,Miami Dolphins,Out,2026-11-30T16:28Z,Quadriceps,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,out,WR
 2977680,Bradley Pinion,Miami Dolphins,Out,2026-11-30T16:28Z,Groin,Not Specified,Right,2026-12-06,QUESTIONABLE,out,P
 4362135,Christian Haynes,Miami Dolphins,Active,2026-11-30T16:28Z,,,,,,,G
@@ -487,7 +488,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4711533,Ollie Gordon II,Miami Dolphins,Active,2026-11-29T23:26Z,,,,,,Gordon rushed 16 times for 65 yards while catching all seven of his targets for 48 yards in Sunday's 23-12 loss to the Jets.,RB
 4259804,Willie Gay Jr.,Miami Dolphins,Questionable,2026-11-29T21:21Z,Neck,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Gay (neck) is questionable to return to Sunday's game against the Jets.,LB
 3859006,Ronnie Harrison Jr.,Miami Dolphins,Questionable,2026-11-29T21:15Z,Wrist,Not Specified,Right,2026-12-06,QUESTIONABLE,Harrison (wrist) has been ruled out for the rest of Sunday's game against the Jets.,LB
-4569603,Malik Washington,Miami Dolphins,Questionable,2026-11-29T20:19Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Washington (knee) won't return to Sunday's game against the Jets.,WR
 4271632,Austin Jackson,Miami Dolphins,Questionable,2026-11-29T20:04Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Jackson (knee) is questionable to return to Sunday's game against the Jets.,OT
 3051909,Daniel Carlson,Miami Dolphins,Active,2026-11-28T21:25Z,,,,,,The Dolphins elevated Carlson from the practice squad to the active roster Saturday.,PK
 4431664,Dante Trader Jr.,Miami Dolphins,Active,2026-11-28T00:52Z,,,,,,Trader (shoulder/groin) does not carry an injury designation ahead of Sunday's game versus the Jets.,S
@@ -703,8 +703,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3115312,Jarran Reed,Seattle Seahawks,Out,2026-11-30T16:38Z,Toe,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,out,DT
 4245171,Abraham Lucas,Seattle Seahawks,Out,2026-11-30T16:38Z,Ankle,Sprain,Not Specified,2026-12-07,QUESTIONABLE,out,OT
 4427843,Chase Lundt,Seattle Seahawks,Active,2026-11-30T16:38Z,,,,,,,OT
-4432734,Jalen Milroe,Seattle Seahawks,Active,2026-11-30T16:38Z,,,,,,,QB
-4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-11-30T16:38Z,,,,,,,RB
 3912547,Sam Darnold,Seattle Seahawks,Active,2026-11-30T14:51Z,,,,,,"Seahawks head coach Mike Macdonald was noncommittal when asked after Sunday's 20-17 loss to the 49ers whether Darnold would retain the starting quarterback job, Brady Henderson of ESPN.com reports. ""I think offensively, we evaluate what's going on right now and figure out what's best for our team,"" ",QB
 4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-11-30T05:30Z,,,,,,Shaheed failed to catch his lone target in Sunday's 20-17 loss to the 49ers. He added 96 yards on four kick returns and 45 yards on four punt returns while logging one fumble that was recovered by Seattle.,WR
 4576297,AJ Barner,Seattle Seahawks,Active,2026-11-30T05:26Z,,,,,,Barner caught four of six targets for 16 yards in Sunday's 20-17 loss to the 49ers.,TE
@@ -715,6 +713,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4259606,Chris Stoll,Seattle Seahawks,Questionable,2026-11-29T23:31Z,Neck,Stinger,Not Specified,2026-12-07,QUESTIONABLE,Stoll (stinger) is questionable to return to Sunday's game against the 49ers.,LS
 4429211,Anthony Bradford,Seattle Seahawks,Active,2026-11-29T23:22Z,,,,,,"Bradford (knee) has returned to Sunday's game against the 49ers, Brady Henderson of ESPN.com reports.",G
 4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-11-29T20:16Z,,,,,,"Jones will serve as the Seahawks' No. 3 back in Sunday's Week 12 matchup against the 49ers with Emanuel Wilson a healthy scratch for the game, Brady Henderson of ESPN.com reports.",RB
+4432734,Jalen Milroe,Seattle Seahawks,Active,2026-11-29T20:12Z,,,,,,"Milroe (coach's decision) is inactive but will operate as the emergency third quarterback against the 49ers on Sunday, Brady reports.",QB
+4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-11-29T20:07Z,,,,,,"Wilson (coach's decision) is inactive for Sunday's Week 12 matchup against the 49ers, Brady Henderson of ESPN.com reports.",RB
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-11-28T01:43Z,,,,,,Jones (knee) doesn't have an injury designation for Sunday's game against the 49ers.,LB
 3924327,Drew Lock,Seattle Seahawks,Active,2026-11-27T22:57Z,,,,,,Lock (elbow) does not carry an injury designation into Sunday's game against the 49ers.,QB
 4364623,Patrick O'Connell,Seattle Seahawks,Active,2026-11-27T22:49Z,,,,,,,LB
@@ -774,6 +774,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360978,David Martin-Robinson,Tennessee Titans,Active,2026-11-25T17:27Z,,,,,,Martin-Robinson played all but one of his 24 snaps on special teams in Sunday's 51-30 loss to the Cowboys.,TE
 4685617,Kevin Winston Jr.,Tennessee Titans,Active,2026-11-25T03:00Z,,,,,,Winston recorded seven total tackles (four solo) during Sunday's 51-30 loss to the Cowboys.,S
 4429834,Cedric Gray,Tennessee Titans,Active,2026-11-25T02:59Z,,,,,,Gray posted eight tackles (four solo) during the Titans' 51-30 loss to the Cowboys on Sunday.,LB
+4239694,Amik Robertson,Washington Commanders,Out,2026-11-30T16:40Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,out,CB
+4605488,Tanoa Togiai,Washington Commanders,Active,2026-11-30T16:40Z,,,,,,,G
+4428343,Ricky Barber,Washington Commanders,Active,2026-11-30T16:40Z,,,,,,,DT
+5151317,Robert Henry Jr.,Washington Commanders,Active,2026-11-30T16:40Z,,,,,,,RB
 3068267,Austin Ekeler,Washington Commanders,Active,2026-11-30T02:22Z,,,,,,Ekeler turned six carries into 30 yards and secured two of four targets for nine yards during Sunday's 27-17 victory in Arizona.,RB
 4360635,Chig Okonkwo,Washington Commanders,Active,2026-11-30T02:08Z,,,,,,Okonkwo caught four of seven targets for 28 yards in Sunday's 27-17 win over the Cardinals.,TE
 4697815,Rachaad White,Washington Commanders,Active,2026-11-30T01:54Z,,,,,,White rushed four times for 12 yards in Sunday's 27-17 win over the Cardinals. He added one catch for four yards on two targets.,RB
@@ -786,10 +790,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567156,Treylon Burks,Washington Commanders,Active,2026-11-29T22:27Z,,,,,,"Burks (hip) has been cleared to return to Sunday's game against the Cardinals, Tashan Reed of The Washington Post reports.",WR
 2576736,Lucas Patrick,Washington Commanders,Active,2026-11-29T20:29Z,,,,,,Patrick (back) is active for Sunday's game against the Cardinals.,G
 4432722,Athan Kaliakmanis,Washington Commanders,Active,2026-11-29T20:07Z,,,,,,Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Cardinals on Sunday.,QB
-4239694,Amik Robertson,Washington Commanders,Out,2026-11-29T19:59Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,inactive,CB
-4605488,Tanoa Togiai,Washington Commanders,Out,2026-11-29T19:59Z,,,,,,inactive,G
-5151317,Robert Henry Jr.,Washington Commanders,Out,2026-11-29T19:59Z,,,,,,inactive,RB
-4428343,Ricky Barber,Washington Commanders,Out,2026-11-29T19:59Z,,,,,,inactive,DT
 3929865,Charles Omenihu,Washington Commanders,Active,2026-11-27T21:24Z,,,,,,,DE
 4048228,John Bates,Washington Commanders,Active,2026-11-25T01:34Z,,,,,,Bates didn't garner a target during Monday night's 22-20 win over the Bengals.,TE
 4690923,Ben Sinnott,Washington Commanders,Active,2026-11-25T01:31Z,,,,,,"Sinnott played played 33 snaps (24 on offense, nine on special teams) but didn't show up in the box score otherwise during the Commanders' 22-20 win over the Bengals on Monday.",TE
