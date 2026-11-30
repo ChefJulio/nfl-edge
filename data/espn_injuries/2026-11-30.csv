@@ -1,7 +1,7 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
+4699354,Harrison Wallace III,Arizona Cardinals,Questionable,2026-11-30T23:12Z,Quadriceps,Bruise,Not Specified,2026-12-06,QUESTIONABLE,"Wallace (quadriceps) is considered day-to-day, Tyler Drake of ArizonaSports.com reports.",WR
 4427728,Bam Knight,Arizona Cardinals,Doubtful,2026-11-30T22:53Z,Back,Not Specified,Not Specified,2026-12-06,DOUBTFUL,"Cardinals coach Mike LaFleur said Knight (back) is unlikely to play next Sunday against the Eagles, Dani Sureck of the Cardinals' official site reports.",RB
 4428512,Kedon Slovis,Arizona Cardinals,Active,2026-11-30T22:44Z,,,,,,"Cardinals coach Mike LaFleur said Monday that Slovis would start Sunday's game against the Eagles if Carson Beck (back) is unable to play, Josh Weinfuss of ESPN.com reports.",QB
-4699354,Harrison Wallace III,Arizona Cardinals,Questionable,2026-11-30T22:18Z,Quadriceps,Bruise,Not Specified,2026-12-06,QUESTIONABLE,questionable,WR
 4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-11-30T22:13Z,Ankle,Sprain,Right,2026-12-06,IR,"Head coach Mike LaFleur said Monday that Love (ankle) is expected to return to practice Thursday, Josh Weinfuss of ESPN.com reports.",RB
 4430841,Carson Beck,Arizona Cardinals,Out,2026-11-30T22:06Z,Back,Spasms,Not Specified,2026-12-06,QUESTIONABLE,"Head coach Mike LaFleur said Monday that Beck (back) will start Sunday's game against the Eagles if the quarterback is healthy, Josh Weinfuss of ESPN.com reports.",QB
 4367199,Jon Gaines II,Arizona Cardinals,Out,2026-11-30T16:07Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,out,G
@@ -175,7 +175,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3051746,Oren Burks,Cincinnati Bengals,Injured Reserve,2026-11-21T19:53Z,Groin,Not Specified,Not Specified,2026-12-20,IR,The Bengals placed Burks (groin) on injured reserve Saturday.,LB
 11252,Joe Flacco,Cincinnati Bengals,Active,2026-11-18T15:36Z,,,,,,"Flacco took the field for the Bengals' final possession of Sunday's 38-18 win over the Steelers, attempting no passes while handing off to running back Tahj Brooks on all three of his snaps.",QB
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-11-30T19:09Z,,,,,,"Head coach Todd Monken confirmed Monday that Sanders will take over as the Browns' starting quarterback after Deshaun Watson sustained a season-ending left knee injury in Sunday's 16-13 loss to the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports.",QB
-3122840,Deshaun Watson,Cleveland Browns,Out,2026-11-30T19:02Z,Knee,Not Specified,Left,2027-02-15,OUT,"Watson will undergo season-ending surgery to repair a fractured left tibial plateau and lateral ligaments, Kelsey Russo of the Browns' official site reports.",QB
+3122840,Deshaun Watson,Cleveland Browns,Out,2026-11-30T19:02Z,Knee - ACL,Surgery,Left,2027-02-15,OUT,"Watson will undergo season-ending surgery to repair a fractured left tibial plateau and lateral ligaments, Kelsey Russo of the Browns' official site reports.",QB
 4242516,Noah Igbinoghene,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,CB
 4372463,Jamree Kromah,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,DE
 4431325,Taylen Green,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,QB
@@ -424,6 +424,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5150247,Malik Benson,Las Vegas Raiders,Active,2026-11-23T15:36Z,,,,,,,WR
 4250393,Tristin McCollum,Las Vegas Raiders,Active,2026-11-23T15:36Z,,,,,,,S
 4382466,Jalen Nailor,Las Vegas Raiders,Active,2026-11-23T04:25Z,,,,,,Nailor caught one of five targets for 16 yards during Sunday's 38-24 loss to the Broncos.,WR
+4430968,Kimani Vidal,Los Angeles Chargers,Doubtful,2026-11-30T23:18Z,Knee,Not Specified,Not Specified,2026-12-06,DOUBTFUL,doubtful,RB
 4596334,Keaton Mitchell,Los Angeles Chargers,Out,2026-11-30T16:26Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,out,RB
 4241597,Daiyan Henley,Los Angeles Chargers,Out,2026-11-30T16:26Z,Knee,Soreness,Not Specified,2026-12-06,QUESTIONABLE,out,LB
 4038941,Justin Herbert,Los Angeles Chargers,Out,2026-11-30T16:26Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,out,QB
@@ -432,7 +433,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429020,DJ Uiagalelei,Los Angeles Chargers,Active,2026-11-30T02:16Z,,,,,,"Uiagalelei completed 15 of 34 passes for 180 yards and an interception in Sunday's 35-10 loss to the Patriots. He also rushed five times for 25 yards and fumbled four times, losing two.",QB
 4612826,Ladd McConkey,Los Angeles Chargers,Active,2026-11-30T02:09Z,,,,,,McConkey caught two of six targets for 38 yards in Sunday's 35-10 loss to the Patriots.,WR
 4685382,Omarion Hampton,Los Angeles Chargers,Active,2026-11-30T01:15Z,,,,,,Hampton rushed 22 times for 100 yards and a touchdown while catching both of his targets for 19 yards in Sunday's 35-10 loss to the Patriots.,RB
-4430968,Kimani Vidal,Los Angeles Chargers,Questionable,2026-11-29T23:40Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Vidal (knee) is questionable to return to Sunday's game against the Patriots.,RB
 4362477,Derius Davis,Los Angeles Chargers,Questionable,2026-11-29T22:59Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Davis (concussion) has been ruled out for the remainder of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",WR
 4682789,Logan Taylor,Los Angeles Chargers,Questionable,2026-11-29T22:58Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Taylor (concussion) has been ruled out for the rest of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",G
 4876658,Travis Burke,Los Angeles Chargers,Active,2026-11-29T22:03Z,,,,,,"Burke (head) has returned to Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",OT
@@ -699,7 +699,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4240542,Nate Hobbs,San Francisco 49ers,Active,2026-11-25T22:47Z,,,,,,The 49ers activated Hobbs (groin) from injured reserve Wednesday.,CB
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-11-25T20:43Z,Ankle,Surgery,Left,2026-12-13,IR,"San Francisco head coach Kyle Shanahan said Wednesday that Stribling (ankle) is likely at least ""a couple weeks away"" from returning to practice, Harrison Rich of the San Francisco Chronicle reports. ""I don't know. I mean, nothing's changed,"" Shanahan said, regarding a timeline for the rookie receiv",WR
 4360290,Brayden Willis,San Francisco 49ers,Active,2026-11-25T16:55Z,,,,,,Willis went without a target while logging nine snaps on offense and 21 on special teams in Sunday's 35-10 win over the Vikings in Mexico City.,TE
-3912547,Sam Darnold,Seattle Seahawks,Active,2026-11-30T22:26Z,,,,,,"Seahawks coach Mike Macdonald said Monday that ""we're not gonna make that decision right now"" when asked if Darnold will be benched, Andrew Destin of The Athletic reports.",QB
+3912547,Sam Darnold,Seattle Seahawks,Active,2026-11-30T23:11Z,,,,,,"Head coach Mike Macdonald said Monday that Darnold remains the Seahawks' starting quarterback, Curtis Crabtree of Fox 13 Seattle reports.",QB
 3129308,Quenton Nelson,Seattle Seahawks,Out,2026-11-30T16:38Z,Knee,Surgery,Not Specified,2026-12-07,QUESTIONABLE,out,G
 3115312,Jarran Reed,Seattle Seahawks,Out,2026-11-30T16:38Z,Toe,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,out,DT
 4245171,Abraham Lucas,Seattle Seahawks,Out,2026-11-30T16:38Z,Ankle,Sprain,Not Specified,2026-12-07,QUESTIONABLE,out,OT
