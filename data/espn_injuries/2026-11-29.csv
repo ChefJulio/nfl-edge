@@ -1,9 +1,9 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
 4361307,Trey McBride,Arizona Cardinals,Active,2026-11-30T01:28Z,,,,,,McBride reeled in six of nine targets for 67 yards and one touchdown during Sunday's 27-17 loss to the Commanders.,TE
 4698113,Max Melton,Arizona Cardinals,Active,2026-11-29T23:53Z,,,,,,"Melton (cramps) was cleared to return to Sunday's game against the Commanders, Theo Mackie of The Arizona Republic reports.",CB
-4244606,Zaven Collins,Arizona Cardinals,Questionable,2026-11-29T23:47Z,Groin,,,2026-11-29,QUESTIONABLE,Collins (groin) is questionable to return to Sunday's game against the Commanders.,LB
+4244606,Zaven Collins,Arizona Cardinals,Questionable,2026-11-29T23:47Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Collins (groin) is questionable to return to Sunday's game against the Commanders.,LB
 4427728,Bam Knight,Arizona Cardinals,Questionable,2026-11-29T23:27Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Knight (back) has been ruled out for the rest of Sunday's game against the Commanders.,RB
-4429071,Cody Simon,Arizona Cardinals,Questionable,2026-11-29T23:06Z,Shoulder,,,2026-12-06,QUESTIONABLE,"Simon (shoulder) has been ruled out for the remainder of Sunday's game against the Commanders, Noah Furtado of The Athletic reports.",LB
+4429071,Cody Simon,Arizona Cardinals,Questionable,2026-11-29T23:06Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Simon (shoulder) has been ruled out for the remainder of Sunday's game against the Commanders, Noah Furtado of The Athletic reports.",LB
 5151948,Joey Aguilar,Arizona Cardinals,Out,2026-11-29T20:20Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,"Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Commanders on Sunday, Darren Urban of the Cardinals' official site reports.",QB
 4239944,Hunter Long,Arizona Cardinals,Active,2026-11-29T20:16Z,,,,,,"Long (ankle) is active for Sunday's game against the Commanders, Darren Urban of the Cardinals' official site reports.",TE
 4363408,Starling Thomas V,Arizona Cardinals,Out,2026-11-29T20:01Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,CB
@@ -427,7 +427,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685382,Omarion Hampton,Los Angeles Chargers,Active,2026-11-30T01:15Z,,,,,,Hampton rushed 22 times for 100 yards and a touchdown while catching both of his targets for 19 yards in Sunday's 35-10 loss to the Patriots.,RB
 4430968,Kimani Vidal,Los Angeles Chargers,Questionable,2026-11-29T23:40Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Vidal (knee) is questionable to return to Sunday's game against the Patriots.,RB
 4362477,Derius Davis,Los Angeles Chargers,Questionable,2026-11-29T22:59Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Davis (concussion) has been ruled out for the remainder of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",WR
-4682789,Logan Taylor,Los Angeles Chargers,Questionable,2026-11-29T22:58Z,Concussion,,,2026-12-06,QUESTIONABLE,"Taylor (concussion) has been ruled out for the rest of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",G
+4682789,Logan Taylor,Los Angeles Chargers,Questionable,2026-11-29T22:58Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Taylor (concussion) has been ruled out for the rest of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",G
 4876658,Travis Burke,Los Angeles Chargers,Active,2026-11-29T22:03Z,,,,,,"Burke (head) has returned to Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",OT
 16195,Tony Jefferson,Los Angeles Chargers,Active,2026-11-29T21:50Z,,,,,,"Jefferson (head) has returned to Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",S
 2979860,Dalvin Tomlinson,Los Angeles Chargers,Active,2026-11-29T20:20Z,,,,,,Tomlinson (knee) is active for Sunday's game against the Patriots.,DT
@@ -679,7 +679,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 16737,Mike Evans,San Francisco 49ers,Active,2026-11-30T01:26Z,,,,,,Evans secured two of eight targets for 39 yards in the 49ers' 20-17 win over the Seahawks on Sunday.,WR
 3117251,Christian McCaffrey,San Francisco 49ers,Active,2026-11-30T01:17Z,,,,,,McCaffrey rushed 13 times for 55 yards and brought in five of six targets for 26 yards and a touchdown in the 49ers' 20-17 win over the Seahawks on Sunday.,RB
 5092959,Dominick Puni,San Francisco 49ers,Questionable,2026-11-30T00:12Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Puni (knee) is questionable to return to Sunday's game against the Seahawks, Eric Branch of the San Francisco Chronicle reports.",G
-4427325,Renardo Green,San Francisco 49ers,Questionable,2026-11-29T23:48Z,Knee,,,2026-11-29,QUESTIONABLE,"Green (knee) is questionable to return to Sunday's game against the Seahawks, Nick Wagoner of ESPN.com reports.",CB
+4427325,Renardo Green,San Francisco 49ers,Questionable,2026-11-29T23:48Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Green (knee) is questionable to return to Sunday's game against the Seahawks, Nick Wagoner of ESPN.com reports.",CB
 2971282,DeForest Buckner,San Francisco 49ers,Active,2026-11-29T23:12Z,,,,,,"Buckner (stinger) has returned to Sunday's game against the Seahawks, Cam Inman of The San Jose Mercury News reports.",DT
 4686308,C.J. West,San Francisco 49ers,Active,2026-11-29T21:58Z,,,,,,,DT
 3916903,Dre Greenlaw,San Francisco 49ers,Active,2026-11-29T20:09Z,,,,,,"Greenlaw (neck) is active for Sunday's game against the Seahawks, Brooke Evans of the 49ers' official site reports.",LB
@@ -699,11 +699,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4240542,Nate Hobbs,San Francisco 49ers,Active,2026-11-25T22:47Z,,,,,,The 49ers activated Hobbs (groin) from injured reserve Wednesday.,CB
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-11-25T20:43Z,Ankle,Surgery,Left,2026-12-13,IR,"San Francisco head coach Kyle Shanahan said Wednesday that Stribling (ankle) is likely at least ""a couple weeks away"" from returning to practice, Harrison Rich of the San Francisco Chronicle reports. ""I don't know. I mean, nothing's changed,"" Shanahan said, regarding a timeline for the rookie receiv",WR
 4360290,Brayden Willis,San Francisco 49ers,Active,2026-11-25T16:55Z,,,,,,Willis went without a target while logging nine snaps on offense and 21 on special teams in Sunday's 35-10 win over the Vikings in Mexico City.,TE
+3912547,Sam Darnold,Seattle Seahawks,Active,2026-11-30T02:05Z,,,,,,Darnold completed 19 of 27 passes for 211 yards with two touchdowns and two interceptions and rushed twice for 26 yards in the Seahawks' 20-17 loss to the 49ers on Sunday.,QB
 4685512,Jadarian Price,Seattle Seahawks,Active,2026-11-30T01:48Z,,,,,,Price rushed eight times for 27 yards and brought in his only target for seven yards in the Seahawks' 20-17 loss to the 49ers on Sunday.,RB
 4426385,Zach Charbonnet,Seattle Seahawks,Active,2026-11-30T01:41Z,,,,,,Charbonnet rushed 15 times for 58 yards and brought in all three targets for 12 yards in the Seahawks' 20-17 loss to the 49ers on Sunday.,RB
 4430878,Jaxon Smith-Njigba,Seattle Seahawks,Active,2026-11-30T01:04Z,,,,,,Smith-Njigba brought in seven of eight targets for 138 yards and a touchdown and threw incomplete on his one pass attempt in the Seahawks' 20-17 loss to the 49ers on Sunday.,WR
 2971622,Leonard Williams,Seattle Seahawks,Active,2026-11-29T23:41Z,,,,,,"Williams (stinger) has returned to Sunday's game against the 49ers, Brady Henderson of ESPN.com reports.",DT
-4259606,Chris Stoll,Seattle Seahawks,Questionable,2026-11-29T23:31Z,Undisclosed,Stinger,,2026-11-29,QUESTIONABLE,Stoll (stinger) is questionable to return to Sunday's game against the 49ers.,LS
+4259606,Chris Stoll,Seattle Seahawks,Questionable,2026-11-29T23:31Z,Neck,Stinger,Not Specified,2026-12-07,QUESTIONABLE,Stoll (stinger) is questionable to return to Sunday's game against the 49ers.,LS
 4429211,Anthony Bradford,Seattle Seahawks,Active,2026-11-29T23:22Z,,,,,,"Bradford (knee) has returned to Sunday's game against the 49ers, Brady Henderson of ESPN.com reports.",G
 4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-11-29T20:16Z,,,,,,"Jones will serve as the Seahawks' No. 3 back in Sunday's Week 12 matchup against the 49ers with Emanuel Wilson a healthy scratch for the game, Brady Henderson of ESPN.com reports.",RB
 4432734,Jalen Milroe,Seattle Seahawks,Out,2026-11-29T20:12Z,Coach's Decision,Not Specified,Not Specified,2026-12-07,INACTIVE,"Milroe (coach's decision) is inactive but will operate as the emergency third quarterback against the 49ers on Sunday, Brady reports.",QB
@@ -712,7 +713,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3115312,Jarran Reed,Seattle Seahawks,Out,2026-11-29T20:03Z,Toe,Not Specified,Not Specified,2026-12-07,INACTIVE,inactive,DT
 4245171,Abraham Lucas,Seattle Seahawks,Out,2026-11-29T20:03Z,Ankle,Sprain,Not Specified,2026-12-07,INACTIVE,inactive,OT
 4427843,Chase Lundt,Seattle Seahawks,Out,2026-11-29T20:03Z,Coach's Decision,Not Specified,Not Specified,2026-12-07,INACTIVE,inactive,OT
-3912547,Sam Darnold,Seattle Seahawks,Active,2026-11-29T15:32Z,,,,,,"The Seahawks have no intention to replace Darnold (quadriceps) with Drew Lock, despite how well Lock played during Darnold's two-game absence,  Adam Schefter of ESPN reports.",QB
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-11-28T01:43Z,,,,,,Jones (knee) doesn't have an injury designation for Sunday's game against the 49ers.,LB
 3924327,Drew Lock,Seattle Seahawks,Active,2026-11-27T22:57Z,,,,,,Lock (elbow) does not carry an injury designation into Sunday's game against the 49ers.,QB
 4364623,Patrick O'Connell,Seattle Seahawks,Active,2026-11-27T22:49Z,,,,,,,LB
@@ -774,12 +774,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429834,Cedric Gray,Tennessee Titans,Active,2026-11-25T02:59Z,,,,,,Gray posted eight tackles (four solo) during the Titans' 51-30 loss to the Cowboys on Sunday.,LB
 4917635,Joshua Williams,Tennessee Titans,Active,2026-11-25T02:55Z,,,,,,Wiliams posted 11 tackles (nine solo) during the Titans' 51-30 loss to the Cowboys on Sunday.,CB
 4361516,Daniel Bellinger,Tennessee Titans,Active,2026-11-24T03:23Z,,,,,,Bellinger made one catch for five yards in the Titans' 51-30 loss to the Cowboys on Sunday.,TE
+4360635,Chig Okonkwo,Washington Commanders,Active,2026-11-30T02:08Z,,,,,,Okonkwo caught four of seven targets for 28 yards in Sunday's 27-17 win over the Cardinals.,TE
 4697815,Rachaad White,Washington Commanders,Active,2026-11-30T01:54Z,,,,,,White rushed four times for 12 yards in Sunday's 27-17 win over the Cardinals. He added one catch for four yards on two targets.,RB
 2976212,Stefon Diggs,Washington Commanders,Active,2026-11-30T01:51Z,,,,,,Diggs gathered in all seven targets for 66 yards during Sunday's 27-17 victory at Arizona.,WR
 4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-11-30T01:42Z,,,,,,Croskey-Merritt notched 12 carries for 14 yards and two touchdowns to go with two catches (on four targets) for three yards during Sunday's 27-17 win in Arizona.,RB
-4361090,Ale Kaho,Washington Commanders,Questionable,2026-11-30T01:38Z,Hamstring,,,2026-12-06,QUESTIONABLE,"Head coach Dan Quinn stated Kaho suffered a hamstring injury late in Sunday's 27-17 win over Arizona, Ben Standig reports.",LB
+4361090,Ale Kaho,Washington Commanders,Questionable,2026-11-30T01:38Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Head coach Dan Quinn stated Kaho suffered a hamstring injury late in Sunday's 27-17 win over Arizona, Ben Standig reports.",LB
 4426348,Jayden Daniels,Washington Commanders,Active,2026-11-30T01:36Z,,,,,,"Daniels completed 21 of 30 passes for 160 yards, no touchdowns and one interception and took five carries for 27 yards during Sunday's 27-17 win at Arizona.",QB
-5081432,Antonio Williams,Washington Commanders,Questionable,2026-11-30T01:21Z,Knee,,,2026-12-06,QUESTIONABLE,"Williams (knee) will undergo an MRI on Monday, John Keim of ESPN.com reports.",WR
+5081432,Antonio Williams,Washington Commanders,Questionable,2026-11-30T01:21Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Williams (knee) will undergo an MRI on Monday, John Keim of ESPN.com reports.",WR
 4426948,Luke McCaffrey,Washington Commanders,Questionable,2026-11-29T23:01Z,Neck,Stinger,Not Specified,2026-12-06,QUESTIONABLE,McCaffrey has cleared his concussion evaluation but will not return to Sunday's game against the Cardinals due to a stinger.,WR
 4567156,Treylon Burks,Washington Commanders,Active,2026-11-29T22:27Z,,,,,,"Burks (hip) has been cleared to return to Sunday's game against the Cardinals, Tashan Reed of The Washington Post reports.",WR
 2576736,Lucas Patrick,Washington Commanders,Active,2026-11-29T20:29Z,,,,,,Patrick (back) is active for Sunday's game against the Cardinals.,G
@@ -794,7 +795,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3930066,Van Jefferson,Washington Commanders,Active,2026-11-25T01:27Z,,,,,,Jefferson failed to haul in his lone target during the Commanders' 22-20 win over the Bengals on Monday.,WR
 5081335,Drew Stevens,Washington Commanders,Active,2026-11-25T01:12Z,,,,,,Stevens went 5-for-5 on field-goal attempts and made his only PAT during Monday night's 22-20 win over the Bengals.,PK
 3068267,Austin Ekeler,Washington Commanders,Active,2026-11-25T00:18Z,,,,,,Ekeler turned seven carries into 41 yards and caught two of three targets for three yards during the Commanders' 22-20 win over the Bengals on Monday.,RB
-4360635,Chig Okonkwo,Washington Commanders,Active,2026-11-24T05:14Z,,,,,,Okonkwo brought in four of five targets for 66 yards in the Commanders' 22-20 win over the Bengals on Monday night.,TE
 4360378,Quan Martin,Washington Commanders,Active,2026-11-22T00:28Z,,,,,,Martin (shoulder) does not carry an injury designation into Monday's game against the Bengals.,S
 3051890,Laremy Tunsil,Washington Commanders,Injured Reserve,2026-11-21T00:56Z,Triceps,Surgery,Right,2026-12-20,IR,"Tunsil (triceps) is progressing well in his recovery but is not expected to return by the end of the 2026 regular season, Tashan Reed of The Washington Post reports.",OT
 4361088,Colson Yankoff,Washington Commanders,Active,2026-11-20T00:51Z,,,,,,Yankoff (knee) was a full participant at practice Thursday.,TE
