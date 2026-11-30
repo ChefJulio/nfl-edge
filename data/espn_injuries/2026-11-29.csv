@@ -174,12 +174,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4646773,Dylan Fairchild,Cincinnati Bengals,Active,2026-11-23T23:47Z,,,,,,,G
 3051746,Oren Burks,Cincinnati Bengals,Injured Reserve,2026-11-21T19:53Z,Groin,Not Specified,Not Specified,2026-12-20,IR,The Bengals placed Burks (groin) on injured reserve Saturday.,LB
 11252,Joe Flacco,Cincinnati Bengals,Active,2026-11-18T15:36Z,,,,,,"Flacco took the field for the Bengals' final possession of Sunday's 38-18 win over the Steelers, attempting no passes while handing off to running back Tahj Brooks on all three of his snaps.",QB
+4597310,Austin Barber,Cleveland Browns,Active,2026-11-30T00:16Z,,,,,,Barber (knee) is active for Sunday's game against the Raiders.,OT
 4427238,Dillon Gabriel,Cleveland Browns,Out,2026-11-30T00:08Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,Gabriel (coach's decision) is inactive for Sunday's game versus the Raiders but will serve as the Browns' emergency quarterback.,QB
 4832800,Denzel Boston,Cleveland Browns,Out,2026-11-29T23:58Z,Quadriceps,Not Specified,Not Specified,2026-12-06,INACTIVE,Boston (quadriceps) is inactive for Sunday's game against the Raiders.,WR
 4242516,Noah Igbinoghene,Cleveland Browns,Out,2026-11-29T23:52Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,CB
 4372463,Jamree Kromah,Cleveland Browns,Out,2026-11-29T23:52Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,DE
 4431325,Taylen Green,Cleveland Browns,Out,2026-11-29T23:52Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,QB
-4597310,Austin Barber,Cleveland Browns,Active,2026-11-29T23:52Z,,,,,,,OT
 3115336,Derek Barnett,Cleveland Browns,Out,2026-11-29T23:52Z,Hamstring,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,DE
 4816090,Parker Brailsford,Cleveland Browns,Out,2026-11-29T23:52Z,Coach's Decision,Not Specified,Not Specified,2026-12-06,INACTIVE,inactive,C
 4685540,Carsen Ryan,Cleveland Browns,Active,2026-11-29T00:41Z,,,,,,The Browns elevated Ryan from the practice squad Saturday.,TE
@@ -324,6 +324,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2971573,Ka'imi Fairbairn,Houston Texans,Active,2026-11-21T01:45Z,,,,,,Fairbairn made his sole field-goal attempt and all three PATs in the Texans' 26-3 win over the Colts on Thursday night.,PK
 4362478,Emari Demercado,Houston Texans,Active,2026-11-20T16:25Z,,,,,,Demercado rushed five times for 33 yards and caught both of his targets for minus-four yards in Thursday night's 26-3 win over the Colts.,RB
 4686422,Xavier Hutchinson,Houston Texans,Active,2026-11-20T16:10Z,,,,,,Hutchinson caught two of three targets for 13 yards in Thursday night's 26-3 win over the Colts.,WR
+4431459,Tyler Warren,Indianapolis Colts,Active,2026-11-30T00:20Z,,,,,,Warren caught six of nine targets for 63 yards in Sunday's 34-30 loss to the Giants.,TE
 4429084,Anthony Richardson Sr.,Indianapolis Colts,Active,2026-11-30T00:16Z,,,,,,Richardson completed 14 of 25 passes for 198 yards and an interception in Sunday's 34-30 loss to the Giants. He added 53 rushing yards and a touchdown on 13 carries.,QB
 4242335,Jonathan Taylor,Indianapolis Colts,Active,2026-11-29T23:43Z,,,,,,Taylor carried the ball 21 times for 133 yards and two touchdowns and caught three of four targets for 46 yards in Sunday's 34-30 loss to the Giants.,RB
 3843843,Arden Key,Indianapolis Colts,Questionable,2026-11-29T20:39Z,Calf,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Key (calf) is questionable to return to Sunday's game against the Giants.,DE
@@ -348,7 +349,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427635,Adetomiwa Adebawore,Indianapolis Colts,Active,2026-11-21T03:29Z,,,,,,"Adebawore finished Thursday's 26-3 loss to the Texans with seven tackles (four solo), including 1.0 sacks.",DT
 4905664,A.J. Haulcy,Indianapolis Colts,Active,2026-11-21T03:27Z,,,,,,Haulcy logged nine tackles (four solo) and an interception during the Colts' 26-3 loss to the Texans on Thursday.,S
 4870598,CJ Allen,Indianapolis Colts,Active,2026-11-21T03:24Z,,,,,,Allen posted 16 tackles (seven solo) during the Colts' 26-3 loss to the Texans on Thursday.,LB
-4050373,Quez Watkins,Indianapolis Colts,Active,2026-11-21T01:54Z,,,,,,Watkins caught one of his three targets for 26 yards during the Colts' 26-3 loss to the Texans on Thursday night.,WR
 4879194,Josh Cameron,Jacksonville Jaguars,Active,2026-11-29T23:23Z,,,,,,Cameron brought in five of six targets for 58 yards in the Jaguars' 37-20 win over the Titans on Sunday.,WR
 4432773,Brian Thomas Jr.,Jacksonville Jaguars,Active,2026-11-29T23:12Z,,,,,,Thomas brought in one of two targets for seven yards in the Jaguars' 37-20 win over the Titans on Sunday.,WR
 4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Active,2026-11-29T23:00Z,,,,,,Rodriguez rushed 12 times for 38 yards and three touchdowns and failed to bring in his only target in the Jaguars' 37-20 win over the Titans on Sunday.,RB
@@ -399,6 +399,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4591008,Omarr Norman-Lott,Kansas City Chiefs,Out,2026-11-26T02:54Z,Knee,Not Specified,Not Specified,2026-12-03,INACTIVE,Norman-Lott (knee) has been ruled out ahead of Thursday night's game against the Bills.,DT
 4043041,Jaylon Moore,Kansas City Chiefs,Out,2026-11-26T02:51Z,Ankle,Not Specified,Right,2026-12-03,INACTIVE,Moore (ankle) has been ruled out ahead of Thursday night's game against the Bills.,OT
 4372070,Ben VanSumeren,Kansas City Chiefs,Injured Reserve,2026-11-24T21:28Z,Knee,Sprain,Not Specified,2026-12-27,IR,The Chiefs placed VanSumeren (knee) on the reserve/injured list Tuesday.,FB
+4243916,Patrick Johnson,Las Vegas Raiders,Active,2026-11-30T00:25Z,,,,,,Johnson (neck) is active for Sunday's game versus the Browns.,DE
 4432775,Dont'e Thornton Jr.,Las Vegas Raiders,Out,2026-11-30T00:00Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,WR
 4430896,JJ Pegues,Las Vegas Raiders,Out,2026-11-30T00:00Z,Elbow,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,DT
 4429109,Tonka Hemingway,Las Vegas Raiders,Out,2026-11-30T00:00Z,Upper Body,Stinger,Not Specified,2026-12-13,INACTIVE,inactive,DT
@@ -408,7 +409,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Out,2026-11-29T01:57Z,Knee,Not Specified,Not Specified,2026-12-13,INACTIVE,"Luter (knee) has been ruled out for Sunday night's game against the Browns, Sam Warren of The Athletic reports.",CB
 4875295,Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,2026-11-29T01:48Z,Achilles,Not Specified,Not Specified,2027-01-03,IR,The Raiders placed Powers-Johnson (Achilles) on injured reserve Saturday.,G
 4431414,Tim Keenan III,Las Vegas Raiders,Injured Reserve,2026-11-29T01:46Z,Knee,Not Specified,Not Specified,2027-01-03,IR,The Raiders placed Keenan (knee) on injured reserve Saturday.,DT
-4243916,Patrick Johnson,Las Vegas Raiders,Active,2026-11-29T01:45Z,,,,,,The Raiders activated Johnson (neck) from injured reserve Saturday.,DE
 5155825,Carter Runyon,Las Vegas Raiders,Active,2026-11-29T01:02Z,,,,,,The Raiders signed Runyon from the practice squad Saturday.,TE
 4401805,Dareke Young,Las Vegas Raiders,Active,2026-11-26T01:44Z,,,,,,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",WR
 4043169,Jeremy Chinn,Las Vegas Raiders,Active,2026-11-25T01:49Z,,,,,,Chinn recorded seven total tackles (five solo) during Sunday's 38-24 loss to the Broncos.,S
