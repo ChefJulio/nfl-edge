@@ -58,7 +58,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3858276,Jaylinn Hawkins,Baltimore Ravens,Out,2026-12-01T12:34Z,Knee,Not Specified,Left,2026-12-13,QUESTIONABLE,out,S
 4876132,Josh Cuevas,Baltimore Ravens,Active,2026-12-01T02:58Z,,,,,,Cuevas didn't garner any targets during Baltimore's overtime loss to the Texans on Sunday.,TE
 4870847,Ja'Kobi Lane,Baltimore Ravens,Active,2026-12-01T02:49Z,,,,,,Lane wasn't targeted during Baltimore's overtime loss to the Texans on Sunday.,WR
-4696882,Devontez Walker,Baltimore Ravens,Active,2026-12-01T02:38Z,,,,,,Walker hauled in his lone target for 57 yards and returned five kicks for 119 yards during Baltimore's overtime loss to the Texans on Sunday.,WR
+4696882,Devontez Walker,Baltimore Ravens,Active,2026-12-01T02:38Z,,,,,,Walker hauled in his lone target for 57 yards and returned five kickoffs for 119 yards during Baltimore's overtime loss to the Texans on Sunday.,WR
 4360939,Rashod Bateman,Baltimore Ravens,Active,2026-12-01T02:25Z,,,,,,Bateman did not catch his only target during Sunday's 26-23 loss at Houston.,WR
 4432260,Matt Hibner,Baltimore Ravens,Active,2026-12-01T02:21Z,,,,,,Hibner caught two of three targets for 37 yards during Sunday's 26-23 overtime loss to the Texans.,TE
 4243371,Riley Patterson,Baltimore Ravens,Active,2026-12-01T01:50Z,,,,,,Patterson made three of four field-goal tries and both PATs in Sunday's 26-23 overtime loss to the Texans.,PK
@@ -579,7 +579,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431321,Dru Phillips,New York Giants,Questionable,2026-12-01T12:33Z,Neck,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 3932901,Elijah Campbell,New York Giants,Questionable,2026-12-01T12:33Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
 16837,Shelby Harris,New York Giants,Questionable,2026-12-01T12:33Z,Illness,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DT
-4590292,Thomas Fidone II,New York Giants,Active,2026-12-01T04:00Z,,,,,,Fidone caught one of his two targets for eight yards and logged two tackle assists in the Giants' 34-30 win over the Colts on Sunday.,TE
+4590292,Thomas Fidone II,New York Giants,Active,2026-12-01T04:00Z,,,,,,Fidone caught one of his two targets for eight yards and logged two assisted tackles in the Giants' 34-30 win over the Colts on Sunday.,TE
 4040655,Darnell Mooney,New York Giants,Active,2026-12-01T03:04Z,,,,,,Mooney caught his sole target for a loss of two yards and logged one carry for four yards in the Giants' 34-30 win over the Colts on Sunday.,WR
 5082424,Dominic Zvada,New York Giants,Active,2026-12-01T01:48Z,,,,,,Zvada connected on both of his field-goal attempts and went 4-for-4 on extra-point tries during the Giants' 34-30 win over the Colts on Sunday.,PK
 4870914,Francis Mauigoa,New York Giants,Questionable,2026-12-01T01:12Z,Shoulder,Soreness,Right,2026-12-06,QUESTIONABLE,"Mauigoa (shoulder) said Monday that he was ""fine"" after missing the last three snaps of Sunday's game at Indianapolis, Dan Duggan of The Athletic reports.",OT
@@ -699,6 +699,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4565200,Upton Stout,San Francisco 49ers,Active,2026-11-29T20:01Z,,,,,,,CB
 3057524,Siran Neal,San Francisco 49ers,Active,2026-11-29T20:01Z,,,,,,,S
 3920814,Austen Pleasants,San Francisco 49ers,Active,2026-11-29T01:50Z,,,,,,The 49ers activated Pleasants (knee) from injured reserve Saturday.,OT
+4432734,Jalen Milroe,Seattle Seahawks,Active,2026-12-01T22:33Z,,,,,,"Milroe will be QB No. 2 behind Sam Darnold with Drew Lock (elbow) being placed on injured reserve Tuesday, John Boyle of the Seahawks' official site reports.",QB
 3924327,Drew Lock,Seattle Seahawks,Injured Reserve,2026-12-01T22:08Z,Elbow,Tendinitis,Right,2027-01-03,IR,"The Seahawks placed Lock on injured reserve Tuesday due to right elbow tendinitis, John Boyle of the team's official site reports.",QB
 3115312,Jarran Reed,Seattle Seahawks,Questionable,2026-12-01T12:33Z,Toe,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,questionable,DT
 4245171,Abraham Lucas,Seattle Seahawks,Questionable,2026-12-01T12:33Z,Ankle,Sprain,Not Specified,2026-12-07,QUESTIONABLE,questionable,OT
@@ -715,7 +716,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2971622,Leonard Williams,Seattle Seahawks,Active,2026-11-29T23:41Z,,,,,,"Williams (stinger) has returned to Sunday's game against the 49ers, Brady Henderson of ESPN.com reports.",DT
 4259606,Chris Stoll,Seattle Seahawks,Questionable,2026-11-29T23:31Z,Neck,Stinger,Not Specified,2026-12-07,QUESTIONABLE,Stoll (stinger) is questionable to return to Sunday's game against the 49ers.,LS
 4429211,Anthony Bradford,Seattle Seahawks,Active,2026-11-29T23:22Z,,,,,,"Bradford (knee) has returned to Sunday's game against the 49ers, Brady Henderson of ESPN.com reports.",G
-4432734,Jalen Milroe,Seattle Seahawks,Active,2026-11-29T20:12Z,,,,,,"Milroe (coach's decision) is inactive but will operate as the emergency third quarterback against the 49ers on Sunday, Brady reports.",QB
 4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-11-29T20:07Z,,,,,,"Wilson (coach's decision) is inactive for Sunday's Week 12 matchup against the 49ers, Brady Henderson of ESPN.com reports.",RB
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-11-28T01:43Z,,,,,,Jones (knee) doesn't have an injury designation for Sunday's game against the 49ers.,LB
 4364623,Patrick O'Connell,Seattle Seahawks,Active,2026-11-27T22:49Z,,,,,,,LB
