@@ -124,6 +124,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243256,Devin Lloyd,Carolina Panthers,Active,2026-11-24T05:07Z,,,,,,Lloyd recorded four tackles (two solo) in Sunday's 35-33 win over the Ravens.,LB
 4430034,Xavier Legette,Carolina Panthers,Active,2026-11-24T03:24Z,,,,,,Legette did not play an offensive snap in Sunday's 35-33 win over the Ravens.,WR
 4567096,John Metchie III,Carolina Panthers,Active,2026-11-24T02:40Z,,,,,,Metchie caught one of three targets for 19 yards during the Panthers' 35-33 win over the Ravens on Sunday.,WR
+4239094,Coby Bryant,Chicago Bears,Injured Reserve,2026-12-01T18:51Z,Knee,Surgery,Left,2026-12-19,IR,"Bears coach Ben Johnson said Tuesday that Bryant (knee) isn't ready to practice yet but still could return before the end of the season, Adam Hoge of AllCHGO.com reports.",S
 4426386,Roschon Johnson,Chicago Bears,Questionable,2026-12-01T12:33Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,RB
 4361093,Kyler Gordon,Chicago Bears,Questionable,2026-12-01T12:33Z,Shoulder,Not Specified,Left,2026-12-06,QUESTIONABLE,questionable,CB
 4242402,Elijah Hicks,Chicago Bears,Questionable,2026-12-01T12:33Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
@@ -148,7 +149,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241007,D'Marco Jackson,Chicago Bears,Active,2026-11-26T17:04Z,,,,,,Jackson (elbow) is active for Thursday's Thanksgiving Day matchup versus the Lions.,LB
 4426374,Tyrique Stevenson Sr.,Chicago Bears,Active,2026-11-26T17:01Z,,,,,,Stevenson (groin) is active to face Detroit on Thursday.,CB
 5125873,Theo Benedet,Chicago Bears,Active,2026-11-24T22:16Z,,,,,,,OT
-4035369,Jeffery Simmons,Chicago Bears,Active,2026-11-24T04:08Z,,,,,,"Simmons recorded four tackles (three solo), including 3.0 sacks, in Sunday's 21-13 win over the Saints.",DT
 3125082,Dalton Risner,Cincinnati Bengals,Questionable,2026-12-01T12:33Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,G
 3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-01T03:23Z,,,,,,Sample hauled in his lone target for two yards during the Bengals' win over the Saints on Sunday.,TE
 5085189,Jack Endries,Cincinnati Bengals,Active,2026-12-01T03:11Z,,,,,,Endries caught all three of his targets for 45 yards during Cincinnati's win over the Saints on Sunday.,TE
@@ -674,6 +674,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569987,Jaylen Warren,Pittsburgh Steelers,Active,2026-11-28T00:18Z,,,,,,Warren carried the ball 20 times for 46 yards and caught one of two targets for zero yards in Friday's 27-5 win over the Broncos.,RB
 3116407,Mason Rudolph,Pittsburgh Steelers,Active,2026-11-28T00:12Z,,,,,,Rudolph completed nine of 15 passes for 142 yards and a touchdown in Friday's 27-5 win over the Broncos.,QB
 4567979,Brandin Echols,Pittsburgh Steelers,Questionable,2026-11-27T22:06Z,Quadriceps,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Echols (quadriceps) has been ruled out for the rest of Friday's game against the Broncos, Alan Saunders of SteelersNow.com reports.",CB
+4040605,Nick Bosa,San Francisco 49ers,Active,2026-12-01T18:48Z,,,,,,"Bosa recorded four tackles (one solo), including 2.0 sacks, in Sunday's 20-17 win over the Seahawks.",DE
+4693644,Ji'Ayir Brown,San Francisco 49ers,Active,2026-12-01T18:45Z,,,,,,Brown recorded six tackles (four solo) and an interception in Sunday's 20-17 win over the Seahawks.,S
 4035840,Osa Odighizuwa,San Francisco 49ers,Active,2026-12-01T18:28Z,,,,,,"Odighizuwa recorded four tackles (two solo), including 2.5 sacks, in Sunday's 20-17 win over the Seahawks.",DT
 2971282,DeForest Buckner,San Francisco 49ers,Active,2026-12-01T18:20Z,,,,,,"Buckner recorded nine tackles (five solo), including 1.5 sacks, in Sunday's 20-17 win over the Seahawks.",DT
 4685397,Jordan James,San Francisco 49ers,Active,2026-12-01T05:27Z,,,,,,James didn't play any offensive snaps in Sunday's 20-17 win over the Seahawks.,RB
@@ -697,8 +699,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4565200,Upton Stout,San Francisco 49ers,Active,2026-11-29T20:01Z,,,,,,,CB
 3057524,Siran Neal,San Francisco 49ers,Active,2026-11-29T20:01Z,,,,,,,S
 3920814,Austen Pleasants,San Francisco 49ers,Active,2026-11-29T01:50Z,,,,,,The 49ers activated Pleasants (knee) from injured reserve Saturday.,OT
-4242488,Deommodore Lenoir,San Francisco 49ers,Active,2026-11-27T22:55Z,,,,,,,CB
-4565779,Carver Willis,San Francisco 49ers,Active,2026-11-27T22:55Z,,,,,,,OT
 3924327,Drew Lock,Seattle Seahawks,Active,2026-12-01T15:41Z,,,,,,"Lock will continue to fill a backup role for Monday's game against the Cowboys after head coach Mike Macdonald announced that Sam Darnold will remain the Seahawks' starting quarterback in Week 13, Brady Henderson of ESPN.com reports.",QB
 3115312,Jarran Reed,Seattle Seahawks,Questionable,2026-12-01T12:33Z,Toe,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,questionable,DT
 4245171,Abraham Lucas,Seattle Seahawks,Questionable,2026-12-01T12:33Z,Ankle,Sprain,Not Specified,2026-12-07,QUESTIONABLE,questionable,OT
