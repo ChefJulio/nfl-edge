@@ -124,6 +124,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243256,Devin Lloyd,Carolina Panthers,Active,2026-11-24T05:07Z,,,,,,Lloyd recorded four tackles (two solo) in Sunday's 35-33 win over the Ravens.,LB
 4430034,Xavier Legette,Carolina Panthers,Active,2026-11-24T03:24Z,,,,,,Legette did not play an offensive snap in Sunday's 35-33 win over the Ravens.,WR
 4567096,John Metchie III,Carolina Panthers,Active,2026-11-24T02:40Z,,,,,,Metchie caught one of three targets for 19 yards during the Panthers' 35-33 win over the Ravens on Sunday.,WR
+5150662,Hayden Large,Chicago Bears,Injured Reserve,2026-12-01T19:07Z,Abdomen,Not Specified,Not Specified,2026-12-06,IR-R,"The Bears designated Large (abdomen) to return from injured reserve, Courtney Cronin of ESPN.com reports.",TE
 4239094,Coby Bryant,Chicago Bears,Injured Reserve,2026-12-01T18:51Z,Knee,Surgery,Left,2026-12-19,IR,"Bears coach Ben Johnson said Tuesday that Bryant (knee) isn't ready to practice yet but still could return before the end of the season, Adam Hoge of AllCHGO.com reports.",S
 4426386,Roschon Johnson,Chicago Bears,Questionable,2026-12-01T12:33Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,RB
 4361093,Kyler Gordon,Chicago Bears,Questionable,2026-12-01T12:33Z,Shoulder,Not Specified,Left,2026-12-06,QUESTIONABLE,questionable,CB
@@ -148,7 +149,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431611,Caleb Williams,Chicago Bears,Questionable,2026-11-26T22:41Z,Abdomen,Bruise,Not Specified,2026-12-06,QUESTIONABLE,"Williams said after Thursday's 39-35 win in Detroit that he's ""fine"" and likely just has ""a bruise on his abdomen,"" Jason Lieser of the Chicago Sun-Times reports.",QB
 4241007,D'Marco Jackson,Chicago Bears,Active,2026-11-26T17:04Z,,,,,,Jackson (elbow) is active for Thursday's Thanksgiving Day matchup versus the Lions.,LB
 4426374,Tyrique Stevenson Sr.,Chicago Bears,Active,2026-11-26T17:01Z,,,,,,Stevenson (groin) is active to face Detroit on Thursday.,CB
-5125873,Theo Benedet,Chicago Bears,Active,2026-11-24T22:16Z,,,,,,,OT
 3125082,Dalton Risner,Cincinnati Bengals,Questionable,2026-12-01T12:33Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,G
 3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-01T03:23Z,,,,,,Sample hauled in his lone target for two yards during the Bengals' win over the Saints on Sunday.,TE
 5085189,Jack Endries,Cincinnati Bengals,Active,2026-12-01T03:11Z,,,,,,Endries caught all three of his targets for 45 yards during Cincinnati's win over the Saints on Sunday.,TE
@@ -205,7 +205,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685263,Tyler Booker,Dallas Cowboys,Questionable,2026-12-01T12:33Z,Ankle,Sprain,Left,2026-12-07,QUESTIONABLE,questionable,G
 4685120,T.J. Bass,Dallas Cowboys,Doubtful,2026-12-01T01:22Z,Knee,Not Specified,Not Specified,2026-12-07,DOUBTFUL,"Bass (knee) could require surgery, Todd Archer of ESPN.com reports.",G
 4710067,Malachi Lawrence,Dallas Cowboys,Injured Reserve,2026-11-30T23:40Z,Ankle,Not Specified,Not Specified,2026-12-07,IR-R,The Cowboys designated Lawrence (ankle) for return from injured reserve Monday.,LB
-4242355,Jake Ferguson,Dallas Cowboys,Questionable,2026-11-30T19:26Z,Knee,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,"Ferguson (knee/ankle) was spotted taking part in rehab work off to the side during Monday's walkthrough practice, Calvin Watkins of The Dallas Morning News reports.",TE
+4242355,Jake Ferguson,Dallas Cowboys,Questionable,2026-11-30T19:26Z,Knee,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,"Ferguson (knee/ankle) was spotted taking part in rehab work off to the side during Monday's walkthrough, Calvin Watkins of The Dallas Morning News reports.",TE
 2980097,Jonathan Bullard,Dallas Cowboys,Active,2026-11-30T16:16Z,,,,,,,DT
 4685266,Jaishawn Barham,Dallas Cowboys,Active,2026-11-30T16:16Z,,,,,,,LB
 4870706,Caleb Downs,Dallas Cowboys,Active,2026-11-29T18:36Z,,,,,,Downs logged four tackles (two solo) and one pass defense during the Cowboys' 39-38 loss to the Eagles on Thursday.,S
@@ -556,7 +556,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-01T02:20Z,,,,,,Smyth made his lone field-goal attempt during New Orleans' 19-9 loss versus the Bengals on Sunday.,PK
 4569559,Devaughn Vele,New Orleans Saints,Active,2026-12-01T02:16Z,,,,,,Vele caught three of eight targets for 27 yards and a touchdown during the Saints' 19-9 loss to the Bengals on Sunday.,WR
 4426339,Spencer Rattler,New Orleans Saints,Active,2026-11-30T22:30Z,,,,,,"Saints coach Kellen Moore confirmed Rattler would be in line to start next Sunday against the Packers if Tyler Shough (shoulder) is unable to play, Ross Jackson of WWL-TV reports.",QB
-4360689,Tyler Shough,New Orleans Saints,Questionable,2026-11-30T19:53Z,Shoulder,Not Specified,Right,2026-12-06,QUESTIONABLE,"Saints head coach Kellen Moore said Monday that Shough is still being evaluated after sustaining a right shoulder injury during Sunday's 19-9 loss to the Bengals, Matthew Paras of The New Orleans Times-Picayune reports. ""We should know in the next day or so,"" Moore said.",QB
+4360689,Tyler Shough,New Orleans Saints,Doubtful,2026-11-30T19:53Z,Shoulder - AC Joint,Not Specified,Right,2026-12-06,DOUBTFUL,"Saints head coach Kellen Moore said Monday that Shough is still being evaluated after sustaining a right shoulder injury during Sunday's 19-9 loss to the Bengals, Matthew Paras of The New Orleans Times-Picayune reports. ""We should know in the next day or so,"" Moore said.",QB
 4076951,Nathan Shepherd,New Orleans Saints,Active,2026-11-30T16:31Z,,,,,,,DT
 4569682,Audric Estime,New Orleans Saints,Active,2026-11-30T16:07Z,,,,,,Estime carried six times for 21 yards and didn't draw a target while playing 29 of 71 snaps on offense in Sunday's 19-9 loss to the Bengals.,RB
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-11-30T04:22Z,,,,,,Kamara caught one pass for 13 yards on two targets in Sunday's 19-9 loss to the Bengals.,RB
@@ -599,6 +599,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4725996,Abdul Carter,New York Giants,Active,2026-11-27T23:16Z,,,,,,Carter (calf/illness) does not carry an injury designation into Sunday's game against the Colts.,LB
 2531358,Chris Manhertz,New York Giants,Active,2026-11-25T16:18Z,,,,,,Mahertz secured his lone target for a 14-yard reception in Sunday's 23-18 win over the Jaguars.,TE
 4428328,Deonte Banks,New York Giants,Active,2026-11-25T02:15Z,,,,,,"Banks recorded six total tackles (five solo) and three passes defensed, including an interception, during Sunday's 23-18 win over the Jaguars.",CB
+3925345,Minkah Fitzpatrick,New York Jets,Active,2026-12-01T19:04Z,,,,,,Fitzpatrick recorded eight tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,S
 4723820,Omar Cooper Jr.,New York Jets,Out,2026-12-01T12:34Z,Ankle,Not Specified,Right,2026-12-13,QUESTIONABLE,out,WR
 4569371,Isaiah Williams,New York Jets,Active,2026-12-01T03:01Z,,,,,,Williams caught one of two targets for five yards and rushed once for a loss of three yards during Sunday's 23-12 win over the Dolphins.,WR
 3125107,Andrew Beck,New York Jets,Active,2026-12-01T02:31Z,,,,,,Beck carried the ball two times for three yards and a touchdown during the Jets' win over the Dolphins on Sunday.,FB
@@ -623,7 +624,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362094,Joseph Ossai,New York Jets,Active,2026-11-27T20:25Z,,,,,,,DE
 4361372,Jeremy Ruckert,New York Jets,Active,2026-11-25T16:29Z,,,,,,Ruckert went without a target while logging 16 of the Jets' 60 snaps on offense in Sunday's 27-24 win over the Chargers.,TE
 14958,Demario Davis,New York Jets,Active,2026-11-25T02:35Z,,,,,,Davis registered six tackles (four solo) during Sunday's 27-24 win over the Chargers on Sunday.,LB
-4426686,Dane Belton,New York Jets,Active,2026-11-25T02:32Z,,,,,,Belton posted six tackles (one solo) during the Jets' 27-24 win over the Chargers on Sunday.,S
 2971027,Jonathan Jones,Philadelphia Eagles,Questionable,2026-12-01T12:33Z,Ankle,Not Specified,Right,2026-12-06,QUESTIONABLE,questionable,CB
 4257591,Arnold Ebiketie,Philadelphia Eagles,Questionable,2026-12-01T12:33Z,Oblique,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 4240585,A.J. Epenesa,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,DE
