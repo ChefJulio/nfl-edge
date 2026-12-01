@@ -99,6 +99,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428696,O'Cyrus Torrence,Buffalo Bills,Active,2026-11-26T23:53Z,,,,,,,G
 4030899,Spencer Brown,Buffalo Bills,Active,2026-11-24T22:37Z,,,,,,,OT
 4036060,Damar Hamlin,Buffalo Bills,Active,2026-11-24T22:37Z,,,,,,,S
+4678008,Jonathon Brooks,Carolina Panthers,Injured Reserve,2026-12-01T19:22Z,Groin,Surgery,Not Specified,2026-12-06,IR-R,"Panthers head coach Dave Canales said Tuesday that Brooks (groin) will be activated from injured reserve this week, Joe Person of The Athletic reports.",RB
 4058925,Tershawn Wharton,Carolina Panthers,Active,2026-12-01T17:08Z,,,,,,"Wharton recorded four tackles (two solo), including 2.0 sacks, in Monday night's 38-20 win over the Bucs.",DT
 4566384,Zakee Wheatley,Carolina Panthers,Active,2026-12-01T16:56Z,,,,,,Wheatley recorded six tackles (three solo) and an interception in Monday night's 38-20 win over the Bucs.,S
 4035232,Tyrel Dodson,Carolina Panthers,Active,2026-12-01T16:45Z,,,,,,"Dodson recorded nine tackles (seven solo), including 1.0 sacks, and an interception on two pass breakups in Monday night's 38-20 win over the Bucs.",LB
@@ -115,7 +116,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241416,Chuba Hubbard,Carolina Panthers,Active,2026-12-01T04:30Z,,,,,,Hubbard rushed 25 times for 198 yards and three touchdowns and brought in four of five targets for 22 yards in the Panthers' 38-20 win over the Buccaneers on Monday night.,RB
 4714157,Thomas Incoom,Carolina Panthers,Active,2026-12-01T00:09Z,,,,,,"Incoom was activated from injured reserve and is active for Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.",LB
 4034948,Feleipe Franks,Carolina Panthers,Active,2026-12-01T00:02Z,,,,,,"Franks (wrist) is active for Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.",TE
-4678008,Jonathon Brooks,Carolina Panthers,Injured Reserve,2026-11-30T21:34Z,Groin,Surgery,Not Specified,2026-12-06,IR-R,"Brooks (groin) wasn't activated from injured reserve and has been downgraded to out for Monday's game against the Buccaneers, Mike Kaye of ESPN.com reports.",RB
 4875592,Jackson Kuwatch,Carolina Panthers,Active,2026-11-30T17:22Z,,,,,,,LB
 4683243,Mitchell Evans,Carolina Panthers,Active,2026-11-28T18:57Z,,,,,,"Evans (Achilles) does not carry an injury designation ahead of Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.",TE
 4372780,Tommy Tremble,Carolina Panthers,Active,2026-11-28T18:56Z,,,,,,"Tremble (knee) does not have an injury designation ahead of Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.",TE
@@ -549,14 +549,14 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3129446,Robert Spillane,New England Patriots,Active,2026-11-28T00:48Z,,,,,,Spillane (illness) doesn't have an injury designation for Sunday's game against the Chargers.,LB
 4361432,Romeo Doubs,New England Patriots,Injured Reserve,2026-11-27T19:43Z,Shoulder,Not Specified,Not Specified,2026-12-06,IR-R,"Doubs (shoulder), who remains on injured reserve, has been ruled out for Sunday's game against the Chargers.",WR
 4047941,Brenden Schooler,New England Patriots,Active,2026-11-26T03:38Z,,,,,,Schooler (hamstring) was not listed on the Patriots' injury report Wednesday.,S
+4360689,Tyler Shough,New Orleans Saints,Out,2026-12-01T19:45Z,Shoulder - AC Joint,Not Specified,Right,2027-01-03,OUT,"Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Adam Schefter of ESPN reports.",QB
+4426339,Spencer Rattler,New Orleans Saints,Active,2026-12-01T19:17Z,,,,,,"Rattler is in line to serve as the Saints' starting quarterback in Sunday's game against the Packers with Tyler Shough (shoulder) considered out indefinitely after sustaining a ""significant AC joint injury"" in Week 12, Tom Pelissero of Netflix reports.",QB
 4430379,Asim Richards,New Orleans Saints,Questionable,2026-12-01T12:33Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,OT
 3929645,Juwan Johnson,New Orleans Saints,Questionable,2026-12-01T12:33Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,TE
 4606711,Taliese Fuaga,New Orleans Saints,Questionable,2026-12-01T12:33Z,Knee,Sprain,Left,2026-12-06,QUESTIONABLE,questionable,OT
 4036131,Noah Fant,New Orleans Saints,Active,2026-12-01T02:23Z,,,,,,Fant caught one of four targets for nine yards during the Saints' 19-9 loss to the Bengals on Sunday.,TE
 5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-01T02:20Z,,,,,,Smyth made his lone field-goal attempt during New Orleans' 19-9 loss versus the Bengals on Sunday.,PK
 4569559,Devaughn Vele,New Orleans Saints,Active,2026-12-01T02:16Z,,,,,,Vele caught three of eight targets for 27 yards and a touchdown during the Saints' 19-9 loss to the Bengals on Sunday.,WR
-4426339,Spencer Rattler,New Orleans Saints,Active,2026-11-30T22:30Z,,,,,,"Saints coach Kellen Moore confirmed Rattler would be in line to start next Sunday against the Packers if Tyler Shough (shoulder) is unable to play, Ross Jackson of WWL-TV reports.",QB
-4360689,Tyler Shough,New Orleans Saints,Doubtful,2026-11-30T19:53Z,Shoulder - AC Joint,Not Specified,Right,2026-12-06,DOUBTFUL,"Saints head coach Kellen Moore said Monday that Shough is still being evaluated after sustaining a right shoulder injury during Sunday's 19-9 loss to the Bengals, Matthew Paras of The New Orleans Times-Picayune reports. ""We should know in the next day or so,"" Moore said.",QB
 4076951,Nathan Shepherd,New Orleans Saints,Active,2026-11-30T16:31Z,,,,,,,DT
 4569682,Audric Estime,New Orleans Saints,Active,2026-11-30T16:07Z,,,,,,Estime carried six times for 21 yards and didn't draw a target while playing 29 of 71 snaps on offense in Sunday's 19-9 loss to the Bengals.,RB
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-11-30T04:22Z,,,,,,Kamara caught one pass for 13 yards on two targets in Sunday's 19-9 loss to the Bengals.,RB
@@ -599,6 +599,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4725996,Abdul Carter,New York Giants,Active,2026-11-27T23:16Z,,,,,,Carter (calf/illness) does not carry an injury designation into Sunday's game against the Colts.,LB
 2531358,Chris Manhertz,New York Giants,Active,2026-11-25T16:18Z,,,,,,Mahertz secured his lone target for a 14-yard reception in Sunday's 23-18 win over the Jaguars.,TE
 4428328,Deonte Banks,New York Giants,Active,2026-11-25T02:15Z,,,,,,"Banks recorded six total tackles (five solo) and three passes defensed, including an interception, during Sunday's 23-18 win over the Jaguars.",CB
+4035824,Brandon Stephens,New York Jets,Active,2026-12-01T19:07Z,,,,,,Stephens recorded six tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,CB
 3925345,Minkah Fitzpatrick,New York Jets,Active,2026-12-01T19:04Z,,,,,,Fitzpatrick recorded eight tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,S
 4723820,Omar Cooper Jr.,New York Jets,Out,2026-12-01T12:34Z,Ankle,Not Specified,Right,2026-12-13,QUESTIONABLE,out,WR
 4569371,Isaiah Williams,New York Jets,Active,2026-12-01T03:01Z,,,,,,Williams caught one of two targets for five yards and rushed once for a loss of three yards during Sunday's 23-12 win over the Dolphins.,WR
@@ -623,7 +624,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243375,Dylan Parham,New York Jets,Active,2026-11-27T20:25Z,,,,,,,G
 4362094,Joseph Ossai,New York Jets,Active,2026-11-27T20:25Z,,,,,,,DE
 4361372,Jeremy Ruckert,New York Jets,Active,2026-11-25T16:29Z,,,,,,Ruckert went without a target while logging 16 of the Jets' 60 snaps on offense in Sunday's 27-24 win over the Chargers.,TE
-14958,Demario Davis,New York Jets,Active,2026-11-25T02:35Z,,,,,,Davis registered six tackles (four solo) during Sunday's 27-24 win over the Chargers on Sunday.,LB
 2971027,Jonathan Jones,Philadelphia Eagles,Questionable,2026-12-01T12:33Z,Ankle,Not Specified,Right,2026-12-06,QUESTIONABLE,questionable,CB
 4257591,Arnold Ebiketie,Philadelphia Eagles,Questionable,2026-12-01T12:33Z,Oblique,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 4240585,A.J. Epenesa,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,DE
@@ -685,7 +685,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5092959,Dominick Puni,San Francisco 49ers,Doubtful,2026-12-01T01:17Z,Knee,Bruise,Not Specified,2026-12-06,DOUBTFUL,"Puni is considered week-to-week after suffering a knee injury during Sunday's game versus the Seahawks, Jeremy Fowler of ESPN.com reports.",G
 4431466,Jordan Watkins,San Francisco 49ers,Questionable,2026-11-30T22:37Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"49ers coach Kyle Shanahan said Monday that Watkins (groin) has a ""good chance"" to practice Wednesday, Nick Wagoner of ESPN.com reports.",WR
 4361741,Brock Purdy,San Francisco 49ers,Questionable,2026-11-30T21:19Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Head coach Kyle Shanahan said Purdy (ankle) ""had a good weekend"" with his rehab, and the team will see how he's feeling Wednesday before determining if he's ready to return to practice, Matt Barrows of The Athletic reports.",QB
-3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-11-30T21:13Z,Shoulder,Soreness,Not Specified,2026-12-06,QUESTIONABLE,"Coach Kyle Shanahan noted Monday that Samuel (shoulder), who is dealing with a shoulder issue, will be evaluated as the coming week goes on, Nick Wagoner of ESPN reports.",WR
+3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-11-30T21:13Z,Shoulder,Soreness,Not Specified,2026-12-06,QUESTIONABLE,"Coach Kyle Shanahan noted Monday that Samuel, who is dealing with a shoulder issue, will be evaluated as the coming week goes on, Nick Wagoner of ESPN.com reports.",WR
 4691556,Enrique Cruz Jr.,San Francisco 49ers,Active,2026-11-30T16:36Z,,,,,,,OT
 4685523,Ephesians Prysock,San Francisco 49ers,Active,2026-11-30T16:36Z,,,,,,,CB
 4039029,Khalid Kareem,San Francisco 49ers,Active,2026-11-30T16:36Z,,,,,,,DE
@@ -724,7 +724,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426376,Charles Cross,Seattle Seahawks,Active,2026-11-27T02:15Z,,,,,,"Cross (ankle) was listed as a full participant in Seattle's practice estimate Thursday, Bob Condotta of The Seattle Times reports.",OT
 4569547,Nick Kallerup,Seattle Seahawks,Active,2026-11-26T22:22Z,,,,,,,TE
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-11-23T23:11Z,Knee - MCL,Sprain,Not Specified,2026-12-25,IR,"The Seahawks placed Holani (knee) on injured reserve Monday, John Boyle of the team's official site reports.",RB
-4430834,Jalen McMillan,Tampa Bay Buccaneers,Injured Reserve,2026-12-01T16:08Z,Knee - PCL,Sprain,Left,2026-12-06,IR-R,"Bucs coach Todd Bowles said Tuesday that McMillan (knee) didn't suffer any setbacks and could be ready for Sunday's game against the Chargers, Greg Auman of Fox Sports reports.",WR
 5220680,Ted Hurst III,Tampa Bay Buccaneers,Active,2026-12-01T15:29Z,,,,,,Hurst recorded three receptions for 46 yards on six targets in Monday's 38-20 loss to the Panthers.,WR
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-01T12:33Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
 4427140,Trevor Keegan,Tampa Bay Buccaneers,Active,2026-12-01T12:33Z,,,,,,,G
@@ -741,6 +740,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3909013,Christian Rozeboom,Tampa Bay Buccaneers,Active,2026-12-01T00:11Z,,,,,,"Rozeboom (finger) is active for Monday night's game against the Panthers, Scott Smith of the Buccaneers' official site reports.",LB
 3120590,Easton Stick,Tampa Bay Buccaneers,Active,2026-12-01T00:00Z,,,,,,Stick (coach's decision) is inactive but will serve as the emergency third quarterback Monday night against the Panthers.,QB
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-11-30T23:57Z,,,,,,Johnson (illness) is active for Monday night's game against the Panthers.,WR
+4430834,Jalen McMillan,Tampa Bay Buccaneers,Injured Reserve,2026-11-30T21:31Z,Knee - PCL,Sprain,Left,2026-12-06,IR-R,McMillan (knee/calf) wasn't activated from injured reserve and has been downgraded to out for Monday's game against the Panthers.,WR
 4248533,Josh Hayes,Tampa Bay Buccaneers,Injured Reserve,2026-11-29T01:35Z,Knee,Surgery,Not Specified,2026-12-06,IR-R,The Bucs have ruled out Hayes (knee) for Monday night's game against the Panthers.,CB
 4816107,Benjamin Morrison,Tampa Bay Buccaneers,Injured Reserve,2026-11-29T00:07Z,Hamstring,Not Specified,Not Specified,2026-12-27,IR,The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.,CB
 4912847,Jacob Parrish,Tampa Bay Buccaneers,Active,2026-11-28T00:36Z,,,,,,Parrish (back) was a full participant in Friday's practice.,CB
