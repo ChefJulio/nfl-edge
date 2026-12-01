@@ -374,12 +374,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3863820,Patrick Mekari,Jacksonville Jaguars,Injured Reserve,2026-11-28T02:18Z,Back,Surgery,Not Specified,2026-12-06,IR-R,Mekari (back) has been ruled out for Sunday's game against the Titans.,G
 4875266,B.J. Green II,Jacksonville Jaguars,Injured Reserve,2026-11-28T02:18Z,Forearm,Not Specified,Not Specified,2026-12-06,IR-R,Green (forearm) has been ruled out for Sunday's game against the Titans.,DE
 4430481,Jonah Monheim,Jacksonville Jaguars,Active,2026-11-27T21:17Z,,,,,,,C
+4567048,Kenneth Walker III,Kansas City Chiefs,Active,2026-12-01T20:22Z,,,,,,"Chiefs head coach Andy Reid confirmed that Walker (groin) is on track to play Thursday against the Rams after practicing fully Tuesday, Nate Taylor of ESPN.com reports.",RB
 4871063,Peter Woods,Kansas City Chiefs,Questionable,2026-12-01T20:21Z,Ankle,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,questionable,DT
 5082630,Jalen Royals,Kansas City Chiefs,Questionable,2026-12-01T18:09Z,Ankle,Sprain,Left,2026-12-03,QUESTIONABLE,"Royals (ankle) remained sidelined for Tuesday's practice, Pete Sweeney of The Kansas City Star reports.",WR
 4591008,Omarr Norman-Lott,Kansas City Chiefs,Questionable,2026-12-01T12:33Z,Knee,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,questionable,DT
 4043041,Jaylon Moore,Kansas City Chiefs,Questionable,2026-12-01T01:32Z,Ankle,Not Specified,Right,2026-12-03,QUESTIONABLE,Moore (ankle) was a limited participant at practice Monday.,OT
 4832955,Emmett Johnson,Kansas City Chiefs,Active,2026-11-30T23:55Z,,,,,,"With Kenneth Walker (groin) returning to a full practice Monday, Johnson likely will return to RB2 duties for Thursday night's game against the Rams.",RB
-4567048,Kenneth Walker III,Kansas City Chiefs,Active,2026-11-30T22:11Z,,,,,,"Walker (groin) was listed as a full participant on Monday's practice report, Adam Schefter of ESPN reports.",RB
 4373280,Joshua Ezeudu,Kansas City Chiefs,Questionable,2026-11-30T21:51Z,Foot,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,questionable,G
 4573152,Marcus Harris,Kansas City Chiefs,Active,2026-11-30T16:23Z,,,,,,,DT
 5278708,Melvin Smith Jr.,Kansas City Chiefs,Active,2026-11-30T16:23Z,,,,,,,CB
@@ -410,7 +410,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4686658,Mike Washington Jr.,Las Vegas Raiders,Active,2026-12-01T02:44Z,,,,,,Washington rushed nine times for 19 yards and failed to catch his only target during Sunday night's 16-13 win over the Browns.,RB
 4428718,Tre Tucker,Las Vegas Raiders,Active,2026-12-01T02:37Z,,,,,,Tucker caught one of two targets for 24 yards during Sunday's 16-13 win at Cleveland.,WR
 4249087,Matt Gay,Las Vegas Raiders,Active,2026-12-01T01:52Z,,,,,,Gay went 3-for-3 on field-goal attempts and made his only extra-point try during Sunday night's 16-13 win over Cleveland.,PK
-4875295,Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,2026-12-01T01:51Z,Achilles,Not Specified,Not Specified,2027-02-15,IR,"Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports.",G
+4875295,Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,2026-12-01T01:51Z,Achilles,Surgery,Not Specified,2027-02-15,IR,"Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports.",G
 5157289,Jermod McCoy,Las Vegas Raiders,Questionable,2026-12-01T00:13Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"McCoy didn't play a single snap during Sunday's 16-13 win over the Browns after experiencing discomfort in his knee just before kickoff, Adam Hill of the Las Vegas Review-Journal reports.",CB
 4682488,Dalton Johnson,Las Vegas Raiders,Active,2026-11-30T16:24Z,,,,,,,S
 4432775,Dont'e Thornton Jr.,Las Vegas Raiders,Active,2026-11-30T16:24Z,,,,,,,WR
@@ -452,7 +452,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242154,Kam Curl,Los Angeles Rams,Questionable,2026-12-01T20:26Z,Toe,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,"Curl (toe) was limited in practice Tuesday, Stu Jackson of the Rams' official site reports.",S
 2573401,Tyler Higbee,Los Angeles Rams,Questionable,2026-12-01T20:11Z,Chest,Bruise,Not Specified,2026-12-03,QUESTIONABLE,"Head coach Sean McVay said that Higbee (chest) will remain a limited participant in practice Tuesday but is expected to play Thursday versus the Chiefs, Stu Jackson of the Rams' official site reports.",TE
 4430737,Kyren Williams,Los Angeles Rams,Questionable,2026-12-01T19:52Z,Toe,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,"Head coach Sean McVay said that Williams (toe) will be listed as a limited participant in Tuesday's practice, but is expected to play Thursday against the Chiefs, Stu Jackson of the Rams' official site reports.",RB
-4362474,Steve Avila,Los Angeles Rams,Questionable,2026-12-01T12:33Z,Hamstring,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,questionable,G
+4362474,Steve Avila,Los Angeles Rams,Questionable,2026-12-01T12:33Z,,,,,,questionable,G
 3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-01T01:06Z,Knee,,,2026-12-03,QUESTIONABLE,"Garrett (knee) was a limited participant in Monday's practice, Sarah Barshop of ESPN.com reports.",DE
 3052180,Coleman Shelton,Los Angeles Rams,Out,2026-11-30T16:27Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,out,C
 4598574,Darryl Peterson III,Los Angeles Rams,Active,2026-11-30T16:27Z,,,,,,,LB
