@@ -349,6 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3051911,Carl Lawson,Indianapolis Colts,Active,2026-11-25T01:32Z,,,,,,Indianapolis signed Lawson from its practice squad to its 53-man roster Tuesday.,DE
 2971281,Pharaoh Brown,Indianapolis Colts,Active,2026-11-23T17:31Z,,,,,,Brown went without a target while playing eight of the Colts' 50 offensive snaps in Thursday's 26-3 loss to the Texans.,TE
 4683423,Riley Leonard,Indianapolis Colts,Active,2026-11-23T15:33Z,,,,,,,QB
+3915239,Josh Hines-Allen,Jacksonville Jaguars,Active,2026-12-01T21:44Z,,,,,,"Hines-Allen recorded seven tackles (one solo), including 1.5 sacks, and a pass breakup in Sunday's 37-20 win over the Titans.",DE
 4432620,Parker Washington,Jacksonville Jaguars,Questionable,2026-12-01T12:33Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,WR
 4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-01T12:33Z,Ankle,Not Specified,Right,2026-12-06,QUESTIONABLE,questionable,RB
 4686248,Nate Boerkircher,Jacksonville Jaguars,Active,2026-12-01T05:05Z,,,,,,Boerkircher caught his only target for three yards during Sunday's 37-20 win over Tennessee.,TE
@@ -373,7 +374,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5085024,CJ Williams,Jacksonville Jaguars,Active,2026-11-29T17:02Z,,,,,,"Williams is active for Sunday's game against the Titans, Demetrius Harvey of The Florida Times-Union reports.",WR
 3863820,Patrick Mekari,Jacksonville Jaguars,Injured Reserve,2026-11-28T02:18Z,Back,Surgery,Not Specified,2026-12-06,IR-R,Mekari (back) has been ruled out for Sunday's game against the Titans.,G
 4875266,B.J. Green II,Jacksonville Jaguars,Injured Reserve,2026-11-28T02:18Z,Forearm,Not Specified,Not Specified,2026-12-06,IR-R,Green (forearm) has been ruled out for Sunday's game against the Titans.,DE
-4430481,Jonah Monheim,Jacksonville Jaguars,Active,2026-11-27T21:17Z,,,,,,,C
 4567048,Kenneth Walker III,Kansas City Chiefs,Active,2026-12-01T20:22Z,,,,,,"Chiefs head coach Andy Reid confirmed that Walker (groin) is on track to play Thursday against the Rams after practicing fully Tuesday, Nate Taylor of ESPN.com reports.",RB
 4871063,Peter Woods,Kansas City Chiefs,Questionable,2026-12-01T20:21Z,Ankle,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,questionable,DT
 5082630,Jalen Royals,Kansas City Chiefs,Questionable,2026-12-01T18:09Z,Ankle,Sprain,Left,2026-12-03,QUESTIONABLE,"Royals (ankle) remained sidelined for Tuesday's practice, Pete Sweeney of The Kansas City Star reports.",WR
@@ -474,8 +474,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242557,Colby Parkinson,Los Angeles Rams,Active,2026-11-26T15:30Z,,,,,,Parkinson caught both of his targets for minus-1 yard in a 26-13 victory over the Packers on Wednesday.,TE
 4710855,Konata Mumpfield,Los Angeles Rams,Active,2026-11-26T05:42Z,,,,,,Mumpfield brought in four of five targets for 69 yards in the Rams' 26-13 win over the Packers on Wednesday night.,WR
 12483,Matthew Stafford,Los Angeles Rams,Active,2026-11-26T05:24Z,,,,,,Stafford completed 16 of 23 passes for 141 yards with no touchdowns and one interception and rushed once for no gain in the Rams' 26-13 win over the Packers on Wednesday night. He also committed a fumble recovered by Los Angeles.,QB
+3859006,Ronnie Harrison Jr.,Miami Dolphins,Injured Reserve,2026-12-01T21:38Z,Wrist,Not Specified,Right,2027-01-03,IR,The Dolphins placed Harrison (wrist) on injured reserve Tuesday.,LB
 4569603,Malik Washington,Miami Dolphins,Injured Reserve,2026-12-01T21:10Z,Knee - ACL,Surgery,Not Specified,2027-02-15,IR,The Dolphins placed Washington (knee) on injured reserve Tuesday.,WR
-3859006,Ronnie Harrison Jr.,Miami Dolphins,Injured Reserve,2026-12-01T21:07Z,Wrist,Not Specified,Right,2027-01-03,IR,ir,LB
 4566094,Jacob Rodriguez,Miami Dolphins,Active,2026-12-01T20:34Z,,,,,,"Rodriguez recorded 10 tackles (six solo), including 1.0 sacks, in Sunday's 23-12 loss to the Jets.",LB
 4685116,DJ Herman,Miami Dolphins,Active,2026-12-01T17:34Z,,,,,,Herman played 27 of the Dolphins' 73 snaps on offense and registered two receptions for 18 yards on two targets in Sunday's 23-12 loss to the Jets.,FB
 4430681,Jared Wayne,Miami Dolphins,Questionable,2026-12-01T12:33Z,Quadriceps,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,WR
@@ -609,7 +609,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241410,Jelani Woods,New York Jets,Active,2026-11-30T16:32Z,,,,,,,TE
 4683815,Trevin Wallace,New York Jets,Active,2026-11-30T16:32Z,,,,,,,LB
 4426817,Jarvis Brownlee Jr.,New York Jets,Active,2026-11-30T16:32Z,,,,,,,CB
-4574142,Nate Lynn,New York Jets,Active,2026-11-30T16:32Z,,,,,,,DE
 4808766,Mason Taylor,New York Jets,Active,2026-11-30T05:47Z,,,,,,Taylor caught all three targets for 50 yards in Sunday's 23-12 win over the Dolphins.,TE
 5083315,Kenyon Sadiq,New York Jets,Active,2026-11-30T05:40Z,,,,,,Sadiq caught two passes for nine yards on two targets in Sunday's 23-12 win over the Dolphins.,TE
 4597500,Adonai Mitchell,New York Jets,Active,2026-11-29T23:58Z,,,,,,Mitchell caught three of four targets for 65 yards and a touchdown in Sunday's 23-12 win over the Dolphins.,WR
@@ -624,6 +623,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243375,Dylan Parham,New York Jets,Active,2026-11-27T20:25Z,,,,,,,G
 4362094,Joseph Ossai,New York Jets,Active,2026-11-27T20:25Z,,,,,,,DE
 4361372,Jeremy Ruckert,New York Jets,Active,2026-11-25T16:29Z,,,,,,Ruckert went without a target while logging 16 of the Jets' 60 snaps on offense in Sunday's 27-24 win over the Chargers.,TE
+14958,Demario Davis,New York Jets,Active,2026-11-25T02:35Z,,,,,,Davis registered six tackles (four solo) during Sunday's 27-24 win over the Chargers on Sunday.,LB
 2971027,Jonathan Jones,Philadelphia Eagles,Questionable,2026-12-01T12:33Z,Ankle,Not Specified,Right,2026-12-06,QUESTIONABLE,questionable,CB
 4257591,Arnold Ebiketie,Philadelphia Eagles,Questionable,2026-12-01T12:33Z,Oblique,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 4240585,A.J. Epenesa,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,DE
@@ -635,7 +635,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431574,Eli Stowers,Philadelphia Eagles,Active,2026-11-28T05:07Z,,,,,,Stowers wasn't targeted in Thursday's win over the Cowboys.,TE
 15835,Zach Ertz,Philadelphia Eagles,Active,2026-11-28T05:02Z,,,,,,Ertz wasn't targeted in Thursday's win over the Cowboys.,TE
 3052096,Johnny Mundt,Philadelphia Eagles,Active,2026-11-28T04:59Z,,,,,,Mundt wasn't targeted in Thursday's win over the Cowboys.,TE
-4685279,Jaydon Blue,Philadelphia Eagles,Active,2026-11-28T04:58Z,,,,,,Blue didn't touch the ball in Thursday's win over the Cowboys.,RB
 4372414,Elijah Moore,Philadelphia Eagles,Active,2026-11-27T22:33Z,,,,,,Moore caught three of five passes for 57 yards during the Eagles' 39-38 win over the Cowboys on Thursday.,WR
 4715355,Darius Cooper,Philadelphia Eagles,Active,2026-11-27T02:48Z,,,,,,Cooper caught one of his two targets for 14 yards during the Eagles' win over the Cowboys on Thursday.,WR
 4241478,DeVonta Smith,Philadelphia Eagles,Questionable,2026-11-27T02:39Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Smith (back) was seen limping badly in the locker room after Thursday's 39-38 win over the Cowboys, Martin Frank of the Delaware News Journal reports.",WR
@@ -649,6 +648,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3929630,Saquon Barkley,Philadelphia Eagles,Questionable,2026-11-26T22:49Z,Neck,Stinger,Not Specified,2026-12-06,QUESTIONABLE,Barkley suffered a stinger during Thursday's game in Dallas.,RB
 4682618,Cooper DeJean,Philadelphia Eagles,Questionable,2026-11-26T22:08Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,DeJean has entered the league's concussion protocol and has been ruled out for the rest of Thursday's game against the Cowboys.,CB
 4431573,Smael Mondon Jr.,Philadelphia Eagles,Active,2026-11-26T03:00Z,,,,,,Mondon (ankle) does not carry an injury designation into Thursday's game against the Cowboys.,LB
+4686273,Quinyon Mitchell,Philadelphia Eagles,Active,2026-11-25T22:21Z,,,,,,Mitchell (hamstring) doesn't have an injury designation for Thursday's game against the Cowboys.,CB
 4240759,Esezi Otomewo,Pittsburgh Steelers,Active,2026-12-01T18:13Z,,,,,,The Steelers signed Otomewo off their practice squad Tuesday.,DT
 4693370,Riley Nowakowski,Pittsburgh Steelers,Active,2026-12-01T17:56Z,,,,,,Nowakowski recorded a tackle on special teams and played nine of the Steelers' 48 snaps on offense in Friday's 27-5 win over the Broncos.,FB
 4682980,Derrick Harmon,Pittsburgh Steelers,Injured Reserve,2026-12-01T17:40Z,Foot,Not Specified,Not Specified,2026-01-03,IR,"The Steelers placed Harmon (foot) on injured reserve Tuesday, Teresa Varley of the team's official site reports.",DT
