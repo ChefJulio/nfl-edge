@@ -435,7 +435,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3123076,David Njoku,Los Angeles Chargers,Active,2026-12-01T02:49Z,,,,,,Njoku failed to catch either of his two targets in Sunday's 35-10 loss to the Patriots.,TE
 4430870,KeAndre Lambert-Smith,Los Angeles Chargers,Active,2026-12-01T02:46Z,,,,,,Lambert-Smith caught one pass for 24 yards on three targets in Sunday's 35-10 loss to the Patriots.,WR
 4362081,Cameron Dicker,Los Angeles Chargers,Active,2026-12-01T02:09Z,,,,,,Dicker made his lone field-goal attempt and his only extra-point try during the Chargers' 35-10 loss to the Patriots on Sunday.,PK
-4242283,Rashawn Slater,Los Angeles Chargers,Injured Reserve,2026-12-01T01:45Z,Ankle,Surgery,Not Specified,2026-12-06,IR,"Coach Jim Harbaugh said Monday that he does not expect the Chargers to activate anyone off injured reserve for Week 13, but he did not rule out Slater (ankle) returning later in the season, Alex Insdorf of BoltBeat.com reports.",OT
+4242283,Rashawn Slater,Los Angeles Chargers,Injured Reserve,2026-12-01T01:45Z,Ankle,Surgery,Not Specified,2026-12-13,IR,"Coach Jim Harbaugh said Monday that he does not expect the Chargers to activate anyone off injured reserve for Week 13, but he did not rule out Slater (ankle) returning later in the season, Alex Insdorf of BoltBeat.com reports.",OT
 4574105,Isas Waxter,Los Angeles Chargers,Suspension,2026-12-01T01:40Z,Personal,Not Specified,Not Specified,2026-12-13,RESERVE-SUS,The Chargers placed Waxter (personal) on the reserve/suspended list Monday.,CB
 4722893,Jaleel McLaughlin,Los Angeles Chargers,Active,2026-12-01T01:00Z,,,,,,The Chargers claimed McLaughlin off waivers from the Browns on Monday.,RB
 3691739,Derwin James Jr.,Los Angeles Chargers,Injured Reserve,2026-12-01T00:55Z,Hamstring,Not Specified,Not Specified,2026-12-13,IR,"Head coach Jim Harbaugh told reporters Monday that James (hamstring) will not be designated to return from injured reserve during Week 13 prep, Alex Insdorf of BoltBeat.com reports.",S
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683813,Jonas Sanker,New Orleans Saints,Active,2026-11-25T02:52Z,,,,,,Sanker recorded seven tackles (four solo) including 1.0 sacks during Sunday's 21-13 loss at Chicago.,S
 4683215,Danny Stutsman,New Orleans Saints,Active,2026-11-25T02:33Z,,,,,,Stutsman recorded nine tackles (three solo) and an interception during Sunday's 21-13 loss at Chicago.,LB
 4702559,Oscar Delp,New Orleans Saints,Active,2026-11-24T17:02Z,,,,,,Delp hauled in his lone target for a six-yard reception in Sunday's 21-13 loss to the Bears.,TE
+4243322,Jake Haener,New York Giants,Active,2026-12-01T22:20Z,,,,,,"The Giants signed Haener to the active roster, Dan Salomone of the Giants' official site reports.",QB
 2975417,Patrick Ricard,New York Giants,Active,2026-12-01T17:51Z,,,,,,Ricard recorded a five-yard reception on his lone target while playing 23 of the Giants' 56 snaps on offense in Sunday's 34-30 win over the Colts.,FB
 4431321,Dru Phillips,New York Giants,Questionable,2026-12-01T12:33Z,Neck,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 3932901,Elijah Campbell,New York Giants,Questionable,2026-12-01T12:33Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
@@ -598,7 +599,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4950400,Arvell Reese,New York Giants,Active,2026-11-28T00:53Z,,,,,,Reese (back) does not carry an injury designation into Sunday's game against the Colts.,LB
 4725996,Abdul Carter,New York Giants,Active,2026-11-27T23:16Z,,,,,,Carter (calf/illness) does not carry an injury designation into Sunday's game against the Colts.,LB
 2531358,Chris Manhertz,New York Giants,Active,2026-11-25T16:18Z,,,,,,Mahertz secured his lone target for a 14-yard reception in Sunday's 23-18 win over the Jaguars.,TE
-4428328,Deonte Banks,New York Giants,Active,2026-11-25T02:15Z,,,,,,"Banks recorded six total tackles (five solo) and three passes defensed, including an interception, during Sunday's 23-18 win over the Jaguars.",CB
 4035824,Brandon Stephens,New York Jets,Active,2026-12-01T19:07Z,,,,,,Stephens recorded six tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,CB
 3925345,Minkah Fitzpatrick,New York Jets,Active,2026-12-01T19:04Z,,,,,,Fitzpatrick recorded eight tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,S
 4723820,Omar Cooper Jr.,New York Jets,Out,2026-12-01T12:34Z,Ankle,Not Specified,Right,2026-12-13,QUESTIONABLE,out,WR
@@ -699,7 +699,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4565200,Upton Stout,San Francisco 49ers,Active,2026-11-29T20:01Z,,,,,,,CB
 3057524,Siran Neal,San Francisco 49ers,Active,2026-11-29T20:01Z,,,,,,,S
 3920814,Austen Pleasants,San Francisco 49ers,Active,2026-11-29T01:50Z,,,,,,The 49ers activated Pleasants (knee) from injured reserve Saturday.,OT
-3924327,Drew Lock,Seattle Seahawks,Injured Reserve,2026-12-01T15:41Z,Elbow,Tendinitis,Right,2027-01-03,IR,"Lock will continue to fill a backup role for Monday's game against the Cowboys after head coach Mike Macdonald announced that Sam Darnold will remain the Seahawks' starting quarterback in Week 13, Brady Henderson of ESPN.com reports.",QB
+3924327,Drew Lock,Seattle Seahawks,Injured Reserve,2026-12-01T22:08Z,Elbow,Tendinitis,Right,2027-01-03,IR,"The Seahawks placed Lock on injured reserve Tuesday due to right elbow tendinitis, John Boyle of the team's official site reports.",QB
 3115312,Jarran Reed,Seattle Seahawks,Questionable,2026-12-01T12:33Z,Toe,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,questionable,DT
 4245171,Abraham Lucas,Seattle Seahawks,Questionable,2026-12-01T12:33Z,Ankle,Sprain,Not Specified,2026-12-07,QUESTIONABLE,questionable,OT
 2977187,Cooper Kupp,Seattle Seahawks,Active,2026-12-01T02:11Z,,,,,,Kupp caught four of five targets for 38 yards and one touchdown during Sunday's 20-17 loss at San Francisco.,WR
