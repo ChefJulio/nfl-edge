@@ -183,7 +183,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5081397,Dylan Sampson,Cleveland Browns,Active,2026-12-01T02:29Z,,,,,,Sampson rushed three times for 11 yards while catching three of five targets for 20 yards during Sunday night's 16-13 loss to the Raiders.,RB
 4258620,Andre Szmyt,Cleveland Browns,Active,2026-12-01T02:05Z,,,,,,Szmyt made both of his field-goal attempts and his sole PAT in the Browns' 16-13 loss to the Raiders on Sunday.,PK
 4427238,Dillon Gabriel,Cleveland Browns,Active,2026-11-30T23:44Z,,,,,,"Following Deshaun Watson's season-ending knee injury in Sunday night's loss to the Raiders, Gabriel will be elevated to QB2 duties behind Shedeur Sanders, Kelsey Russo of the Browns' official site reports.",QB
-3122840,Deshaun Watson,Cleveland Browns,Out,2026-11-30T23:32Z,Knee - ACL,Surgery,Left,2027-02-15,OUT,"Watson, who suffered a fractured left tibial plateau and lateral ligament damage during Sunday night's loss to the Raiders, also suffered a torn ACL, Tom Pelissero of Netflix reports.",QB
+3122840,Deshaun Watson,Cleveland Browns,Injured Reserve,2026-11-30T23:32Z,Knee - ACL,Surgery,Left,2027-02-15,IR,"Watson, who suffered a fractured left tibial plateau and lateral ligament damage during Sunday night's loss to the Raiders, also suffered a torn ACL, Tom Pelissero of Netflix reports.",QB
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-11-30T19:09Z,,,,,,"Head coach Todd Monken confirmed Monday that Sanders will take over as the Browns' starting quarterback after Deshaun Watson sustained a season-ending left knee injury in Sunday's 16-13 loss to the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports.",QB
 4242516,Noah Igbinoghene,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,CB
 4372463,Jamree Kromah,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,DE
@@ -449,10 +449,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362477,Derius Davis,Los Angeles Chargers,Questionable,2026-11-29T22:59Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Davis (concussion) has been ruled out for the remainder of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",WR
 4682789,Logan Taylor,Los Angeles Chargers,Questionable,2026-11-29T22:58Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Taylor (concussion) has been ruled out for the rest of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",G
 4876658,Travis Burke,Los Angeles Chargers,Active,2026-11-29T22:03Z,,,,,,"Burke (head) has returned to Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",OT
+4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:31Z,,,,,,,G
 4242154,Kam Curl,Los Angeles Rams,Questionable,2026-12-01T20:26Z,Toe,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,"Curl (toe) was limited in practice Tuesday, Stu Jackson of the Rams' official site reports.",S
 2573401,Tyler Higbee,Los Angeles Rams,Questionable,2026-12-01T20:11Z,Chest,Bruise,Not Specified,2026-12-03,QUESTIONABLE,"Head coach Sean McVay said that Higbee (chest) will remain a limited participant in practice Tuesday but is expected to play Thursday versus the Chiefs, Stu Jackson of the Rams' official site reports.",TE
 4430737,Kyren Williams,Los Angeles Rams,Questionable,2026-12-01T19:52Z,Toe,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,"Head coach Sean McVay said that Williams (toe) will be listed as a limited participant in Tuesday's practice, but is expected to play Thursday against the Chiefs, Stu Jackson of the Rams' official site reports.",RB
-4362474,Steve Avila,Los Angeles Rams,Questionable,2026-12-01T12:33Z,,,,,,questionable,G
 3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-01T01:06Z,Knee,,,2026-12-03,QUESTIONABLE,"Garrett (knee) was a limited participant in Monday's practice, Sarah Barshop of ESPN.com reports.",DE
 3052180,Coleman Shelton,Los Angeles Rams,Out,2026-11-30T16:27Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,out,C
 4598574,Darryl Peterson III,Los Angeles Rams,Active,2026-11-30T16:27Z,,,,,,,LB
@@ -474,6 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242557,Colby Parkinson,Los Angeles Rams,Active,2026-11-26T15:30Z,,,,,,Parkinson caught both of his targets for minus-1 yard in a 26-13 victory over the Packers on Wednesday.,TE
 4710855,Konata Mumpfield,Los Angeles Rams,Active,2026-11-26T05:42Z,,,,,,Mumpfield brought in four of five targets for 69 yards in the Rams' 26-13 win over the Packers on Wednesday night.,WR
 12483,Matthew Stafford,Los Angeles Rams,Active,2026-11-26T05:24Z,,,,,,Stafford completed 16 of 23 passes for 141 yards with no touchdowns and one interception and rushed once for no gain in the Rams' 26-13 win over the Packers on Wednesday night. He also committed a fumble recovered by Los Angeles.,QB
+4566094,Jacob Rodriguez,Miami Dolphins,Active,2026-12-01T20:34Z,,,,,,"Rodriguez recorded 10 tackles (six solo), including 1.0 sacks, in Sunday's 23-12 loss to the Jets.",LB
 4685116,DJ Herman,Miami Dolphins,Active,2026-12-01T17:34Z,,,,,,Herman played 27 of the Dolphins' 73 snaps on offense and registered two receptions for 18 yards on two targets in Sunday's 23-12 loss to the Jets.,FB
 4430681,Jared Wayne,Miami Dolphins,Questionable,2026-12-01T12:33Z,Quadriceps,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,WR
 2977680,Bradley Pinion,Miami Dolphins,Questionable,2026-12-01T12:33Z,Groin,Not Specified,Right,2026-12-06,QUESTIONABLE,questionable,P
@@ -498,7 +499,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4271632,Austin Jackson,Miami Dolphins,Questionable,2026-11-29T20:04Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Jackson (knee) is questionable to return to Sunday's game against the Jets.,OT
 4431664,Dante Trader Jr.,Miami Dolphins,Active,2026-11-28T00:52Z,,,,,,Trader (shoulder/groin) does not carry an injury designation ahead of Sunday's game versus the Jets.,S
 4433974,Rodney McGraw,Miami Dolphins,Active,2026-11-27T21:27Z,,,,,,,DE
-4685637,Jackson Woodard,Miami Dolphins,Active,2026-11-27T21:26Z,,,,,,,LB
 4878695,Max Bredeson,Minnesota Vikings,Active,2026-12-01T17:47Z,,,,,,Bredeson played 16 of the Vikings' 64 snaps on offense and went without a carry or target in Sunday's 28-14 win over the Falcons.,FB
 4044540,Isaiah Rodgers,Minnesota Vikings,Questionable,2026-12-01T12:33Z,Thigh,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 3728281,Blake Cashman,Minnesota Vikings,Questionable,2026-12-01T12:33Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
