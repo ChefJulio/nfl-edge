@@ -249,6 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4603189,Sai'vion Jones,Denver Broncos,Injured Reserve,2026-11-27T02:24Z,Hamstring,Not Specified,Not Specified,2026-12-25,IR,The Broncos placed Jones (hamstring) on injured reserve Thursday.,DE
 4432208,Caleb Lohner,Denver Broncos,Injured Reserve,2026-11-26T23:03Z,Foot,Surgery,Not Specified,2026-12-06,IR-R,Lohner (foot) has been ruled out for Friday's game against the Steelers.,TE
 4039059,Brandon Jones,Denver Broncos,Active,2026-11-25T00:55Z,,,,,,"Jones (hamstring) was listed as a full participant at the Broncos' walkthrough practice Tuesday, Aric DiLalla of the team's official practice reports.",S
+4361529,Isiah Pacheco,Detroit Lions,Injured Reserve,2026-12-02T17:43Z,Back,Not Specified,Not Specified,2026-12-13,IR-R,"Lions head coach Dan Campbell said Pacheco (back) has been designated for return from injured reserve and will practice Wednesday, Nolan Bianchi of The Detroit News reports.",RB
 4038849,DJ Wonnum,Detroit Lions,Questionable,2026-12-01T12:33Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Questionable,2026-12-01T12:33Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 3045463,Chuck Clark,Detroit Lions,Questionable,2026-12-01T12:33Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
@@ -273,8 +274,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429035,Tate Ratledge,Detroit Lions,Active,2026-11-26T21:00Z,,,,,,"Ratledge (ankle/knee) returned to Thursday's contest against the Bears, Nolan Bianchi of The Detroit News reports.",G
 5103940,Skyler Gill-Howard,Detroit Lions,Injured Reserve,2026-11-26T03:23Z,Knee,Surgery,Not Specified,2027-02-15,IR,The Lions placed Gill-Howard (knee) on injured reserve Wednesday.,DT
 3910229,Rock Ya-Sin,Detroit Lions,Active,2026-11-24T03:48Z,,,,,,Ya-Sin logged 10 tackles (nine solo) in the Lions' 31-21 win over the Buccaneers on Sunday.,CB
-3139387,D.J. Reed,Detroit Lions,Active,2026-11-24T01:26Z,,,,,,Reed (hip) was considered to be a full participant at the Lions' walkthrough practice Monday.,CB
-4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-01T12:33Z,Finger,Surgery,Right,2026-12-06,QUESTIONABLE,questionable,RB
+4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-02T17:32Z,Finger,Surgery,Right,2026-12-06,QUESTIONABLE,"Head coach Matt LaFleur said Wednesday that Jacobs' (finger) availability for Sunday's game against the Saints will depend on how he fares in practice this week, Weston Hodkiewicz of the Packers' official site reports.",RB
 3124005,Zaire Franklin,Green Bay Packers,Questionable,2026-12-01T12:33Z,Shin,Fracture,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 4248528,Christian Watson,Green Bay Packers,Questionable,2026-11-30T22:04Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Packers head coach Matt LaFleur said Monday that Watson remains in the concussion protocol but already has passed some of the testing since exiting Wednesday's 26-13 loss to the Rams, Rob Demovsky of ESPN.com reports.",WR
 4360887,Donovan Jennings,Green Bay Packers,Active,2026-11-30T16:18Z,,,,,,,G
@@ -774,6 +774,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4710000,Fernando Carmona,Tennessee Titans,Injured Reserve,2026-11-29T01:56Z,Ankle,Sprain,Not Specified,2026-12-06,IR-R,"Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",G
 4240532,Tony Adams,Tennessee Titans,Active,2026-11-27T23:22Z,,,,,,"Adams (illness) does not carry an injury designation into Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",S
 4573318,Dorian Mausi,Tennessee Titans,Active,2026-11-27T20:36Z,,,,,,,LB
+5081432,Antonio Williams,Washington Commanders,Out,2026-12-02T17:39Z,Knee - Meniscus,Surgery,Not Specified,2026-12-20,OUT,out,WR
+4361577,Dyami Brown,Washington Commanders,Injured Reserve,2026-12-02T17:29Z,Calf,Not Specified,Not Specified,2026-12-06,IR-R,The Commanders designated Brown (calf) for return from injured reserve Wednesday.,WR
 2576980,Marcus Mariota,Washington Commanders,Active,2026-12-02T16:36Z,,,,,,"Mariota took the field for the Commanders' final three snaps of Sunday's 27-17 win over the Cardinals, kneeling down on all three occasions.",QB
 4690923,Ben Sinnott,Washington Commanders,Active,2026-12-02T02:51Z,,,,,,Sinnott did not record a touch or a target Sunday in a 27-17 victory against Arizona.,TE
 3930066,Van Jefferson,Washington Commanders,Active,2026-12-02T02:43Z,,,,,,"Jefferson played 27 snaps (23 on offense, four on special teams) but did not show up in the box score otherwise during the Commanders' 27-17 win over the Cardinals on Sunday.",WR
@@ -782,9 +784,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567156,Treylon Burks,Washington Commanders,Questionable,2026-12-01T16:02Z,Hip,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Commanders head coach Dan Quinn said Monday that he's not concerned about Burks' availability for Sunday's game at Tennessee, but noted that the wideout will ""be limited, for sure"" to begin Week 13 prep while he recovers from a hip injury, Zach Selby of the team's official site reports.",WR
 4239694,Amik Robertson,Washington Commanders,Questionable,2026-12-01T12:33Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 5081335,Drew Stevens,Washington Commanders,Active,2026-12-01T01:55Z,,,,,,Stevens went 2-for-3 on field-goal attempts and made all three of his extra-point tries during the Commanders' 27-17 win over the Cardinals on Sunday.,PK
-4361577,Dyami Brown,Washington Commanders,Injured Reserve,2026-12-01T00:39Z,Calf,Not Specified,Not Specified,2026-12-06,IR-R,"Brown (calf) could return before the end of the 2026 season, Tashan Reed of The Washington Post reported Monday.",WR
 4426948,Luke McCaffrey,Washington Commanders,Questionable,2026-12-01T00:36Z,Neck,Stinger,Not Specified,2026-12-06,QUESTIONABLE,"Head coach Dan Quinn said Monday that McCaffrey will undergo tests on his neck after he sustained a stinger injury during the Commanders' 27-17 win over the Cardinals on Sunday, John Keim of ESPN.com reports.",WR
-5081432,Antonio Williams,Washington Commanders,Doubtful,2026-11-30T18:12Z,Knee - Meniscus,Surgery,Not Specified,2026-12-06,DOUBTFUL,"Williams is expected to undergo surgery on his meniscus in the coming days, and the Commanders are hopeful that he'll be able to return after missing ""just a few weeks,"" Ian Rapoport of NFL Network reports.",WR
 4605488,Tanoa Togiai,Washington Commanders,Active,2026-11-30T16:40Z,,,,,,,G
 4428343,Ricky Barber,Washington Commanders,Active,2026-11-30T16:40Z,,,,,,,DT
 5151317,Robert Henry Jr.,Washington Commanders,Active,2026-11-30T16:40Z,,,,,,,RB
