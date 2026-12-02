@@ -1,4 +1,5 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
+4044144,Kenny Yeboah,Arizona Cardinals,Questionable,2026-12-01T22:58Z,Undisclosed,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,TE
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
 4367199,Jon Gaines II,Arizona Cardinals,Questionable,2026-12-01T12:33Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,G
 4426844,Elijah Higgins,Arizona Cardinals,Active,2026-12-01T05:24Z,,,,,,Higgins failed to catch any of his three targets in Sunday's 27-17 loss to the Commanders.,TE
@@ -23,7 +24,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4709695,Karson Sharar,Arizona Cardinals,Active,2026-11-29T20:01Z,,,,,,,LB
 4240619,Zachary Carter,Arizona Cardinals,Injured Reserve,2026-11-28T02:25Z,Knee,Not Specified,Not Specified,2026-12-06,IR-R,"Carter (knee) has been ruled out for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports.",DT
 4249739,Jack Gibbens,Arizona Cardinals,Active,2026-11-25T02:56Z,,,,,,Gibbens registered 10 total tackles (six solo) during Sunday's 34-7 loss to the Chiefs.,LB
-3127287,Budda Baker,Arizona Cardinals,Active,2026-11-25T02:46Z,,,,,,Baker recorded six total tackles (five solo) during Sunday's 34-7 loss to Kansas City.,S
 4430411,Jammie Robinson,Atlanta Falcons,Active,2026-12-01T19:51Z,,,,,,Robinson recorded eight tackles (five solo) and an interception on two pass breakups in Sunday's 28-14 loss to the Vikings.,S
 4361409,Jahan Dotson,Atlanta Falcons,Questionable,2026-12-01T12:33Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,WR
 4567111,DeMarcco Hellams,Atlanta Falcons,Questionable,2026-12-01T12:33Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
@@ -329,7 +329,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4037361,Charvarius Ward,Indianapolis Colts,Out,2026-12-01T12:40Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,CB
 4362523,Will Mallory,Indianapolis Colts,Out,2026-12-01T12:37Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,TE
 4686468,Seth McGowan,Indianapolis Colts,Out,2026-12-01T12:37Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,RB
-4061956,Ashton Dulin,Indianapolis Colts,Active,2026-12-01T04:28Z,,,,,,Dulin failed to catch his only target while also adding 130 yards as a kick returner during Sunday's 34-30 loss to the Giants.,WR
+4061956,Ashton Dulin,Indianapolis Colts,Active,2026-12-01T04:28Z,,,,,,Dulin failed to catch his only target while also adding 130 yards as a kickoff returner during Sunday's 34-30 loss to the Giants.,WR
 4683151,Deion Burks,Indianapolis Colts,Active,2026-12-01T04:15Z,,,,,,Burks caught his only target for 17 yards during Sunday's 34-30 loss to the Giants.,WR
 4874509,DJ Giddens,Indianapolis Colts,Active,2026-12-01T03:56Z,,,,,,Giddens rushed one time for two yards in Sunday's 34-30 loss to the Giants.,RB
 4429684,Anthony Gould,Indianapolis Colts,Active,2026-12-01T02:23Z,,,,,,Gould secured one of his two targets for 61 yards and also returned two punts for 48 yards and two kicks for 46 yards in the Colts' 34-30 loss to the Giants on Sunday.,WR
@@ -751,7 +751,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428522,Tykee Smith,Tampa Bay Buccaneers,Active,2026-11-25T02:59Z,,,,,,Smith logged nine tackles (six solo) during Tampa Bay's loss to the Lions on Sunday.,S
 4035663,Terrell Burgess,Tennessee Titans,Questionable,2026-12-01T12:33Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
 4429607,Cor'Dale Flott,Tennessee Titans,Questionable,2026-12-01T12:33Z,Neck,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
-4361516,Daniel Bellinger,Tennessee Titans,Active,2026-12-01T04:54Z,,,,,,Bellinger caught one of two targets for minus-one yard during Sunday's 37-20 loss to Jacksonville.,TE
+4361516,Daniel Bellinger,Tennessee Titans,Active,2026-12-01T04:54Z,,,,,,Bellinger caught one of two targets for minus-1 yard during Sunday's 37-20 loss to Jacksonville.,TE
 3925357,Calvin Ridley,Tennessee Titans,Active,2026-12-01T04:48Z,,,,,,Ridley caught his only target for nine yards during Sunday's 37-20 loss to the Jaguars.,WR
 4431353,Xavier Restrepo,Tennessee Titans,Active,2026-12-01T04:46Z,,,,,,Restrepo caught one pass for seven yards on two targets in Sunday's 37-20 loss to the Jaguars.,WR
 4883647,Elic Ayomanor,Tennessee Titans,Active,2026-12-01T02:16Z,,,,,,Ayomanor caught two of four targets for 28 yards and a touchdown in Sunday's 37-20 loss to the Jaguars.,WR
