@@ -1,4 +1,7 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
+4428512,Kedon Slovis,Arizona Cardinals,Active,2026-12-02T19:10Z,,,,,,"The Cardinals are proceeding this week as if Slovis will start Sunday's game against the Eagles, Josh Weinfuss of ESPN.com reports.",QB
+4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-12-02T19:07Z,Ankle,Sprain,Right,2026-12-20,IR,"Love (ankle) will have his practice window opened this week, but he won't play until after the Cardinals' Week 14 bye, Josh Weinfuss of ESPN.com reports.",RB
+4430841,Carson Beck,Arizona Cardinals,Doubtful,2026-12-02T19:04Z,Back,Spasms,Not Specified,2026-12-06,DOUBTFUL,"Beck (back) won't practice Wednesday, and coach Mike LaFleur said the Cardinals are proceeding as if Kedon Slovis will start Sunday against the Eagles, Darren Urban of the Cardinals' official site reports.",QB
 4040983,Mack Wilson Sr.,Arizona Cardinals,Active,2026-12-02T03:06Z,,,,,,Wilson recorded five tackles (four solo) and an interception during the Cardinals' 27-17 loss to the Commanders on Sunday.,LB
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-02T02:58Z,,,,,,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.,S
 4869132,Reggie Virgil,Arizona Cardinals,Active,2026-12-02T02:38Z,,,,,,Virgil played one offensive snap and didn't show up on the box score otherwise during the Cardinals' 27-17 loss to the Commanders on Sunday.,WR
@@ -11,9 +14,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4244606,Zaven Collins,Arizona Cardinals,Questionable,2026-12-01T00:50Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Collins is considered day-to-day with a groin injury, Tyler Drake of ArizonaSports.com reports.",LB
 4699354,Harrison Wallace III,Arizona Cardinals,Questionable,2026-11-30T23:12Z,Quadriceps,Bruise,Not Specified,2026-12-06,QUESTIONABLE,"Wallace (quadriceps) is considered day-to-day, Tyler Drake of ArizonaSports.com reports.",WR
 4427728,Bam Knight,Arizona Cardinals,Doubtful,2026-11-30T22:53Z,Back,Not Specified,Not Specified,2026-12-06,DOUBTFUL,"Cardinals coach Mike LaFleur said Knight (back) is unlikely to play next Sunday against the Eagles, Dani Sureck of the Cardinals' official site reports.",RB
-4428512,Kedon Slovis,Arizona Cardinals,Active,2026-11-30T22:44Z,,,,,,"Cardinals coach Mike LaFleur said Monday that Slovis would start Sunday's game against the Eagles if Carson Beck (back) is unable to play, Josh Weinfuss of ESPN.com reports.",QB
-4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-11-30T22:13Z,Ankle,Sprain,Right,2026-12-20,IR,"Head coach Mike LaFleur said Monday that Love (ankle) is expected to return to practice Thursday, Josh Weinfuss of ESPN.com reports.",RB
-4430841,Carson Beck,Arizona Cardinals,Questionable,2026-11-30T22:06Z,Back,Spasms,Not Specified,2026-12-06,DOUBTFUL,"Head coach Mike LaFleur said Monday that Beck (back) will start Sunday's game against the Eagles if the quarterback is healthy, Josh Weinfuss of ESPN.com reports.",QB
 4363408,Starling Thomas V,Arizona Cardinals,Active,2026-11-30T16:07Z,,,,,,,CB
 4567410,Kingsley Eguakun,Arizona Cardinals,Active,2026-11-30T16:07Z,,,,,,,C
 4360739,Simi Fehoko,Arizona Cardinals,Active,2026-11-30T02:29Z,,,,,,Fehoko turned seven targets into four catches for 49 yards during Sunday's 27-17 defeat to the Commanders.,WR
@@ -299,6 +299,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426411,Sean Rhyan,Green Bay Packers,Active,2026-11-26T00:23Z,,,,,,"Rhyan (ankle) is active for Wednesday's game against the Rams, Mike Spofford of the Packers' official site reports.",G
 4361423,Micah Parsons,Green Bay Packers,Active,2026-11-25T23:49Z,,,,,,"Parsons (knee) is active for Wednesday's game at the Rams, Mike Spofford of the Packers' official site reports.",DE
 5076652,Brandon Cisse,Green Bay Packers,Active,2026-11-24T00:13Z,,,,,,Cisse (ribs) practiced fully Monday.,CB
+2976560,Danielle Hunter,Houston Texans,Doubtful,2026-12-02T19:10Z,Hamstring,Strain,Not Specified,2026-12-06,DOUBTFUL,doubtful,DE
 4243956,Reed Blankenship,Houston Texans,Active,2026-12-02T03:09Z,,,,,,Blankenship recorded 11 tackles (five solo) during the Texans' 26-23 win over the Ravens on Sunday.,S
 4839498,Keylan Rutledge,Houston Texans,Questionable,2026-12-01T12:33Z,Neck,Stinger,Not Specified,2026-12-06,QUESTIONABLE,questionable,G
 4362504,Brevin Jordan,Houston Texans,Questionable,2026-12-01T12:33Z,Finger,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,TE
@@ -308,7 +309,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4686422,Xavier Hutchinson,Houston Texans,Active,2026-12-01T03:20Z,,,,,,Hutchinson caught one of his three targets for 11 yards in the Texans' 26-23 win over the Ravens on Sunday.,WR
 2971573,Ka'imi Fairbairn,Houston Texans,Active,2026-12-01T01:32Z,,,,,,Fairbairn converted four of five field-goal attempts and both PATs in Sunday's 26-23 overtime win over the Ravens.,PK
 3919117,Azeez Al-Shaair,Houston Texans,Injured Reserve,2026-12-01T00:22Z,Groin,Surgery,Not Specified,2027-01-16,IR,"Al-Shaair underwent surgery Monday to repair a groin injury and will be sidelined for the rest of the regular season, Aaron Wilson of KPRC 2 Houston reports.",LB
-2976560,Danielle Hunter,Houston Texans,Questionable,2026-11-30T22:20Z,Hamstring,Strain,Not Specified,2026-12-06,QUESTIONABLE,"Texans coach DeMeco Ryans said Monday that Hunter (hamstring) remains week-to-week, Jonathan M. Alexander of the Houston Chronicle reports.",DE
 4685724,Will Anderson Jr.,Houston Texans,Questionable,2026-11-30T22:11Z,Eye,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Texans coach DeMeco Ryans said Monday that Anderson (eye) avoided a serious injury and is expected to be available for Sunday's game against the Steelers, Jonathan M. Alexander of the Houston Chronicle reports.",DE
 4432699,Blake Fisher,Houston Texans,Active,2026-11-30T16:19Z,,,,,,,OT
 4428656,Nate Thomas,Houston Texans,Active,2026-11-30T16:19Z,,,,,,,OT
@@ -449,11 +449,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362477,Derius Davis,Los Angeles Chargers,Questionable,2026-11-29T22:59Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Davis (concussion) has been ruled out for the remainder of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",WR
 4682789,Logan Taylor,Los Angeles Chargers,Questionable,2026-11-29T22:58Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Taylor (concussion) has been ruled out for the rest of Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",G
 4876658,Travis Burke,Los Angeles Chargers,Active,2026-11-29T22:03Z,,,,,,"Burke (head) has returned to Sunday's game against the Patriots, Noah Furtado of The Athletic reports.",OT
+2573401,Tyler Higbee,Los Angeles Rams,Active,2026-12-02T19:07Z,,,,,,"Higbee (chest) doesn't have an injury designation for Thursday night's game against the Chiefs, Sarah Barshop of ESPN.com reports.",TE
 4430737,Kyren Williams,Los Angeles Rams,Active,2026-12-02T18:49Z,,,,,,"Williams (toe) does not have an injury designation for Thursday's game against the Chiefs, Adam Schefter of ESPN reports.",RB
 3122132,Myles Garrett,Los Angeles Rams,Active,2026-12-02T18:47Z,,,,,,,DE
 4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:43Z,,,,,,Avila (hamstring) was a full participant in practice Tuesday,G
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-01T20:26Z,,,,,,"Curl (toe) was limited in practice Tuesday, Stu Jackson of the Rams' official site reports.",S
-2573401,Tyler Higbee,Los Angeles Rams,Active,2026-12-01T20:11Z,,,,,,"Head coach Sean McVay said that Higbee (chest) will remain a limited participant in practice Tuesday but is expected to play Thursday versus the Chiefs, Stu Jackson of the Rams' official site reports.",TE
 3052180,Coleman Shelton,Los Angeles Rams,Out,2026-11-30T16:27Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,out,C
 4598574,Darryl Peterson III,Los Angeles Rams,Active,2026-11-30T16:27Z,,,,,,,LB
 4240123,Larrell Murchison,Los Angeles Rams,Active,2026-11-30T16:27Z,,,,,,,DE
