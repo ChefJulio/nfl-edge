@@ -74,6 +74,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3043078,Derrick Henry,Baltimore Ravens,Active,2026-11-30T00:37Z,,,,,,Henry carried the ball 20 times for 83 yards and caught one of three targets for three yards in Sunday's 26-23 overtime loss to the Texans.,RB
 3126356,Marlon Humphrey,Baltimore Ravens,Active,2026-11-29T17:41Z,,,,,,"Humphrey is warming up with Ravens' starters at cornerback ahead of Sunday's matchup against the Texans, Jamison Hensley of ESPN.com reports.",CB
 5088338,Elijah Sarratt,Baltimore Ravens,Active,2026-11-29T17:00Z,,,,,,Sarratt (coach's decision) is inactive for Sunday's game against the Texans.,WR
+4379399,James Cook III,Buffalo Bills,Questionable,2026-12-03T20:03Z,Illness,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Cook won't practice Thursday due to an illness, Matt Parrino of The Syracuse Post-Standard reports.",RB
 4684527,T.J. Sanders,Buffalo Bills,Questionable,2026-12-03T01:38Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Sanders (shoulder) was a limited participant in Wednesday's practice.,DT
 4379778,Christian Benford,Buffalo Bills,Questionable,2026-12-03T01:32Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Benford (groin) was a limited participant in Wednesday's practice.,CB
 4242433,Joshua Palmer,Buffalo Bills,Injured Reserve,2026-12-02T19:21Z,Hamstring,Not Specified,Right,2026-12-13,IR,"Bills coach Joe Brady said Wednesday that Palmer (hamstring) will not practice this week and remains on injured reserve, Chris Brown of the Bills Radio Network reports.",WR
@@ -95,7 +96,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3915416,DJ Moore,Buffalo Bills,Active,2026-11-27T05:32Z,,,,,,Moore hauled in two of six targets for 15 yards in the Bills' 13-10 win over the Chiefs on Thursday.,WR
 4385690,Dalton Kincaid,Buffalo Bills,Active,2026-11-27T05:27Z,,,,,,Kincaid brought in both targets for 13 yards in the Bills' 13-10 loss to the Chiefs on Thursday.,TE
 3918298,Josh Allen,Buffalo Bills,Active,2026-11-27T04:58Z,,,,,,Allen completed 10 of 21 passes for 81 yards with no touchdowns and two interceptions and added seven carries for 43 yards in the Bills' 13-10 win over the Chiefs on Thursday.,QB
-4379399,James Cook III,Buffalo Bills,Active,2026-11-27T04:49Z,,,,,,Cook rushed 32 times for 117 yards and a touchdown and brought in his only target for eight yards in the Bills' 13-10 win over the Chiefs on Thursday.,RB
 4568624,Dorian Williams,Buffalo Bills,Active,2026-11-26T23:56Z,,,,,,Williams (calf) is active for Thursday's game against the Chiefs.,LB
 4428696,O'Cyrus Torrence,Buffalo Bills,Active,2026-11-26T23:53Z,,,,,,,G
 4030899,Spencer Brown,Buffalo Bills,Active,2026-11-24T22:37Z,,,,,,,OT
@@ -499,8 +499,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4869961,Chris Bell,Miami Dolphins,Active,2026-12-01T02:38Z,,,,,,Bell caught three of his five targets for 24 yards and made one tackle in the Dolphins' 23-12 loss to the Jets on Sunday.,WR
 3051909,Daniel Carlson,Miami Dolphins,Active,2026-12-01T01:32Z,,,,,,"Carlson reverted to the Dolphins' practice squad Monday, per the NFL's official transaction log.",PK
 4242512,Malik Willis,Miami Dolphins,Injured Reserve,2026-11-30T17:26Z,Abdomen,Not Specified,Not Specified,2026-12-13,IR,"Head coach Jeff Hafley said Monday that he's ""not sure"" whether Willis (groin/core) will be ready to return from IR when he's eligible to do so following Week 13 action, according to C. Isaiah Smalls II of the Miami Herald.",QB
+4429205,Jordan Addison,Minnesota Vikings,Questionable,2026-12-03T20:09Z,Thumb,Surgery,Not Specified,2026-12-06,QUESTIONABLE,"Addison (thumb) was present for Thursday's practice, Kevin Seifert of ESPN reports.",WR
 4430656,Myles Price,Minnesota Vikings,Questionable,2026-12-03T02:18Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Price (groin) was a limited participant in Minnesota's practice Wednesday,Ben Goessling of The Minnesota Star Tribune reports.",WR
-4429205,Jordan Addison,Minnesota Vikings,Questionable,2026-12-02T22:48Z,Thumb,Surgery,Not Specified,2026-12-06,QUESTIONABLE,"Addison (thumb) was listed as a limited participant in Wednesday's practice, Ben Goessling of The Minnesota Star Tribune reports.",WR
 4360277,Jalen Redmond,Minnesota Vikings,Questionable,2026-12-02T22:18Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DT
 4044540,Isaiah Rodgers,Minnesota Vikings,Questionable,2026-12-02T20:41Z,Thigh,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Rodgers (thigh) did not participate in practice Wednesday, Ben Goessling of The Minnesota Star Tribune reports.",CB
 3728281,Blake Cashman,Minnesota Vikings,Questionable,2026-12-02T20:28Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Cashman (back) did not participate in practice Wednesday, Dane Mizutani of the St. Paul Pioneer Press reports.",LB
@@ -624,8 +624,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243375,Dylan Parham,New York Jets,Active,2026-11-27T20:25Z,,,,,,,G
 4362094,Joseph Ossai,New York Jets,Active,2026-11-27T20:25Z,,,,,,,DE
 4361372,Jeremy Ruckert,New York Jets,Active,2026-11-25T16:29Z,,,,,,Ruckert went without a target while logging 16 of the Jets' 60 snaps on offense in Sunday's 27-24 win over the Chargers.,TE
+3121023,Dallas Goedert,Philadelphia Eagles,Doubtful,2026-12-03T20:00Z,Shoulder,Not Specified,Right,2026-12-06,DOUBTFUL,"Goedert (shoulder) wasn't on the field for Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",TE
 3929630,Saquon Barkley,Philadelphia Eagles,Questionable,2026-12-03T19:49Z,Neck,Stinger,Not Specified,2026-12-06,QUESTIONABLE,"Barkley (neck) was on the field to begin Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",RB
-4241478,DeVonta Smith,Philadelphia Eagles,Questionable,2026-12-03T19:45Z,,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Smith (glute/elbow) was on the field for the start of Thursday's practice, Brooks Kubena of The Athletic reports.",WR
+4241478,DeVonta Smith,Philadelphia Eagles,Questionable,2026-12-03T19:45Z,,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Smith (glute/elbow) was on the field for the start of Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",WR
 4429731,Gabe Hall,Philadelphia Eagles,Active,2026-12-03T03:12Z,,,,,,Hall (wrist) was a full participant at the Eagles' practice Wednesday.,DT
 2971027,Jonathan Jones,Philadelphia Eagles,Questionable,2026-12-03T01:59Z,Ankle,Not Specified,Right,2026-12-06,QUESTIONABLE,Jones (ankle) didn't participate in Philadelphia's practice Wednesday.,CB
 4682618,Cooper DeJean,Philadelphia Eagles,Questionable,2026-12-03T01:58Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"DeJean (concussion) was a limited participant in Wednesday's practice,",CB
@@ -636,7 +637,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431573,Smael Mondon Jr.,Philadelphia Eagles,Questionable,2026-12-02T22:53Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 4240456,Michael Carter II,Philadelphia Eagles,Questionable,2026-12-02T22:53Z,Abdomen,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 5219831,Markel Bell,Philadelphia Eagles,Questionable,2026-12-02T22:52Z,Illness,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,OT
-3121023,Dallas Goedert,Philadelphia Eagles,Doubtful,2026-12-02T18:26Z,Shoulder,Not Specified,Right,2026-12-06,DOUBTFUL,"Goedert (shoulder) is expected to miss Sunday's game against the Cardinals and is considered week-to-week, Ian Rapoport of NFL Network reports.",TE
 4257591,Arnold Ebiketie,Philadelphia Eagles,Questionable,2026-12-01T12:33Z,Oblique,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 4240585,A.J. Epenesa,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,DE
 4696203,Ajani Cornelius,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,OT
