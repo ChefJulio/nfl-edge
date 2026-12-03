@@ -249,13 +249,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4702555,Jonah Coleman,Denver Broncos,Active,2026-11-27T23:29Z,,,,,,Coleman rushed 15 times for 26 yards and caught eight of 10 targets for 46 yards in Friday's 27-5 loss to the Steelers.,RB
 4603189,Sai'vion Jones,Denver Broncos,Injured Reserve,2026-11-27T02:24Z,Hamstring,Not Specified,Not Specified,2026-12-25,IR,The Broncos placed Jones (hamstring) on injured reserve Thursday.,DE
 4432208,Caleb Lohner,Denver Broncos,Injured Reserve,2026-11-26T23:03Z,Foot,Surgery,Not Specified,2026-12-06,IR-R,Lohner (foot) has been ruled out for Friday's game against the Steelers.,TE
+4685461,Derrick Moore,Detroit Lions,Questionable,2026-12-03T22:27Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Moore (ankle) did not participate in practice Thursday.,DE
 4035434,Devin White,Detroit Lions,Active,2026-12-03T00:45Z,,,,,,White (forearm) was a full participant at the Lions' practice Wednesday.,LB
 3045463,Chuck Clark,Detroit Lions,Active,2026-12-03T00:39Z,,,,,,Clark (hamstring) was a full participant at the Lions' practice Wednesday.,S
 4241411,Malcolm Rodriguez,Detroit Lions,Questionable,2026-12-03T00:35Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Rodriguez (ankle) did not participate at the Lions' practice Wednesday.,LB
 4361529,Isiah Pacheco,Detroit Lions,Injured Reserve,2026-12-02T21:14Z,Back,Not Specified,Not Specified,2026-12-13,IR-R,Pacheco (back) was a full participant in Wednesday's practice.,RB
 4692025,Brian Branch,Detroit Lions,Questionable,2026-12-02T21:10Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
 4429035,Tate Ratledge,Detroit Lions,Questionable,2026-12-02T21:08Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,G
-4685461,Derrick Moore,Detroit Lions,Questionable,2026-12-02T21:08Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DE
 4038849,DJ Wonnum,Detroit Lions,Questionable,2026-12-01T12:33Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Questionable,2026-12-01T12:33Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 4569465,Jack Campbell,Detroit Lions,Injured Reserve,2026-12-01T00:33Z,Neck,Not Specified,Not Specified,2026-12-28,IR,"Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday.",LB
@@ -274,12 +274,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429795,Jahmyr Gibbs,Detroit Lions,Active,2026-11-26T22:54Z,,,,,,Gibbs carried the ball 21 times for 205 yards and three touchdowns while catching all five of his targets for 47 yards in Thursday's 39-35 loss to the Bears.,RB
 5103940,Skyler Gill-Howard,Detroit Lions,Injured Reserve,2026-11-26T03:23Z,Knee,Surgery,Not Specified,2027-02-15,IR,The Lions placed Gill-Howard (knee) on injured reserve Wednesday.,DT
 3910229,Rock Ya-Sin,Detroit Lions,Active,2026-11-24T03:48Z,,,,,,Ya-Sin logged 10 tackles (nine solo) in the Lions' 31-21 win over the Buccaneers on Sunday.,CB
+4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-03T22:28Z,Finger,Surgery,Right,2026-12-06,QUESTIONABLE,Jacobs (finger) was a limited participant in Thursday's practice.,RB
 3054212,Jonnu Smith,Green Bay Packers,Questionable,2026-12-03T22:18Z,,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,TE
 4259493,Keisean Nixon,Green Bay Packers,Questionable,2026-12-03T22:18Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 4688930,Javon Bullard,Green Bay Packers,Questionable,2026-12-03T22:16Z,Neck,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
 4701936,Matthew Golden,Green Bay Packers,Questionable,2026-12-03T22:00Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Golden (ankle) was listed as a limited participant on Thursday's injury report, Matt Schneidman of The Athletic reports.",WR
-4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-03T20:14Z,Finger,Surgery,Right,2026-12-06,QUESTIONABLE,"Jacobs (finger) said after Thursday's practice that he wants to play Sunday versus the Saints but believes that he's ""truly going to be a game-time decision,"" Ryan Wood of USA Today reports.",RB
-4248528,Christian Watson,Green Bay Packers,Questionable,2026-12-03T18:34Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Watson (concussion/rib) was on the field for the start of practice Thursday, Weston Hodkiewicz of the Packers' official site reports.",WR
+4248528,Christian Watson,Green Bay Packers,Questionable,2026-12-03T21:54Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Watson (concussion/rib) was listed as a limited participant in Thursday's practice, Matt Schneidman of The Athletic reports.",WR
 4683643,Barryn Sorrell,Green Bay Packers,Active,2026-12-03T03:06Z,,,,,,"Sorrell (thumb) was a full participant at the Packers' practice Wednesday, Paul Bretl of the Wisconsin State Journal reports.",DE
 4259762,Jonathan Ford,Green Bay Packers,Injured Reserve,2026-12-03T01:12Z,Calf,Not Specified,Not Specified,2026-12-06,IR-R,The Packers designated Ford (calf) to return from injured reserve Wednesday.,DT
 4361423,Micah Parsons,Green Bay Packers,Questionable,2026-12-02T21:52Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DE
@@ -299,6 +299,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431487,Savion Williams,Green Bay Packers,Active,2026-11-26T15:56Z,,,,,,Williams carried twice for 18 yards and caught one of three targets for three yards against the Rams in a Thanksgiving Eve loss Wednesday.,WR
 3149687,Chris Brooks,Green Bay Packers,Active,2026-11-26T15:44Z,,,,,,Brooks rushed once for four yards and caught four of five targets for 22 yards in Wednesday's Thanksgiving Eve loss to the Rams.,RB
 4429023,MarShawn Lloyd,Green Bay Packers,Active,2026-11-26T15:16Z,,,,,,Lloyd rushed once for 10 yards and caught his only target for six yards in Wednesday's Week 12 loss to the Rams.,RB
+4429022,Kayshon Boutte,Houston Texans,Questionable,2026-12-03T22:36Z,Hip,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Boutte (hip) remained sidelined at practice Thursday, Jonathan M. Alexander of the Houston Chronicle reports.",WR
 4685724,Will Anderson Jr.,Houston Texans,Active,2026-12-03T22:20Z,,,,,,Anderson was a full participant in practice Thursday.,DE
 4035538,David Montgomery,Houston Texans,Questionable,2026-12-03T21:49Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Montgomery (foot) was listed as a limited participant in Thursday's practice.,RB
 4432708,Marvin Harrison Jr.,Houston Texans,Questionable,2026-12-03T21:41Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Harrison (hamstring) didn't practice Thursday.,WR
@@ -309,7 +310,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362504,Brevin Jordan,Houston Texans,Questionable,2026-12-02T23:01Z,Finger,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Jordan (finger/foot) was listed as a limited participant in Wednesday's practice.,TE
 4241250,Jake Hummel,Houston Texans,Questionable,2026-12-02T22:54Z,Abdomen,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 2976560,Danielle Hunter,Houston Texans,Doubtful,2026-12-02T20:49Z,Hamstring,Strain,Not Specified,2026-12-06,DOUBTFUL,"Hunter (hamstring) did not participate in practice Wednesday, Jonathan M. Alexander of the Houston Chronicle reports.",DE
-4429022,Kayshon Boutte,Houston Texans,Questionable,2026-12-02T20:16Z,Hip,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Boutte (hip) isn't participating in Wednesday's practice, Jonathan M. Alexander of the Houston Chronicle reports.",WR
 4243956,Reed Blankenship,Houston Texans,Active,2026-12-02T03:09Z,,,,,,Blankenship recorded 11 tackles (five solo) during the Texans' 26-23 win over the Ravens on Sunday.,S
 4695705,Marlin Klein,Houston Texans,Active,2026-12-01T03:56Z,,,,,,Klein caught his only target for 29 yards during Sunday's 26-23 overtime win against the Ravens.,TE
 4362478,Emari Demercado,Houston Texans,Active,2026-12-01T03:53Z,,,,,,Demercado logged one tackle (one solo) during Houston's overtime win over the Ravens on Sunday.,RB
@@ -726,7 +726,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4364623,Patrick O'Connell,Seattle Seahawks,Active,2026-11-27T22:49Z,,,,,,,LB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-03T01:49Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Winfield (ankle) was listed as a nonparticipant at the Buccaneers' walkthrough practice Wednesday, Adam Caplan of SiriusXM NFL Radio reports.",S
 4430871,Sean Tucker,Tampa Bay Buccaneers,Active,2026-12-03T00:14Z,,,,,,"Tucker is slated to be the Buccaneers' No. 2 backfield option behind Bucky Irving following Kenny Gainwell's (shoulder) placement on injured reserve Wednesday, Scott Smith of the team's official site reports.",RB
-4427673,Calijah Kancey,Tampa Bay Buccaneers,Questionable,2026-12-02T23:23Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DT
+4427673,Calijah Kancey,Tampa Bay Buccaneers,Questionable,2026-12-02T23:23Z,,,,,,questionable,DT
 4430834,Jalen McMillan,Tampa Bay Buccaneers,Injured Reserve,2026-12-02T23:20Z,Knee - PCL,Sprain,Left,2026-12-06,IR-R,McMillan (knee/calf) was listed as a full participant in Wednesday's walkthrough practice.,WR
 4371733,Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,2026-12-02T21:06Z,Shoulder,Not Specified,Not Specified,2027-01-03,IR,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",RB
 4428522,Tykee Smith,Tampa Bay Buccaneers,Active,2026-12-02T03:53Z,,,,,,Smith registered six tackles (two solo) during the Buccaneers' 38-20 loss to the Panthers on Monday.,S
