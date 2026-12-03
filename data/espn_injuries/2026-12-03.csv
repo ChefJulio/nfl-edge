@@ -374,6 +374,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4879194,Josh Cameron,Jacksonville Jaguars,Active,2026-11-29T23:23Z,,,,,,Cameron brought in five of six targets for 58 yards in the Jaguars' 37-20 win over the Titans on Sunday.,WR
 4432773,Brian Thomas Jr.,Jacksonville Jaguars,Active,2026-11-29T23:12Z,,,,,,Thomas brought in one of two targets for seven yards in the Jaguars' 37-20 win over the Titans on Sunday.,WR
 4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Active,2026-11-29T23:00Z,,,,,,Rodriguez rushed 12 times for 38 yards and three touchdowns and failed to bring in his only target in the Jaguars' 37-20 win over the Titans on Sunday.,RB
+15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-03T23:28Z,,,,,,"The Chiefs elevated Tucker from the practice squad ahead of Thursday's game against the Rams, Charles Goldman of AToZSports.com reports.",PK
 4373280,Joshua Ezeudu,Kansas City Chiefs,Questionable,2026-12-03T02:54Z,Foot,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,Ezeudu (foot) is listed as questionable for Thursday night's game against the Rams.,G
 4871063,Peter Woods,Kansas City Chiefs,Questionable,2026-12-03T02:52Z,Ankle,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,Woods (ankle) is listed as questionable for Thursday night's game against the Rams.,DT
 4043041,Jaylon Moore,Kansas City Chiefs,Out,2026-12-03T02:45Z,Ankle,Not Specified,Right,2026-12-13,OUT,Moore (ankle) has been ruled out for Thursday night's matchup with the Rams.,OT
@@ -387,7 +388,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5278708,Melvin Smith Jr.,Kansas City Chiefs,Active,2026-11-30T16:23Z,,,,,,,CB
 4567747,Garrett Nussmeier,Kansas City Chiefs,Active,2026-11-30T16:23Z,,,,,,,QB
 4602984,Diego Pounds,Kansas City Chiefs,Active,2026-11-30T16:23Z,,,,,,,OT
-15683,Justin Tucker,Kansas City Chiefs,Active,2026-11-29T18:09Z,,,,,,"Chiefs head coach Andy Reid said Sunday that Tucker will be elevated from the practice squad to handle kicking duties in Thursday's game against the Rams, Jesse Newell of The Athletic reports.",PK
 3055899,Harrison Butker,Kansas City Chiefs,Active,2026-11-29T17:54Z,,,,,,"Head coach Andy Reid said Sunday that Butker will cede kicking duties to Justin Tucker for Thursday's game against the Rams, Matt McMullen of the Chiefs' official site reports.",PK
 3129310,Drue Tranquill,Kansas City Chiefs,Active,2026-11-29T03:26Z,,,,,,Tranquill registered eight tackles (seven solo) in Thursday's loss to the Bills.,LB
 4039413,Alohi Gilman,Kansas City Chiefs,Active,2026-11-29T03:20Z,,,,,,Gilman recorded six tackles (four solo) and an interception in a loss to the Bills on Thursday.,S
@@ -424,13 +424,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5155825,Carter Runyon,Las Vegas Raiders,Active,2026-11-29T01:02Z,,,,,,The Raiders signed Runyon from the practice squad Saturday.,TE
 4401805,Dareke Young,Las Vegas Raiders,Active,2026-11-26T01:44Z,,,,,,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",WR
 4043169,Jeremy Chinn,Las Vegas Raiders,Active,2026-11-25T01:49Z,,,,,,Chinn recorded seven total tackles (five solo) during Sunday's 38-24 loss to the Broncos.,S
+4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-03T23:12Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Harris (back) remained limited at practice Thursday.,WR
 4038941,Justin Herbert,Los Angeles Chargers,Questionable,2026-12-03T22:13Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,Herbert (concussion) was listed as a full participant in Thursday's practice.,QB
-4431442,Tuli Tuipulotu,Los Angeles Chargers,Questionable,2026-12-03T02:15Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Tuipulotu (ankle) was a limited participant at the Chargers' practice Wednesday.,LB
+4431442,Tuli Tuipulotu,Los Angeles Chargers,Active,2026-12-03T02:15Z,,,,,,Tuipulotu (ankle) was a limited participant at the Chargers' practice Wednesday.,LB
 4685553,Brenen Thompson,Los Angeles Chargers,Questionable,2026-12-03T01:43Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Thompson (hamstring) was a limited participant in Thursday's practice.,WR
 4429190,Akheem Mesidor,Los Angeles Chargers,Questionable,2026-12-03T00:33Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Mesidor (ankle) did not participate in Wednesday's practice, Noah Furtado of The Athletic reports.",LB
 4241597,Daiyan Henley,Los Angeles Chargers,Questionable,2026-12-03T00:27Z,Knee,Soreness,Not Specified,2026-12-06,QUESTIONABLE,"Henley (knee) did not participate in Wednesday's practice, Noah Furtado of The Athletic reports.",LB
 4362477,Derius Davis,Los Angeles Chargers,Questionable,2026-12-03T00:20Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Davis (concussion) did not participate in Wednesday's practice, Noah Furtado of The Athletic reports.",WR
-4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-03T00:06Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Harris (back) was a limited participant in Wednesday's practice.,WR
 2979860,Dalvin Tomlinson,Los Angeles Chargers,Questionable,2026-12-03T00:00Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DT
 4876658,Travis Burke,Los Angeles Chargers,Questionable,2026-12-03T00:00Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,OT
 2576702,Bud Dupree,Los Angeles Chargers,Questionable,2026-12-02T23:59Z,Illness,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
@@ -674,7 +674,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-11-28T21:50Z,,,,,,Washington played 37 of the Steelers' 48 offensive snaps but didn't show up in the box score otherwise during Friday's 27-5 win over the Broncos.,TE
 4685261,Germie Bernard,Pittsburgh Steelers,Active,2026-11-28T04:58Z,,,,,,Bernard caught one of two targets for 58 yards during the Steelers' 27-5 win over the Broncos on Friday.,WR
 4038815,Rico Dowdle,Pittsburgh Steelers,Active,2026-11-28T00:21Z,,,,,,Dowdle carried the ball 11 times for 71 yards in Friday's 27-5 win over the Broncos.,RB
-16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-03T23:01Z,Achilles,Tendinitis,Not Specified,2026-12-06,QUESTIONABLE,"Evans (Achilles) was listed as a non-participant in Thursday's practice, Eric Branch of the San Francisco Chronicleh reports.",WR
+4241464,Mac Jones,San Francisco 49ers,Questionable,2026-12-03T23:21Z,Ankle,Not Specified,Right,2026-12-06,QUESTIONABLE,Jones (ankle) was a limited participant in Thursday's practice.,QB
+16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-03T23:01Z,Achilles,Tendinitis,Not Specified,2026-12-06,QUESTIONABLE,"Evans (Achilles) was listed as a non-participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports.",WR
 4361741,Brock Purdy,San Francisco 49ers,Questionable,2026-12-03T22:59Z,Ankle,Sprain,Not Specified,2026-12-06,QUESTIONABLE,"Purdy (ankle) was listed as a limited participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports.",QB
 4693644,Ji'Ayir Brown,San Francisco 49ers,Questionable,2026-12-03T22:41Z,Illness,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Brown (illness) did not participate in practice Thursday, Nick Wagoner of ESPN.com reports.",S
 3916903,Dre Greenlaw,San Francisco 49ers,Questionable,2026-12-03T21:52Z,Neck,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
@@ -684,7 +685,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4686308,C.J. West,San Francisco 49ers,Questionable,2026-12-02T23:15Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DT
 4565200,Upton Stout,San Francisco 49ers,Questionable,2026-12-02T23:15Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-02T19:36Z,Ankle,Surgery,Left,2026-12-27,IR,"The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports.",WR
-4241464,Mac Jones,San Francisco 49ers,Questionable,2026-12-02T19:30Z,Ankle,Not Specified,Right,2026-12-06,QUESTIONABLE,"Jones (ankle) is expected to be limited in Wednesday's practice, Cam Inman of The San Jose Mercury News reports.",QB
 4575665,Jacob Cowing,San Francisco 49ers,Active,2026-12-02T03:06Z,,,,,,Cowing didn't register a touch or target Sunday in a 20-17 victory versus Seattle. He called for a fair catch on all three of his punt-return chances.,WR
 3043116,Demarcus Robinson,San Francisco 49ers,Active,2026-12-02T02:52Z,,,,,,"Robinson played 20 snaps (17 on offense, three on special teams) but did not show up in the box score otherwise during the 49ers' 20-17 win over the Seahawks on Sunday.",WR
 4040605,Nick Bosa,San Francisco 49ers,Active,2026-12-01T18:48Z,,,,,,"Bosa recorded four tackles (one solo), including 2.0 sacks, in Sunday's 20-17 win over the Seahawks.",DE
