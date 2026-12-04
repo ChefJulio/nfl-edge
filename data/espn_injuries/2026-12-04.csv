@@ -24,7 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373626,Tyler Allgeier,Arizona Cardinals,Active,2026-11-30T02:07Z,,,,,,Allgeier tallied 21 carries for 83 yards and one catch (on one target) for 13 yards and one touchdown during Sunday's 27-17 defeat to the Commanders.,RB
 4361307,Trey McBride,Arizona Cardinals,Active,2026-11-30T01:28Z,,,,,,McBride reeled in six of nine targets for 67 yards and one touchdown during Sunday's 27-17 loss to the Commanders.,TE
 5151948,Joey Aguilar,Arizona Cardinals,Active,2026-11-29T20:20Z,,,,,,"Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Commanders on Sunday, Darren Urban of the Cardinals' official site reports.",QB
-4870612,Zachariah Branch,Atlanta Falcons,Questionable,2026-12-03T20:56Z,Hamstring,Not Specified,Not Specified,2026-12-03,QUESTIONABLE,"Branch (hamstring) was a limited participant in practice Thursday, Tori McElhaney of the Falcons' official site reports.",WR
+4870612,Zachariah Branch,Atlanta Falcons,Questionable,2026-12-03T20:56Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Branch (hamstring) was a limited participant in practice Thursday, Tori McElhaney of the Falcons' official site reports.",WR
 4361409,Jahan Dotson,Atlanta Falcons,Questionable,2026-12-03T20:52Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Dotson (hamstring) was a non-participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",WR
 4361510,Cameron Thomas,Atlanta Falcons,Questionable,2026-12-03T20:34Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DE
 5081394,James Pearce Jr.,Atlanta Falcons,Questionable,2026-12-03T20:34Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
@@ -474,16 +474,17 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360797,Tutu Atwell,Los Angeles Rams,Active,2026-11-26T17:18Z,,,,,,Atwell didn't log a touch or target Wednesday in a 26-13 victory over Green Bay.,WR
 4386544,Xavier Smith,Los Angeles Rams,Active,2026-11-26T16:40Z,,,,,,Smith gained 11 yards on two carries and caught his only target for four yards in a 26-13 win against Green Bay on Wednesday. He added 15 yards on his lone punt return.,WR
 4243003,Ronnie Rivers,Los Angeles Rams,Active,2026-11-26T16:32Z,,,,,,Rivers returned four kickoffs for 102 yards and did not log a snap on offense in Wednesday's 26-13 victory over the Packers.,RB
+4430681,Jared Wayne,Miami Dolphins,Out,2026-12-04T15:41Z,Quadriceps,Not Specified,Not Specified,2026-12-13,OUT,out,WR
+2977680,Bradley Pinion,Miami Dolphins,Out,2026-12-04T15:41Z,Groin,Not Specified,Right,2026-12-13,OUT,out,P
+4271632,Austin Jackson,Miami Dolphins,Out,2026-12-04T15:40Z,Knee,Not Specified,Not Specified,2026-12-13,OUT,out,OT
 4367209,Greg Dulcich,Miami Dolphins,Questionable,2026-12-04T00:26Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Dulcich (knee) was a limited participant at practice Thursday, David Furones of the South Florida Sun Sentinel reports.",TE
 4711533,Ollie Gordon II,Miami Dolphins,Active,2026-12-03T23:03Z,,,,,,"Gordon (ankle) was a full participant in Thursday's practice, David Furones of the South Florida Sun Sentinel reports.",RB
 4241802,Jalen Reagor,Miami Dolphins,Active,2026-12-03T19:38Z,,,,,,The Dolphins signed Reagor to the active roster from the practice squad Thursday.,WR
-4271632,Austin Jackson,Miami Dolphins,Questionable,2026-12-03T02:34Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Jackson (knee) didn't participate at the Dolphins' practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",OT
 4432730,Jason Marshall Jr.,Miami Dolphins,Questionable,2026-12-03T02:11Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Marshall (shoulder) was a limited participant in Miami's practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",CB
 4360488,JuJu Brents,Miami Dolphins,Questionable,2026-12-03T02:10Z,Neck,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Brents (neck/shoulder) was a limited participant at the Dolphins' practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",CB
 4869579,Chris Johnson,Miami Dolphins,Questionable,2026-12-03T02:06Z,Toe,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Johnson (toe) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports.",CB
 4259804,Willie Gay Jr.,Miami Dolphins,Questionable,2026-12-03T02:03Z,Neck,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Gay (neck) was a limited participant in Miami's practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",LB
 4566094,Jacob Rodriguez,Miami Dolphins,Questionable,2026-12-03T02:02Z,Hand,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Rodriguez (hand) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports.",LB
-4430681,Jared Wayne,Miami Dolphins,Questionable,2026-12-03T01:55Z,Quadriceps,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Wayne (quadriceps) did not participate in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports.",WR
 4567225,Jaylin Simpson,Miami Dolphins,Questionable,2026-12-02T23:28Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
 4431664,Dante Trader Jr.,Miami Dolphins,Questionable,2026-12-02T23:28Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
 3932335,Zayne Anderson,Miami Dolphins,Questionable,2026-12-02T23:28Z,Neck,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,S
@@ -492,7 +493,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3859006,Ronnie Harrison Jr.,Miami Dolphins,Injured Reserve,2026-12-01T21:38Z,Wrist,Not Specified,Right,2027-01-03,IR,The Dolphins placed Harrison (wrist) on injured reserve Tuesday.,LB
 4569603,Malik Washington,Miami Dolphins,Injured Reserve,2026-12-01T21:10Z,Knee - ACL,Surgery,Not Specified,2027-02-15,IR,The Dolphins placed Washington (knee) on injured reserve Tuesday.,WR
 4685116,DJ Herman,Miami Dolphins,Active,2026-12-01T17:34Z,,,,,,Herman played 27 of the Dolphins' 73 snaps on offense and registered two receptions for 18 yards on two targets in Sunday's 23-12 loss to the Jets.,FB
-2977680,Bradley Pinion,Miami Dolphins,Questionable,2026-12-01T12:33Z,Groin,Not Specified,Right,2026-12-06,QUESTIONABLE,questionable,P
 4685246,Kaytron Allen,Miami Dolphins,Active,2026-12-01T04:34Z,,,,,,Allen didn't play any offensive snaps in Sunday's 23-12 loss to the Jets.,RB
 4685307,Kevin Coleman Jr.,Miami Dolphins,Active,2026-12-01T04:31Z,,,,,,Coleman caught one pass for zero yards on four targets in Sunday's 23-12 loss to the Jets.,WR
 4682745,Jaylen Wright,Miami Dolphins,Active,2026-12-01T04:27Z,,,,,,Wright rushed two times for zero yards and caught one pass for one yard on one target in Sunday's 23-12 loss to the Jets.,RB
@@ -709,7 +709,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430838,Rylie Mills,Seattle Seahawks,Questionable,2026-12-03T23:39Z,Groin,,,2026-12-07,QUESTIONABLE,questionable,DT
 4429211,Anthony Bradford,Seattle Seahawks,Questionable,2026-12-03T23:37Z,Knee,,,2026-12-07,QUESTIONABLE,questionable,G
 3924327,Drew Lock,Seattle Seahawks,Injured Reserve,2026-12-03T20:43Z,Elbow,Tendinitis,Right,2027-02-15,IR,"Head coach Mike Macdonald said Thursday that Lock (elbow) is unlikely to return from injured reserve before the end of the regular season or during the playoffs, John Boyle of the Seahawks' official site reports.",QB
-4259606,Chris Stoll,Seattle Seahawks,Injured Reserve,2026-12-03T20:22Z,Neck,Stinger,Not Specified,2026-01-03,IR,"The Seahawks placed Stoll (neck) on injured reserve Thursday, John Boyle of the Seahawks' official site reports.",LS
+4259606,Chris Stoll,Seattle Seahawks,Injured Reserve,2026-12-03T20:22Z,Neck,Stinger,Not Specified,2027-01-03,IR,"The Seahawks placed Stoll (neck) on injured reserve Thursday, John Boyle of the Seahawks' official site reports.",LS
 4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-12-03T00:15Z,,,,,,"The Seahawks signed Jones from the practice squad to the active roster Wednesday, John Boyle of the team's official site reports.",RB
 3059989,Nick Mullens,Seattle Seahawks,Active,2026-12-02T19:52Z,,,,,,"The Seahawks signed Mullens off the Jaguars' practice squad Wednesday, Tom Pelissero of Netflix reports.",QB
 4243176,Brady Russell,Seattle Seahawks,Active,2026-12-02T15:39Z,,,,,,Russell played one of the Seahawks' 67 snaps on offense and 23 snaps on special teams in Sunday's 20-17 loss to the 49ers.,FB
