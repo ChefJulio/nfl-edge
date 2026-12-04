@@ -2,7 +2,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4699354,Harrison Wallace III,Arizona Cardinals,Questionable,2026-12-03T23:47Z,Quadriceps,Bruise,Not Specified,2026-12-06,QUESTIONABLE,"Wallace (quadriceps) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",WR
 4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-12-03T23:43Z,Ankle,Sprain,Right,2026-12-20,IR-R,"Love (ankle) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",RB
 4698113,Max Melton,Arizona Cardinals,Questionable,2026-12-03T22:50Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
-4244606,Zaven Collins,Arizona Cardinals,Questionable,2026-12-03T20:51Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Collins (groin) sits out of practice Thursday, Theo Mackie of The Arizona Republic reports.",LB
+4244606,Zaven Collins,Arizona Cardinals,Questionable,2026-12-03T20:51Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Collins (groin) sat out of practice Thursday, Theo Mackie of The Arizona Republic reports.",LB
 4427728,Bam Knight,Arizona Cardinals,Doubtful,2026-12-03T20:26Z,Back,Not Specified,Not Specified,2026-12-06,DOUBTFUL,"Knight (back) isn't participating in Thursday's practice, Theo Mackie of The Arizona Republic reports.",RB
 4430841,Carson Beck,Arizona Cardinals,Doubtful,2026-12-03T20:07Z,Back,Spasms,Not Specified,2026-12-06,DOUBTFUL,"Beck (back) remained absent from practice Thursday, Darren Urban of the Cardinals' official site reports.",QB
 11394,Josh Johnson,Arizona Cardinals,Active,2026-12-03T16:05Z,,,,,,"Cardinals head coach Mike LaFleur said Monday that Kedon Slovis rather than Johnson will start Sunday versus the Eagles if Carson Beck (back) is unable to play, Josh Weinfuss of ESPN.com reports.",QB
@@ -101,7 +101,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4030899,Spencer Brown,Buffalo Bills,Active,2026-11-24T22:37Z,,,,,,,OT
 4372780,Tommy Tremble,Carolina Panthers,Questionable,2026-12-03T20:29Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Tremble (knee) was a limited participant in Thursday's practice, Joe Person of The Athletic reports.",TE
 2576925,Darren Waller,Carolina Panthers,Questionable,2026-12-03T20:11Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Waller (knee) was a limited participant in Thursday's practice, Joe Person of The Athletic reports.",TE
-4036063,Patrick Jones II,Carolina Panthers,Active,2026-12-03T20:10Z,,,,,,"Jones was a full participant in Thursday's practice, Joe Person of The Athletic reports.",LB
+4036063,Patrick Jones II,Carolina Panthers,Active,2026-12-03T20:10Z,,,,,,"Jones (ankle) was a full participant in Thursday's practice, Joe Person of The Athletic reports.",LB
 4361429,Rasheed Walker,Carolina Panthers,Questionable,2026-12-03T19:42Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,OT
 4242975,Jaelan Phillips,Carolina Panthers,Questionable,2026-12-03T19:41Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 3117253,Bobby Okereke,Carolina Panthers,Questionable,2026-12-03T00:18Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Okereke (foot) was listed as a full participant at the Panthers' walkthrough practice Wednesday, Alex Zietlow of The Charlotte Observer reports.",LB
@@ -449,6 +449,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3691739,Derwin James Jr.,Los Angeles Chargers,Injured Reserve,2026-12-01T00:55Z,Hamstring,Not Specified,Not Specified,2026-12-13,IR,"Head coach Jim Harbaugh told reporters Monday that James (hamstring) will not be designated to return from injured reserve during Week 13 prep, Alex Insdorf of BoltBeat.com reports.",S
 4429020,DJ Uiagalelei,Los Angeles Chargers,Active,2026-12-01T00:09Z,,,,,,"Chargers coach Jim Harbaugh confirmed Monday that Uiagalelei would start Sunday against the Buccaneers if Justin Herbert (concussion) is unable to clear protocol, Noah Furtado of The Athletic reports.",QB
 4429025,Quentin Johnston,Los Angeles Chargers,Active,2026-11-30T03:27Z,,,,,,Johnston caught one pass for 22 yards on three targets in Sunday's 35-10 loss to the Patriots.,WR
+2573401,Tyler Higbee,Los Angeles Rams,Active,2026-12-04T05:28Z,,,,,,Higbee brought in two of three targets for 33 yards in the Rams' 17-10 loss to the Chiefs on Thursday.,TE
 12483,Matthew Stafford,Los Angeles Rams,Questionable,2026-12-04T05:04Z,Shoulder,,Right,2026-12-13,QUESTIONABLE,"Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) ""will get imaging done"" Friday, Adam Grosbard of The Orange County Register reports.",QB
 3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-04T05:03Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Garrett said after Thursday's Week 13 loss to Kansas City that he hurt both of his hamstrings at different points during the game but added that he expects to be available in Week 14 against San Francisco, Adam Grosbard of The Orange County Register reports.",DE
 4430737,Kyren Williams,Los Angeles Rams,Active,2026-12-04T04:43Z,,,,,,Williams rushed four times for 14 yards and brought in one of two targets for one yard in the Rams' 17-10 loss to the Chiefs on Thursday.,RB
@@ -460,7 +461,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4240123,Larrell Murchison,Los Angeles Rams,Out,2026-12-03T23:54Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,DE
 4598574,Darryl Peterson III,Los Angeles Rams,Out,2026-12-03T23:54Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,LB
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-02T20:17Z,,,,,,"Curl holds no injury designation ahead of Thursday night's matchup against the Chiefs, Sarah Barshop of ESPN.com reports.",S
-2573401,Tyler Higbee,Los Angeles Rams,Active,2026-12-02T19:07Z,,,,,,"Higbee (chest) doesn't have an injury designation for Thursday night's game against the Chiefs, Sarah Barshop of ESPN.com reports.",TE
 4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:43Z,,,,,,Avila (hamstring) was a full participant in practice Tuesday,G
 4250621,Kobie Turner,Los Angeles Rams,Active,2026-11-29T18:34Z,,,,,,Turner made three tackles (one solo) in the Rams' 26-13 win over the Packers on Wednesday.,DE
 3912189,Bill Murray,Los Angeles Rams,Injured Reserve,2026-11-29T01:39Z,Achilles,Not Specified,Not Specified,2027-02-15,IR,The Rams placed Murray (Achilles) on injured reserve Saturday.,G
