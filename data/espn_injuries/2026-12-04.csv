@@ -1,14 +1,14 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
+4430841,Carson Beck,Arizona Cardinals,Out,2026-12-04T17:43Z,Back,Spasms,Not Specified,2026-12-20,OUT,"Beck (back) is ruled out for Sunday's game against Philadelphia, but he'll do some throwing Friday and is expected back after a Week 14 bye, Darren Urban of the Cardinals' official site reports.",QB
+4428512,Kedon Slovis,Arizona Cardinals,Active,2026-12-04T17:37Z,,,,,,"Slovis will start Sunday's game against the Eagles, Darren Urban of CardsChatter reports.",QB
 4699354,Harrison Wallace III,Arizona Cardinals,Questionable,2026-12-03T23:47Z,Quadriceps,Bruise,Not Specified,2026-12-06,QUESTIONABLE,"Wallace (quadriceps) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",WR
 4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-12-03T23:43Z,Ankle,Sprain,Right,2026-12-20,IR-R,"Love (ankle) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",RB
 4698113,Max Melton,Arizona Cardinals,Questionable,2026-12-03T22:50Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 4244606,Zaven Collins,Arizona Cardinals,Questionable,2026-12-03T20:51Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Collins (groin) sat out of practice Thursday, Theo Mackie of The Arizona Republic reports.",LB
-4427728,Bam Knight,Arizona Cardinals,Doubtful,2026-12-03T20:26Z,Back,Not Specified,Not Specified,2026-12-20,OUT,"Knight (back) isn't participating in Thursday's practice, Theo Mackie of The Arizona Republic reports.",RB
-4430841,Carson Beck,Arizona Cardinals,Out,2026-12-03T20:07Z,Back,Spasms,Not Specified,2026-12-20,OUT,"Beck (back) remained absent from practice Thursday, Darren Urban of the Cardinals' official site reports.",QB
+4427728,Bam Knight,Arizona Cardinals,Out,2026-12-03T20:26Z,Back,Not Specified,Not Specified,2026-12-20,OUT,"Knight (back) isn't participating in Thursday's practice, Theo Mackie of The Arizona Republic reports.",RB
 11394,Josh Johnson,Arizona Cardinals,Active,2026-12-03T16:05Z,,,,,,"Cardinals head coach Mike LaFleur said Monday that Kedon Slovis rather than Johnson will start Sunday versus the Eagles if Carson Beck (back) is unable to play, Josh Weinfuss of ESPN.com reports.",QB
 4240619,Zachary Carter,Arizona Cardinals,Active,2026-12-03T02:43Z,,,,,,"The Cardinals activated Carter (knee) from injured reserve Wednesday, Tyler Drake of ArizonaSports.com reports.",DT
 4361272,Eku Leota,Arizona Cardinals,Questionable,2026-12-02T23:31Z,Ribs,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
-4428512,Kedon Slovis,Arizona Cardinals,Active,2026-12-02T19:10Z,,,,,,"The Cardinals are proceeding this week as if Slovis will start Sunday's game against the Eagles, Josh Weinfuss of ESPN.com reports.",QB
 4040983,Mack Wilson Sr.,Arizona Cardinals,Active,2026-12-02T03:06Z,,,,,,Wilson recorded five tackles (four solo) and an interception during the Cardinals' 27-17 loss to the Commanders on Sunday.,LB
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-02T02:58Z,,,,,,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.,S
 4869132,Reggie Virgil,Arizona Cardinals,Active,2026-12-02T02:38Z,,,,,,Virgil played one offensive snap and didn't show up on the box score otherwise during the Cardinals' 27-17 loss to the Commanders on Sunday.,WR
@@ -99,11 +99,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4568624,Dorian Williams,Buffalo Bills,Active,2026-11-26T23:56Z,,,,,,Williams (calf) is active for Thursday's game against the Chiefs.,LB
 4428696,O'Cyrus Torrence,Buffalo Bills,Active,2026-11-26T23:53Z,,,,,,,G
 4030899,Spencer Brown,Buffalo Bills,Active,2026-11-24T22:37Z,,,,,,,OT
-4372780,Tommy Tremble,Carolina Panthers,Active,2026-12-03T20:29Z,,,,,,"Tremble (knee) was a limited participant in Thursday's practice, Joe Person of The Athletic reports.",TE
-2576925,Darren Waller,Carolina Panthers,Questionable,2026-12-03T20:11Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Waller (knee) was a limited participant in Thursday's practice, Joe Person of The Athletic reports.",TE
+4034948,Feleipe Franks,Carolina Panthers,Questionable,2026-12-04T17:52Z,Wrist,,,2026-12-06,QUESTIONABLE,questionable,TE
+4242975,Jaelan Phillips,Carolina Panthers,Active,2026-12-04T17:52Z,,,,,,,LB
+4372780,Tommy Tremble,Carolina Panthers,Active,2026-12-04T17:49Z,,,,,,Tremble (knee) doesn't have an injury designation for Sunday's game at Minnesota.,TE
+2576925,Darren Waller,Carolina Panthers,Active,2026-12-04T17:46Z,,,,,,Waller (knee) doesn't have an injury designation for Sunday's game at Minnesota.,TE
 4036063,Patrick Jones II,Carolina Panthers,Active,2026-12-03T20:10Z,,,,,,"Jones (ankle) was a full participant in Thursday's practice, Joe Person of The Athletic reports.",LB
 4361429,Rasheed Walker,Carolina Panthers,Questionable,2026-12-03T19:42Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,OT
-4242975,Jaelan Phillips,Carolina Panthers,Questionable,2026-12-03T19:41Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
 3117253,Bobby Okereke,Carolina Panthers,Questionable,2026-12-03T00:18Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Okereke (foot) was listed as a full participant at the Panthers' walkthrough practice Wednesday, Alex Zietlow of The Charlotte Observer reports.",LB
 4678008,Jonathon Brooks,Carolina Panthers,Active,2026-12-02T20:29Z,,,,,,"Brooks will be active for Sunday's game against the Vikings, Steve Reed of the Associated Press reports.",RB
 4870694,Monroe Freeling,Carolina Panthers,Questionable,2026-12-02T20:27Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,OT
@@ -123,7 +124,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4874515,Sam Hecht,Carolina Panthers,Active,2026-12-01T12:33Z,,,,,,,C
 4685720,Bryce Young,Carolina Panthers,Active,2026-12-01T05:13Z,,,,,,Young completed 22 of 29 passes for 304 yards with two touchdowns and no interceptions in the Panthers' 38-20 win over the Buccaneers on Monday night.,QB
 4685472,Tetairoa McMillan,Carolina Panthers,Active,2026-12-01T04:51Z,,,,,,McMillan secured all six targets for 77 yards and committed a fumble recovered by Carolina in the Panthers' 38-20 win over the Buccaneers on Monday night.,WR
-4695883,Jalen Coker,Carolina Panthers,Active,2026-12-01T04:47Z,,,,,,Coker brought in six of seven targets for 162 yards and a touchdown and recovered a fumble in the Panthers' 38-20 win over the Buccaneers on Monday night.,WR
 4361093,Kyler Gordon,Chicago Bears,Questionable,2026-12-03T20:41Z,Shoulder,Not Specified,Left,2026-12-06,QUESTIONABLE,"Gordon (shoulder) was a limited participant in practice Thursday, Brad Biggs of the Chicago Tribune reports.",CB
 4426358,Darnell Wright,Chicago Bears,Questionable,2026-12-03T20:36Z,Calf,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,OT
 4242402,Elijah Hicks,Chicago Bears,Questionable,2026-12-03T02:56Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,Hicks (concussion) was a full participant in Wednesday's walkthrough practice.,S
@@ -774,8 +774,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916148,Tony Pollard,Tennessee Titans,Active,2026-11-29T22:49Z,,,,,,Pollard rushed 20 times for 75 yards and brought in all five targets for 17 yards in the Titans' 37-20 loss to the Jaguars on Sunday.,RB
 4710661,Chandler Zavala,Tennessee Titans,Questionable,2026-11-29T20:44Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Zavala (hamstring) has been ruled out for the remainder of Sunday's game against the Jaguars.,G
 4710000,Fernando Carmona,Tennessee Titans,Injured Reserve,2026-11-29T01:56Z,Ankle,Sprain,Not Specified,2026-12-06,IR-R,"Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",G
-4239694,Amik Robertson,Washington Commanders,Questionable,2026-12-03T22:03Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Robertson (ankle) did not participate in practice Thursday.,CB
-4426948,Luke McCaffrey,Washington Commanders,Questionable,2026-12-03T21:55Z,Neck,Stinger,Not Specified,2026-12-06,QUESTIONABLE,McCaffrey (neck) did not participate in practice Thursday.,WR
+4239694,Amik Robertson,Washington Commanders,Out,2026-12-04T17:55Z,Ankle,Not Specified,Not Specified,2026-12-13,OUT,out,CB
+4361090,Ale Kaho,Washington Commanders,Out,2026-12-04T17:54Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,out,LB
+4426948,Luke McCaffrey,Washington Commanders,Out,2026-12-04T17:54Z,Neck,Stinger,Not Specified,2026-12-13,OUT,out,WR
 3068267,Austin Ekeler,Washington Commanders,Questionable,2026-12-03T21:37Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Ekeler (knee/ankle) was a non-participant in Thursday's practice.,RB
 4567156,Treylon Burks,Washington Commanders,Questionable,2026-12-03T21:35Z,Hip,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Burks (hip) was a limited participant in Thursday's practice.,WR
 3042702,Andrew Wylie,Washington Commanders,Active,2026-12-03T21:33Z,,,,,,,G
@@ -797,5 +798,4 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4697815,Rachaad White,Washington Commanders,Active,2026-11-30T01:54Z,,,,,,White rushed four times for 12 yards in Sunday's 27-17 win over the Cardinals. He added one catch for four yards on two targets.,RB
 2976212,Stefon Diggs,Washington Commanders,Active,2026-11-30T01:51Z,,,,,,Diggs gathered in all seven targets for 66 yards during Sunday's 27-17 victory at Arizona.,WR
 4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-11-30T01:42Z,,,,,,Croskey-Merritt notched 12 carries for 14 yards and two touchdowns to go with two catches (on four targets) for three yards during Sunday's 27-17 win in Arizona.,RB
-4361090,Ale Kaho,Washington Commanders,Questionable,2026-11-30T01:38Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Head coach Dan Quinn stated Kaho suffered a hamstring injury late in Sunday's 27-17 win over Arizona, Ben Standig reports.",LB
 4426348,Jayden Daniels,Washington Commanders,Active,2026-11-30T01:36Z,,,,,,"Daniels completed 21 of 30 passes for 160 yards, no touchdowns and one interception and took five carries for 27 yards during Sunday's 27-17 win at Arizona.",QB
