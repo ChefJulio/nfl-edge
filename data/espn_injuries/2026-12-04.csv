@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373626,Tyler Allgeier,Arizona Cardinals,Active,2026-11-30T02:07Z,,,,,,Allgeier tallied 21 carries for 83 yards and one catch (on one target) for 13 yards and one touchdown during Sunday's 27-17 defeat to the Commanders.,RB
 4361307,Trey McBride,Arizona Cardinals,Active,2026-11-30T01:28Z,,,,,,McBride reeled in six of nine targets for 67 yards and one touchdown during Sunday's 27-17 loss to the Commanders.,TE
 5151948,Joey Aguilar,Arizona Cardinals,Active,2026-11-29T20:20Z,,,,,,"Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Commanders on Sunday, Darren Urban of the Cardinals' official site reports.",QB
+4360423,Michael Penix Jr.,Atlanta Falcons,Questionable,2026-12-04T18:32Z,Back,,,2026-12-06,QUESTIONABLE,questionable,QB
 4870612,Zachariah Branch,Atlanta Falcons,Questionable,2026-12-03T20:56Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Branch (hamstring) was a limited participant in practice Thursday, Tori McElhaney of the Falcons' official site reports.",WR
 4361409,Jahan Dotson,Atlanta Falcons,Questionable,2026-12-03T20:52Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Dotson (hamstring) was a non-participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",WR
 4361510,Cameron Thomas,Atlanta Falcons,Questionable,2026-12-03T20:34Z,Groin,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DE
@@ -40,7 +41,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4372066,Jake Moody,Atlanta Falcons,Active,2026-12-01T02:11Z,,,,,,Moody made both of his PATs and attempted no field goals in the Falcons' 28-14 loss to the Vikings on Sunday.,PK
 4360287,Delarrin Turner-Yell,Atlanta Falcons,Injured Reserve,2026-12-01T01:27Z,Wrist,Surgery,Not Specified,2027-01-03,IR,"The Falcons placed Turner-Yell (wrist) on injured reserve Monday, Marc Raimondi of ESPN.com reports.",S
 4685477,Jam Miller,Atlanta Falcons,Active,2026-12-01T01:13Z,,,,,,"Miller reverted to the Falcons' practice squad Monday, per the NFL's transaction log.",RB
-4360423,Michael Penix Jr.,Atlanta Falcons,Active,2026-11-30T18:19Z,,,,,,"Head coach Kevin Stefanski said Monday that Penix remains the Falcons' starting quarterback for a Week 13 matchup with the Lions and for the rest of the season, Josh Kendall of The Athletic reports.",QB
 5344782,Jack Strand,Atlanta Falcons,Active,2026-11-30T16:09Z,,,,,,,QB
 4685590,Cameron Williams,Atlanta Falcons,Active,2026-11-30T16:09Z,,,,,,,OL
 4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-11-29T22:30Z,,,,,,Pitts brought in three of five targets for 19 yards in the Falcons' 28-14 loss to the Vikings on Sunday.,TE
@@ -174,10 +174,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426422,Dax Hill,Cincinnati Bengals,Active,2026-11-24T00:05Z,,,,,,Hill (illness) is active for Monday night's contest against the Commanders.,CB
 4646773,Dylan Fairchild,Cincinnati Bengals,Active,2026-11-23T23:47Z,,,,,,,G
 3051746,Oren Burks,Cincinnati Bengals,Injured Reserve,2026-11-21T19:53Z,Groin,Not Specified,Not Specified,2026-12-20,IR,The Bengals placed Burks (groin) on injured reserve Saturday.,LB
+5083076,Harold Fannin Jr.,Cleveland Browns,Questionable,2026-12-04T18:36Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports.",TE
+4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-04T18:30Z,Quadriceps,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Boston (quadriceps) will be  listed as questionable for Sunday's game against the Bengals, Kelsey Russo of The Athletic reports.",WR
 4613104,Malachi Corley,Cleveland Browns,Out,2026-12-04T18:23Z,Quadriceps,Not Specified,Not Specified,2026-12-13,OUT,out,WR
 3115336,Derek Barnett,Cleveland Browns,Out,2026-12-04T18:23Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,out,DE
-5083076,Harold Fannin Jr.,Cleveland Browns,Questionable,2026-12-04T17:23Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Fannin (concussion) is practicing again Friday but remains in the NFL's concussion protocol, according to Scott Petrak of the Elyria Chronicle-Telegram.",TE
-4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-04T17:17Z,Quadriceps,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Boston (quadriceps) remained a non-participant at Friday's practice, Daniel Oyefusi of ESPN reports.",WR
 4241463,Jerry Jeudy,Cleveland Browns,Questionable,2026-12-04T00:29Z,Hip,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Jeudy (hip) was a limited participant at the Browns' practice Thursday.,WR
 4873232,Mason Graham,Cleveland Browns,Questionable,2026-12-03T21:44Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Graham (shoulder) was a limited participant in practice Thursday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",DT
 4870653,KC Concepcion,Cleveland Browns,Questionable,2026-12-03T21:38Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Concepcion (hamstring) was a limited participant in Thursday's practice, Chris Easterling of the Akron Beacon Journal reports.",WR
@@ -524,6 +524,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4262921,Justin Jefferson,Minnesota Vikings,Active,2026-11-29T21:36Z,,,,,,Jefferson brought in eight of 10 targets for 74 yards in the Vikings' 28-14 win over the Falcons on Sunday.,WR
 2573079,Carson Wentz,Minnesota Vikings,Active,2026-11-29T16:47Z,,,,,,Wentz (coach's decision) is inactive as the emergency third quarterback for Sunday's game against the Falcons.,QB
 14945,Harrison Smith,Minnesota Vikings,Active,2026-11-29T16:44Z,,,,,,Smith (thigh) is active for Sunday's game against the Falcons.,S
+4361432,Romeo Doubs,New England Patriots,Injured Reserve,2026-12-04T18:18Z,Shoulder,Not Specified,Not Specified,2026-12-06,IR-R,"Coach Mike Vrabel said Friday that Doubs (shoulder) is questionable for Sunday's game against the Bills, Mark Daniels of MassLive.com reports.",WR
 4372030,Christian Barmore,New England Patriots,Out,2026-12-04T18:13Z,Knee,Not Specified,Not Specified,2026-12-10,OUT,out,DT
 3916923,Carlton Davis III,New England Patriots,Out,2026-12-04T00:49Z,Knee,Not Specified,Not Specified,2026-12-10,OUT,Davis (knee) was a limited participant at practice Thursday.,CB
 2991662,Mack Hollins,New England Patriots,Questionable,2026-12-04T00:25Z,Ankle,Not Specified,Left,2026-12-06,QUESTIONABLE,Hollins (ankle) was a limited participant at the Patriots' practice Thursday.,WR
@@ -531,7 +532,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4047646,A.J. Brown,New England Patriots,Injured Reserve,2026-12-03T15:32Z,Hamstring,Not Specified,Not Specified,2026-12-27,IR,"Patriots head coach Mike Vrabel was non-committal Wednesday when asked if Brown (hamstring) will return from injured reserve this season. ""We'll have to make decisions on that and see where he is and weigh who we feel can help us here down the stretch,"" Vrabel said.",WR
 4428394,Walter Rouse,New England Patriots,Active,2026-12-03T03:07Z,,,,,,Rouse was not listed on Wednesday's injury report.,OL
 4245273,Christian Elliss,New England Patriots,Questionable,2026-12-03T01:27Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Elliss (foot) did not participate in Wednesday's practice.,LB
-4361432,Romeo Doubs,New England Patriots,Injured Reserve,2026-12-02T22:37Z,Shoulder,Not Specified,Not Specified,2026-12-06,IR-R,Doubs (shoulder) was a limited participant in Wednesday's practice.,WR
 4259646,Alijah Vera-Tucker,New England Patriots,Questionable,2026-12-02T22:09Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,G
 16771,Morgan Moses,New England Patriots,Questionable,2026-12-02T22:09Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,OT
 4039505,Reggie Gilliam,New England Patriots,Questionable,2026-12-02T22:09Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,FB
@@ -574,7 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3917331,Erik McCoy,New Orleans Saints,Active,2026-11-27T02:05Z,,,,,,McCoy (biceps) was listed as a full participant during New Orleans' practice estimate Thursday.,C
 4683813,Jonas Sanker,New Orleans Saints,Active,2026-11-25T02:52Z,,,,,,Sanker recorded seven tackles (four solo) including 1.0 sacks during Sunday's 21-13 loss at Chicago.,S
 4683215,Danny Stutsman,New Orleans Saints,Active,2026-11-25T02:33Z,,,,,,Stutsman recorded nine tackles (three solo) and an interception during Sunday's 21-13 loss at Chicago.,LB
-4360516,Tyrone Tracy Jr.,New York Giants,Injured Reserve,2026-12-04T17:24Z,Hamstring,Strain,Not Specified,2026-12-13,IR-R,"Tracy (hamstring) remained with trainers during Friday's practice, Ryan Dunleavy of the NY Post reports.",RB
+4360516,Tyrone Tracy Jr.,New York Giants,Injured Reserve,2026-12-04T18:30Z,Hamstring,Strain,Not Specified,2026-12-13,IR-R,"Head coach John Harbaugh said Friday that Tracy (hamstring) won't play Sunday against the 49ers, Ryan Dunleavy of the New York Post reports.",RB
 4595348,Malik Nabers,New York Giants,Questionable,2026-12-04T17:22Z,Heel,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Nabers (heel) isn't doing much at Friday's practice but may still play Sunday against the 49ers, according to Art Stapleton of Newsday.",WR
 4696981,Cam Skattebo,New York Giants,Questionable,2026-12-04T17:10Z,Calf,Not Specified,Right,2026-12-06,QUESTIONABLE,"Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN reports.",RB
 4870914,Francis Mauigoa,New York Giants,Questionable,2026-12-04T01:09Z,Neck,Soreness,Right,2026-12-06,QUESTIONABLE,"Mauigoa (neck) remained limited in practice Thursday, Matt Citak of the Giants' official site reports.",OT
