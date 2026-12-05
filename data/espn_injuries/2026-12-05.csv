@@ -286,7 +286,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4701936,Matthew Golden,Green Bay Packers,Questionable,2026-12-04T21:30Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports.",WR
 4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-04T21:24Z,Finger,Surgery,Right,2026-12-06,QUESTIONABLE,Jacobs (finger) is listed as questionable for Sunday's game in New Orleans.,RB
 4683643,Barryn Sorrell,Green Bay Packers,Active,2026-12-03T03:06Z,,,,,,"Sorrell (thumb) was a full participant at the Packers' practice Wednesday, Paul Bretl of the Wisconsin State Journal reports.",DE
-4259762,Jonathan Ford,Green Bay Packers,Injured Reserve,2026-12-03T01:12Z,Calf,Not Specified,Not Specified,2026-12-06,IR-R,The Packers designated Ford (calf) to return from injured reserve Wednesday.,DT
+4259762,Jonathan Ford,Green Bay Packers,Injured Reserve,2026-12-03T01:12Z,Calf,Not Specified,Not Specified,2026-12-13,IR-R,The Packers designated Ford (calf) to return from injured reserve Wednesday.,DT
 4360887,Donovan Jennings,Green Bay Packers,Active,2026-11-30T16:18Z,,,,,,,G
 4569661,Jager Burton,Green Bay Packers,Active,2026-11-30T16:18Z,,,,,,,C
 4240090,Mekhi Becton,Green Bay Packers,Active,2026-11-30T16:18Z,,,,,,,G
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3917331,Erik McCoy,New Orleans Saints,Active,2026-11-27T02:05Z,,,,,,McCoy (biceps) was listed as a full participant during New Orleans' practice estimate Thursday.,C
 4683813,Jonas Sanker,New Orleans Saints,Active,2026-11-25T02:52Z,,,,,,Sanker recorded seven tackles (four solo) including 1.0 sacks during Sunday's 21-13 loss at Chicago.,S
 4683215,Danny Stutsman,New Orleans Saints,Active,2026-11-25T02:33Z,,,,,,Stutsman recorded nine tackles (three solo) and an interception during Sunday's 21-13 loss at Chicago.,LB
+4360516,Tyrone Tracy Jr.,New York Giants,Injured Reserve,2026-12-05T23:08Z,Hamstring,Strain,Not Specified,2026-12-13,IR-R,The Giants didn't activate Tracy (hamstring) from injured reserve Saturday ahead of Sunday's game versus the 49ers.,RB
 4870914,Francis Mauigoa,New York Giants,Questionable,2026-12-05T02:33Z,Neck,Soreness,Right,2026-12-06,QUESTIONABLE,Mauigoa (neck) is listed as questionable for Sunday's game against the 49ers.,OT
 4334405,Tavierre Thomas,New York Giants,Out,2026-12-05T02:29Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,Thomas (hamstring) does not carry an injury designation into Sunday's game against the Giants.,S
 3932901,Elijah Campbell,New York Giants,Active,2026-12-05T02:26Z,,,,,,Campbell (hamstring) does not carry an injury designation ahead of Sunday's game against the 49ers.,S
@@ -583,10 +584,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4040761,Devin Singletary,New York Giants,Active,2026-12-04T22:22Z,,,,,,"Singletary figures to handle a large workload Sunday against the 49ers after the Giants ruled out Cam Skattebo (calf) and listed Tyrone Tracy (hamstring) as doubtful, Jordan Raanan of ESPN.com reports.",RB
 4260224,Jordan Stout,New York Giants,Active,2026-12-04T22:19Z,,,,,,,P
 2969939,Jameis Winston,New York Giants,Active,2026-12-04T22:14Z,,,,,,Winston (hamstring) doesn't have an injury designation for Sunday's game against the 49ers.,QB
-4360516,Tyrone Tracy Jr.,New York Giants,Injured Reserve,2026-12-04T18:30Z,Hamstring,Strain,Not Specified,2026-12-06,IR-R,"Head coach John Harbaugh said Friday that Tracy (hamstring) won't play Sunday against the 49ers, Ryan Dunleavy of the New York Post reports.",RB
 4595348,Malik Nabers,New York Giants,Questionable,2026-12-04T17:22Z,Heel,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Nabers (heel) isn't doing much at Friday's practice but may still play Sunday against the 49ers, according to Art Stapleton of Newsday.",WR
 4696981,Cam Skattebo,New York Giants,Out,2026-12-04T17:10Z,Calf,Not Specified,Right,2026-12-13,OUT,"Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN.com reports.",RB
-4429281,Korie Black,New York Giants,Injured Reserve,2026-12-04T01:05Z,Groin,Not Specified,Not Specified,2026-12-06,IR-R,"Black (groin) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",CB
+4429281,Korie Black,New York Giants,Injured Reserve,2026-12-04T01:05Z,Groin,Not Specified,Not Specified,2026-12-13,IR-R,"Black (groin) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",CB
 4431321,Dru Phillips,New York Giants,Active,2026-12-03T21:25Z,,,,,,"Phillips (neck) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",CB
 4373809,Jevon Holland,New York Giants,Active,2026-12-03T21:20Z,,,,,,,S
 2977670,DJ Reader,New York Giants,Active,2026-12-03T21:20Z,,,,,,,DT
@@ -737,7 +737,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3150744,Chase McLaughlin,Tampa Bay Buccaneers,Active,2026-12-02T01:55Z,,,,,,McLaughlin missed both of his field-goal attempts and went 2-for-2 on extra-point tries during the Buccaneers' 38-20 loss to the Panthers on Monday.,PK
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-02T01:48Z,,,,,,Johnson caught one of three targets for 23 yards in Monday's loss to Carolina. He added 17 yards on two punt returns.,WR
 5220680,Ted Hurst III,Tampa Bay Buccaneers,Active,2026-12-01T15:29Z,,,,,,Hurst recorded three receptions for 46 yards on six targets in Monday's 38-20 loss to the Panthers.,WR
-4427140,Trevor Keegan,Tampa Bay Buccaneers,Active,2026-12-01T12:33Z,,,,,,,G
 4685549,Billy Schrauth,Tampa Bay Buccaneers,Active,2026-12-01T12:33Z,,,,,,,G
 4429007,DeMonte Capehart,Tampa Bay Buccaneers,Active,2026-12-01T12:33Z,,,,,,,DT
 4243331,Cade Otton,Tampa Bay Buccaneers,Active,2026-12-01T05:33Z,,,,,,Otton brought in five of eight targets for 60 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.,TE
@@ -749,6 +748,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3909013,Christian Rozeboom,Tampa Bay Buccaneers,Active,2026-12-01T00:11Z,,,,,,"Rozeboom (finger) is active for Monday night's game against the Panthers, Scott Smith of the Buccaneers' official site reports.",LB
 3120590,Easton Stick,Tampa Bay Buccaneers,Active,2026-12-01T00:00Z,,,,,,Stick (coach's decision) is inactive but will serve as the emergency third quarterback Monday night against the Panthers.,QB
 4816107,Benjamin Morrison,Tampa Bay Buccaneers,Injured Reserve,2026-11-29T00:07Z,Hamstring,Not Specified,Not Specified,2026-12-27,IR,The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.,CB
+4912847,Jacob Parrish,Tampa Bay Buccaneers,Active,2026-11-28T00:36Z,,,,,,Parrish (back) was a full participant in Friday's practice.,CB
 4431268,Chimere Dike,Tennessee Titans,Injured Reserve,2026-12-05T21:15Z,Shoulder,Not Specified,Not Specified,2027-02-15,IR,"The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports.",WR
 4710000,Fernando Carmona,Tennessee Titans,Active,2026-12-05T21:07Z,,,,,,,G
 4876319,Jackson Slater,Tennessee Titans,Injured Reserve,2026-12-05T02:15Z,Foot,Not Specified,Not Specified,2026-12-13,IR-R,"Slater (foot) is officially listed as out for Sunday's game versus the Commanders, Jim Wyatt of the Titans' official site reports.",G
@@ -792,10 +792,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3125248,Jeremy Reaves,Washington Commanders,Active,2026-12-01T17:19Z,,,,,,Reaves recorded five tackles (three solo) and two interceptions in Sunday's 27-17 win over the Cardinals.,S
 5081335,Drew Stevens,Washington Commanders,Active,2026-12-01T01:55Z,,,,,,Stevens went 2-for-3 on field-goal attempts and made all three of his extra-point tries during the Commanders' 27-17 win over the Cardinals on Sunday.,PK
 4605488,Tanoa Togiai,Washington Commanders,Active,2026-11-30T16:40Z,,,,,,,G
-4428343,Ricky Barber,Washington Commanders,Active,2026-11-30T16:40Z,,,,,,,DT
 5151317,Robert Henry Jr.,Washington Commanders,Active,2026-11-30T16:40Z,,,,,,,RB
 4360635,Chig Okonkwo,Washington Commanders,Active,2026-11-30T02:08Z,,,,,,Okonkwo caught four of seven targets for 28 yards in Sunday's 27-17 win over the Cardinals.,TE
 4697815,Rachaad White,Washington Commanders,Active,2026-11-30T01:54Z,,,,,,White rushed four times for 12 yards in Sunday's 27-17 win over the Cardinals. He added one catch for four yards on two targets.,RB
 2976212,Stefon Diggs,Washington Commanders,Active,2026-11-30T01:51Z,,,,,,Diggs gathered in all seven targets for 66 yards during Sunday's 27-17 victory at Arizona.,WR
 4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-11-30T01:42Z,,,,,,Croskey-Merritt notched 12 carries for 14 yards and two touchdowns to go with two catches (on four targets) for three yards during Sunday's 27-17 win in Arizona.,RB
 4426348,Jayden Daniels,Washington Commanders,Active,2026-11-30T01:36Z,,,,,,"Daniels completed 21 of 30 passes for 160 yards, no touchdowns and one interception and took five carries for 27 yards during Sunday's 27-17 win at Arizona.",QB
+4432722,Athan Kaliakmanis,Washington Commanders,Active,2026-11-29T20:07Z,,,,,,Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Cardinals on Sunday.,QB
