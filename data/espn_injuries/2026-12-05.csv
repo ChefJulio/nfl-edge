@@ -174,6 +174,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4700712,Cam Grandy,Cincinnati Bengals,Active,2026-11-24T12:38Z,,,,,,,TE
 4570546,Swayze Bozeman,Cincinnati Bengals,Active,2026-11-24T00:12Z,,,,,,The Bengals reinstated Bozeman (forearm) from injured reserve and list him as active  for Monday's game against the Commanders.,LB
 4426422,Dax Hill,Cincinnati Bengals,Active,2026-11-24T00:05Z,,,,,,Hill (illness) is active for Monday night's contest against the Commanders.,CB
+5083076,Harold Fannin Jr.,Cleveland Browns,Active,2026-12-05T18:19Z,,,,,,Fannin has cleared the league's concussion protocol and no longer has an injury designation for Sunday's game against the Bengals.,TE
 3122840,Deshaun Watson,Cleveland Browns,Injured Reserve,2026-12-05T15:08Z,Knee - ACL,Surgery,Left,2027-11-01,IR,"Watson is expected to be sidelined for the entire 2027 season while recovering from multiple knee surgeries, Tom Pelissero of Netflix reports.",QB
 4873232,Mason Graham,Cleveland Browns,Active,2026-12-05T01:29Z,,,,,,Graham (shoulder) does not have any injury designation ahead of Sunday's game against the Bengals.,DT
 4613104,Malachi Corley,Cleveland Browns,Out,2026-12-05T00:33Z,Quadriceps,Not Specified,Not Specified,2026-12-13,OUT,"Corley (quadriceps) has been ruled out for Sunday's game against the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports.",WR
@@ -182,7 +183,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4597310,Austin Barber,Cleveland Browns,Active,2026-12-04T23:08Z,,,,,,,OT
 4241463,Jerry Jeudy,Cleveland Browns,Active,2026-12-04T21:37Z,,,,,,"Jeudy (hip) doesn't have an injury designation for Sunday's game against the Bengals, while teammate Denzel Boston (quad) is listed as questionable after missing practice all week, Mary Kay Cabot of The Cleveland Plain Dealer reports.",WR
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-04T20:19Z,,,,,,"Concepcion (hamstring) doesn't carry an injury designation for Sunday's game against the Bengals, Charlie Goldsmith of Charlie's Chalkboard reports.",WR
-5083076,Harold Fannin Jr.,Cleveland Browns,Questionable,2026-12-04T18:36Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports.",TE
 4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-04T17:17Z,Quadriceps,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Boston (quadriceps) remained a non-participant at Friday's practice, Daniel Oyefusi of ESPN.com reports.",WR
 4242208,Grant Delpit,Cleveland Browns,Active,2026-12-03T21:35Z,,,,,,"Delpit (quadriceps) was a full participant in practice Thursday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",S
 4712579,Dillon Bell,Cleveland Browns,Active,2026-12-01T20:51Z,,,,,,The Browns signed Bell off the Vikings' practice squad Tuesday.,WR
@@ -195,10 +195,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427238,Dillon Gabriel,Cleveland Browns,Active,2026-11-30T23:44Z,,,,,,"Following Deshaun Watson's season-ending knee injury in Sunday night's loss to the Raiders, Gabriel will be elevated to QB2 duties behind Shedeur Sanders, Kelsey Russo of the Browns' official site reports.",QB
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-11-30T19:09Z,,,,,,"Head coach Todd Monken confirmed Monday that Sanders will take over as the Browns' starting quarterback after Deshaun Watson sustained a season-ending left knee injury in Sunday's 16-13 loss to the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports.",QB
 4242516,Noah Igbinoghene,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,CB
-4372463,Jamree Kromah,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,DE
 4431325,Taylen Green,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,QB
 4816090,Parker Brailsford,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,C
 4685702,Quinshon Judkins,Cleveland Browns,Active,2026-11-30T05:38Z,,,,,,Judkins rushed 12 times for 42 yards and caught both of his targets for 24 yards in Sunday's 16-13 loss to the Raiders.,RB
+4427963,Isaiah McGuire,Cleveland Browns,Active,2026-11-28T00:59Z,,,,,,"McGuire (calf) doesn't have an injury designation for Sunday night's game against the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports.",DE
 4240603,Malik Davis,Dallas Cowboys,Injured Reserve,2026-12-05T00:34Z,Hip,Surgery,Not Specified,2027-02-15,IR,"Davis is progressing in his recovery from the season-ending non-contact hip injury he suffered during practice back in September, Patrik Walker of the Cowboys' official site reports.",RB
 3676833,KaVontae Turpin,Dallas Cowboys,Out,2026-12-04T23:55Z,Toe,Not Specified,Left,2026-12-20,OUT,"Turpin (toe) has been ruled out for Monday's game against the Seahawks, Calvin Watkins of The Dallas Morning News reports.",WR
 4808759,Camden Brown,Dallas Cowboys,Questionable,2026-12-04T22:06Z,Illness,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,questionable,WR
@@ -274,6 +274,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429795,Jahmyr Gibbs,Detroit Lions,Active,2026-11-26T22:54Z,,,,,,Gibbs carried the ball 21 times for 205 yards and three touchdowns while catching all five of his targets for 47 yards in Thursday's 39-35 loss to the Bears.,RB
 5103940,Skyler Gill-Howard,Detroit Lions,Injured Reserve,2026-11-26T03:23Z,Knee,Surgery,Not Specified,2027-02-15,IR,The Lions placed Gill-Howard (knee) on injured reserve Wednesday.,DT
 3910229,Rock Ya-Sin,Detroit Lions,Active,2026-11-24T03:48Z,,,,,,Ya-Sin logged 10 tackles (nine solo) in the Lions' 31-21 win over the Buccaneers on Sunday.,CB
+4248528,Christian Watson,Green Bay Packers,Questionable,2026-12-05T17:48Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Watson (concussion/rib) is expected to play against the Saints on Sunday, Tom Pelissero of Netflix reports.",WR
 14931,Kevin Zeitler,Green Bay Packers,Questionable,2026-12-05T02:33Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Zeitler (back) is listed as questionable for Sunday's game against the Saints, Wes Hodkiewicz of the Packers' official site reports.",G
 4686906,Lukas Van Ness,Green Bay Packers,Questionable,2026-12-05T01:42Z,Toe,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Van Ness (toe) is questionable for Sunday's game against the Saints.,DE
 4259493,Keisean Nixon,Green Bay Packers,Questionable,2026-12-05T01:39Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Nixon (foot) is questionable for Sunday's game against the Saints.,CB
@@ -284,7 +285,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4820574,Chris McClellan,Green Bay Packers,Active,2026-12-04T22:25Z,,,,,,,DT
 4701936,Matthew Golden,Green Bay Packers,Questionable,2026-12-04T21:30Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports.",WR
 4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-04T21:24Z,Finger,Surgery,Right,2026-12-06,QUESTIONABLE,Jacobs (finger) is listed as questionable for Sunday's game in New Orleans.,RB
-4248528,Christian Watson,Green Bay Packers,Questionable,2026-12-04T17:55Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Watson (concussion/rib) is practicing Friday and appears on track to clear the protocol for head injuries before Sunday's game at New Orleans, Rob Demovsky of ESPN.com reports.",WR
 4683643,Barryn Sorrell,Green Bay Packers,Active,2026-12-03T03:06Z,,,,,,"Sorrell (thumb) was a full participant at the Packers' practice Wednesday, Paul Bretl of the Wisconsin State Journal reports.",DE
 4259762,Jonathan Ford,Green Bay Packers,Injured Reserve,2026-12-03T01:12Z,Calf,Not Specified,Not Specified,2026-12-06,IR-R,The Packers designated Ford (calf) to return from injured reserve Wednesday.,DT
 4360887,Donovan Jennings,Green Bay Packers,Active,2026-11-30T16:18Z,,,,,,,G
@@ -301,7 +301,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429023,MarShawn Lloyd,Green Bay Packers,Active,2026-11-26T15:16Z,,,,,,Lloyd rushed once for 10 yards and caught his only target for six yards in Wednesday's Week 12 loss to the Rams.,RB
 4432708,Marvin Harrison Jr.,Houston Texans,Questionable,2026-12-05T15:35Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Harrison (hamstring) is questionable for Sunday's game against the Steelers but is expected to play, Aaron Wilson of KPRC 2 Houston reports.",WR
 4033812,Jake Hansen,Houston Texans,Out,2026-12-05T02:47Z,Back,Not Specified,Not Specified,2026-12-13,OUT,Hansen (back) has been ruled out for Sunday's game against the Steelers.,LB
-4241250,Jake Hummel,Houston Texans,Out,2026-12-05T02:42Z,Abdomen,Not Specified,Not Specified,2026-12-13,OUT,Hummel (abdomen) is out for Sunday night's game against the Steelers.,LB
+4241250,Jake Hummel,Houston Texans,Injured Reserve,2026-12-05T02:42Z,Abdomen,Not Specified,Not Specified,2027-01-04,IR,Hummel (abdomen) is out for Sunday night's game against the Steelers.,LB
 4837286,Wade Woodaz,Houston Texans,Active,2026-12-05T02:28Z,,,,,,Woodaz (ankle) doesn't have an injury designation for Sunday night's game against the Steelers.,LB
 4685724,Will Anderson Jr.,Houston Texans,Active,2026-12-05T01:29Z,,,,,,Anderson (eye) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.,DE
 4372716,Nikko Remigio,Houston Texans,Out,2026-12-05T01:18Z,Concussion,Concussion,Not Specified,2026-12-13,OUT,Remigio (concussion) has been ruled out for Sunday's game against the Steelers.,WR
@@ -424,6 +424,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5155825,Carter Runyon,Las Vegas Raiders,Active,2026-11-29T01:02Z,,,,,,The Raiders signed Runyon from the practice squad Saturday.,TE
 4401805,Dareke Young,Las Vegas Raiders,Active,2026-11-26T01:44Z,,,,,,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",WR
 4043169,Jeremy Chinn,Las Vegas Raiders,Active,2026-11-25T01:49Z,,,,,,Chinn recorded seven total tackles (five solo) during Sunday's 38-24 loss to the Broncos.,S
+4038941,Justin Herbert,Los Angeles Chargers,Questionable,2026-12-05T17:51Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports.",QB
 4682789,Logan Taylor,Los Angeles Chargers,Out,2026-12-05T01:59Z,Concussion,Concussion,Not Specified,2026-12-13,OUT,"Taylor (concussion) is out for Sunday's game at Tampa Bay, Noah Furtado of The Athletic reports.",G
 4685553,Brenen Thompson,Los Angeles Chargers,Out,2026-12-05T00:20Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,"Thompson (hamstring) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",WR
 4241597,Daiyan Henley,Los Angeles Chargers,Out,2026-12-05T00:18Z,Knee,Soreness,Not Specified,2026-12-13,OUT,"Henley (knee) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",LB
@@ -434,7 +435,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-04T21:50Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Harris (back) is listed as questionable for Sunday's game at Tampa Bay.,WR
 4430968,Kimani Vidal,Los Angeles Chargers,Out,2026-12-04T21:48Z,Knee - MCL,Sprain,Not Specified,2026-12-13,OUT,Vidal (knee) has been ruled out for Sunday's game at Tampa Bay.,RB
 4596334,Keaton Mitchell,Los Angeles Chargers,Active,2026-12-04T21:47Z,,,,,,Mitchell (knee) doesn't have an injury designation for Sunday's game at Tampa Bay.,RB
-4038941,Justin Herbert,Los Angeles Chargers,Questionable,2026-12-04T19:31Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Herbert (concussion) was a full participant in Friday's practice and is listed as questionable for Sunday's game against the Buccaneers, Noah Furtado of The Athletic reports.",QB
 2979860,Dalvin Tomlinson,Los Angeles Chargers,Active,2026-12-04T19:20Z,,,,,,,DT
 4431442,Tuli Tuipulotu,Los Angeles Chargers,Active,2026-12-04T00:38Z,,,,,,"Tuipulotu (ankle) was a full participant at practice Thursday, Omar Navarro of the Chargers' official site reports.",LB
 4876658,Travis Burke,Los Angeles Chargers,Questionable,2026-12-03T00:00Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,OT
@@ -524,10 +524,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4262921,Justin Jefferson,Minnesota Vikings,Active,2026-11-29T21:36Z,,,,,,Jefferson brought in eight of 10 targets for 74 yards in the Vikings' 28-14 win over the Falcons on Sunday.,WR
 2573079,Carson Wentz,Minnesota Vikings,Active,2026-11-29T16:47Z,,,,,,Wentz (coach's decision) is inactive as the emergency third quarterback for Sunday's game against the Falcons.,QB
 14945,Harrison Smith,Minnesota Vikings,Active,2026-11-29T16:44Z,,,,,,Smith (thigh) is active for Sunday's game against the Falcons.,S
+4361432,Romeo Doubs,New England Patriots,Injured Reserve,2026-12-05T17:57Z,Shoulder,Not Specified,Not Specified,2026-12-06,IR-R,"The Patriots are expected to activate Doubs (shoulder) from injured reserve Saturday, Tom Pelissero of Netflix reports.",WR
 4372030,Christian Barmore,New England Patriots,Out,2026-12-04T23:25Z,Knee,Not Specified,Not Specified,2026-12-10,OUT,"Barmore (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",DT
 3916923,Carlton Davis III,New England Patriots,Out,2026-12-04T23:22Z,Knee,Not Specified,Not Specified,2026-12-10,OUT,"Davis (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",CB
 4245273,Christian Elliss,New England Patriots,Questionable,2026-12-04T23:19Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Elliss (foot) is listed as questionable for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",LB
-4361432,Romeo Doubs,New England Patriots,Injured Reserve,2026-12-04T22:12Z,Shoulder,Not Specified,Not Specified,2026-12-06,IR-R,"Doubs (shoulder), who is listed as questionable for Sunday's game against the Bills, per Evan Lazar of the Patriots' official site, upgraded to full practice participation Friday.",WR
 2991662,Mack Hollins,New England Patriots,Active,2026-12-04T21:53Z,,,,,,Hollins (ankle) was a full practice participant Friday and doesn't have an injury designation for Sunday's game against Buffalo.,WR
 4039505,Reggie Gilliam,New England Patriots,Active,2026-12-04T20:05Z,,,,,,,FB
 16771,Morgan Moses,New England Patriots,Active,2026-12-04T20:05Z,,,,,,,OT
@@ -724,9 +724,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-11-30T05:30Z,,,,,,Shaheed failed to catch his lone target in Sunday's 20-17 loss to the 49ers. He added 96 yards on four kick returns and 45 yards on four punt returns while logging one fumble that was recovered by Seattle.,WR
 4576297,AJ Barner,Seattle Seahawks,Active,2026-11-30T05:26Z,,,,,,Barner caught four of six targets for 16 yards in Sunday's 20-17 loss to the 49ers.,TE
 4426385,Zach Charbonnet,Seattle Seahawks,Active,2026-11-30T01:41Z,,,,,,Charbonnet rushed 15 times for 58 yards and brought in all three targets for 12 yards in the Seahawks' 20-17 loss to the 49ers on Sunday.,RB
+4430834,Jalen McMillan,Tampa Bay Buccaneers,Injured Reserve,2026-12-05T17:43Z,Knee - PCL,Sprain,Left,2026-12-06,IR-R,"The Buccaneers are expected to active McMillan (knee/calf) from injured reserve ahead of Sunday's game against the Chargers, Tom Pelissero of Netflix reports.",WR
 4248533,Josh Hayes,Tampa Bay Buccaneers,Injured Reserve,2026-12-05T01:46Z,Knee,Surgery,Not Specified,2026-12-13,IR-R,"Hayes (knee) will not return from injured reserve for Sunday's game against the Chargers, Scott Smith of the Buccaneers' official site reports.",CB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Out,2026-12-05T00:23Z,Ankle,Not Specified,Not Specified,2026-12-13,OUT,Winfield (ankle) has been ruled out for Sunday's game against the Chargers.,S
-4430834,Jalen McMillan,Tampa Bay Buccaneers,Injured Reserve,2026-12-04T20:38Z,Knee - PCL,Sprain,Left,2026-12-06,IR-R,McMillan (knee/calf) is listed as questionable for Sunday's game versus the Chargers.,WR
 4429511,SirVocea Dennis,Tampa Bay Buccaneers,Active,2026-12-04T01:12Z,,,,,,Dennis (back) logged a full practice Thursday.,LB
 4427673,Calijah Kancey,Tampa Bay Buccaneers,Active,2026-12-03T22:38Z,,,,,,,DT
 4430871,Sean Tucker,Tampa Bay Buccaneers,Active,2026-12-03T00:14Z,,,,,,"Tucker is slated to be the Buccaneers' No. 2 backfield option behind Bucky Irving following Kenny Gainwell's (shoulder) placement on injured reserve Wednesday, Scott Smith of the team's official site reports.",RB
@@ -774,11 +774,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4688380,Cam Ward,Tennessee Titans,Active,2026-11-29T23:07Z,,,,,,Ward completed 27 of 36 passes for 253 yards with one touchdown and no interceptions and added seven carries for 43 yards and another score in the Titans' 37-20 loss to the Jaguars on Sunday.,QB
 3916148,Tony Pollard,Tennessee Titans,Active,2026-11-29T22:49Z,,,,,,Pollard rushed 20 times for 75 yards and brought in all five targets for 17 yards in the Titans' 37-20 loss to the Jaguars on Sunday.,RB
 4710000,Fernando Carmona,Tennessee Titans,Injured Reserve,2026-11-29T01:56Z,Ankle,Sprain,Not Specified,2026-12-06,IR-R,"Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",G
+4361577,Dyami Brown,Washington Commanders,Injured Reserve,2026-12-05T18:07Z,Calf,Not Specified,Not Specified,2026-12-06,IR-R,"Brown (calf) is questionable for Sunday's game against the Titans but is expected to be activated from injured reserve by the Commanders on Saturday, Cameron Wolfe of NFL Network reports.",WR
 2576736,Lucas Patrick,Washington Commanders,Questionable,2026-12-05T02:24Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Patrick (back) is officially listed as questionable for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports.",G
 4361090,Ale Kaho,Washington Commanders,Out,2026-12-05T01:51Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,"Kaho (hamstring) has been ruled out ahead of Sunday's game against the Titans, John Keim of ESPN.com reports.",LB
 4426948,Luke McCaffrey,Washington Commanders,Out,2026-12-05T01:09Z,Neck,Stinger,Not Specified,2026-12-13,OUT,"McCaffrey (neck) has been ruled out ahead of Sunday's game against the Titans, Zach Selby of the Commanders' official site reports.",WR
 4239694,Amik Robertson,Washington Commanders,Out,2026-12-04T23:07Z,Ankle,Not Specified,Not Specified,2026-12-13,OUT,"Robertson (ankle) has been ruled out for Sunday's game against the Titans, Nicki Jhabvala of The Athletic reports.",CB
-4361577,Dyami Brown,Washington Commanders,Injured Reserve,2026-12-04T22:11Z,Calf,Not Specified,Not Specified,2026-12-06,IR-R,Brown (calf) is listed as questionable for Sunday's matchup with Tennessee.,WR
 4567156,Treylon Burks,Washington Commanders,Active,2026-12-04T22:08Z,,,,,,Burks (hip) doesn't have an injury designation for Sunday's matchup with Tennessee.,WR
 3068267,Austin Ekeler,Washington Commanders,Active,2026-12-04T21:51Z,,,,,,"Ekeler (knee/ankle) doesn't have a designation for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports.",RB
 3042702,Andrew Wylie,Washington Commanders,Active,2026-12-03T21:33Z,,,,,,,G
