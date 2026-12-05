@@ -27,7 +27,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4568510,Matthew Bergeron,Atlanta Falcons,Questionable,2026-12-05T01:58Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Bergeron (back) is questionable for Sunday's game against the Lions.,G
 4567111,DeMarcco Hellams,Atlanta Falcons,Questionable,2026-12-04T23:51Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Hellams (foot) is questionable for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",S
 4431194,Billy Bowman Jr.,Atlanta Falcons,Out,2026-12-04T23:48Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,"Bowman (hamstring) has been ruled out for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",CB
-4037626,Divine Deablo,Atlanta Falcons,Doubtful,2026-12-04T23:45Z,Hamstring,Not Specified,Not Specified,2026-12-06,DOUBTFUL,"Deablo (hamstring) is listed as doubtful for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",LB
+4037626,Divine Deablo,Atlanta Falcons,Injured Reserve,2026-12-04T23:45Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,"Deablo (hamstring) is listed as doubtful for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",LB
 5344782,Jack Strand,Atlanta Falcons,Active,2026-12-04T23:38Z,,,,,,"Strand would be the Falcons' backup quarterback behind Andy Dalton if starter Michael Penix (back) is unable to play against the Lions on Sunday, Marc Raimondi of ESPN.com reports.",QB
 4870612,Zachariah Branch,Atlanta Falcons,Questionable,2026-12-04T21:01Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Branch (hamstring) is listed as questionable for Sunday's game against the Lions.,WR
 4361409,Jahan Dotson,Atlanta Falcons,Out,2026-12-04T20:44Z,Hamstring,Not Specified,Not Specified,2026-12-13,OUT,Dotson (hamstring) has been ruled out for Sunday's game against the Lions.,WR
@@ -130,7 +130,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431611,Caleb Williams,Chicago Bears,Active,2026-12-05T00:09Z,,,,,,"Head coach Ben Johnson said Friday that Williams' middle finger injury ""hasn't been an issue"" during practice ahead of Sunday's game against the Jaguars, Dan Wiederer of the Chicago Tribune reports.",QB
 4243315,Salvon Ahmed,Chicago Bears,Active,2026-12-03T02:20Z,,,,,,The Bears signed Ahmed from the practice squad to the active roster Wednesday.,RB
 4426386,Roschon Johnson,Chicago Bears,Active,2026-12-03T00:49Z,,,,,,Johnson (ankle) was a full participant in Wednesday's walkthrough practice.,RB
-5150662,Hayden Large,Chicago Bears,Injured Reserve,2026-12-03T00:46Z,Abdomen,Not Specified,Not Specified,2026-12-06,IR-R,Large (abdomen) was a full participant in Wednesday's walkthrough practice.,TE
+5150662,Hayden Large,Chicago Bears,Injured Reserve,2026-12-03T00:46Z,Abdomen,Not Specified,Not Specified,2026-12-13,IR-R,Large (abdomen) was a full participant in Wednesday's walkthrough practice.,TE
 4239094,Coby Bryant,Chicago Bears,Injured Reserve,2026-12-01T18:51Z,Knee,Surgery,Left,2026-12-19,IR,"Bears coach Ben Johnson said Tuesday that Bryant (knee) isn't ready to practice yet but still could return before the end of the season, Adam Hoge of AllCHGO.com reports.",S
 4723086,Colston Loveland,Chicago Bears,Out,2026-11-30T18:01Z,Knee,Not Specified,Left,2026-12-25,OUT,"Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN.com reports.",TE
 4360319,Jordan McFadden,Chicago Bears,Active,2026-11-30T16:11Z,,,,,,,G
@@ -201,11 +201,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431325,Taylen Green,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,QB
 4240603,Malik Davis,Dallas Cowboys,Injured Reserve,2026-12-05T00:34Z,Hip,Surgery,Not Specified,2027-02-15,IR,"Davis is progressing in his recovery from the season-ending non-contact hip injury he suffered during practice back in September, Patrik Walker of the Cowboys' official site reports.",RB
 3676833,KaVontae Turpin,Dallas Cowboys,Out,2026-12-04T23:55Z,Toe,Not Specified,Left,2026-12-20,OUT,"Turpin (toe) has been ruled out for Monday's game against the Seahawks, Calvin Watkins of The Dallas Morning News reports.",WR
-4808759,Camden Brown,Dallas Cowboys,Questionable,2026-12-04T22:06Z,Illness,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,questionable,WR
-4242355,Jake Ferguson,Dallas Cowboys,Questionable,2026-12-04T21:44Z,Knee,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,"Ferguson (knee/ankle) didn't take part in Friday's practice, Tommy Yarrish of the Cowboys' official site reports.",TE
+4808759,Camden Brown,Dallas Cowboys,Questionable,2026-12-04T22:06Z,,,,,,questionable,WR
+4242355,Jake Ferguson,Dallas Cowboys,Questionable,2026-12-04T21:44Z,Knee,Not Specified,Not Specified,2026-12-20,OUT,"Ferguson (knee/ankle) didn't take part in Friday's practice, Tommy Yarrish of the Cowboys' official site reports.",TE
 4685263,Tyler Booker,Dallas Cowboys,Questionable,2026-12-04T01:19Z,Ankle,Sprain,Left,2026-12-07,QUESTIONABLE,"Booker (ankle) was a limited participant in Thursday's practice, Jon Machota of The Athletic reports.",G
 3929850,P.J. Locke,Dallas Cowboys,Questionable,2026-12-04T01:15Z,Concussion,Concussion,Not Specified,2026-12-07,QUESTIONABLE,"Locke (concussion) was a full participant in Thursday's practice, Jon Machota of The Athletic reports.",S
-4040982,Quinnen Williams,Dallas Cowboys,Questionable,2026-12-04T00:42Z,Ribs,Strain,Not Specified,2026-12-07,QUESTIONABLE,"Williams (oblique) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",DT
+4040982,Quinnen Williams,Dallas Cowboys,Questionable,2026-12-04T00:42Z,,,,,,"Williams (oblique) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",DT
 4426485,Jonathan Mingo,Dallas Cowboys,Questionable,2026-12-04T00:37Z,Ankle,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,"Mingo (ankle) did not participate at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",WR
 4710067,Malachi Lawrence,Dallas Cowboys,Injured Reserve,2026-12-04T00:33Z,Ankle,Not Specified,Not Specified,2026-12-07,IR-R,"Lawrence (ankle) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",LB
 4870960,LT Overton,Dallas Cowboys,Questionable,2026-12-03T22:00Z,Shoulder,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,questionable,DT
@@ -709,7 +709,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4597703,Tory Horton,Seattle Seahawks,Active,2026-12-05T15:39Z,,,,,,"Offensive coordinator Brian Fleurry told reporters Friday that Horton will take on an increased role in the Seahawks' offense moving forward, Bob Condotta of The Seattle Times reports.",WR
 4245171,Abraham Lucas,Seattle Seahawks,Out,2026-12-05T02:40Z,Ankle,Sprain,Not Specified,2026-12-13,OUT,"Lucas (ankle) did not practice Friday, John Boyle of the Seahawks' official site reports.",OT
 3129308,Quenton Nelson,Seattle Seahawks,Active,2026-12-05T02:38Z,,,,,,"Nelson (knee) was a full participant in Friday's practice, John Boyle of the Seahawks' official site reports.",G
-2977187,Cooper Kupp,Seattle Seahawks,Questionable,2026-12-05T00:21Z,,,,,,"Kupp (hip) did not participate in Friday's practice, John Boyle of the Seahawks' official site reports.",WR
+2977187,Cooper Kupp,Seattle Seahawks,Active,2026-12-05T00:21Z,,,,,,"Kupp (hip) did not participate in Friday's practice, John Boyle of the Seahawks' official site reports.",WR
 4430838,Rylie Mills,Seattle Seahawks,Active,2026-12-05T00:21Z,,,,,,,DT
 3924327,Drew Lock,Seattle Seahawks,Injured Reserve,2026-12-04T19:38Z,Elbow,Tendinitis,Right,2027-02-15,IR,"Lock is scheduled to have season-ending surgery on his right throwing elbow next week, Adam Schefter of ESPN reports.",QB
 4259606,Chris Stoll,Seattle Seahawks,Injured Reserve,2026-12-03T20:22Z,Neck,Stinger,Not Specified,2027-01-03,IR,"The Seahawks placed Stoll (neck) on injured reserve Thursday, John Boyle of the Seahawks' official site reports.",LS
