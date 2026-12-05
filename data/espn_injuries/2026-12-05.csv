@@ -149,6 +149,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4259545,D'Andre Swift,Chicago Bears,Active,2026-11-26T23:27Z,,,,,,Swift carried the ball nine times for 65 yards and a touchdown and caught seven of eight targets for 97 yards in Thursday's 39-35 win over the Lions.,RB
 4241007,D'Marco Jackson,Chicago Bears,Active,2026-11-26T17:04Z,,,,,,Jackson (elbow) is active for Thursday's Thanksgiving Day matchup versus the Lions.,LB
 4426374,Tyrique Stevenson Sr.,Chicago Bears,Active,2026-11-26T17:01Z,,,,,,Stevenson (groin) is active to face Detroit on Thursday.,CB
+4259592,Sean Clifford,Cincinnati Bengals,Active,2026-12-05T21:59Z,,,,,,The Bengals elevated Clifford from the practice squad to the active roster Saturday.,QB
 4427729,Demetrius Knight Jr.,Cincinnati Bengals,Out,2026-12-05T20:57Z,Knee,,,2026-12-13,OUT,Knight (knee) has been downgraded from questionable to out for Sunday's game against the Browns.,LB
 4239993,Tee Higgins,Cincinnati Bengals,Questionable,2026-12-04T20:10Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Higgins (hamstring) is listed as questionable for Sunday's game against the Browns after upgrading to full practice participation Friday.,WR
 3116748,B.J. Hill,Cincinnati Bengals,Active,2026-12-04T20:08Z,,,,,,,DT
@@ -173,7 +174,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4401811,Kyle Dugger,Cincinnati Bengals,Active,2026-11-26T03:40Z,,,,,,Dugger (quadriceps) was not listed on the Bengals' injury report Wednesday.,S
 4700712,Cam Grandy,Cincinnati Bengals,Active,2026-11-24T12:38Z,,,,,,,TE
 4570546,Swayze Bozeman,Cincinnati Bengals,Active,2026-11-24T00:12Z,,,,,,The Bengals reinstated Bozeman (forearm) from injured reserve and list him as active  for Monday's game against the Commanders.,LB
-4426422,Dax Hill,Cincinnati Bengals,Active,2026-11-24T00:05Z,,,,,,Hill (illness) is active for Monday night's contest against the Commanders.,CB
 4876006,Zaire Mitchell-Paden,Cleveland Browns,Active,2026-12-05T19:50Z,,,,,,The Browns elevated Mitchell-Paden from the practice squad to the active roster Saturday.,TE
 4708486,Jimmy Horn Jr.,Cleveland Browns,Active,2026-12-05T19:47Z,,,,,,The Browns elevated Horn from the practice squad to the active roster Saturday.,WR
 4685540,Carsen Ryan,Cleveland Browns,Active,2026-12-05T19:39Z,,,,,,The Browns signed Ryan off the practice squad to the active roster Saturday.,TE
@@ -199,16 +199,16 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-11-30T19:09Z,,,,,,"Head coach Todd Monken confirmed Monday that Sanders will take over as the Browns' starting quarterback after Deshaun Watson sustained a season-ending left knee injury in Sunday's 16-13 loss to the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports.",QB
 4242516,Noah Igbinoghene,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,CB
 4431325,Taylen Green,Cleveland Browns,Active,2026-11-30T16:13Z,,,,,,,QB
+4242355,Jake Ferguson,Dallas Cowboys,Out,2026-12-05T21:52Z,Knee,Not Specified,Not Specified,2026-12-20,OUT,"Ferguson (knee/ankle) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",TE
+4040982,Quinnen Williams,Dallas Cowboys,Active,2026-12-05T21:51Z,,,,,,,DT
+4808759,Camden Brown,Dallas Cowboys,Active,2026-12-05T21:51Z,,,,,,,WR
+3929850,P.J. Locke,Dallas Cowboys,Active,2026-12-05T21:51Z,,,,,,,S
+4870960,LT Overton,Dallas Cowboys,Out,2026-12-05T21:50Z,Shoulder,Not Specified,Not Specified,2026-12-20,OUT,out,DT
+4426485,Jonathan Mingo,Dallas Cowboys,Out,2026-12-05T21:49Z,Ankle,Not Specified,Not Specified,2026-12-20,OUT,out,WR
 4240603,Malik Davis,Dallas Cowboys,Injured Reserve,2026-12-05T00:34Z,Hip,Surgery,Not Specified,2027-02-15,IR,"Davis is progressing in his recovery from the season-ending non-contact hip injury he suffered during practice back in September, Patrik Walker of the Cowboys' official site reports.",RB
 3676833,KaVontae Turpin,Dallas Cowboys,Out,2026-12-04T23:55Z,Toe,Not Specified,Left,2026-12-20,OUT,"Turpin (toe) has been ruled out for Monday's game against the Seahawks, Calvin Watkins of The Dallas Morning News reports.",WR
-4808759,Camden Brown,Dallas Cowboys,Questionable,2026-12-04T22:06Z,,,,,,questionable,WR
-4242355,Jake Ferguson,Dallas Cowboys,Questionable,2026-12-04T21:44Z,Knee,Not Specified,Not Specified,2026-12-20,OUT,"Ferguson (knee/ankle) didn't take part in Friday's practice, Tommy Yarrish of the Cowboys' official site reports.",TE
 4685263,Tyler Booker,Dallas Cowboys,Questionable,2026-12-04T01:19Z,Ankle,Sprain,Left,2026-12-07,QUESTIONABLE,"Booker (ankle) was a limited participant in Thursday's practice, Jon Machota of The Athletic reports.",G
-3929850,P.J. Locke,Dallas Cowboys,Questionable,2026-12-04T01:15Z,Concussion,Concussion,Not Specified,2026-12-07,QUESTIONABLE,"Locke (concussion) was a full participant in Thursday's practice, Jon Machota of The Athletic reports.",S
-4040982,Quinnen Williams,Dallas Cowboys,Questionable,2026-12-04T00:42Z,,,,,,"Williams (oblique) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",DT
-4426485,Jonathan Mingo,Dallas Cowboys,Questionable,2026-12-04T00:37Z,Ankle,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,"Mingo (ankle) did not participate at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",WR
 4710067,Malachi Lawrence,Dallas Cowboys,Injured Reserve,2026-12-04T00:33Z,Ankle,Not Specified,Not Specified,2026-12-07,IR-R,"Lawrence (ankle) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",LB
-4870960,LT Overton,Dallas Cowboys,Questionable,2026-12-03T22:00Z,Shoulder,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,questionable,DT
 4685120,T.J. Bass,Dallas Cowboys,Out,2026-12-03T02:33Z,Knee,Surgery,Left,2027-01-16,OUT,"Bass will undergo arthroscopic surgery on his left knee Thursday and is likely to miss the rest of the regular season, Todd Archer of ESPN.com reports.",G
 4702577,Devin Moore,Dallas Cowboys,Active,2026-12-01T21:11Z,,,,,,"The Cowboys activated Moore off injured reserve Tuesday, Todd Archer of ESPN.com reports.",CB
 4383396,Hunter Luepke,Dallas Cowboys,Active,2026-12-01T17:05Z,,,,,,Luepke hauled in his lone target for a three-yard reception while playing 17 of the Cowboys' 77 snaps on offense in Thursday's 39-38 loss to the Eagles.,FB
@@ -254,7 +254,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Out,2026-12-05T02:13Z,Shoulder,Not Specified,Not Specified,2026-12-13,OUT,Rakestraw (shoulder) has been ruled out for Sunday's game against the Falcons.,CB
 4685461,Derrick Moore,Detroit Lions,Questionable,2026-12-05T00:53Z,Ankle,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Moore (ankle) is listed as questionable for Sunday's game against the Panthers.,DE
 4038849,DJ Wonnum,Detroit Lions,Questionable,2026-12-05T00:43Z,Back,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Wonnum (back) is listed as questionable for Sunday's game against the Panthers.,LB
-4241411,Malcolm Rodriguez,Detroit Lions,Out,2026-12-05T00:37Z,Ankle,Not Specified,Not Specified,2026-12-13,OUT,Rodriguez (ankle) has been ruled out ahead of Sunday's game against the Panthers.,LB
+4241411,Malcolm Rodriguez,Detroit Lions,Injured Reserve,2026-12-05T00:37Z,Ankle,Not Specified,Not Specified,2027-01-03,IR,Rodriguez (ankle) has been ruled out ahead of Sunday's game against the Panthers.,LB
 4692025,Brian Branch,Detroit Lions,Questionable,2026-12-05T00:34Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Branch (shoulder) is listed as questionable for Sunday's game against the Falcons.,S
 4035434,Devin White,Detroit Lions,Active,2026-12-03T00:45Z,,,,,,White (forearm) was a full participant at the Lions' practice Wednesday.,LB
 3045463,Chuck Clark,Detroit Lions,Active,2026-12-03T00:39Z,,,,,,Clark (hamstring) was a full participant at the Lions' practice Wednesday.,S
@@ -524,7 +524,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4262921,Justin Jefferson,Minnesota Vikings,Active,2026-11-29T21:36Z,,,,,,Jefferson brought in eight of 10 targets for 74 yards in the Vikings' 28-14 win over the Falcons on Sunday.,WR
 2573079,Carson Wentz,Minnesota Vikings,Active,2026-11-29T16:47Z,,,,,,Wentz (coach's decision) is inactive as the emergency third quarterback for Sunday's game against the Falcons.,QB
 14945,Harrison Smith,Minnesota Vikings,Active,2026-11-29T16:44Z,,,,,,Smith (thigh) is active for Sunday's game against the Falcons.,S
-4361432,Romeo Doubs,New England Patriots,Questionable,2026-12-05T17:57Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"The Patriots are expected to activate Doubs (shoulder) from injured reserve Saturday, Tom Pelissero of Netflix reports.",WR
+4361432,Romeo Doubs,New England Patriots,Questionable,2026-12-05T21:42Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports.",WR
 4372030,Christian Barmore,New England Patriots,Out,2026-12-04T23:25Z,Knee,Not Specified,Not Specified,2026-12-10,OUT,"Barmore (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",DT
 3916923,Carlton Davis III,New England Patriots,Out,2026-12-04T23:22Z,Knee,Not Specified,Not Specified,2026-12-10,OUT,"Davis (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",CB
 4245273,Christian Elliss,New England Patriots,Questionable,2026-12-04T23:19Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Elliss (foot) is listed as questionable for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",LB
@@ -699,17 +699,17 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4691556,Enrique Cruz Jr.,San Francisco 49ers,Active,2026-11-30T16:36Z,,,,,,,OT
 4685523,Ephesians Prysock,San Francisco 49ers,Active,2026-11-30T16:36Z,,,,,,,CB
 4039029,Khalid Kareem,San Francisco 49ers,Active,2026-11-30T16:36Z,,,,,,,DE
+2977187,Cooper Kupp,Seattle Seahawks,Active,2026-12-05T22:04Z,,,,,,"Kupp (hip) does not carry an injury designation into Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",WR
 3120358,Uchenna Nwosu,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,LB
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,LB
 2971622,Leonard Williams,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,DT
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,LB
 3115312,Jarran Reed,Seattle Seahawks,Out,2026-12-05T21:37Z,Toe,Not Specified,Not Specified,2026-12-13,OUT,out,DT
-4429211,Anthony Bradford,Seattle Seahawks,Out,2026-12-05T21:35Z,Knee,Surgery,,2027-02-15,OUT,out,G
+4429211,Anthony Bradford,Seattle Seahawks,Out,2026-12-05T21:35Z,Knee,Surgery,Not Specified,2027-02-15,OUT,out,G
 4685512,Jadarian Price,Seattle Seahawks,Out,2026-12-05T20:06Z,Knee - ACL,Not Specified,Not Specified,2027-07-01,OUT,"Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports.",RB
 4597703,Tory Horton,Seattle Seahawks,Active,2026-12-05T15:39Z,,,,,,"Offensive coordinator Brian Fleurry told reporters Friday that Horton will take on an increased role in the Seahawks' offense moving forward, Bob Condotta of The Seattle Times reports.",WR
 4245171,Abraham Lucas,Seattle Seahawks,Out,2026-12-05T02:40Z,Ankle,Sprain,Not Specified,2026-12-13,OUT,"Lucas (ankle) did not practice Friday, John Boyle of the Seahawks' official site reports.",OT
 3129308,Quenton Nelson,Seattle Seahawks,Active,2026-12-05T02:38Z,,,,,,"Nelson (knee) was a full participant in Friday's practice, John Boyle of the Seahawks' official site reports.",G
-2977187,Cooper Kupp,Seattle Seahawks,Active,2026-12-05T00:21Z,,,,,,"Kupp (hip) did not participate in Friday's practice, John Boyle of the Seahawks' official site reports.",WR
 4430838,Rylie Mills,Seattle Seahawks,Active,2026-12-05T00:21Z,,,,,,,DT
 3924327,Drew Lock,Seattle Seahawks,Injured Reserve,2026-12-04T19:38Z,Elbow,Tendinitis,Right,2027-02-15,IR,"Lock is scheduled to have season-ending surgery on his right throwing elbow next week, Adam Schefter of ESPN reports.",QB
 4259606,Chris Stoll,Seattle Seahawks,Injured Reserve,2026-12-03T20:22Z,Neck,Stinger,Not Specified,2027-01-03,IR,"The Seahawks placed Stoll (neck) on injured reserve Thursday, John Boyle of the Seahawks' official site reports.",LS
