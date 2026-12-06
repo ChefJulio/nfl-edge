@@ -24,8 +24,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
 4363408,Starling Thomas V,Arizona Cardinals,Active,2026-11-30T16:07Z,,,,,,,CB
 4360739,Simi Fehoko,Arizona Cardinals,Active,2026-11-30T02:29Z,,,,,,Fehoko turned seven targets into four catches for 49 yards during Sunday's 27-17 defeat to the Commanders.,WR
-4426502,Drake London,Atlanta Falcons,Questionable,2026-12-06T18:38Z,Shoulder,Not Specified,Right,2026-12-06,QUESTIONABLE,questionable,WR
-4360423,Michael Penix Jr.,Atlanta Falcons,Questionable,2026-12-06T18:21Z,Shoulder,Not Specified,Left,2026-12-06,QUESTIONABLE,"Penix injured his shoulder during Sunday's game against the Lions, Daniel Flick of the Atlanta Journal-Constitution reports.",QB
+4360423,Michael Penix Jr.,Atlanta Falcons,Out,2026-12-06T18:56Z,Shoulder,Not Specified,Left,2026-12-13,OUT,"Penix (left shoulder) has been ruled out for the rest of Sunday's game versus the Lions, Tori McElhaney of the Falcons' official site reports.",QB
+4426502,Drake London,Atlanta Falcons,Questionable,2026-12-06T18:43Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"London suffered a shoulder injury during Sunday's contest against the Lions, Tori McElhaney of the Falcons' official site reports.",WR
 4568510,Matthew Bergeron,Atlanta Falcons,Active,2026-12-06T17:32Z,,,,,,"Bergeron (back) is active for Sunday's game against the Lions, Marc Raimondi of ESPN.com reports.",G
 5344782,Jack Strand,Atlanta Falcons,Out,2026-12-06T17:17Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,"Strand (coach's decision) is inactive but will serve as the emergency third quarterback against the Lions, Will McFadden of the Falcons' official site reports.",QB
 4567111,DeMarcco Hellams,Atlanta Falcons,Active,2026-12-06T17:11Z,,,,,,"Hellams (foot) is active for Sunday's matchup against the Lions, Marc Raimondi of ESPN.com reports.",S
@@ -674,6 +674,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 17372,Chris Boswell,Pittsburgh Steelers,Active,2026-11-29T01:48Z,,,,,,Boswell converted both of his field-goal tries and made all three of his extra-point attempts Friday in a 27-5 win over Denver.,PK
 4431492,Roman Wilson,Pittsburgh Steelers,Active,2026-11-28T21:54Z,,,,,,Wilson brought in his lone target for 37 yards during the Steelers' 27-5 win over the Broncos on Friday.,WR
 4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-11-28T21:50Z,,,,,,Washington played 37 of the Steelers' 48 offensive snaps but didn't show up in the box score otherwise during Friday's 27-5 win over the Broncos.,TE
+15818,Keenan Allen,San Francisco 49ers,Questionable,2026-12-06T18:48Z,Undisclosed,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,WR
 4696211,Malik Mustapha,San Francisco 49ers,Questionable,2026-12-06T18:29Z,Forearm,Not Specified,Right,2026-12-13,QUESTIONABLE,"Mustapha (forearm) has been ruled out for the rest of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports.",S
 5092959,Dominick Puni,San Francisco 49ers,Out,2026-12-06T17:29Z,Knee,Bruise,Not Specified,2026-12-13,INACTIVE,"Puni (knee) is inactive for Sunday's game against the Giants, Brooke Evans reports.",G
 2971282,DeForest Buckner,San Francisco 49ers,Active,2026-12-06T17:03Z,,,,,,"Buckner (neck) is active for Sunday's game against the Giants, Brooke Evans of the 49ers' official site reports.",DT
@@ -698,7 +699,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4035840,Osa Odighizuwa,San Francisco 49ers,Active,2026-12-01T18:28Z,,,,,,"Odighizuwa recorded four tackles (two solo), including 2.5 sacks, in Sunday's 20-17 win over the Seahawks.",DT
 4685397,Jordan James,San Francisco 49ers,Active,2026-12-01T05:27Z,,,,,,James didn't play any offensive snaps in Sunday's 20-17 win over the Seahawks.,RB
 4696044,Kaelon Black,San Francisco 49ers,Active,2026-12-01T03:31Z,,,,,,Black rushed three times for six yards during Sunday's 20-17 win over the Seahawks.,RB
-15818,Keenan Allen,San Francisco 49ers,Active,2026-12-01T03:16Z,,,,,,Allen caught both of his targets for 13 yards in Sunday's 20-17 win over the Seahawks.,WR
 4429211,Anthony Bradford,Seattle Seahawks,Out,2026-12-06T02:11Z,Knee,Surgery,Not Specified,2027-02-15,OUT,"Head coach Mike Macdonald said Saturday that Bradford will undergo a procedure on his knee and be sidelined for the rest of the 2026 season, Curtis Crabtree of Fox 13 Seattle reports.",G
 3115312,Jarran Reed,Seattle Seahawks,Out,2026-12-06T02:08Z,Toe,Not Specified,Not Specified,2026-12-13,OUT,"Reed (toe) has been ruled out for Monday's game against the the Cowboys, John Boyle of the Seahawks' official site reports.",DT
 4245171,Abraham Lucas,Seattle Seahawks,Out,2026-12-06T02:05Z,Ankle,Sprain,Not Specified,2026-12-13,OUT,"Lucas (ankle) has been ruled out for Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",OT
@@ -724,6 +724,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-11-30T05:30Z,,,,,,Shaheed failed to catch his lone target in Sunday's 20-17 loss to the 49ers. He added 96 yards on four kick returns and 45 yards on four punt returns while logging one fumble that was recovered by Seattle.,WR
 4576297,AJ Barner,Seattle Seahawks,Active,2026-11-30T05:26Z,,,,,,Barner caught four of six targets for 16 yards in Sunday's 20-17 loss to the 49ers.,TE
 4426385,Zach Charbonnet,Seattle Seahawks,Active,2026-11-30T01:41Z,,,,,,Charbonnet rushed 15 times for 58 yards and brought in all three targets for 12 yards in the Seahawks' 20-17 loss to the 49ers on Sunday.,RB
+3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-06T18:45Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Godwin (shoulder) is questionable to return to Sunday's game against the Chargers, per the Pewter Report.",WR
 4430834,Jalen McMillan,Tampa Bay Buccaneers,Active,2026-12-06T16:59Z,,,,,,"McMillan (knee) is active for Sunday's game against the Chargers, Scott Smith of the team's official site reports.",WR
 3120590,Easton Stick,Tampa Bay Buccaneers,Out,2026-12-06T16:52Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,"Stick (coach's decision) is inactive but will serve as the emergency third quarterback against the Chargers on Sunday, Scott Smith of the Buccaneers' official site reports.",QB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Out,2026-12-06T16:33Z,Ankle,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,S
@@ -744,12 +745,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-02T01:48Z,,,,,,Johnson caught one of three targets for 23 yards in Monday's loss to Carolina. He added 17 yards on two punt returns.,WR
 5220680,Ted Hurst III,Tampa Bay Buccaneers,Active,2026-12-01T15:29Z,,,,,,Hurst recorded three receptions for 46 yards on six targets in Monday's 38-20 loss to the Panthers.,WR
 4243331,Cade Otton,Tampa Bay Buccaneers,Active,2026-12-01T05:33Z,,,,,,Otton brought in five of eight targets for 60 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.,TE
-3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Active,2026-12-01T05:30Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Godwin brought in five of eight targets for 39 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.,WR
 4567750,Emeka Egbuka,Tampa Bay Buccaneers,Active,2026-12-01T05:27Z,,,,,,Egbuka brought in seven of nine targets for 74 yards and a touchdown in the Buccaneers' 38-20 loss to the Panthers on Monday night.,WR
 3052587,Baker Mayfield,Tampa Bay Buccaneers,Active,2026-12-01T05:21Z,,,,,,Mayfield completed 31 of 46 passes for 323 yards with one touchdown and two interceptions while adding two rushes for 20 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.,QB
 4596448,Bucky Irving,Tampa Bay Buccaneers,Active,2026-12-01T04:41Z,,,,,,Irving rushed 15 times for 144 yards and two touchdowns and brought in both targets for 13 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night. He also committed a fumble that stayed with Tampa Bay.,RB
 4430478,Elijah Simmons,Tampa Bay Buccaneers,Active,2026-12-01T00:19Z,,,,,,"Simmons (concussion) is active for Monday night's game against the Panthers, Scott Smith of the Buccaneers' official site reports.",DT
-4367828,Truman Jones,Tennessee Titans,Questionable,2026-12-06T18:37Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,DE
+4367828,Truman Jones,Tennessee Titans,Questionable,2026-12-06T18:40Z,Hamstring,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Jones (hamstring) is questionable to return against the Commanders Sunday.,DE
 3120464,John Franklin-Myers,Tennessee Titans,Out,2026-12-06T16:44Z,Back,Not Specified,Not Specified,2026-12-13,INACTIVE,Franklin-Myers (back) is inactive for Sunday's game against the Commanders.,DE
 4035663,Terrell Burgess,Tennessee Titans,Out,2026-12-06T16:41Z,Knee,Not Specified,Not Specified,2026-12-13,INACTIVE,Burgess (knee) is inactive for Sunday's game against Washington.,S
 4369835,Alontae Taylor,Tennessee Titans,Out,2026-12-06T16:40Z,Neck,Not Specified,Not Specified,2026-12-13,INACTIVE,Taylor (neck) is inactive for Sunday's game against the Commanders.,CB
