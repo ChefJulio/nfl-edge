@@ -424,6 +424,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5155825,Carter Runyon,Las Vegas Raiders,Active,2026-11-29T01:02Z,,,,,,The Raiders signed Runyon from the practice squad Saturday.,TE
 4401805,Dareke Young,Las Vegas Raiders,Active,2026-11-26T01:44Z,,,,,,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",WR
 4043169,Jeremy Chinn,Las Vegas Raiders,Active,2026-11-25T01:49Z,,,,,,Chinn recorded seven total tackles (five solo) during Sunday's 38-24 loss to the Broncos.,S
+4426535,Theo Wease Jr.,Los Angeles Chargers,Active,2026-12-06T00:26Z,,,,,,The Chargers signed Wease off the practice squad to the active roster Saturday.,WR
 4685553,Brenen Thompson,Los Angeles Chargers,Injured Reserve,2026-12-05T21:03Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,ir,WR
 4038941,Justin Herbert,Los Angeles Chargers,Questionable,2026-12-05T17:51Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports.",QB
 4682789,Logan Taylor,Los Angeles Chargers,Out,2026-12-05T01:59Z,Concussion,Concussion,Not Specified,2026-12-13,OUT,"Taylor (concussion) is out for Sunday's game at Tampa Bay, Noah Furtado of The Athletic reports.",G
@@ -448,7 +449,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4574105,Isas Waxter,Los Angeles Chargers,Suspension,2026-12-01T01:40Z,Personal,Not Specified,Not Specified,2026-12-13,RESERVE-SUS,The Chargers placed Waxter (personal) on the reserve/suspended list Monday.,CB
 4722893,Jaleel McLaughlin,Los Angeles Chargers,Active,2026-12-01T01:00Z,,,,,,The Chargers claimed McLaughlin off waivers from the Browns on Monday.,RB
 3691739,Derwin James Jr.,Los Angeles Chargers,Injured Reserve,2026-12-01T00:55Z,Hamstring,Not Specified,Not Specified,2026-12-13,IR,"Head coach Jim Harbaugh told reporters Monday that James (hamstring) will not be designated to return from injured reserve during Week 13 prep, Alex Insdorf of BoltBeat.com reports.",S
-4429020,DJ Uiagalelei,Los Angeles Chargers,Active,2026-12-01T00:09Z,,,,,,"Chargers coach Jim Harbaugh confirmed Monday that Uiagalelei would start Sunday against the Buccaneers if Justin Herbert (concussion) is unable to clear protocol, Noah Furtado of The Athletic reports.",QB
 4596363,Kamren Kinchens,Los Angeles Rams,Active,2026-12-05T03:56Z,,,,,,Kinchens recorded five tackles (four solo) and one interception during the Rams' 17-10 loss to the Chiefs on Thursday.,S
 4249128,Quentin Lake,Los Angeles Rams,Active,2026-12-05T03:52Z,,,,,,Lake logged 13 tackles (10 solo) and an interception during the Rams' 17-10 loss to the Chiefs on Thursday.,S
 5125875,Ethan Evans,Los Angeles Rams,Questionable,2026-12-05T02:37Z,Knee,Sprain,Not Specified,2026-12-13,QUESTIONABLE,"Evans suffered a knee sprain during Thursday's loss versus the Chiefs, Zach Edwards of the Rams' official site reports.",P
@@ -649,7 +649,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 15835,Zach Ertz,Philadelphia Eagles,Active,2026-11-28T05:02Z,,,,,,Ertz wasn't targeted in Thursday's win over the Cowboys.,TE
 3052096,Johnny Mundt,Philadelphia Eagles,Active,2026-11-28T04:59Z,,,,,,Mundt wasn't targeted in Thursday's win over the Cowboys.,TE
 4372414,Elijah Moore,Philadelphia Eagles,Active,2026-11-27T22:33Z,,,,,,Moore caught three of five passes for 57 yards during the Eagles' 39-38 win over the Cowboys on Thursday.,WR
-4431258,Gennings Dunker,Pittsburgh Steelers,Questionable,2026-12-05T20:54Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"The Steelers activated Dunker (knee) from injured reserve Saturday, Teresa Varley of the team's official site reports.",G
+4431258,Gennings Dunker,Pittsburgh Steelers,Active,2026-12-05T20:54Z,,,,,,"The Steelers activated Dunker (knee) from injured reserve Saturday, Teresa Varley of the team's official site reports.",G
 4431590,Jack Sawyer,Pittsburgh Steelers,Out,2026-12-05T02:13Z,Knee,Not Specified,Not Specified,2026-12-13,OUT,"Sawyer (knee) has been ruled out ahead of Sunday's game against the Texans, Teresa Varley of the Steelers' official site reports.",LB
 4567979,Brandin Echols,Pittsburgh Steelers,Out,2026-12-05T02:08Z,Quadriceps,Not Specified,Not Specified,2026-12-13,OUT,"Echols (quadriceps) has been ruled out ahead of Sunday's game against the Texans, Teresa Varley of the Steelers' official site reports.",CB
 4035687,Michael Pittman Jr.,Pittsburgh Steelers,Questionable,2026-12-04T20:49Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Pittman (foot) practiced fully Friday, but he is listed as questionable for Sunday night's game against the Texans.",WR
@@ -674,7 +674,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 17372,Chris Boswell,Pittsburgh Steelers,Active,2026-11-29T01:48Z,,,,,,Boswell converted both of his field-goal tries and made all three of his extra-point attempts Friday in a 27-5 win over Denver.,PK
 4431492,Roman Wilson,Pittsburgh Steelers,Active,2026-11-28T21:54Z,,,,,,Wilson brought in his lone target for 37 yards during the Steelers' 27-5 win over the Broncos on Friday.,WR
 4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-11-28T21:50Z,,,,,,Washington played 37 of the Steelers' 48 offensive snaps but didn't show up in the box score otherwise during Friday's 27-5 win over the Broncos.,TE
-4361741,Brock Purdy,San Francisco 49ers,Questionable,2026-12-05T20:21Z,Personal,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Purdy (personal) is flying to join the 49ers ahead of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports.",QB
+4361741,Brock Purdy,San Francisco 49ers,Active,2026-12-06T00:12Z,,,,,,"Purdy (personal) has joined the 49ers in New Jersey and will play in Sunday's game against the Giants, per Dianna Russini of BetUS TV.",QB
 3057524,Siran Neal,San Francisco 49ers,Active,2026-12-05T02:49Z,,,,,,"Neal (knee/foot) does not have any injury designation ahead of Sunday's game against the Giants, Matt Barrows of The Athletic reports.",S
 5092959,Dominick Puni,San Francisco 49ers,Questionable,2026-12-05T02:39Z,Knee,Bruise,Not Specified,2026-12-06,QUESTIONABLE,"Puni (knee) is listed as questionable for Sunday's game against the Giants, Matt Barrows of The Athletic reports.",G
 4241464,Mac Jones,San Francisco 49ers,Questionable,2026-12-05T01:54Z,Ankle,Not Specified,Right,2026-12-06,QUESTIONABLE,"Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear and Jones (ankle) an option to start in Week 13.",QB
