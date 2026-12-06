@@ -6,13 +6,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569609,Evan Hull,Arizona Cardinals,Active,2026-12-04T23:12Z,,,,,,"Hull and Jerome Ford will operate in elevated roles in the backfield behind Tyler Allgeier for Sunday's game against the Eagles due to the absences of Bam Knight (back) and Jeremiyah Love (ankle, IR), Howard Balzer of USA Today reports.",RB
 4699354,Harrison Wallace III,Arizona Cardinals,Active,2026-12-04T22:16Z,,,,,,Wallace (quadriceps) doesn't have an injury designation for Sunday's game against Philadelphia.,WR
 4373626,Tyler Allgeier,Arizona Cardinals,Active,2026-12-04T20:39Z,,,,,,"Cardinals coach Mike LaFleur said Friday that he told Allgeier he'll need to ""put on that (Superman) cape again"" for Sunday's game against the Eagles, Howard Balzer of USA Today reports.",RB
-4427728,Bam Knight,Arizona Cardinals,Out,2026-12-04T18:11Z,Back,Not Specified,Not Specified,2026-12-20,OUT,"Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's healthy running backs, Darren Urban of the Cardinals' official site reports.",RB
-4430841,Carson Beck,Arizona Cardinals,Out,2026-12-04T17:43Z,Back,Spasms,Not Specified,2026-12-20,OUT,"Beck (back) is ruled out for Sunday's game against Philadelphia, but he'll do some throwing Friday and is expected back after a Week 14 bye, Darren Urban of the Cardinals' official site reports.",QB
+4427728,Bam Knight,Arizona Cardinals,Out,2026-12-04T18:11Z,Back,Not Specified,Not Specified,2026-12-20,INACTIVE,"Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's healthy running backs, Darren Urban of the Cardinals' official site reports.",RB
+4430841,Carson Beck,Arizona Cardinals,Out,2026-12-04T17:43Z,Back,Spasms,Not Specified,2026-12-20,INACTIVE,"Beck (back) is ruled out for Sunday's game against Philadelphia, but he'll do some throwing Friday and is expected back after a Week 14 bye, Darren Urban of the Cardinals' official site reports.",QB
 4428512,Kedon Slovis,Arizona Cardinals,Active,2026-12-04T17:37Z,,,,,,"Slovis will start Sunday's game against the Eagles, Darren Urban of the Cardinals' official site reports.",QB
 4698113,Max Melton,Arizona Cardinals,Questionable,2026-12-03T22:50Z,Foot,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,CB
 11394,Josh Johnson,Arizona Cardinals,Active,2026-12-03T16:05Z,,,,,,"Cardinals head coach Mike LaFleur said Monday that Kedon Slovis rather than Johnson will start Sunday versus the Eagles if Carson Beck (back) is unable to play, Josh Weinfuss of ESPN.com reports.",QB
 4240619,Zachary Carter,Arizona Cardinals,Active,2026-12-03T02:43Z,,,,,,"The Cardinals activated Carter (knee) from injured reserve Wednesday, Tyler Drake of ArizonaSports.com reports.",DT
-4361272,Eku Leota,Arizona Cardinals,Questionable,2026-12-02T23:31Z,Ribs,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,LB
+4361272,Eku Leota,Arizona Cardinals,Questionable,2026-12-02T23:31Z,Ribs,Not Specified,Not Specified,2026-12-20,INACTIVE,questionable,LB
 4040983,Mack Wilson Sr.,Arizona Cardinals,Active,2026-12-02T03:06Z,,,,,,Wilson recorded five tackles (four solo) and an interception during the Cardinals' 27-17 loss to the Commanders on Sunday.,LB
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-02T02:58Z,,,,,,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.,S
 4869132,Reggie Virgil,Arizona Cardinals,Active,2026-12-02T02:38Z,,,,,,Virgil played one offensive snap and didn't show up on the box score otherwise during the Cardinals' 27-17 loss to the Commanders on Sunday.,WR
@@ -24,7 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
 4363408,Starling Thomas V,Arizona Cardinals,Active,2026-11-30T16:07Z,,,,,,,CB
 4360739,Simi Fehoko,Arizona Cardinals,Active,2026-11-30T02:29Z,,,,,,Fehoko turned seven targets into four catches for 49 yards during Sunday's 27-17 defeat to the Commanders.,WR
-3043275,Austin Hooper,Atlanta Falcons,Questionable,2026-12-06T19:25Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,questionable,TE
+3043275,Austin Hooper,Atlanta Falcons,Questionable,2026-12-06T19:27Z,Head,,,2026-12-06,QUESTIONABLE,"Hooper is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Lions, William McFadden of the Falcons' official site reports.",TE
 4431210,Beaux Collins,Atlanta Falcons,Questionable,2026-12-06T19:13Z,Concussion,Concussion,Not Specified,2026-12-06,QUESTIONABLE,"Collins is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",WR
 4360386,Sydney Brown,Atlanta Falcons,Questionable,2026-12-06T19:01Z,Calf,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Brown (calf) is questionable to return to Sunday's game against the Lions, Marc Raimondi of ESPN.com reports.",S
 4426502,Drake London,Atlanta Falcons,Active,2026-12-06T18:57Z,,,,,,"London (shoulder) has returned to Sunday's contest against the Lions, Tori McElhaney of the Falcons' official site reports.",WR
@@ -550,7 +550,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4565293,Marcus Bryant,New England Patriots,Active,2026-11-30T16:30Z,,,,,,,OT
 4431526,Dametrious Crownover,New England Patriots,Active,2026-11-30T16:30Z,,,,,,,OT
 5081999,CJ Donaldson,New Orleans Saints,Questionable,2026-12-06T19:18Z,Leg,Not Specified,Right,2026-12-13,QUESTIONABLE,"Donaldson (leg) was carted off the field during Sunday's game against the Packers, John Hendrix of NewOrleans.football reports.",RB
-4698597,Barion Brown,New Orleans Saints,Questionable,2026-12-06T18:27Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Brown (knee) is questionable to return to Sunday's game against the Packers, Katherine Terrell of ESPN.com reports.",WR
+4698597,Barion Brown,New Orleans Saints,Questionable,2026-12-06T18:27Z,Knee,Not Specified,Left,2026-12-13,QUESTIONABLE,"Brown (knee) is questionable to return to Sunday's game against the Packers, Katherine Terrell of ESPN.com reports.",WR
 4428350,Quincy Riley,New Orleans Saints,Out,2026-12-06T17:32Z,Back,Not Specified,Not Specified,2026-12-13,INACTIVE,Riley (back) is inactive for Sunday's game against the Packers.,CB
 4429568,Martin Emerson Jr.,New Orleans Saints,Out,2026-12-06T17:26Z,Shin,Not Specified,Not Specified,2026-12-13,INACTIVE,Emerson (shin) is inactive for Sunday's game against the Packers.,CB
 4361259,Zach Wilson,New Orleans Saints,Active,2026-12-06T17:02Z,,,,,,Wilson is active for Sunday's game against the Packers and is serving as the Saints' No. 2 quarterback.,QB
@@ -624,26 +624,26 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243375,Dylan Parham,New York Jets,Active,2026-11-27T20:25Z,,,,,,,G
 4362094,Joseph Ossai,New York Jets,Active,2026-11-27T20:25Z,,,,,,,DE
 4361372,Jeremy Ruckert,New York Jets,Active,2026-11-25T16:29Z,,,,,,Ruckert went without a target while logging 16 of the Jets' 60 snaps on offense in Sunday's 27-24 win over the Chargers.,TE
-4241478,DeVonta Smith,Philadelphia Eagles,Questionable,2026-12-06T12:44Z,,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Smith (glute/elbow) is considered likely to play Sunday against the Cardinals, according to Ian Rapoport of NFL Network.",WR
+4879250,Cole Payton,Philadelphia Eagles,Out,2026-12-06T19:36Z,Coach's Decision,,,,INACTIVE,inactive,QB
+2971027,Jonathan Jones,Philadelphia Eagles,Out,2026-12-06T19:36Z,Ankle,Not Specified,Right,2026-12-13,INACTIVE,inactive,CB
+4696203,Ajani Cornelius,Philadelphia Eagles,Out,2026-12-06T19:36Z,Coach's Decision,,,,INACTIVE,inactive,OT
+4240585,A.J. Epenesa,Philadelphia Eagles,Out,2026-12-06T19:36Z,Coach's Decision,,,,INACTIVE,inactive,DE
+3139368,Marcus Epps,Philadelphia Eagles,Out,2026-12-06T19:36Z,Foot,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,S
+3121023,Dallas Goedert,Philadelphia Eagles,Out,2026-12-06T19:36Z,Shoulder,Not Specified,Right,2026-12-13,INACTIVE,inactive,TE
+4241478,DeVonta Smith,Philadelphia Eagles,Active,2026-12-06T19:36Z,,,,,,,WR
 4239934,AJ Dillon,Philadelphia Eagles,Active,2026-12-06T01:21Z,,,,,,The Eagles elevated Dillon from the practice squad to the active roster Saturday.,RB
 4429013,Tank Bigsby,Philadelphia Eagles,Injured Reserve,2026-12-05T21:16Z,Abdomen,Surgery,Not Specified,2026-12-13,IR-R,Bigsby (abdomen) has been ruled out for Sunday's game at Arizona.,RB
 4257591,Arnold Ebiketie,Philadelphia Eagles,Active,2026-12-05T02:25Z,,,,,,Ebiketie (oblique) doesn't have an injury designation for Sunday's game against the Cardinals.,LB
-2971027,Jonathan Jones,Philadelphia Eagles,Out,2026-12-05T02:22Z,Ankle,Not Specified,Right,2026-12-13,OUT,Jones (ankle) is out for Sunday's game against the Cardinals.,CB
 4682618,Cooper DeJean,Philadelphia Eagles,Active,2026-12-05T01:13Z,,,,,,DeJean (concussion) does not have an injury designation for Sunday's game against the Cardinals.,CB
-3139368,Marcus Epps,Philadelphia Eagles,Out,2026-12-05T01:09Z,Foot,Not Specified,Not Specified,2026-12-13,OUT,Epps (foot) has been ruled out for Sunday's game against the Cardinals.,S
 4040715,Jalen Hurts,Philadelphia Eagles,Injured Reserve,2026-12-05T00:32Z,Calf,Not Specified,Left,2027-02-15,IR,"The NFL and NFLPA have launched an independent review of how the Eagles handled Hurts' blood clot diagnosis, Brooks Kubena, Jonathan Jones and Zach Berman of The Athletic report.",QB
 4431545,Will Shipley,Philadelphia Eagles,Active,2026-12-04T22:03Z,,,,,,Shipley (foot) and Saquon Barkley (neck) have both been cleared to play Sunday at Arizona.,RB
 4431573,Smael Mondon Jr.,Philadelphia Eagles,Active,2026-12-04T22:02Z,,,,,,,LB
 4567802,Drew Kendall,Philadelphia Eagles,Active,2026-12-04T22:02Z,,,,,,,C
 5219831,Markel Bell,Philadelphia Eagles,Active,2026-12-04T22:02Z,,,,,,,OT
-3121023,Dallas Goedert,Philadelphia Eagles,Out,2026-12-04T21:37Z,Shoulder,Not Specified,Right,2026-12-13,OUT,Goedert (shoulder) has been ruled out for Sunday's contest in Arizona.,TE
 3929630,Saquon Barkley,Philadelphia Eagles,Active,2026-12-04T19:32Z,,,,,,"Barkley (neck) said Friday that he's ""continuing to play through injury"" and won't be ""100 percent"" the rest of this season, Brooks Kubena of The Athletic reports.",RB
 4240456,Michael Carter II,Philadelphia Eagles,Active,2026-12-03T22:42Z,,,,,,,CB
 4429731,Gabe Hall,Philadelphia Eagles,Active,2026-12-03T03:12Z,,,,,,Hall (wrist) was a full participant at the Eagles' practice Wednesday.,DT
-4240585,A.J. Epenesa,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,DE
-4696203,Ajani Cornelius,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,OT
 4241374,Grant Calcaterra,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,TE
-4879250,Cole Payton,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,QB
 4567123,Byron Young,Philadelphia Eagles,Active,2026-11-29T18:25Z,,,,,,Young registered nine tackles (five solo) during the Eagles' 39-38 win over the Cowboys on Thursday.,DT
 4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Active,2026-11-29T18:08Z,,,,,,"Trotter posted 12 tackles (seven solo), including 1.0 sacks, during the Eagles' 39-38 win over the Cowboys on Thursday.",LB
 4431574,Eli Stowers,Philadelphia Eagles,Active,2026-11-28T05:07Z,,,,,,Stowers wasn't targeted in Thursday's win over the Cowboys.,TE
