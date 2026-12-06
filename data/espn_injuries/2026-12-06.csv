@@ -249,10 +249,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4372016,Jaylen Waddle,Denver Broncos,Active,2026-11-27T23:30Z,,,,,,Waddle caught five of eight targets for 53 yards in Friday's 27-5 loss to the Steelers.,WR
 4702555,Jonah Coleman,Denver Broncos,Active,2026-11-27T23:29Z,,,,,,Coleman rushed 15 times for 26 yards and caught eight of 10 targets for 46 yards in Friday's 27-5 loss to the Steelers.,RB
 4603189,Sai'vion Jones,Denver Broncos,Injured Reserve,2026-11-27T02:24Z,Hamstring,Not Specified,Not Specified,2026-12-25,IR,The Broncos placed Jones (hamstring) on injured reserve Thursday.,DE
+4429035,Tate Ratledge,Detroit Lions,Active,2026-12-06T17:35Z,,,,,,Ratledge (knee) is active for Sunday's game against the Falcons.,G
 4038849,DJ Wonnum,Detroit Lions,Active,2026-12-06T17:20Z,,,,,,Wonnum (back) is  active for Sunday's game against the Falcons.,LB
 4685461,Derrick Moore,Detroit Lions,Out,2026-12-06T17:08Z,Ankle,Not Specified,Not Specified,2026-12-13,INACTIVE,Moore (ankle) is inactive for Sunday's game in Atlanta.,DE
 4692025,Brian Branch,Detroit Lions,Active,2026-12-06T16:50Z,,,,,,Branch (shoulder) is officially active for Sunday's game against the Falcons.,S
-4429035,Tate Ratledge,Detroit Lions,Active,2026-12-06T16:40Z,,,,,,,G
 5143915,Nick Whiteside,Detroit Lions,Out,2026-12-06T16:39Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,CB
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Out,2026-12-06T16:39Z,Shoulder,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,CB
 5093004,Keith Abney II,Detroit Lions,Out,2026-12-06T16:39Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,CB
@@ -274,13 +274,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4374302,Amon-Ra St. Brown,Detroit Lions,Active,2026-11-26T23:01Z,,,,,,St. Brown caught seven of 10 targets for 146 yards in Thursday's 39-35 loss to the Bears.,WR
 4429795,Jahmyr Gibbs,Detroit Lions,Active,2026-11-26T22:54Z,,,,,,Gibbs carried the ball 21 times for 205 yards and three touchdowns while catching all five of his targets for 47 yards in Thursday's 39-35 loss to the Bears.,RB
 5103940,Skyler Gill-Howard,Detroit Lions,Injured Reserve,2026-11-26T03:23Z,Knee,Surgery,Not Specified,2027-02-15,IR,The Lions placed Gill-Howard (knee) on injured reserve Wednesday.,DT
+14931,Kevin Zeitler,Green Bay Packers,Out,2026-12-06T17:32Z,Back,Not Specified,Not Specified,2026-12-13,INACTIVE,"Zeitler (back) is inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",G
 3124005,Zaire Franklin,Green Bay Packers,Active,2026-12-06T17:25Z,,,,,,"Franklin (shin) is active for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",LB
 4688930,Javon Bullard,Green Bay Packers,Active,2026-12-06T17:18Z,,,,,,"Bullard (neck) is active for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",S
 4259493,Keisean Nixon,Green Bay Packers,Active,2026-12-06T17:17Z,,,,,,"Nixon (foot) is active for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",CB
 3054212,Jonnu Smith,Green Bay Packers,Active,2026-12-06T17:12Z,,,,,,"Smith (glute) is active for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",TE
 4686906,Lukas Van Ness,Green Bay Packers,Active,2026-12-06T17:08Z,,,,,,"Van Ness (toe) is active for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",DE
 4429023,MarShawn Lloyd,Green Bay Packers,Out,2026-12-06T17:06Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,"Lloyd (coach's decision) is a inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",RB
-14931,Kevin Zeitler,Green Bay Packers,Out,2026-12-06T16:44Z,Back,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,G
 4240677,Jordon Riley,Green Bay Packers,Out,2026-12-06T16:44Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,DT
 4258206,Benjamin St-Juste,Green Bay Packers,Out,2026-12-06T16:44Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,CB
 4360887,Donovan Jennings,Green Bay Packers,Out,2026-12-06T16:44Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,G
@@ -424,6 +424,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5155825,Carter Runyon,Las Vegas Raiders,Active,2026-11-29T01:02Z,,,,,,The Raiders signed Runyon from the practice squad Saturday.,TE
 4401805,Dareke Young,Las Vegas Raiders,Active,2026-11-26T01:44Z,,,,,,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",WR
 4043169,Jeremy Chinn,Las Vegas Raiders,Active,2026-11-25T01:49Z,,,,,,Chinn recorded seven total tackles (five solo) during Sunday's 38-24 loss to the Broncos.,S
+2576702,Bud Dupree,Los Angeles Chargers,Out,2026-12-06T17:35Z,Illness,Not Specified,Not Specified,2026-12-13,INACTIVE,Dupree (illness) is listed as inactive for Sunday's matchup against the Buccaneers.,LB
 4686612,Tre' Harris,Los Angeles Chargers,Active,2026-12-06T17:00Z,,,,,,Harris is listed as active for Sunday's game against the Buccaneers.,WR
 3886812,Jake Browning,Los Angeles Chargers,Out,2026-12-06T16:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,Browning (coach's decision) is inactive but will operate as the Chargers' emergency third quarterback against the Buccaneers on Sunday.,QB
 4038941,Justin Herbert,Los Angeles Chargers,Active,2026-12-06T16:57Z,,,,,,Herbert (concussion) is listed as active for Sunday's game against the Buccaneers.,QB
@@ -433,7 +434,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430968,Kimani Vidal,Los Angeles Chargers,Out,2026-12-06T16:34Z,Knee - MCL,Sprain,Not Specified,2026-12-13,INACTIVE,inactive,RB
 4722893,Jaleel McLaughlin,Los Angeles Chargers,Out,2026-12-06T16:34Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,RB
 4362477,Derius Davis,Los Angeles Chargers,Out,2026-12-06T16:34Z,Concussion,Concussion,Not Specified,2026-12-13,INACTIVE,inactive,WR
-2576702,Bud Dupree,Los Angeles Chargers,Out,2026-12-06T16:34Z,Illness,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,LB
 4241597,Daiyan Henley,Los Angeles Chargers,Out,2026-12-06T16:34Z,Knee,Soreness,Not Specified,2026-12-13,INACTIVE,inactive,LB
 4876658,Travis Burke,Los Angeles Chargers,Active,2026-12-06T16:34Z,,,,,,,OT
 4878878,Amar Johnson,Los Angeles Chargers,Active,2026-12-06T00:30Z,,,,,,The Chargers elevated Johnson from the practice squad to the active roster Saturday.,RB
@@ -449,6 +449,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430870,KeAndre Lambert-Smith,Los Angeles Chargers,Active,2026-12-01T02:46Z,,,,,,Lambert-Smith caught one pass for 24 yards on three targets in Sunday's 35-10 loss to the Patriots.,WR
 4362081,Cameron Dicker,Los Angeles Chargers,Active,2026-12-01T02:09Z,,,,,,Dicker made his lone field-goal attempt and his only extra-point try during the Chargers' 35-10 loss to the Patriots on Sunday.,PK
 4242283,Rashawn Slater,Los Angeles Chargers,Injured Reserve,2026-12-01T01:45Z,Ankle,Surgery,Not Specified,2026-12-13,IR,"Coach Jim Harbaugh said Monday that he does not expect the Chargers to activate anyone off injured reserve for Week 13, but he did not rule out Slater (ankle) returning later in the season, Alex Insdorf of BoltBeat.com reports.",OT
+3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-06T17:34Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Garrett's availability for the Rams' Week 14 matchup with the 49ers is ""up in the air"" after he tweaked both of his hamstrings in Thursday's 17-10 loss to the Chiefs, Ian Rapoport of NFL Network reports.",DE
 16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-06T17:29Z,Hamstring,Surgery,Left,2026-12-20,IR,"Adams (hamstring) isn't expected to be ready to return from injured reserve for the Rams' Week 14 game against the 49ers on Dec. 13, Ian Rapoport of NFL Network reports.",WR
 4596363,Kamren Kinchens,Los Angeles Rams,Active,2026-12-05T03:56Z,,,,,,Kinchens recorded five tackles (four solo) and one interception during the Rams' 17-10 loss to the Chiefs on Thursday.,S
 4249128,Quentin Lake,Los Angeles Rams,Active,2026-12-05T03:52Z,,,,,,Lake logged 13 tackles (10 solo) and an interception during the Rams' 17-10 loss to the Chiefs on Thursday.,S
@@ -460,7 +461,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 16339,Brandon McManus,Los Angeles Rams,Active,2026-12-05T01:56Z,,,,,,McManus went 1-for-2 on field-goal attempts and made his only extra-point try during the Rams' 17-10 loss to the Chiefs on Thursday.,PK
 4242557,Colby Parkinson,Los Angeles Rams,Active,2026-12-05T01:49Z,,,,,,Parkinson hauled in all four of his targets for 29 yards in Thursday's loss to the Chiefs.,TE
 4710855,Konata Mumpfield,Los Angeles Rams,Active,2026-12-05T01:27Z,,,,,,Mumpfield caught three of four targets for 33 yards in Thursday's Week 13 loss to Kansas City.,WR
-3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-04T21:56Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Garrett (hamstring) has a hamstring strain and is week-to-week, Sarah Barshop of ESPN.com reports.",DE
 12483,Matthew Stafford,Los Angeles Rams,Questionable,2026-12-04T21:45Z,Shoulder,Not Specified,Right,2026-12-13,QUESTIONABLE,"Stafford did not undergo any tests or evaluations on his right shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN.com reports.",QB
 2573401,Tyler Higbee,Los Angeles Rams,Active,2026-12-04T05:28Z,,,,,,Higbee brought in two of three targets for 33 yards in the Rams' 17-10 loss to the Chiefs on Thursday.,TE
 4430737,Kyren Williams,Los Angeles Rams,Active,2026-12-04T04:43Z,,,,,,Williams rushed four times for 14 yards and brought in one of two targets for one yard in the Rams' 17-10 loss to the Chiefs on Thursday.,RB
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4775268,Mike Reid,New Orleans Saints,Active,2026-11-29T16:43Z,,,,,,,CB
 4241993,Pete Werner,New Orleans Saints,Active,2026-11-28T00:19Z,,,,,,Werner (hamstring) does not carry an official injury designation ahead of Sunday's game at Cincinnati.,LB
 3917331,Erik McCoy,New Orleans Saints,Active,2026-11-27T02:05Z,,,,,,McCoy (biceps) was listed as a full participant during New Orleans' practice estimate Thursday.,C
+4040761,Devin Singletary,New York Giants,Active,2026-12-06T17:40Z,,,,,,"Singletary worked as the Giants' starting running backs during warmups prior to Sunday's game against the 49ers, Evan Barnes of Newsday reports.",RB
 4870914,Francis Mauigoa,New York Giants,Out,2026-12-06T17:28Z,Neck,Soreness,Right,2026-12-13,INACTIVE,"Mauigoa (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",OT
 4428328,Deonte Banks,New York Giants,Active,2026-12-06T17:13Z,,,,,,"Banks (hamstring) is active for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",CB
 4725996,Abdul Carter,New York Giants,Out,2026-12-06T17:10Z,Neck,Not Specified,Not Specified,2026-12-13,INACTIVE,"Carter (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",LB
@@ -587,7 +588,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360516,Tyrone Tracy Jr.,New York Giants,Injured Reserve,2026-12-05T23:08Z,Hamstring,Strain,Not Specified,2026-12-13,IR-R,The Giants didn't activate Tracy (hamstring) from injured reserve Saturday ahead of Sunday's game versus the 49ers.,RB
 3932901,Elijah Campbell,New York Giants,Active,2026-12-05T02:26Z,,,,,,Campbell (hamstring) does not carry an injury designation ahead of Sunday's game against the 49ers.,S
 4689114,Jaxson Dart,New York Giants,Injured Reserve,2026-12-05T00:19Z,Knee - Meniscus,Surgery,Left,2027-01-17,IR,"Quarterbacks coach Brian Callahan said Friday that Dart is ""getting better"" in his recovery from MCL surgery on his left knee that he underwent in late September, Jordan Raanan of ESPN.com reports.",QB
-4040761,Devin Singletary,New York Giants,Active,2026-12-04T22:22Z,,,,,,"Singletary figures to handle a large workload Sunday against the 49ers after the Giants ruled out Cam Skattebo (calf) and listed Tyrone Tracy (hamstring) as doubtful, Jordan Raanan of ESPN.com reports.",RB
 4260224,Jordan Stout,New York Giants,Active,2026-12-04T22:19Z,,,,,,,P
 2969939,Jameis Winston,New York Giants,Active,2026-12-04T22:14Z,,,,,,Winston (hamstring) doesn't have an injury designation for Sunday's game against the 49ers.,QB
 4431321,Dru Phillips,New York Giants,Active,2026-12-03T21:25Z,,,,,,"Phillips (neck) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",CB
