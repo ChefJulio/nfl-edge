@@ -24,7 +24,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
 4363408,Starling Thomas V,Arizona Cardinals,Active,2026-11-30T16:07Z,,,,,,,CB
 4360739,Simi Fehoko,Arizona Cardinals,Active,2026-11-30T02:29Z,,,,,,Fehoko turned seven targets into four catches for 49 yards during Sunday's 27-17 defeat to the Commanders.,WR
-4360423,Michael Penix Jr.,Atlanta Falcons,Questionable,2026-12-06T18:21Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Penix injured his shoulder during Sunday's game against the Lions, Daniel Flick of the Atlanta Journal-Constitution reports.",QB
+4426502,Drake London,Atlanta Falcons,Questionable,2026-12-06T18:38Z,Shoulder,Not Specified,Right,2026-12-06,QUESTIONABLE,questionable,WR
+4360423,Michael Penix Jr.,Atlanta Falcons,Questionable,2026-12-06T18:21Z,Shoulder,Not Specified,Left,2026-12-06,QUESTIONABLE,"Penix injured his shoulder during Sunday's game against the Lions, Daniel Flick of the Atlanta Journal-Constitution reports.",QB
 4568510,Matthew Bergeron,Atlanta Falcons,Active,2026-12-06T17:32Z,,,,,,"Bergeron (back) is active for Sunday's game against the Lions, Marc Raimondi of ESPN.com reports.",G
 5344782,Jack Strand,Atlanta Falcons,Out,2026-12-06T17:17Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,"Strand (coach's decision) is inactive but will serve as the emergency third quarterback against the Lions, Will McFadden of the Falcons' official site reports.",QB
 4567111,DeMarcco Hellams,Atlanta Falcons,Active,2026-12-06T17:11Z,,,,,,"Hellams (foot) is active for Sunday's matchup against the Lions, Marc Raimondi of ESPN.com reports.",S
@@ -48,7 +49,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4372066,Jake Moody,Atlanta Falcons,Active,2026-12-01T02:11Z,,,,,,Moody made both of his PATs and attempted no field goals in the Falcons' 28-14 loss to the Vikings on Sunday.,PK
 4360287,Delarrin Turner-Yell,Atlanta Falcons,Injured Reserve,2026-12-01T01:27Z,Wrist,Surgery,Not Specified,2027-01-03,IR,"The Falcons placed Turner-Yell (wrist) on injured reserve Monday, Marc Raimondi of ESPN.com reports.",S
 4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-11-29T22:30Z,,,,,,Pitts brought in three of five targets for 19 yards in the Falcons' 28-14 loss to the Vikings on Sunday.,TE
-4426502,Drake London,Atlanta Falcons,Active,2026-11-29T21:27Z,,,,,,London secured six of 10 targets for 108 yards in the Falcons' 28-14 loss to the Vikings on Sunday.,WR
 3915189,Roquan Smith,Baltimore Ravens,Active,2026-12-01T18:07Z,,,,,,"Smith recorded nine tackles (one solo), including 0.5 sacks, in Sunday's 26-23 overtime loss to the Texans.",LB
 4575483,T.J. Tampa,Baltimore Ravens,Active,2026-12-01T18:05Z,,,,,,Tampa recorded 11 tackles (five solo) and two pass breakups in Sunday's 26-23 overtime loss to the Texans.,CB
 4908867,Ethan Burke,Baltimore Ravens,Active,2026-12-01T18:01Z,,,,,,"Burke recorded six tackles (two solo), including 2.5 sacks, in Sunday's 26-23 overtimes loss to the Texans.",LB
@@ -249,7 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4372016,Jaylen Waddle,Denver Broncos,Active,2026-11-27T23:30Z,,,,,,Waddle caught five of eight targets for 53 yards in Friday's 27-5 loss to the Steelers.,WR
 4702555,Jonah Coleman,Denver Broncos,Active,2026-11-27T23:29Z,,,,,,Coleman rushed 15 times for 26 yards and caught eight of 10 targets for 46 yards in Friday's 27-5 loss to the Steelers.,RB
 4603189,Sai'vion Jones,Denver Broncos,Injured Reserve,2026-11-27T02:24Z,Hamstring,Not Specified,Not Specified,2026-12-25,IR,The Broncos placed Jones (hamstring) on injured reserve Thursday.,DE
-4373825,Penei Sewell,Detroit Lions,Questionable,2026-12-06T18:30Z,Knee,Not Specified,Right,2026-12-13,QUESTIONABLE,questionable,OT
+4373825,Penei Sewell,Detroit Lions,Questionable,2026-12-06T18:36Z,Knee,Not Specified,Right,2026-12-13,QUESTIONABLE,Sewell (knee) is questionable to return to Sunday's game against the Lions.,OT
 4426388,Jameson Williams,Detroit Lions,Active,2026-12-06T18:29Z,,,,,,"Williams (arm) made a brief exit during Sunday's game in Atlanta but returned to action, Nolan Bianchi of The Detroit News reports.",WR
 4429035,Tate Ratledge,Detroit Lions,Active,2026-12-06T17:35Z,,,,,,Ratledge (knee) is active for Sunday's game against the Falcons.,G
 4038849,DJ Wonnum,Detroit Lions,Active,2026-12-06T17:20Z,,,,,,Wonnum (back) is  active for Sunday's game against the Falcons.,LB
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4611993,Joshua Farmer,New England Patriots,Active,2026-11-30T16:30Z,,,,,,,DT
 4565293,Marcus Bryant,New England Patriots,Active,2026-11-30T16:30Z,,,,,,,OT
 4431526,Dametrious Crownover,New England Patriots,Active,2026-11-30T16:30Z,,,,,,,OT
-4698597,Barion Brown,New Orleans Saints,Questionable,2026-12-06T18:22Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,questionable,WR
+4698597,Barion Brown,New Orleans Saints,Questionable,2026-12-06T18:27Z,Knee,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Brown (knee) is questionable to return to Sunday's game against the Packers, Katherine Terrell of ESPN.com reports.",WR
 4428350,Quincy Riley,New Orleans Saints,Out,2026-12-06T17:32Z,Back,Not Specified,Not Specified,2026-12-13,INACTIVE,Riley (back) is inactive for Sunday's game against the Packers.,CB
 4429568,Martin Emerson Jr.,New Orleans Saints,Out,2026-12-06T17:26Z,Shin,Not Specified,Not Specified,2026-12-13,INACTIVE,Emerson (shin) is inactive for Sunday's game against the Packers.,CB
 4361259,Zach Wilson,New Orleans Saints,Active,2026-12-06T17:02Z,,,,,,Wilson is active for Sunday's game against the Packers and is serving as the Saints' No. 2 quarterback.,QB
@@ -744,7 +744,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-02T01:48Z,,,,,,Johnson caught one of three targets for 23 yards in Monday's loss to Carolina. He added 17 yards on two punt returns.,WR
 5220680,Ted Hurst III,Tampa Bay Buccaneers,Active,2026-12-01T15:29Z,,,,,,Hurst recorded three receptions for 46 yards on six targets in Monday's 38-20 loss to the Panthers.,WR
 4243331,Cade Otton,Tampa Bay Buccaneers,Active,2026-12-01T05:33Z,,,,,,Otton brought in five of eight targets for 60 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.,TE
-3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Active,2026-12-01T05:30Z,,,,,,Godwin brought in five of eight targets for 39 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.,WR
+3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Active,2026-12-01T05:30Z,Shoulder,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,Godwin brought in five of eight targets for 39 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.,WR
 4567750,Emeka Egbuka,Tampa Bay Buccaneers,Active,2026-12-01T05:27Z,,,,,,Egbuka brought in seven of nine targets for 74 yards and a touchdown in the Buccaneers' 38-20 loss to the Panthers on Monday night.,WR
 3052587,Baker Mayfield,Tampa Bay Buccaneers,Active,2026-12-01T05:21Z,,,,,,Mayfield completed 31 of 46 passes for 323 yards with one touchdown and two interceptions while adding two rushes for 20 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.,QB
 4596448,Bucky Irving,Tampa Bay Buccaneers,Active,2026-12-01T04:41Z,,,,,,Irving rushed 15 times for 144 yards and two touchdowns and brought in both targets for 13 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night. He also committed a fumble that stayed with Tampa Bay.,RB
@@ -774,7 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429142,Nazir Stackhouse,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,DT
 4431426,Corey Thornton,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,CB
 4685555,Nicholas Singleton,Tennessee Titans,Active,2026-11-30T16:26Z,,,,,,Singleton carried once for three yards while playing three of the Titans' 70 snaps on offense in Sunday's 37-20 loss to the Jaguars.,RB
-4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-06T18:25Z,Ankle,Not Specified,Left,2026-12-06,QUESTIONABLE,"Daniels is questionable to return to Sunday's game in Tennessee, Adam Schefter of ESPN reports.",QB
+4426348,Jayden Daniels,Washington Commanders,Active,2026-12-06T18:38Z,,,,,,"Daniels (ankle) reentered Sunday's contest t Tennessee, JP Finlay of NBC Sports Washington reports.",QB
 2576736,Lucas Patrick,Washington Commanders,Active,2026-12-06T17:20Z,,,,,,Patrick (back) is active for Sunday's game against the Titans.,G
 4432722,Athan Kaliakmanis,Washington Commanders,Out,2026-12-06T16:53Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Titans on Sunday.,QB
 5151317,Robert Henry Jr.,Washington Commanders,Out,2026-12-06T16:52Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,Henry (coach's decision) is inactive for Sunday's game against the Titans.,RB
