@@ -499,6 +499,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242512,Malik Willis,Miami Dolphins,Injured Reserve,2026-12-04T16:34Z,Abdomen,Not Specified,Not Specified,2026-12-13,IR,"Head coach Jeff Hafley said Friday that Willis (groin/core) has had a good week, including a good day Thursday, but the Dolphins are still employing a wait-and-see approach with regard to the QB's chances of returning from IR when he's eligible to do so after Week 13, Travis Wingfield of the Dolphin",QB
 4241802,Jalen Reagor,Miami Dolphins,Active,2026-12-03T19:38Z,,,,,,The Dolphins signed Reagor to the active roster from the practice squad Thursday.,WR
 4249417,Jalen Tolbert,Miami Dolphins,Active,2026-12-02T02:20Z,,,,,,Tolbert failed to haul in his lone target during the Dolphins' 23-12 loss to the Jets on Sunday.,WR
+4565185,Tai Felton,Minnesota Vikings,Active,2026-12-07T04:06Z,,,,,,Felton caught all three of his targets for 33 yards while also adding a 22-yard rush and a 24-yard kick return during Sunday's 30-17 win over the Panthers.,WR
 4036133,T.J. Hockenson,Minnesota Vikings,Active,2026-12-07T02:00Z,,,,,,Hockenson caught all four of his targets for 68 yards during Sunday's 30-17 victory over the Panthers.,TE
 4429205,Jordan Addison,Minnesota Vikings,Active,2026-12-07T01:54Z,,,,,,Addison notched four catches (on five targets) for 21 yards during Sunday's 30-17 win over the Panthers.,WR
 3042519,Aaron Jones Sr.,Minnesota Vikings,Active,2026-12-07T01:35Z,,,,,,Jones tallied 11 carries for 56 yards and hauled in two of three targets for 32 yards and one touchdown during Sunday's 30-17 victory versus the Panthers.,RB
@@ -521,7 +522,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4708049,Gavin Bartholomew,Minnesota Vikings,Active,2026-12-01T04:43Z,,,,,,Bartholomew wasn't targeted in Sunday's 28-14 win over the Falcons.,TE
 4433959,Ben Yurosek,Minnesota Vikings,Active,2026-12-01T04:39Z,,,,,,Yurosek caught one pass for 12 yards on one target in Sunday's 28-14 win over the Falcons.,TE
 3917315,Kyler Murray,Minnesota Vikings,Active,2026-12-01T03:16Z,,,,,,Murray didn't play in Sunday's game against the Falcons.,QB
-4565185,Tai Felton,Minnesota Vikings,Active,2026-12-01T03:09Z,,,,,,Felton failed to catch his lone target and rushed one time for 11 yards in Sunday's 28-14 win over the Falcons.,WR
 4567104,Will Reichard,Minnesota Vikings,Active,2026-12-01T02:04Z,,,,,,Reichard made all four of his extra-point attempts in Sunday's 28-14 win over the Falcons.,PK
 4241983,Cody White,Minnesota Vikings,Active,2026-12-01T00:44Z,,,,,,"The Vikings claimed White off waivers from the Raiders on Monday, Aaron Wilson of KPRC 2 Houston reports.",WR
 4831959,Eli Raridon,New England Patriots,Active,2026-12-07T03:44Z,,,,,,Raridon caught two of three targets for 61 yards and a touchdown during Sunday's 26-24 win over the Bills.,TE
@@ -649,7 +649,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429731,Gabe Hall,Philadelphia Eagles,Active,2026-12-03T03:12Z,,,,,,Hall (wrist) was a full participant at the Eagles' practice Wednesday.,DT
 4241374,Grant Calcaterra,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,TE
 4567123,Byron Young,Philadelphia Eagles,Active,2026-11-29T18:25Z,,,,,,Young registered nine tackles (five solo) during the Eagles' 39-38 win over the Cowboys on Thursday.,DT
-4038815,Rico Dowdle,Pittsburgh Steelers,Out,2026-12-07T02:27Z,Concussion,Concussion,Not Specified,2026-12-14,OUT,"Dowdle (concussion) has been ruled out for the rest of Sunday night's contest versus Houston, Burt Lauten of the team's official website reports.",RB
+4038815,Rico Dowdle,Pittsburgh Steelers,Questionable,2026-12-07T02:27Z,Concussion,Concussion,Not Specified,2026-12-14,QUESTIONABLE,"Dowdle (concussion) has been ruled out for the rest of Sunday night's contest versus Houston, Burt Lauten of the team's official website reports.",RB
 4361411,Pat Freiermuth,Pittsburgh Steelers,Active,2026-12-07T00:04Z,,,,,,"Freiermuth (illness) is listed as active Sunday against the Texans, Teresa Varley of the Steelers' official site reports.",TE
 4714771,Drew Allar,Pittsburgh Steelers,Out,2026-12-07T00:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-14,INACTIVE,Allar (coach's decision) is inactive but will serve as the Steelers' emergency third quarterback for Sunday night's matchup versus Houston.,QB
 4035687,Michael Pittman Jr.,Pittsburgh Steelers,Active,2026-12-07T00:02Z,,,,,,"Pittman (foot) is active for Sunday's game versus the Texans, Teresa Varley of the Steelers' official site reports.",WR
@@ -775,7 +775,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426987,Brandon Crenshaw-Dickson,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,OT
 4429142,Nazir Stackhouse,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,DT
 4360635,Chig Okonkwo,Washington Commanders,Active,2026-12-06T22:01Z,,,,,,Okonkwo caught two of six targets for 12 yards in Sunday's 27-20 loss to the Titans.,TE
-4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-06T21:57Z,Ankle,Not Specified,Left,2026-12-13,QUESTIONABLE,"Daniels' (ankle) is set to undergo additional testing on his left ankle, Tashan Reed of The Washington Post reports.",QB
+4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-06T21:57Z,Ankle,Not Specified,Left,2026-12-13,QUESTIONABLE,"Daniels' is set to undergo additional testing on his left ankle, Tashan Reed of The Washington Post reports.",QB
 4567156,Treylon Burks,Washington Commanders,Active,2026-12-06T21:57Z,,,,,,Burks caught two of three targets for 76 yards in Sunday's 27-20 loss to the Titans.,WR
 2976212,Stefon Diggs,Washington Commanders,Active,2026-12-06T21:50Z,,,,,,Diggs caught three of five targets for 30 yards in Sunday's 27-20 loss to the Titans.,WR
 4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-12-06T21:45Z,,,,,,Croskey-Merritt carried the ball 14 times for 45 yards and a touchdown and caught his only target for four yards in Sunday's 27-20 loss to the Titans.,RB
