@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
 4426844,Elijah Higgins,Arizona Cardinals,Active,2026-12-01T05:24Z,,,,,,Higgins failed to catch any of his three targets in Sunday's 27-17 loss to the Commanders.,TE
 4363538,Chad Ryland,Arizona Cardinals,Active,2026-12-01T02:00Z,,,,,,Ryland made his lone field-goal attempt and both of his extra-point tries during the Cardinals' 27-17 loss to the Commanders on Sunday.,PK
+14012,Andy Dalton,Atlanta Falcons,Active,2026-12-07T18:03Z,,,,,,"Dalton is in line to start Sunday's game at Cleveland after Atlanta head coach Kevin Stefanski announced Monday that Michael Penix (shoulder) has been ruled out for Week 14, Daniel Flick of The Atlanta Journal-Constitution reports.",QB
 4360423,Michael Penix Jr.,Atlanta Falcons,Out,2026-12-07T17:50Z,Shoulder,Not Specified,Left,2026-12-20,OUT,"Falcons head coach Kevin Stefanski said that Penix (shoulder) will be ruled out for Sunday's game against the Browns but was unwilling to speculate if the quarterback will miss additional contests beyond that, Marc Raimondi of ESPN.com reports. ""I'll just wait until I hear from the smart people,"" St",QB
 4361409,Jahan Dotson,Atlanta Falcons,Out,2026-12-07T16:07Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,WR
 4431194,Billy Bowman Jr.,Atlanta Falcons,Out,2026-12-07T16:07Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,CB
@@ -31,7 +32,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4261606,Darren Hall,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,S
 4575860,Robert Longerbeam,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,CB
 4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-12-06T22:43Z,,,,,,Pitts brought in three of six targets for 44 yards in the Falcons' 20-12 loss to the Lions on Sunday.,TE
-14012,Andy Dalton,Atlanta Falcons,Active,2026-12-06T21:50Z,,,,,,"Dalton, who replaced Michael Penix (shoulder) in the first quarter of Sunday's 20-12 loss to the Lions and completed 23 of 40 passes for 253 yards with one touchdown and two interceptions while adding three rushes for three yards, will serve as the Week 14 starter against the Browns if Penix remains",QB
 4426502,Drake London,Atlanta Falcons,Active,2026-12-06T21:35Z,,,,,,London brought in eight of 11 targets for 88 yards and a touchdown in the Falcons' 20-12 loss to the Lions on Sunday.,WR
 4430807,Bijan Robinson,Atlanta Falcons,Active,2026-12-06T21:29Z,,,,,,Robinson rushed 15 times for 18 yards and brought in six of 11 targets for 74 yards in the Falcons' 20-12 loss to the Lions on Sunday. He also committed a fumble that remained with Atlanta.,RB
 4431210,Beaux Collins,Atlanta Falcons,Questionable,2026-12-06T19:54Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,"Collins (concussion) has been ruled out for the rest of Sunday's game against the Lions, William McFadden of the Falcons' official site reports.",WR
@@ -249,6 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2985659,Wil Lutz,Denver Broncos,Active,2026-11-29T01:55Z,,,,,,Lutz went 1-for-2 on field-goal attempts and didn't try an extra point in Friday's loss to the Steelers.,PK
 3051876,Evan Engram,Denver Broncos,Active,2026-11-28T21:45Z,,,,,,Engram failed to catch either of his two targets during the Broncos' 27-5 loss to the Steelers on Friday.,TE
 4603189,Sai'vion Jones,Denver Broncos,Injured Reserve,2026-11-27T02:24Z,Hamstring,Not Specified,Not Specified,2026-12-25,IR,The Broncos placed Jones (hamstring) on injured reserve Thursday.,DE
+4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2026-12-07T18:04Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Tests have revealed that Gibbs suffered a low-ankle sprain during Sunday's 20-12 win over the Falcons, according to Adam Schefter of ESPN.",RB
 4685461,Derrick Moore,Detroit Lions,Out,2026-12-07T16:19Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,DE
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Out,2026-12-07T16:19Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,CB
 5093004,Keith Abney II,Detroit Lions,Active,2026-12-07T16:19Z,,,,,,,CB
@@ -258,7 +259,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426388,Jameson Williams,Detroit Lions,Active,2026-12-06T22:51Z,,,,,,Williams brought in one of two targets for 28 yards in the Lions' 20-12 win over the Falcons on Sunday.,WR
 3046779,Jared Goff,Detroit Lions,Active,2026-12-06T22:35Z,,,,,,Goff completed 19 of 29 passes for 258 yards with one touchdown and no interceptions and rushed six times for 10 yards in the Lions' 20-12 win over the Falcons on Sunday.,QB
 4430027,Sam LaPorta,Detroit Lions,Active,2026-12-06T22:22Z,,,,,,LaPorta brought in three of seven targets for 23 yards in the Lions' 20-12 win over the Falcons on Sunday.,TE
-4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2026-12-06T22:03Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Lions head coach Dan Campbell said that Gibbs (ankle) was cleared to return to Sunday's 20-12 win over the Falcons in the fourth quarter but didn't check back into the contest for precautionary reasons, Dave Birkett of the Detroit Free Press reports.",RB
 4373825,Penei Sewell,Detroit Lions,Doubtful,2026-12-06T22:02Z,Knee - MCL,Sprain,Right,2026-12-13,DOUBTFUL,"Lions head coach Dan Campbell said after Sunday's 20-12 win over the Falcons that Sewell is suspected to have sustained an MCL sprain in his right knee, Adam Schefter of ESPN reports.",OT
 4374302,Amon-Ra St. Brown,Detroit Lions,Active,2026-12-06T21:43Z,,,,,,St. Brown brought in six of nine targets for 61 yards in the Lions' 20-12 win over the Falcons on Sunday.,WR
 4429035,Tate Ratledge,Detroit Lions,Active,2026-12-06T17:35Z,,,,,,Ratledge (knee) is active for Sunday's game against the Falcons.,G
@@ -449,6 +449,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373684,Scott Matlock,Los Angeles Chargers,Active,2026-12-01T17:29Z,,,,,,Matlock didn't record any carries or draw any targets while playing 19 of the Chargers' 73 snaps on offense in Sunday's 35-10 loss to the Patriots.,FB
 4595342,Oronde Gadsden,Los Angeles Chargers,Active,2026-12-01T02:54Z,,,,,,Gadsden failed to catch his only target during Sunday's 35-10 loss to the Patriots.,TE
 4241263,Charlie Kolar,Los Angeles Chargers,Active,2026-12-01T02:51Z,,,,,,Kolar did not catch his only target during Sunday's 35-10 loss versus the Patriots.,TE
+4430737,Kyren Williams,Los Angeles Rams,Questionable,2026-12-07T17:57Z,Toe,,,2026-12-13,QUESTIONABLE,questionable,RB
 3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-07T17:37Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Rams head coach Sean McVay said that he expects Garrett (hamstrings) to play Sunday against the 49ers, though the team plans on taking a day-by-day approach with him during Week 14 prep, Adam Grosbard of The Orange County Register reports.",DE
 16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-07T17:30Z,Hamstring,Surgery,Left,2026-12-20,IR,"Rams head coach Sean McVay said that Adams (hamstring) won't have his 21-day practice window opened during Week 14, Greg Beacham of the Associated Press reports.",WR
 4428550,Omar Speights,Los Angeles Rams,Doubtful,2026-12-07T17:27Z,Knee - MCL,Sprain,Not Specified,2026-12-13,DOUBTFUL,doubtful,LB
@@ -469,7 +470,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4710855,Konata Mumpfield,Los Angeles Rams,Active,2026-12-05T01:27Z,,,,,,Mumpfield caught three of four targets for 33 yards in Thursday's Week 13 loss to Kansas City.,WR
 12483,Matthew Stafford,Los Angeles Rams,Questionable,2026-12-04T21:45Z,Shoulder,Not Specified,Right,2026-12-13,QUESTIONABLE,"Stafford did not undergo any tests or evaluations on his right shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN.com reports.",QB
 2573401,Tyler Higbee,Los Angeles Rams,Active,2026-12-04T05:28Z,,,,,,Higbee brought in two of three targets for 33 yards in the Rams' 17-10 loss to the Chiefs on Thursday.,TE
-4430737,Kyren Williams,Los Angeles Rams,Active,2026-12-04T04:43Z,Toe,,,2026-12-13,QUESTIONABLE,Williams rushed four times for 14 yards and brought in one of two targets for one yard in the Rams' 17-10 loss to the Chiefs on Thursday.,RB
 4429096,Blake Corum,Los Angeles Rams,Active,2026-12-04T04:29Z,,,,,,Corum rushed 19 times for 107 yards and brought in both targets for three yards in the Rams' 17-10 loss to the Chiefs on Thursday.,RB
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-02T20:17Z,,,,,,"Curl holds no injury designation ahead of Thursday night's matchup against the Chiefs, Sarah Barshop of ESPN.com reports.",S
 4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:43Z,,,,,,Avila (hamstring) was a full participant in practice Tuesday,G
@@ -624,6 +624,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243375,Dylan Parham,New York Jets,Active,2026-11-27T20:25Z,,,,,,,G
 4362094,Joseph Ossai,New York Jets,Active,2026-11-27T20:25Z,,,,,,,DE
 4361372,Jeremy Ruckert,New York Jets,Active,2026-11-25T16:29Z,,,,,,Ruckert went without a target while logging 16 of the Jets' 60 snaps on offense in Sunday's 27-24 win over the Chargers.,TE
+4431545,Will Shipley,Philadelphia Eagles,Active,2026-12-07T17:53Z,,,,,,Shipley rushed six times for 31 yards in Sunday's 39-38 loss to the Cardinals. He failed to catch his lone target.,RB
 3139368,Marcus Epps,Philadelphia Eagles,Out,2026-12-07T16:44Z,Foot,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,S
 3121023,Dallas Goedert,Philadelphia Eagles,Out,2026-12-07T16:44Z,Shoulder,Not Specified,Right,2026-12-13,QUESTIONABLE,out,TE
 2971027,Jonathan Jones,Philadelphia Eagles,Out,2026-12-07T16:44Z,Ankle,Not Specified,Right,2026-12-13,QUESTIONABLE,out,CB
@@ -641,7 +642,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4257591,Arnold Ebiketie,Philadelphia Eagles,Active,2026-12-05T02:25Z,,,,,,Ebiketie (oblique) doesn't have an injury designation for Sunday's game against the Cardinals.,LB
 4682618,Cooper DeJean,Philadelphia Eagles,Active,2026-12-05T01:13Z,,,,,,DeJean (concussion) does not have an injury designation for Sunday's game against the Cardinals.,CB
 4040715,Jalen Hurts,Philadelphia Eagles,Injured Reserve,2026-12-05T00:32Z,Calf,Not Specified,Left,2027-02-15,IR,"The NFL and NFLPA have launched an independent review of how the Eagles handled Hurts' blood clot diagnosis, Brooks Kubena, Jonathan Jones and Zach Berman of The Athletic report.",QB
-4431545,Will Shipley,Philadelphia Eagles,Active,2026-12-04T22:03Z,,,,,,Shipley (foot) and Saquon Barkley (neck) have both been cleared to play Sunday at Arizona.,RB
 4431573,Smael Mondon Jr.,Philadelphia Eagles,Active,2026-12-04T22:02Z,,,,,,,LB
 4567802,Drew Kendall,Philadelphia Eagles,Active,2026-12-04T22:02Z,,,,,,,C
 5219831,Markel Bell,Philadelphia Eagles,Active,2026-12-04T22:02Z,,,,,,,OT
