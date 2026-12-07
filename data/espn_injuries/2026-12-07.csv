@@ -149,6 +149,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4036261,Devin Bush,Chicago Bears,Active,2026-11-30T02:29Z,,,,,,Bush finished with four total tackles (one solo) in Thursday's 39-35 win over Detroit.,LB
 4954445,Dillon Thieneman,Chicago Bears,Active,2026-11-30T02:23Z,,,,,,"Thieneman had seven tackles (five solo), one pass defended and one interception in Thursday's 39-35 victory over the Lions.",S
 3948283,Stephen Carlson,Chicago Bears,Active,2026-11-27T01:39Z,,,,,,Carlson caught two of his four targets for 30 yards during Chicago's win over the Lions on Thursday.,TE
+4239993,Tee Higgins,Cincinnati Bengals,Out,2026-12-07T20:15Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"When asked Monday whether Higgins (hamstring) will be able to play Sunday against the Chiefs, coach Zac Taylor replied, ""we'll see,"", Kelsey Conway of the Cincinnati Enquirer reports.",WR
 4427729,Demetrius Knight Jr.,Cincinnati Bengals,Out,2026-12-07T16:12Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,LB
 3125356,Jalen Davis,Cincinnati Bengals,Active,2026-12-07T16:12Z,,,,,,,CB
 4689117,Brian Parker II,Cincinnati Bengals,Active,2026-12-07T16:12Z,,,,,,,OT
@@ -160,7 +161,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362238,Chase Brown,Cincinnati Bengals,Active,2026-12-06T23:38Z,,,,,,Brown rushed four times for 26 yards and brought in four of five targets for 37 yards in the Bengals' 27-10 loss to the Browns on Sunday.,RB
 3915511,Joe Burrow,Cincinnati Bengals,Active,2026-12-06T22:07Z,,,,,,Burrow completed 24 of 46 passes for 306 yards with no touchdowns and one interception while rushing once for no gain in the Bengals' 27-10 loss to the Browns on Sunday.,QB
 4362628,Ja'Marr Chase,Cincinnati Bengals,Active,2026-12-06T21:57Z,,,,,,Chase secured 12 of 23 targets for 172 yards in the Bengals' 27-10 loss to the Browns on Sunday.,WR
-4239993,Tee Higgins,Cincinnati Bengals,Out,2026-12-06T16:37Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Higgins (hamstring) is inactive for Sunday's game against the Browns, Jay Morrison of SI.com reports.",WR
 4259592,Sean Clifford,Cincinnati Bengals,Active,2026-12-05T21:59Z,,,,,,The Bengals elevated Clifford from the practice squad to the active roster Saturday.,QB
 3116748,B.J. Hill,Cincinnati Bengals,Active,2026-12-04T20:08Z,,,,,,,DT
 3125082,Dalton Risner,Cincinnati Bengals,Active,2026-12-03T03:03Z,,,,,,"Risner (knee) was a full participant at the Bengals' practice Wednesday, Zac Jackson of The Athletic reports.",G
@@ -199,17 +199,17 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242208,Grant Delpit,Cleveland Browns,Active,2026-12-03T21:35Z,,,,,,"Delpit (quadriceps) was a full participant in practice Thursday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",S
 4712579,Dillon Bell,Cleveland Browns,Active,2026-12-01T20:51Z,,,,,,The Browns signed Bell off the Vikings' practice squad Tuesday.,WR
 3040471,Maliek Collins,Cleveland Browns,Active,2026-12-01T16:30Z,,,,,,"Collins recorded four tackles (two solo), including 2.0 sacks, in Sunday night's 16-13 loss to the Raiders.",DT
+4710067,Malachi Lawrence,Dallas Cowboys,Questionable,2026-12-07T20:26Z,Ankle,Not Specified,Not Specified,2026-12-07,QUESTIONABLE,questionable,LB
+4870960,LT Overton,Dallas Cowboys,Injured Reserve,2026-12-07T20:25Z,Shoulder,Not Specified,Not Specified,2026-01-10,IR,ir,DT
+4685120,T.J. Bass,Dallas Cowboys,Injured Reserve,2026-12-07T20:25Z,Knee,Surgery,Left,2027-01-16,IR,ir,G
 4685263,Tyler Booker,Dallas Cowboys,Questionable,2026-12-06T02:24Z,Ankle,Sprain,Left,2026-12-07,QUESTIONABLE,"Booker (ankle) is listed as questionable for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",G
-4870960,LT Overton,Dallas Cowboys,Out,2026-12-06T02:20Z,Shoulder,Not Specified,Not Specified,2026-12-20,OUT,"Overton (shoulder) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",DT
 3929850,P.J. Locke,Dallas Cowboys,Active,2026-12-06T02:17Z,,,,,,"Locke (concussion) carries no injury designation into Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",S
-4710067,Malachi Lawrence,Dallas Cowboys,Injured Reserve,2026-12-06T01:44Z,Ankle,Not Specified,Not Specified,2026-12-07,IR-R,"Lawrence (ankle) is listed as questionable for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",LB
 4040982,Quinnen Williams,Dallas Cowboys,Active,2026-12-06T01:41Z,,,,,,"Williams (oblique) has no injury designation for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",DT
 4426485,Jonathan Mingo,Dallas Cowboys,Out,2026-12-06T01:38Z,Ankle,Not Specified,Not Specified,2026-12-20,OUT,"Mingo (ankle) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",WR
 4242355,Jake Ferguson,Dallas Cowboys,Out,2026-12-05T21:52Z,Knee,Not Specified,Not Specified,2026-12-20,OUT,"Ferguson (knee/ankle) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",TE
 4808759,Camden Brown,Dallas Cowboys,Active,2026-12-05T21:51Z,,,,,,,WR
 4240603,Malik Davis,Dallas Cowboys,Injured Reserve,2026-12-05T00:34Z,Hip,Surgery,Not Specified,2027-02-15,IR,"Davis is progressing in his recovery from the season-ending non-contact hip injury he suffered during practice back in September, Patrik Walker of the Cowboys' official site reports.",RB
 3676833,KaVontae Turpin,Dallas Cowboys,Out,2026-12-04T23:55Z,Toe,Not Specified,Left,2026-12-20,OUT,"Turpin (toe) has been ruled out for Monday's game against the Seahawks, Calvin Watkins of The Dallas Morning News reports.",WR
-4685120,T.J. Bass,Dallas Cowboys,Out,2026-12-03T02:33Z,Knee,Surgery,Left,2027-01-16,OUT,"Bass will undergo arthroscopic surgery on his left knee Thursday and is likely to miss the rest of the regular season, Todd Archer of ESPN.com reports.",G
 4702577,Devin Moore,Dallas Cowboys,Active,2026-12-01T21:11Z,,,,,,"The Cowboys activated Moore off injured reserve Tuesday, Todd Archer of ESPN.com reports.",CB
 4383396,Hunter Luepke,Dallas Cowboys,Active,2026-12-01T17:05Z,,,,,,Luepke hauled in his lone target for a three-yard reception while playing 17 of the Cowboys' 77 snaps on offense in Thursday's 39-38 loss to the Eagles.,FB
 2980097,Jonathan Bullard,Dallas Cowboys,Active,2026-11-30T16:16Z,,,,,,,DT
@@ -774,12 +774,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426698,Tatum Bethune,Tennessee Titans,Active,2026-12-01T01:38Z,,,,,,"The Titans claimed Bethune off waivers from the 49ers on Monday, Jim Wyatt of the Titans' official site reports.",LB
 4426987,Brandon Crenshaw-Dickson,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,OT
 4429142,Nazir Stackhouse,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,DT
+4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-07T20:07Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,"Commanders head coach Dan Quinn said that Daniels will practice this week an MRI on his left ankle came back clean Monday, Nicki Jhabvala of The Athletic reports.",QB
 5081432,Antonio Williams,Washington Commanders,Out,2026-12-07T16:49Z,Knee - Meniscus,Surgery,Not Specified,2026-12-20,OUT,out,WR
 4426948,Luke McCaffrey,Washington Commanders,Out,2026-12-07T16:49Z,Neck,Stinger,Not Specified,2026-12-13,QUESTIONABLE,out,WR
 4239694,Amik Robertson,Washington Commanders,Out,2026-12-07T16:49Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,CB
 5153070,Esa Pole,Washington Commanders,Active,2026-12-07T16:49Z,,,,,,,OT
 4605488,Tanoa Togiai,Washington Commanders,Active,2026-12-07T16:49Z,,,,,,,G
-4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-07T13:48Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,"Daniels, who is believed to have sustained a left ankle sprain during the first quarter of Sunday's 27-20 loss to the Titans, is slated to undergo an MRI on Monday, Ian Rapoport of NFL Network reports.",QB
 3068267,Austin Ekeler,Washington Commanders,Active,2026-12-07T04:19Z,,,,,,Ekeler rushed twice for five yards and caught two of three targets for 27 yards during Sunday's 27-20 loss to the Titans.,RB
 4360635,Chig Okonkwo,Washington Commanders,Active,2026-12-06T22:01Z,,,,,,Okonkwo caught two of six targets for 12 yards in Sunday's 27-20 loss to the Titans.,TE
 4567156,Treylon Burks,Washington Commanders,Active,2026-12-06T21:57Z,,,,,,Burks caught two of three targets for 76 yards in Sunday's 27-20 loss to the Titans.,WR
