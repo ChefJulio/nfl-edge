@@ -299,6 +299,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4820574,Chris McClellan,Green Bay Packers,Active,2026-12-04T22:25Z,,,,,,,DT
 4683643,Barryn Sorrell,Green Bay Packers,Active,2026-12-03T03:06Z,,,,,,"Sorrell (thumb) was a full participant at the Packers' practice Wednesday, Paul Bretl of the Wisconsin State Journal reports.",DE
 4569661,Jager Burton,Green Bay Packers,Active,2026-11-30T16:18Z,,,,,,,C
+4695705,Marlin Klein,Houston Texans,Active,2026-12-07T18:31Z,,,,,,Klein caught both of his targets for 12 yards and a touchdown in Sunday night's 13-10 loss to the Steelers.,TE
+3117256,Dalton Schultz,Houston Texans,Active,2026-12-07T18:27Z,,,,,,Schultz caught one pass for five yards on two targets in Sunday night's 13-10 loss to the Steelers.,TE
 4372716,Nikko Remigio,Houston Texans,Out,2026-12-07T16:21Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,out,WR
 4033812,Jake Hansen,Houston Texans,Out,2026-12-07T16:21Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,LB
 2976560,Danielle Hunter,Houston Texans,Out,2026-12-07T16:21Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,out,DE
@@ -322,8 +324,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362504,Brevin Jordan,Houston Texans,Active,2026-12-05T01:12Z,,,,,,Jordan (finger/foot) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.,TE
 4839498,Keylan Rutledge,Houston Texans,Active,2026-12-04T01:10Z,,,,,,Rutledge (neck/shoulder) was a full participant at the Texans' practice Thursday.,G
 4242227,Ed Ingram,Houston Texans,Active,2026-12-04T01:09Z,,,,,,Ingram (neck/shoulder) was a full participant at practice Thursday.,G
-4241394,Kenneth Murray Jr.,Houston Texans,Active,2026-12-03T02:50Z,,,,,,The Texans signed Murray to the active roster Wednesday.,LB
-4243956,Reed Blankenship,Houston Texans,Active,2026-12-02T03:09Z,,,,,,Blankenship recorded 11 tackles (five solo) during the Texans' 26-23 win over the Ravens on Sunday.,S
 5088571,Bryce Boettcher,Indianapolis Colts,Active,2026-12-02T03:32Z,,,,,,Boettcher recorded 10 tackles (three solo) during the Colts' 34-30 loss to the Giants on Sunday.,LB
 3863182,Jerry Tillery,Indianapolis Colts,Out,2026-12-01T12:40Z,Calf,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,DT
 4892240,Jalen Travis,Indianapolis Colts,Out,2026-12-01T12:40Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,OT
@@ -374,6 +374,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4244049,Quintin Morris,Jacksonville Jaguars,Active,2026-12-05T00:44Z,,,,,,Morris (ankle) does not carry an official injury designation ahead of Sunday's game at Chicago.,TE
 4334300,Dennis Gardeck,Jacksonville Jaguars,Active,2026-12-03T21:00Z,,,,,,,LB
 4875266,B.J. Green II,Jacksonville Jaguars,Injured Reserve,2026-12-03T02:29Z,Forearm,Not Specified,Not Specified,2027-02-15,IR,Green (forearm) reverted to the Jaguars' injured reserve Wednesday.,DE
+15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-07T18:43Z,,,,,,"Chiefs head coach Andy Reid indicated Monday that the Chiefs are trending toward sticking with Tucker as their kicker for Sunday's game against the Bengals, according to  Charles Goldman of AToZSports.com.",PK
+4362921,Tyquan Thornton,Kansas City Chiefs,Injured Reserve,2026-12-07T18:41Z,Ankle,Surgery,Left,2027-01-17,IR,"Chiefs coach Andy Reid said Monday that Thornton is ""doing good"" in his recovery from a dislocated left ankle, Charles Goldman of AToZSports.com reports.",WR
+4688813,Josh Downs,Kansas City Chiefs,Active,2026-12-07T18:37Z,,,,,,"Chiefs coach Andy Reid said Monday that Downs will continue to get more involved on offense moving forward, Charles Goldman of AToZSports.com reports.",WR
 4871063,Peter Woods,Kansas City Chiefs,Out,2026-12-07T16:26Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,DT
 4242459,Trey Smith,Kansas City Chiefs,Out,2026-12-07T16:26Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,out,G
 4043041,Jaylon Moore,Kansas City Chiefs,Out,2026-12-07T16:26Z,Ankle,Not Specified,Right,2026-12-13,QUESTIONABLE,out,OT
@@ -386,11 +389,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685489,Jaydn Ott,Kansas City Chiefs,Active,2026-12-05T02:22Z,,,,,,Ott played three snaps on special teams and didn't show up in the box score otherwise during the Chiefs' 17-10 win over the Rams on Thursday.,RB
 4912218,Cyrus Allen,Kansas City Chiefs,Active,2026-12-05T02:16Z,,,,,,Allen notched two catches for 15 yards on four targets in Thursday's 17-10 victory versus the Rams.,WR
 4240472,Noah Gray,Kansas City Chiefs,Active,2026-12-05T02:09Z,,,,,,Gray caught two passes for 21 yards on three targets in the 17-10 win against the Rams on Thursday.,TE
-15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-05T01:52Z,,,,,,"Tucker reverted to the Chiefs' practice squad Friday, per the NFL's transaction log.",PK
 4683062,Xavier Worthy,Kansas City Chiefs,Active,2026-12-05T01:17Z,,,,,,Worthy finished Thursday's 17-10 win over the Rams with three catches (on four targets) for 55 yards.,WR
 4832955,Emmett Johnson,Kansas City Chiefs,Active,2026-12-04T05:11Z,,,,,,Johnson rushed once for minus-2 yards and brought in all three targets for 32 yards in the Chiefs' 17-10 win over the Rams on Thursday. He also returned three kickoffs for 69 yards.,RB
 15847,Travis Kelce,Kansas City Chiefs,Active,2026-12-04T04:59Z,,,,,,Kelce secured three of seven targets for 14 yards in the Chiefs' 17-10 win over the Rams on Thursday.,TE
-4688813,Josh Downs,Kansas City Chiefs,Active,2026-12-04T04:55Z,,,,,,Downs secured eight of 10 targets for 86 yards and returned two punts for 23 yards in the Chiefs' 17-10 win over the Rams on Thursday.,WR
 4428331,Rashee Rice,Kansas City Chiefs,Active,2026-12-04T04:51Z,,,,,,Rice secured four of seven targets for 52 yards in the Chiefs' 17-10 win over the Rams on Thursday.,WR
 4567048,Kenneth Walker III,Kansas City Chiefs,Active,2026-12-04T04:37Z,,,,,,Walker rushed 20 times for 60 yards and a touchdown and brought in all three targets for 40 yards in the Chiefs' 17-10 win over the Rams on Thursday.,RB
 3139477,Patrick Mahomes,Kansas City Chiefs,Active,2026-12-04T04:22Z,,,,,,Mahomes completed 28 of 43 passes for 315 yards with no touchdowns and two interceptions while adding five rushes for 26 yards in the Chiefs' 17-10 win over the Rams on Thursday.,QB
@@ -398,7 +399,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4379401,John FitzPatrick,Kansas City Chiefs,Active,2026-12-03T02:26Z,,,,,,The Chiefs signed FitzPatrick to their active roster from the practice squad Wednesday.,TE
 5082630,Jalen Royals,Kansas City Chiefs,Injured Reserve,2026-12-03T01:23Z,Ankle,Sprain,Left,2027-01-03,IR,The Chiefs placed Royals (ankle) on injured reserve Wednesday.,WR
 4573152,Marcus Harris,Kansas City Chiefs,Active,2026-11-30T16:23Z,,,,,,,DT
-5278708,Melvin Smith Jr.,Kansas City Chiefs,Active,2026-11-30T16:23Z,,,,,,,CB
 4426340,Nakobe Dean,Las Vegas Raiders,Active,2026-12-02T03:38Z,,,,,,Dean finished Sunday's 16-13 win over the Browns with 10 tackles (five solo) and a pass defense.,LB
 4241961,Connor Heyward,Las Vegas Raiders,Active,2026-12-01T17:20Z,,,,,,Heyward gained two yards on his lone carry and recorded an eight-yard reception across two targets in Sunday's 16-13 win over the Browns.,FB
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Out,2026-12-01T12:35Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,CB
@@ -449,7 +449,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373684,Scott Matlock,Los Angeles Chargers,Active,2026-12-01T17:29Z,,,,,,Matlock didn't record any carries or draw any targets while playing 19 of the Chargers' 73 snaps on offense in Sunday's 35-10 loss to the Patriots.,FB
 4595342,Oronde Gadsden,Los Angeles Chargers,Active,2026-12-01T02:54Z,,,,,,Gadsden failed to catch his only target during Sunday's 35-10 loss to the Patriots.,TE
 4241263,Charlie Kolar,Los Angeles Chargers,Active,2026-12-01T02:51Z,,,,,,Kolar did not catch his only target during Sunday's 35-10 loss versus the Patriots.,TE
-4430737,Kyren Williams,Los Angeles Rams,Questionable,2026-12-07T17:57Z,Toe,,,2026-12-13,QUESTIONABLE,questionable,RB
+4430737,Kyren Williams,Los Angeles Rams,Questionable,2026-12-07T18:28Z,Toe,,,2026-12-13,QUESTIONABLE,"When asked whether Williams' toe injury is affecting the plays the Rams can call for him or how much the running back is is able to play, coach Sean McVay acknowledged Monday that the issue has ""limited the overall workload"" he's handled, Stu Jackson of the team's official site reports.",RB
 3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-07T17:37Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Rams head coach Sean McVay said that he expects Garrett (hamstrings) to play Sunday against the 49ers, though the team plans on taking a day-by-day approach with him during Week 14 prep, Adam Grosbard of The Orange County Register reports.",DE
 16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-07T17:30Z,Hamstring,Surgery,Left,2026-12-20,IR,"Rams head coach Sean McVay said that Adams (hamstring) won't have his 21-day practice window opened during Week 14, Greg Beacham of the Associated Press reports.",WR
 4428550,Omar Speights,Los Angeles Rams,Doubtful,2026-12-07T17:27Z,Knee - MCL,Sprain,Not Specified,2026-12-13,DOUBTFUL,doubtful,LB
