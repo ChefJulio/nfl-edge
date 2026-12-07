@@ -74,6 +74,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3043078,Derrick Henry,Baltimore Ravens,Active,2026-11-30T00:37Z,,,,,,Henry carried the ball 20 times for 83 yards and caught one of three targets for three yards in Sunday's 26-23 overtime loss to the Texans.,RB
 3126356,Marlon Humphrey,Baltimore Ravens,Active,2026-11-29T17:41Z,,,,,,"Humphrey is warming up with Ravens' starters at cornerback ahead of Sunday's matchup against the Texans, Jamison Hensley of ESPN.com reports.",CB
 5088338,Elijah Sarratt,Baltimore Ravens,Active,2026-11-29T17:00Z,,,,,,Sarratt (coach's decision) is inactive for Sunday's game against the Texans.,WR
+4379399,James Cook III,Buffalo Bills,Active,2026-12-07T00:44Z,,,,,,Cook turned 15 carries into 53 yards and a touchdown and caught both of his targets for 10 yards during the Bills' 26-24 loss to the Patriots on Sunday.,RB
+3918298,Josh Allen,Buffalo Bills,Active,2026-12-07T00:35Z,,,,,,"Allen completed 18 of 31 passes for 217 yards, two touchdowns and one interception and turned eight carries into 70 yards during the Bills' 26-24 loss to the Patriots on Sunday.",QB
 4259166,Terrel Bernard,Buffalo Bills,Questionable,2026-12-06T23:53Z,Hip,,,2026-12-06,QUESTIONABLE,Bernard (hip) is probable to return to Sunday's game against the Patriots.,LB
 4379778,Christian Benford,Buffalo Bills,Active,2026-12-06T20:21Z,,,,,,Benford (groin) is active for Sunday's game against the Patriots.,CB
 4684527,T.J. Sanders,Buffalo Bills,Out,2026-12-06T20:18Z,Shoulder,Not Specified,Not Specified,2026-12-13,INACTIVE,Sanders (shoulder) is inactive for Sunday's game against the Patriots.,DT
@@ -81,7 +83,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5076951,Jalon Kilgore,Buffalo Bills,Out,2026-12-06T19:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,S
 3915487,Mike Danna,Buffalo Bills,Out,2026-12-06T19:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,DE
 4869533,Jude Bowry,Buffalo Bills,Out,2026-12-06T19:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,OT
-4379399,James Cook III,Buffalo Bills,Active,2026-12-04T17:37Z,,,,,,"Cook (illness) returned to practice Friday, Matt Parrino of The Syracuse Post-Standard reports.",RB
 4242433,Joshua Palmer,Buffalo Bills,Injured Reserve,2026-12-02T19:21Z,Hamstring,Not Specified,Right,2026-12-13,IR,"Bills coach Joe Brady said Wednesday that Palmer (hamstring) will not practice this week and remains on injured reserve, Chris Brown of the Bills Radio Network reports.",WR
 4683153,Skyler Bell,Buffalo Bills,Active,2026-11-30T16:10Z,,,,,,,WR
 3127294,Greg Gaines,Buffalo Bills,Active,2026-11-30T16:10Z,,,,,,,DT
@@ -96,7 +97,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373678,Khalil Shakir,Buffalo Bills,Active,2026-11-27T05:43Z,,,,,,Shakir brought in three of six targets for 33 yards in the Bills' 13-10 in over the Chiefs on Thursday.,WR
 3915416,DJ Moore,Buffalo Bills,Active,2026-11-27T05:32Z,,,,,,Moore hauled in two of six targets for 15 yards in the Bills' 13-10 win over the Chiefs on Thursday.,WR
 4385690,Dalton Kincaid,Buffalo Bills,Active,2026-11-27T05:27Z,,,,,,Kincaid brought in both targets for 13 yards in the Bills' 13-10 loss to the Chiefs on Thursday.,TE
-3918298,Josh Allen,Buffalo Bills,Active,2026-11-27T04:58Z,,,,,,Allen completed 10 of 21 passes for 81 yards with no touchdowns and two interceptions and added seven carries for 43 yards in the Bills' 13-10 win over the Chiefs on Thursday.,QB
 4568624,Dorian Williams,Buffalo Bills,Active,2026-11-26T23:56Z,,,,,,Williams (calf) is active for Thursday's game against the Chiefs.,LB
 4428696,O'Cyrus Torrence,Buffalo Bills,Active,2026-11-26T23:53Z,,,,,,,G
 4870694,Monroe Freeling,Carolina Panthers,Active,2026-12-06T20:23Z,,,,,,"Freeling (knee) is active for Sunday's game against the Vikings, Darin Gantt of the Panthers' official site reports.",OT
@@ -149,6 +149,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685504,Sam Roush,Chicago Bears,Active,2026-11-27T19:32Z,,,,,,"Roush is likely to work as Chicago's top tight end for the next few weeks, as Courtney Cronin and Adam Schefter of ESPN report that Colston Loveland (knee) is considered week-to-week.",TE
 3948283,Stephen Carlson,Chicago Bears,Active,2026-11-27T01:39Z,,,,,,Carlson caught two of his four targets for 30 yards during Chicago's win over the Lions on Thursday.,TE
 2973405,Kalif Raymond,Chicago Bears,Active,2026-11-27T01:35Z,,,,,,Raymond caught three of his five targets for 20 yards during Chicago's win over the Lions on Thursday.,WR
+3116389,Samaje Perine,Cincinnati Bengals,Active,2026-12-07T00:32Z,,,,,,Perine rushed seven times for 17 yards and a touchdown while also losing a fumble during Sunday's 27-10 loss to the Browns.,RB
 3116164,Mike Gesicki,Cincinnati Bengals,Active,2026-12-07T00:18Z,,,,,,Gesicki caught his only target for 12 yards during Sunday's 27-10 loss to the Browns.,TE
 4362238,Chase Brown,Cincinnati Bengals,Active,2026-12-06T23:38Z,,,,,,Brown rushed four times for 26 yards and brought in four of five targets for 37 yards in the Bengals' 27-10 loss to the Browns on Sunday.,RB
 3915511,Joe Burrow,Cincinnati Bengals,Active,2026-12-06T22:07Z,,,,,,Burrow completed 24 of 46 passes for 306 yards with no touchdowns and one interception while rushing once for no gain in the Bengals' 27-10 loss to the Browns on Sunday.,QB
@@ -171,7 +172,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360234,Evan McPherson,Cincinnati Bengals,Active,2026-12-01T02:02Z,,,,,,McPherson made both of his two field-goal tries and one of his two extra-point attempts during Sunday's 19-9 win versus the Saints.,PK
 4429000,Myles Hinton,Cincinnati Bengals,Active,2026-11-30T16:12Z,,,,,,,OT
 4368003,Andrei Iosivas,Cincinnati Bengals,Active,2026-11-29T23:37Z,,,,,,Iosivas caught two of three targets for 51 yards in Sunday's 19-9 win over the Saints.,WR
-3116389,Samaje Perine,Cincinnati Bengals,Active,2026-11-29T23:30Z,,,,,,Perine carried the ball 14 times for 64 yards in Sunday's 19-9 win over the Saints.,RB
 4401811,Kyle Dugger,Cincinnati Bengals,Active,2026-11-26T03:40Z,,,,,,Dugger (quadriceps) was not listed on the Bengals' injury report Wednesday.,S
 4700712,Cam Grandy,Cincinnati Bengals,Active,2026-11-24T12:38Z,,,,,,,TE
 4685702,Quinshon Judkins,Cleveland Browns,Active,2026-12-07T00:07Z,,,,,,Judkins rushed 12 times for 57 yards and brought in two of three targets for 27 yards in the Browns' 27-10 win over the Bengals on Sunday.,RB
@@ -549,6 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427095,DeMario Douglas,New England Patriots,Active,2026-12-01T03:01Z,,,,,,Douglas caught two of three passes for 18 yards during the Patriots' 35-10 win over the Chargers on Sunday.,WR
 4431431,Corey Kiner,New England Patriots,Active,2026-12-01T02:54Z,,,,,,Kiner turned seven carries into 28 yards and returned two kickoffs for 53 yards during the Patriots' 35-10 win over the Chargers on Sunday.,RB
 4569923,Andy Borregales,New England Patriots,Active,2026-12-01T02:04Z,,,,,,Borregales made all five of his extra-point tries during the Patriots' 35-10 win over the Chargers on Sunday.,PK
+4880281,Jordyn Tyson,New Orleans Saints,Active,2026-12-07T00:41Z,,,,,,Tyson caught both of his targets for 38 yards during Sunday's 33-20 loss to the Packers.,WR
 3929645,Juwan Johnson,New Orleans Saints,Active,2026-12-07T00:23Z,,,,,,Johnson caught one of two targets for three yards during Sunday's 33-20 loss to the Packers.,TE
 4036131,Noah Fant,New Orleans Saints,Active,2026-12-06T23:36Z,,,,,,Fant caught three of four targets for 20 yards and a touchdown during the Saints' 33-20 loss to the Packers on Sunday.,TE
 4569559,Devaughn Vele,New Orleans Saints,Active,2026-12-06T23:20Z,,,,,,Vele caught three of five passes for 30 yards and a touchdown during the Saints' 33-20 loss to the Packers on Sunday.,WR
@@ -570,7 +571,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-01T02:20Z,,,,,,Smyth made his lone field-goal attempt during New Orleans' 19-9 loss versus the Bengals on Sunday.,PK
 4569682,Audric Estime,New Orleans Saints,Active,2026-11-30T16:07Z,,,,,,Estime carried six times for 21 yards and didn't draw a target while playing 29 of 71 snaps on offense in Sunday's 19-9 loss to the Bengals.,RB
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-11-30T04:22Z,,,,,,Kamara caught one pass for 13 yards on two targets in Sunday's 19-9 loss to the Bengals.,RB
-4880281,Jordyn Tyson,New Orleans Saints,Active,2026-11-29T23:13Z,,,,,,Tyson caught three of seven targets for 38 yards in Sunday's 19-9 loss to the Bengals.,WR
 4361370,Chris Olave,New Orleans Saints,Active,2026-11-29T22:22Z,,,,,,Olave caught seven of 11 targets for 129 yards in Sunday's 19-9 loss to the Bengals.,WR
 4775268,Mike Reid,New Orleans Saints,Active,2026-11-29T16:43Z,,,,,,,CB
 4241993,Pete Werner,New Orleans Saints,Active,2026-11-28T00:19Z,,,,,,Werner (hamstring) does not carry an official injury designation ahead of Sunday's game at Cincinnati.,LB
