@@ -99,6 +99,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3930086,Dawson Knox,Buffalo Bills,Active,2026-11-27T15:12Z,,,,,,Knox didn't catch his only target in Thursday's 13-10 win over the Chiefs.,TE
 4568624,Dorian Williams,Buffalo Bills,Active,2026-11-26T23:56Z,,,,,,Williams (calf) is active for Thursday's game against the Chiefs.,LB
 4428696,O'Cyrus Torrence,Buffalo Bills,Active,2026-11-26T23:53Z,,,,,,,G
+4372780,Tommy Tremble,Carolina Panthers,Active,2026-12-07T04:15Z,,,,,,Tremble caught four of five targets for 40 yards during Sunday's 30-17 loss to the Vikings.,TE
 4695883,Jalen Coker,Carolina Panthers,Active,2026-12-07T03:23Z,,,,,,Coker caught one of five targets for 10 yards during Sunday's 30-17 loss to Minnesota.,WR
 2576925,Darren Waller,Carolina Panthers,Active,2026-12-07T03:18Z,,,,,,Waller caught all three of his targets for 31 yards and a touchdown during Sunday's 30-17 loss to the Vikings.,TE
 4678008,Jonathon Brooks,Carolina Panthers,Active,2026-12-07T02:51Z,,,,,,Brooks rushed twice for four yards and caught both of his targets for four yards during Sunday's 30-17 loss to the Vikings.,RB
@@ -115,7 +116,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431077,TeRah Edwards,Carolina Panthers,Out,2026-12-06T20:08Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,DT
 4034948,Feleipe Franks,Carolina Panthers,Active,2026-12-06T20:08Z,,,,,,,TE
 4242975,Jaelan Phillips,Carolina Panthers,Active,2026-12-04T17:52Z,,,,,,,LB
-4372780,Tommy Tremble,Carolina Panthers,Active,2026-12-04T17:49Z,,,,,,Tremble (knee) doesn't have an injury designation for Sunday's game at Minnesota.,TE
 4036063,Patrick Jones II,Carolina Panthers,Active,2026-12-03T20:10Z,,,,,,"Jones (ankle) was a full participant in Thursday's practice, Joe Person of The Athletic reports.",LB
 4430034,Xavier Legette,Carolina Panthers,Injured Reserve,2026-12-02T19:59Z,Knee,Not Specified,Not Specified,2027-01-03,IR,"The Panthers placed Legette on injured reserve Wednesday due to a knee issue, Darin Gantt of the team's official site reports.",WR
 5151083,Will Lee III,Carolina Panthers,Active,2026-12-02T03:58Z,,,,,,Lee tallied eight tackles (five solo) and forced a fumble in Monday's 38-20 win against Tampa Bay.,CB
@@ -299,7 +299,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683643,Barryn Sorrell,Green Bay Packers,Active,2026-12-03T03:06Z,,,,,,"Sorrell (thumb) was a full participant at the Packers' practice Wednesday, Paul Bretl of the Wisconsin State Journal reports.",DE
 4569661,Jager Burton,Green Bay Packers,Active,2026-11-30T16:18Z,,,,,,,C
 4239947,Isaiah McDuffie,Green Bay Packers,Active,2026-11-29T19:27Z,,,,,,McDuffie logged nine tackles (four solo) in the Packers' 26-13 loss to the Rams on Wednesday.,LB
-4429693,Aireontae Ersery,Houston Texans,Questionable,2026-12-07T03:55Z,Groin,,,2026-12-13,QUESTIONABLE,"Ersery (groin) has been ruled out for the remainder of Sunday night's contest against the Steelers, Aaron Wilson of KPRC 2 Houston reports.",OT
+4035538,David Montgomery,Houston Texans,Active,2026-12-07T04:22Z,,,,,,Montgomery mustered 10 yards on seven carries and secured four of five targets for 29 yards during Sunday's 13-10 loss in Pittsburgh.,RB
+4258173,Nico Collins,Houston Texans,Active,2026-12-07T04:18Z,,,,,,Collins corralled three of seven targets for 15 yards during Sunday's 13-10 loss at Pittsburgh.,WR
+4429693,Aireontae Ersery,Houston Texans,Questionable,2026-12-07T03:55Z,Groin,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Ersery (groin) has been ruled out for the remainder of Sunday night's contest against the Steelers, Aaron Wilson of KPRC 2 Houston reports.",OT
 4366031,Tank Dell,Houston Texans,Active,2026-12-07T01:45Z,,,,,,"Dell (shoulder) has returned to Sunday night's contest against Pittsburgh, Adam Schefter of ESPN reports.",WR
 4372716,Nikko Remigio,Houston Texans,Out,2026-12-06T23:56Z,Concussion,Concussion,Not Specified,2026-12-13,INACTIVE,inactive,WR
 3121595,Braden Smith,Houston Texans,Out,2026-12-06T23:56Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,OT
@@ -315,7 +317,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4837286,Wade Woodaz,Houston Texans,Active,2026-12-05T02:28Z,,,,,,Woodaz (ankle) doesn't have an injury designation for Sunday night's game against the Steelers.,LB
 4685724,Will Anderson Jr.,Houston Texans,Active,2026-12-05T01:29Z,,,,,,Anderson (eye) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.,DE
 4362504,Brevin Jordan,Houston Texans,Active,2026-12-05T01:12Z,,,,,,Jordan (finger/foot) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.,TE
-4035538,David Montgomery,Houston Texans,Active,2026-12-04T22:25Z,,,,,,Montgomery (foot) was a full participant at Friday's practice and does not have an injury designation for Sunday's game against the Steelers.,RB
 4839498,Keylan Rutledge,Houston Texans,Active,2026-12-04T01:10Z,,,,,,Rutledge (neck/shoulder) was a full participant at the Texans' practice Thursday.,G
 4242227,Ed Ingram,Houston Texans,Active,2026-12-04T01:09Z,,,,,,Ingram (neck/shoulder) was a full participant at practice Thursday.,G
 4241394,Kenneth Murray Jr.,Houston Texans,Active,2026-12-03T02:50Z,,,,,,The Texans signed Murray to the active roster Wednesday.,LB
@@ -323,7 +324,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4695705,Marlin Klein,Houston Texans,Active,2026-12-01T03:56Z,,,,,,Klein caught his only target for 29 yards during Sunday's 26-23 overtime win against the Ravens.,TE
 4362478,Emari Demercado,Houston Texans,Active,2026-12-01T03:53Z,,,,,,Demercado logged one tackle (one solo) during Houston's overtime win over the Ravens on Sunday.,RB
 4686422,Xavier Hutchinson,Houston Texans,Active,2026-12-01T03:20Z,,,,,,Hutchinson caught one of his three targets for 11 yards in the Texans' 26-23 win over the Ravens on Sunday.,WR
-2971573,Ka'imi Fairbairn,Houston Texans,Active,2026-12-01T01:32Z,,,,,,Fairbairn converted four of five field-goal attempts and both PATs in Sunday's 26-23 overtime win over the Ravens.,PK
 5088571,Bryce Boettcher,Indianapolis Colts,Active,2026-12-02T03:32Z,,,,,,Boettcher recorded 10 tackles (three solo) during the Colts' 34-30 loss to the Giants on Sunday.,LB
 3863182,Jerry Tillery,Indianapolis Colts,Out,2026-12-01T12:40Z,Calf,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,DT
 4892240,Jalen Travis,Indianapolis Colts,Out,2026-12-01T12:40Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,out,OT
@@ -774,6 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426698,Tatum Bethune,Tennessee Titans,Active,2026-12-01T01:38Z,,,,,,"The Titans claimed Bethune off waivers from the 49ers on Monday, Jim Wyatt of the Titans' official site reports.",LB
 4426987,Brandon Crenshaw-Dickson,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,OT
 4429142,Nazir Stackhouse,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,DT
+3068267,Austin Ekeler,Washington Commanders,Active,2026-12-07T04:19Z,,,,,,Ekeler rushed twice for five yards and caught two of three targets for 27 yards during Sunday's 27-20 loss to the Titans.,RB
 4360635,Chig Okonkwo,Washington Commanders,Active,2026-12-06T22:01Z,,,,,,Okonkwo caught two of six targets for 12 yards in Sunday's 27-20 loss to the Titans.,TE
 4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-06T21:57Z,Ankle,Not Specified,Left,2026-12-13,QUESTIONABLE,"Daniels' is set to undergo additional testing on his left ankle, Tashan Reed of The Washington Post reports.",QB
 4567156,Treylon Burks,Washington Commanders,Active,2026-12-06T21:57Z,,,,,,Burks caught two of three targets for 76 yards in Sunday's 27-20 loss to the Titans.,WR
@@ -791,7 +792,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361090,Ale Kaho,Washington Commanders,Injured Reserve,2026-12-06T02:02Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,The Commanders placed Kaho (hamstring) on injured reserve Saturday.,LB
 4692796,Nick DeGennaro,Washington Commanders,Active,2026-12-06T00:39Z,,,,,,The Commanders elevated DeGennaro from the practice squad to the active roster Saturday.,WR
 4361577,Dyami Brown,Washington Commanders,Active,2026-12-05T21:28Z,,,,,,The Commanders activated Brown (calf) from injured reserve Saturday and removed his designation for Sunday's game in Tennessee.,WR
-3068267,Austin Ekeler,Washington Commanders,Active,2026-12-04T21:51Z,,,,,,"Ekeler (knee/ankle) doesn't have a designation for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports.",RB
 3042702,Andrew Wylie,Washington Commanders,Active,2026-12-03T21:33Z,,,,,,,G
 4262199,Sam Cosmi,Washington Commanders,Active,2026-12-03T21:32Z,,,,,,,G
 4361422,Odafe Oweh,Washington Commanders,Active,2026-12-03T21:32Z,,,,,,,LB
