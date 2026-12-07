@@ -124,6 +124,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683243,Mitchell Evans,Carolina Panthers,Active,2026-12-02T01:08Z,,,,,,Evans caught three of four targets for 19 yards and a touchdown in a 38-20 win over the Buccaneers on Monday Night Football.,TE
 4685350,Trevor Etienne,Carolina Panthers,Active,2026-12-02T00:55Z,,,,,,"Etienne rushed twice for minus-3 yards, returned three punts for 11 yards, returned one kickoff for 28 yards and lost a fumble during Monday's 38-20 win over Tampa Bay.",RB
 4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-01T20:12Z,Quadriceps,Strain,Not Specified,2026-12-13,IR,"Panthers head coach Dave Canales said Tuesday that he is hopeful that Horn (quadriceps) can return to practice soon, Alex Zietlow of The Charlotte Observer reports.",CB
+4685504,Sam Roush,Chicago Bears,Active,2026-12-07T04:31Z,,,,,,Roush failed to reel in either of his two targets during Sunday's 27-9 win over Jacksonville.,TE
 4685278,Luther Burden III,Chicago Bears,Active,2026-12-07T01:15Z,,,,,,Burden brought in five of six targets for 35 yards in the Bears' 27-9 win over the Jaguars on Sunday.,WR
 4869748,Zavion Thomas,Chicago Bears,Active,2026-12-06T23:17Z,,,,,,Thomas caught two of three targets for 39 yards and a touchdown and added 38 yards as a punt returner during Sunday's 27-9 win over the Jaguars.,WR
 4608686,Kyle Monangai,Chicago Bears,Active,2026-12-06T23:03Z,,,,,,Monangai rushed 12 times for 55 yards and secured his only target for 13 yards in the Bears' 27-9 win over the Jaguars on Sunday. He also fumbled once but recovered.,RB
@@ -147,7 +148,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916577,Cam Lewis,Chicago Bears,Active,2026-11-30T02:38Z,,,,,,Lewis finished with 10 total tackles (eight solo) in Thursday's 39-35 win over Detroit.,CB
 4036261,Devin Bush,Chicago Bears,Active,2026-11-30T02:29Z,,,,,,Bush finished with four total tackles (one solo) in Thursday's 39-35 win over Detroit.,LB
 4954445,Dillon Thieneman,Chicago Bears,Active,2026-11-30T02:23Z,,,,,,"Thieneman had seven tackles (five solo), one pass defended and one interception in Thursday's 39-35 victory over the Lions.",S
-4685504,Sam Roush,Chicago Bears,Active,2026-11-27T19:32Z,,,,,,"Roush is likely to work as Chicago's top tight end for the next few weeks, as Courtney Cronin and Adam Schefter of ESPN report that Colston Loveland (knee) is considered week-to-week.",TE
 3948283,Stephen Carlson,Chicago Bears,Active,2026-11-27T01:39Z,,,,,,Carlson caught two of his four targets for 30 yards during Chicago's win over the Lions on Thursday.,TE
 4368003,Andrei Iosivas,Cincinnati Bengals,Active,2026-12-07T01:02Z,,,,,,Iosivas caught three of six targets for 45 yards during Sunday's 27-10 loss to the Browns.,WR
 3116389,Samaje Perine,Cincinnati Bengals,Active,2026-12-07T00:32Z,,,,,,Perine rushed seven times for 17 yards and a touchdown while also losing a fumble during Sunday's 27-10 loss to the Browns.,RB
@@ -349,6 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-11-25T18:36Z,Heel,Not Specified,Left,2027-01-10,IR,"When addressing the press Wednesday, Pierce (heel) noted that the offseason procedure he underwent this past March was done because he was dealing with heel pain that impacted his Achilles, Kevin Bowen of 107.5 The Fan Indianapolis reports.",WR
 3051911,Carl Lawson,Indianapolis Colts,Active,2026-11-25T01:32Z,,,,,,Indianapolis signed Lawson from its practice squad to its 53-man roster Tuesday.,DE
 2971281,Pharaoh Brown,Indianapolis Colts,Active,2026-11-23T17:31Z,,,,,,Brown went without a target while playing eight of the Colts' 50 offensive snaps in Thursday's 26-3 loss to the Texans.,TE
+4879194,Josh Cameron,Jacksonville Jaguars,Active,2026-12-07T04:24Z,,,,,,Cameron caught two of six targets for 15 yards during Sunday's 27-9 loss to the Bears.,WR
 4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Active,2026-12-07T01:25Z,,,,,,Rodriguez rushed seven times for 17 yards and secured his only target for five yards in the Jaguars' 27-9 loss to the Bears on Sunday.,RB
 3916433,Jakobi Meyers,Jacksonville Jaguars,Active,2026-12-07T01:20Z,,,,,,Meyers brought in nine of 15 targets for 83 yards in the Jaguars' 27-9 loss to the Bears on Sunday.,WR
 2576336,Ameer Abdullah,Jacksonville Jaguars,Active,2026-12-07T01:11Z,,,,,,Abdullah rushed 12 times for 51 yards and caught both of his targets for 18 yards during Sunday's 27-9 loss to the Bears.,RB
@@ -369,7 +370,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242554,Walker Little,Jacksonville Jaguars,Injured Reserve,2026-12-05T02:42Z,Knee,Not Specified,Not Specified,2027-02-15,IR,The Jaguars placed Little (knee) on injured reserve Friday.,OT
 4426448,Jarrian Jones,Jacksonville Jaguars,Injured Reserve,2026-12-05T02:38Z,Knee - ACL,Surgery,Left,2027-02-15,IR,The Jaguars placed Jones on injured reserve Friday.,CB
 4244049,Quintin Morris,Jacksonville Jaguars,Active,2026-12-05T00:44Z,,,,,,Morris (ankle) does not carry an official injury designation ahead of Sunday's game at Chicago.,TE
-4879194,Josh Cameron,Jacksonville Jaguars,Active,2026-12-05T00:05Z,,,,,,"Cameron will have a larger role on offense against the Bears on Sunday due to the absence of Parker Washington (shoulder), John Oehser and John Shipley of the Jaguars' official site report.",WR
 4334300,Dennis Gardeck,Jacksonville Jaguars,Active,2026-12-03T21:00Z,,,,,,,LB
 4875266,B.J. Green II,Jacksonville Jaguars,Injured Reserve,2026-12-03T02:29Z,Forearm,Not Specified,Not Specified,2027-02-15,IR,Green (forearm) reverted to the Jaguars' injured reserve Wednesday.,DE
 4911851,LeQuint Allen Jr.,Jacksonville Jaguars,Active,2026-12-02T02:32Z,,,,,,Allen logged a one-yard carry and caught both of his targets for 10 yards during the Jaguars' 37-20 win over the Titans on Sunday.,RB
@@ -649,6 +649,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429731,Gabe Hall,Philadelphia Eagles,Active,2026-12-03T03:12Z,,,,,,Hall (wrist) was a full participant at the Eagles' practice Wednesday.,DT
 4241374,Grant Calcaterra,Philadelphia Eagles,Active,2026-11-30T16:33Z,,,,,,,TE
 4567123,Byron Young,Philadelphia Eagles,Active,2026-11-29T18:25Z,,,,,,Young registered nine tackles (five solo) during the Eagles' 39-38 win over the Cowboys on Thursday.,DT
+4569987,Jaylen Warren,Pittsburgh Steelers,Active,2026-12-07T04:30Z,,,,,,Warren tallied 18 carries for 63 yards and hauled in all three targets for 24 yards during Sunday's 13-10 win against the Texans.,RB
 4038815,Rico Dowdle,Pittsburgh Steelers,Questionable,2026-12-07T02:27Z,Concussion,Concussion,Not Specified,2026-12-14,QUESTIONABLE,"Dowdle (concussion) has been ruled out for the rest of Sunday night's contest versus Houston, Burt Lauten of the team's official website reports.",RB
 4361411,Pat Freiermuth,Pittsburgh Steelers,Active,2026-12-07T00:04Z,,,,,,"Freiermuth (illness) is listed as active Sunday against the Texans, Teresa Varley of the Steelers' official site reports.",TE
 4714771,Drew Allar,Pittsburgh Steelers,Out,2026-12-07T00:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-14,INACTIVE,Allar (coach's decision) is inactive but will serve as the Steelers' emergency third quarterback for Sunday night's matchup versus Houston.,QB
@@ -660,7 +661,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567979,Brandin Echols,Pittsburgh Steelers,Out,2026-12-07T00:00Z,Quadriceps,Not Specified,Not Specified,2026-12-14,INACTIVE,inactive,CB
 4431258,Gennings Dunker,Pittsburgh Steelers,Active,2026-12-05T20:54Z,,,,,,"The Steelers activated Dunker (knee) from injured reserve Saturday, Teresa Varley of the team's official site reports.",G
 4047650,DK Metcalf,Pittsburgh Steelers,Active,2026-12-04T20:14Z,,,,,,Metcalf (groin) does not have an injury designation for Sunday's game against the Texans.,WR
-4569987,Jaylen Warren,Pittsburgh Steelers,Active,2026-12-04T16:57Z,,,,,,"Warren (not injury-related/personal) was present for the portion of Friday's practice open to the media, Nick Farabaugh of Steelers Now reports.",RB
 3929846,DeShon Elliott,Pittsburgh Steelers,Injured Reserve,2026-12-03T19:46Z,Knee,Surgery,Not Specified,2027-02-15,IR,The Steelers placed Elliott (knee) on injured reserve Thursday.,S
 3116689,Cole Holcomb,Pittsburgh Steelers,Active,2026-12-03T03:08Z,,,,,,"Holcomb was not listed on Wednesday's injury report, Teresa Varley of the Steelers' official site reports.",LB
 4037333,Alex Highsmith,Pittsburgh Steelers,Active,2026-12-03T01:41Z,,,,,,"Highsmith (ankle) was a full participant at the Steelers' practice Wednesday, Teresa Varley of the team's official website reports.",LB
