@@ -224,6 +224,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426354,George Pickens,Dallas Cowboys,Active,2026-11-27T02:20Z,,,,,,Pickens caught five of nine targets for 67 yards in Thursday's 39-38 loss to the Eagles.,WR
 4241389,CeeDee Lamb,Dallas Cowboys,Active,2026-11-27T02:16Z,,,,,,Lamb caught seven of 11 targets for 134 yards in Thursday's 39-38 loss to the Eagles.,WR
 4361579,Javonte Williams,Dallas Cowboys,Active,2026-11-27T02:13Z,,,,,,Williams carried the ball 29 times for 101 yards and two touchdowns while catching all three of his targets for 22 yards and a third TD in Thursday's 39-38 loss to the Eagles.,RB
+4600981,Pat Bryant,Denver Broncos,Active,2026-12-07T02:28Z,,,,,,Bryant secured all eight targets for 115 yards and two touchdowns in the Broncos' 41-10 win over the Dolphins on Sunday.,WR
+4426338,Bo Nix,Denver Broncos,Active,2026-12-07T02:22Z,,,,,,Nix completed 23 of 27 passes for 258 yards with three touchdowns and no interceptions and two rushes for one yard in the Broncos' 41-10 win over the Dolphins on Sunday.,QB
 4702555,Jonah Coleman,Denver Broncos,Active,2026-12-07T01:30Z,,,,,,Coleman rushed 18 times for 90 yards and a touchdown and brought in his only target for three yards in the Broncos' 41-10 win over the Dolphins on Sunday.,RB
 4383440,Nate Adkins,Denver Broncos,Active,2026-12-06T21:55Z,,,,,,,TE
 4241820,Sam Ehlinger,Denver Broncos,Out,2026-12-06T19:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,Ehlinger (coach's decision) is inactive but will serve as the Broncos' emergency third quarterback against the Dolphins on Sunday.,QB
@@ -244,9 +246,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431280,Troy Franklin,Denver Broncos,Active,2026-11-29T02:00Z,,,,,,Franklin caught his lone target for one yard in Friday's loss to the Steelers.,WR
 2985659,Wil Lutz,Denver Broncos,Active,2026-11-29T01:55Z,,,,,,Lutz went 1-for-2 on field-goal attempts and didn't try an extra point in Friday's loss to the Steelers.,PK
 3051876,Evan Engram,Denver Broncos,Active,2026-11-28T21:45Z,,,,,,Engram failed to catch either of his two targets during the Broncos' 27-5 loss to the Steelers on Friday.,TE
-4600981,Pat Bryant,Denver Broncos,Active,2026-11-27T23:39Z,,,,,,Bryant caught four of seven targets for 42 yards in Friday's 27-5 loss to the Steelers.,WR
 3128429,Courtland Sutton,Denver Broncos,Active,2026-11-27T23:31Z,,,,,,Sutton caught one of eight targets for four yards in Friday's 27-5 loss to the Steelers.,WR
-4426338,Bo Nix,Denver Broncos,Active,2026-11-27T23:31Z,,,,,,"Nix completed 22 of 40 passes for 169 yards, no touchdowns and two interceptions in Friday's 27-5 loss to the Steelers. He also rushed once for seven yards and lost a fumble.",QB
 4372016,Jaylen Waddle,Denver Broncos,Active,2026-11-27T23:30Z,,,,,,Waddle caught five of eight targets for 53 yards in Friday's 27-5 loss to the Steelers.,WR
 4603189,Sai'vion Jones,Denver Broncos,Injured Reserve,2026-11-27T02:24Z,Hamstring,Not Specified,Not Specified,2026-12-25,IR,The Broncos placed Jones (hamstring) on injured reserve Thursday.,DE
 4912274,Sione Vaki,Detroit Lions,Active,2026-12-07T01:42Z,,,,,,Vaki rushed nine times for 50 yards while reeling in his only target for four yards during Sunday's 20-12 win over the Falcons.,RB
@@ -505,7 +505,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360569,Jordan Mason,Minnesota Vikings,Active,2026-12-07T01:29Z,,,,,,Mason turned 14 carries into 55 yards and one touchdown and didn't gather in either of his two targets during Sunday's 30-17 victory against the Panthers.,RB
 14880,Kirk Cousins,Minnesota Vikings,Active,2026-12-07T00:56Z,,,,,,"Cousins was 28-for-42 passing for 382 yards, two touchdowns and one interception while taking six carries for four yards during Sunday's 30-17 win versus the Panthers.",QB
 4262921,Justin Jefferson,Minnesota Vikings,Active,2026-12-07T00:50Z,,,,,,Jefferson reeled off 13 receptions for 219 yards and one touchdown on 19 targets during Sunday's 30-17 win against the Panthers.,WR
-3133487,Andrew Van Ginkel,Minnesota Vikings,Questionable,2026-12-06T23:30Z,Shoulder,,,2026-12-06,QUESTIONABLE,Van Ginkel (shoulder) is questionable to return to Sunday's contest against the Panthers.,LB
+3133487,Andrew Van Ginkel,Minnesota Vikings,Questionable,2026-12-06T23:30Z,Shoulder,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,Van Ginkel (shoulder) is questionable to return to Sunday's contest against the Panthers.,LB
 4430656,Myles Price,Minnesota Vikings,Out,2026-12-06T20:09Z,Groin,Not Specified,Not Specified,2026-12-10,INACTIVE,"Price (groin) is inactive for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports.",WR
 4361985,Christian Darrisaw,Minnesota Vikings,Active,2026-12-06T20:09Z,,,,,,"Darrisaw (shoulder) is active for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports.",OT
 2573079,Carson Wentz,Minnesota Vikings,Out,2026-12-06T20:07Z,Coach's Decision,Not Specified,Not Specified,2026-12-10,INACTIVE,"Wentz (coach's decision) is inactive but will serve as the emergency third quarterback Sunday against the Panthers, Craig Peters of the Vikings' official site reports.",QB
@@ -649,7 +649,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431574,Eli Stowers,Philadelphia Eagles,Active,2026-11-28T05:07Z,,,,,,Stowers wasn't targeted in Thursday's win over the Cowboys.,TE
 15835,Zach Ertz,Philadelphia Eagles,Active,2026-11-28T05:02Z,,,,,,Ertz wasn't targeted in Thursday's win over the Cowboys.,TE
 3052096,Johnny Mundt,Philadelphia Eagles,Active,2026-11-28T04:59Z,,,,,,Mundt wasn't targeted in Thursday's win over the Cowboys.,TE
-4038815,Rico Dowdle,Pittsburgh Steelers,Questionable,2026-12-07T02:10Z,Head,Not Specified,Not Specified,2026-12-06,QUESTIONABLE,"Dowdle (head) is questionable to return to Sunday night's contest against the Texans, Nick Farabaugh of PennLive.com reports.",RB
+4038815,Rico Dowdle,Pittsburgh Steelers,Questionable,2026-12-07T02:27Z,Concussion,Concussion,Not Specified,2026-12-14,QUESTIONABLE,"Dowdle (concussion) has been ruled out for the rest of Sunday night's contest versus Houston, Burt Lauten of the team's official website reports.",RB
 4361411,Pat Freiermuth,Pittsburgh Steelers,Active,2026-12-07T00:04Z,,,,,,"Freiermuth (illness) is listed as active Sunday against the Texans, Teresa Varley of the Steelers' official site reports.",TE
 4714771,Drew Allar,Pittsburgh Steelers,Out,2026-12-07T00:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-14,INACTIVE,Allar (coach's decision) is inactive but will serve as the Steelers' emergency third quarterback for Sunday night's matchup versus Houston.,QB
 4035687,Michael Pittman Jr.,Pittsburgh Steelers,Active,2026-12-07T00:02Z,,,,,,"Pittman (foot) is active for Sunday's game versus the Texans, Teresa Varley of the Steelers' official site reports.",WR
