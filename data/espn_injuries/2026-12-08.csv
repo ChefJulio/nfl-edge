@@ -210,8 +210,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426354,George Pickens,Dallas Cowboys,Active,2026-12-08T05:15Z,,,,,,Pickens brought in three of five targets for 23 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night.,WR
 2577417,Dak Prescott,Dallas Cowboys,Active,2026-12-08T05:06Z,,,,,,Prescott completed 16 of 24 passes for 193 yards with one touchdown and two interceptions and rushed four times for 21 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. He also lost a fumble.,QB
 3953687,Brandon Aubrey,Dallas Cowboys,Active,2026-12-08T05:05Z,,,,,,Aubrey made his lone field-goal try and his only extra-point attempt in Monday's loss to the Seahawks.,PK
-4361579,Javonte Williams,Dallas Cowboys,Active,2026-12-08T04:57Z,,,,,,Williams rushed 14 times for 32 yards and brought in all three targets for 14 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night.,RB
-4241389,CeeDee Lamb,Dallas Cowboys,Active,2026-12-08T04:46Z,,,,,,Lamb brought in five of nine targets for 99 yards and a touchdown in the Cowboys' 36-10 loss to the Seahawks on Monday night.,WR
+4361579,Javonte Williams,Dallas Cowboys,Questionable,2026-12-08T04:57Z,Ankle,,,2026-12-20,QUESTIONABLE,Williams rushed 14 times for 32 yards and brought in all three targets for 14 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night.,RB
+4241389,CeeDee Lamb,Dallas Cowboys,Questionable,2026-12-08T04:46Z,Ankle,,,2026-12-20,QUESTIONABLE,Lamb brought in five of nine targets for 99 yards and a touchdown in the Cowboys' 36-10 loss to the Seahawks on Monday night.,WR
 4367210,Otito Ogbonnia,Dallas Cowboys,Questionable,2026-12-08T02:36Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Ogbonnia (ankle) is questionable to return to Monday night's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",DT
 4685120,T.J. Bass,Dallas Cowboys,Injured Reserve,2026-12-08T01:09Z,Knee,Surgery,Left,2027-01-16,IR,The Cowboys placed Bass (knee) on injured reserve Monday.,G
 4870960,LT Overton,Dallas Cowboys,Injured Reserve,2026-12-08T01:06Z,Shoulder,Not Specified,Not Specified,2027-01-10,IR,The Cowboys placed Overton (shoulder) on injured reserve Monday.,DT
@@ -474,8 +474,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-02T20:17Z,,,,,,"Curl holds no injury designation ahead of Thursday night's matchup against the Chiefs, Sarah Barshop of ESPN.com reports.",S
 4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:43Z,,,,,,Avila (hamstring) was a full participant in practice Tuesday,G
 4250621,Kobie Turner,Los Angeles Rams,Active,2026-11-29T18:34Z,,,,,,Turner made three tackles (one solo) in the Rams' 26-13 win over the Packers on Wednesday.,DE
-4869579,Chris Johnson,Miami Dolphins,Injured Reserve,2026-12-08T22:28Z,Shoulder,Surgery,Left,2027-02-15,IR,Johnson (shoulder) was placed on injured reserve Tuesday.,CB
-4714379,Seydou Traore,Miami Dolphins,Injured Reserve,2026-12-08T21:24Z,Calf,Not Specified,Not Specified,2027-01-10,IR,ir,TE
+4714379,Seydou Traore,Miami Dolphins,Injured Reserve,2026-12-08T22:37Z,Calf,Not Specified,Not Specified,2027-01-10,IR,Traore (calf) was placed on injured reserve Tuesday.,TE
+4869579,Chris Johnson,Miami Dolphins,Injured Reserve,2026-12-08T22:28Z,Shoulder,Surgery,Left,2027-02-15,IR,The Dolphins placed Johnson (shoulder) on injured reserve Tuesday.,CB
 2977680,Bradley Pinion,Miami Dolphins,Injured Reserve,2026-12-08T21:21Z,Groin,Not Specified,Right,2027-01-10,IR,ir,P
 4430681,Jared Wayne,Miami Dolphins,Questionable,2026-12-08T12:17Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,WR
 4259804,Willie Gay Jr.,Miami Dolphins,Questionable,2026-12-08T12:17Z,Neck,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,LB
@@ -674,11 +674,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4693370,Riley Nowakowski,Pittsburgh Steelers,Active,2026-12-01T17:56Z,,,,,,Nowakowski recorded a tackle on special teams and played nine of the Steelers' 48 snaps on offense in Friday's 27-5 win over the Broncos.,FB
 4682980,Derrick Harmon,Pittsburgh Steelers,Injured Reserve,2026-12-01T17:40Z,Foot,Not Specified,Not Specified,2027-01-03,IR,"The Steelers placed Harmon (foot) on injured reserve Tuesday, Teresa Varley of the team's official site reports.",DT
 3932886,Sean Murphy-Bunting,Pittsburgh Steelers,Active,2026-11-30T16:34Z,,,,,,,CB
+4696211,Malik Mustapha,San Francisco 49ers,Injured Reserve,2026-12-08T23:22Z,Forearm,Surgery,Right,2027-01-10,IR,Mustapha (forearm) was placed on injured reserve Tuesday.,S
 5092959,Dominick Puni,San Francisco 49ers,Questionable,2026-12-08T12:17Z,Knee,Bruise,Not Specified,2026-12-13,QUESTIONABLE,questionable,G
 4696044,Kaelon Black,San Francisco 49ers,Active,2026-12-08T03:16Z,,,,,,Black carried the ball six times for 25 yards and caught his lone target for an additional six yards during San Francisco's win over the Giants on Sunday.,RB
 4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-12-08T01:42Z,,,,,,Pineiro made both field-goal tries and missed one of his four extra-point attempts in Sunday's 33-23 win over the Giants.,PK
 4686308,C.J. West,San Francisco 49ers,Out,2026-12-08T01:22Z,Knee - MCL,Sprain,Not Specified,2026-12-27,OUT,"San Francisco head coach Kyle Shanahan said that West (knee) is expected to miss 3-to-4 weeks after sustaining an MCL sprain in Sunday's 33-23 win over the Giants, Nick Wagoner of ESPN.com reports.",DT
-4696211,Malik Mustapha,San Francisco 49ers,Injured Reserve,2026-12-08T00:12Z,Forearm,Surgery,Right,2027-01-10,IR,"San Francisco head coach Kyle Shanahan said Monday that Mustapha (forearm) is expected to be sidelined for 4-to-6 weeks, David Lombardi of SFStandard.com reports.",S
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-07T23:13Z,Shoulder,Soreness,Not Specified,2026-12-13,QUESTIONABLE,"Head coach Kyle Shanahan said Monday that it's ""too early to tell"" if Samuel (shoulder) will practice this week, Nick Wagoner of ESPN reports.",WR
 4039029,Khalid Kareem,San Francisco 49ers,Active,2026-12-07T16:46Z,,,,,,,DE
 4685523,Ephesians Prysock,San Francisco 49ers,Active,2026-12-07T16:46Z,,,,,,,CB
