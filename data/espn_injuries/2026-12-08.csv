@@ -199,6 +199,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242208,Grant Delpit,Cleveland Browns,Active,2026-12-03T21:35Z,,,,,,"Delpit (quadriceps) was a full participant in practice Thursday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",S
 4712579,Dillon Bell,Cleveland Browns,Active,2026-12-01T20:51Z,,,,,,The Browns signed Bell off the Vikings' practice squad Tuesday.,WR
 3040471,Maliek Collins,Cleveland Browns,Active,2026-12-01T16:30Z,,,,,,"Collins recorded four tackles (two solo), including 2.0 sacks, in Sunday night's 16-13 loss to the Raiders.",DT
+5083754,Ryan Flournoy,Dallas Cowboys,Active,2026-12-08T05:54Z,,,,,,Flournoy brought in four of five targets for 30 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night.,WR
 4426354,George Pickens,Dallas Cowboys,Active,2026-12-08T05:15Z,,,,,,Pickens brought in three of five targets for 23 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night.,WR
 2577417,Dak Prescott,Dallas Cowboys,Active,2026-12-08T05:06Z,,,,,,Prescott completed 16 of 24 passes for 193 yards with one touchdown and two interceptions and rushed four times for 21 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. He also lost a fumble.,QB
 3953687,Brandon Aubrey,Dallas Cowboys,Active,2026-12-08T05:05Z,,,,,,Aubrey made his lone field-goal try and his only extra-point attempt in Monday's loss to the Seahawks.,PK
@@ -223,7 +224,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4240603,Malik Davis,Dallas Cowboys,Injured Reserve,2026-12-05T00:34Z,Hip,Surgery,Not Specified,2027-02-15,IR,"Davis is progressing in his recovery from the season-ending non-contact hip injury he suffered during practice back in September, Patrik Walker of the Cowboys' official site reports.",RB
 4383396,Hunter Luepke,Dallas Cowboys,Active,2026-12-01T17:05Z,,,,,,Luepke hauled in his lone target for a three-yard reception while playing 17 of the Cowboys' 77 snaps on offense in Thursday's 39-38 loss to the Eagles.,FB
 2980097,Jonathan Bullard,Dallas Cowboys,Active,2026-11-30T16:16Z,,,,,,,DT
-4870706,Caleb Downs,Dallas Cowboys,Active,2026-11-29T18:36Z,,,,,,Downs logged four tackles (two solo) and one pass defense during the Cowboys' 39-38 loss to the Eagles on Thursday.,S
 3911853,Adam Trautman,Denver Broncos,Active,2026-12-08T03:35Z,,,,,,Trautman failed to catch his only target during Sunday's 41-10 win over the Dolphins.,TE
 3051876,Evan Engram,Denver Broncos,Active,2026-12-08T03:21Z,,,,,,Engram didn't garner a target and added a one-yard rushing touchdown during Sunday's 41-10 win over Miami.,TE
 4686472,Marvin Mims Jr.,Denver Broncos,Active,2026-12-08T03:14Z,,,,,,Mims caught all three of his targets and rushed twice for a loss of 13 yards during Sunday's 41-10 win over the Dolphins.,WR
@@ -699,6 +699,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4565200,Upton Stout,San Francisco 49ers,Active,2026-12-04T22:36Z,,,,,,,CB
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-02T19:36Z,Ankle,Surgery,Left,2026-12-27,IR,"The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports.",WR
 4575665,Jacob Cowing,San Francisco 49ers,Active,2026-12-02T03:06Z,,,,,,Cowing didn't register a touch or target Sunday in a 20-17 victory versus Seattle. He called for a fair catch on all three of his punt-return chances.,WR
+4576297,AJ Barner,Seattle Seahawks,Active,2026-12-08T05:34Z,,,,,,Barner brought in one of two targets for 34 yards and rushed three times for two yards and two touchdowns in the Seahawks' 36-10 win over the Cowboys on Monday night.,TE
+4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-12-08T05:28Z,,,,,,Wilson rushed 14 times for 87 yards and brought in his only target for 15 yards in the Seahawks' 36-10 win over the Cowboys on Monday night.,RB
 3912547,Sam Darnold,Seattle Seahawks,Active,2026-12-08T05:23Z,,,,,,Darnold completed 10 of 14 passes for 137 yards with no touchdowns or interceptions and rushed once for eight yards in the Seahawks' 36-10 win over the Cowboys on Monday night.,QB
 2473037,Jason Myers,Seattle Seahawks,Active,2026-12-08T04:58Z,,,,,,Myers made all three of his field-goal attempts and went 3-for-4 on point-after tries Monday in the 36-10 win over Dallas.,PK
 4426385,Zach Charbonnet,Seattle Seahawks,Active,2026-12-08T04:54Z,,,,,,Charbonnet rushed 23 times for 111 yards and two touchdowns and brought in both targets for 14 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. He also committed a fumble that stayed with Seattle.,RB
@@ -709,7 +711,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685512,Jadarian Price,Seattle Seahawks,Out,2026-12-07T23:47Z,Knee - ACL,Surgery,Not Specified,2027-02-15,INACTIVE,inactive,RB
 3115312,Jarran Reed,Seattle Seahawks,Out,2026-12-07T23:47Z,Toe,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,DT
 4429211,Anthony Bradford,Seattle Seahawks,Out,2026-12-07T23:47Z,Knee,Surgery,Not Specified,2027-02-15,INACTIVE,inactive,G
-4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-12-07T15:36Z,,,,,,"Wilson could step in as the Seahawks' No. 2 running back behind Zach Charbonnet in Monday's game against the Cowboys after Jadarian Price (knee) sustained a season-ending ACL tear during Thursday's practice, Brady Henderson of ESPN.com reports.",RB
 3120358,Uchenna Nwosu,Seattle Seahawks,Active,2026-12-06T01:02Z,,,,,,"Nwosu (ankle) does not have an injury designation for Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-12-06T00:59Z,,,,,,"Lawrence (shoulder) does not have an injury designation ahead of Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-12-06T00:57Z,,,,,,"Jones (knee) does not carry an injury designation into Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
@@ -723,7 +724,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-12-03T00:15Z,,,,,,"The Seahawks signed Jones from the practice squad to the active roster Wednesday, John Boyle of the team's official site reports.",RB
 4243176,Brady Russell,Seattle Seahawks,Active,2026-12-02T15:39Z,,,,,,Russell played one of the Seahawks' 67 snaps on offense and 23 snaps on special teams in Sunday's 20-17 loss to the 49ers.,FB
 4372020,Josh Jobe,Seattle Seahawks,Active,2026-12-02T03:16Z,,,,,,Jobe registered six tackles (three solo) and an interception during the Seahawks' 20-17 loss to the 49ers on Sunday.,CB
-4432734,Jalen Milroe,Seattle Seahawks,Active,2026-12-01T22:33Z,,,,,,"Milroe will be QB No. 2 behind Sam Darnold, with Drew Lock (elbow) moved to injured reserve Tuesday, John Boyle of the Seahawks' official site reports.",QB
 3150744,Chase McLaughlin,Tampa Bay Buccaneers,Active,2026-12-08T01:27Z,,,,,,McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 20-12 win over the Chargers.,PK
 4248533,Josh Hayes,Tampa Bay Buccaneers,Active,2026-12-08T01:15Z,,,,,,The Buccaneers activated Hayes (knee) from injured reserve Monday.,CB
 4568024,Josh Williams,Tampa Bay Buccaneers,Active,2026-12-08T00:35Z,,,,,,"Williams reverted to the Buccaneers' practice squad Monday, per the NFL's transaction log.",RB
