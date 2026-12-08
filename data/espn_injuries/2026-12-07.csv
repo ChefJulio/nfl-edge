@@ -274,6 +274,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3915486,Tyler Conklin,Detroit Lions,Active,2026-11-28T04:45Z,,,,,,Conklin brought in his lone target for nine yards during Thursday's 39-35 loss to the Bears. He also recorded a tackle.,TE
 4242392,Brock Wright,Detroit Lions,Active,2026-11-28T04:41Z,,,,,,Wright did not catch his lone target during the Lions' 39-35 loss to the Bears on Thursday.,TE
 4383429,Jacob Saylors,Detroit Lions,Active,2026-11-28T04:35Z,,,,,,Saylors turned four kickoff returns into 108 yards during the Lions' 39-35 loss to the Bears on Thursday.,RB
+4431487,Savion Williams,Green Bay Packers,Active,2026-12-08T04:11Z,,,,,,Williams gained two yards on one run and caught his only target for 19 yards in Sunday's 33-20 win over the Saints.,WR
+3149687,Chris Brooks,Green Bay Packers,Active,2026-12-08T04:03Z,,,,,,Brooks carried twice for seven yards and caught one pass for 29 yards on two targets Sunday in the 33-20 win over New Orleans.,RB
 4869461,Trey Smack,Green Bay Packers,Active,2026-12-08T00:41Z,,,,,,Smack made all four of his field-goal attempts and each of his three extra-point tries during the Packers' 33-20 win over the Saints on Sunday.,PK
 4819231,Kaleb Johnson,Green Bay Packers,Active,2026-12-07T17:13Z,,,,,,Johnson rushed five times for 12 yards in Sunday's 33-20 win over the Saints.,RB
 4360887,Donovan Jennings,Green Bay Packers,Active,2026-12-07T16:19Z,,,,,,,G
@@ -297,8 +299,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429023,MarShawn Lloyd,Green Bay Packers,Active,2026-12-06T17:06Z,,,,,,"Lloyd (coach's decision) is a inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",RB
 4259762,Jonathan Ford,Green Bay Packers,Injured Reserve,2026-12-06T02:29Z,Calf,Not Specified,Not Specified,2026-12-13,IR-R,Ford (calf) has been downgraded to out for Sunday's game against the Saints.,DT
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-05T01:30Z,,,,,,Parsons (knee) doesn't have an injury designation for Sunday's game against the Saints.,DE
-4820574,Chris McClellan,Green Bay Packers,Active,2026-12-04T22:25Z,,,,,,,DT
-4683643,Barryn Sorrell,Green Bay Packers,Active,2026-12-03T03:06Z,,,,,,"Sorrell (thumb) was a full participant at the Packers' practice Wednesday, Paul Bretl of the Wisconsin State Journal reports.",DE
 2971573,Ka'imi Fairbairn,Houston Texans,Active,2026-12-08T01:53Z,,,,,,Fairbairn went 1-for-2 on field-goal attempts and made his lone extra-point try during Sunday's 13-10 loss to the Steelers.,PK
 4695705,Marlin Klein,Houston Texans,Active,2026-12-07T18:31Z,,,,,,Klein caught both of his targets for 12 yards and a touchdown in Sunday night's 13-10 loss to the Steelers.,TE
 3117256,Dalton Schultz,Houston Texans,Active,2026-12-07T18:27Z,,,,,,Schultz caught one pass for five yards on two targets in Sunday night's 13-10 loss to the Steelers.,TE
@@ -474,6 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-02T20:17Z,,,,,,"Curl holds no injury designation ahead of Thursday night's matchup against the Chiefs, Sarah Barshop of ESPN.com reports.",S
 4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:43Z,,,,,,Avila (hamstring) was a full participant in practice Tuesday,G
 4250621,Kobie Turner,Los Angeles Rams,Active,2026-11-29T18:34Z,,,,,,Turner made three tackles (one solo) in the Rams' 26-13 win over the Packers on Wednesday.,DE
+4685307,Kevin Coleman Jr.,Miami Dolphins,Active,2026-12-08T03:57Z,,,,,,Coleman caught two of his three targets for 19 yards in the Dolphins' 41-10 loss to the Broncos on Sunday.,WR
 4685246,Kaytron Allen,Miami Dolphins,Active,2026-12-08T03:54Z,,,,,,Allen rushed four times for 20 yards and caught his sole target for one yard in the Dolphins' 41-10 loss to the Broncos on Sunday.,RB
 4682745,Jaylen Wright,Miami Dolphins,Active,2026-12-08T03:40Z,,,,,,"Wright rushed four times for one yard, caught two of his three targets for three yards and returned four kicks for 89 yards in the Dolphins' 41-10 loss to the Broncos on Sunday.",RB
 3051909,Daniel Carlson,Miami Dolphins,Active,2026-12-08T01:56Z,,,,,,Carlson made his lone field-goal attempt and his only extra-point try during the Dolphins' 41-10 loss to the Broncos on Sunday.,PK
@@ -498,7 +499,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4566094,Jacob Rodriguez,Miami Dolphins,Active,2026-12-05T00:59Z,,,,,,"Rodriguez (hand) does not have an injury designation heading into Sunday's game against the Broncos, David Furones of the South Florida Sun Sentinel reports.",LB
 4432730,Jason Marshall Jr.,Miami Dolphins,Active,2026-12-05T00:55Z,,,,,,"Marshall (shoulder) does not have an injury designation ahead of Sunday's game against Denver, David Furones of the South Florida Sun Sentinel reports.",CB
 4869579,Chris Johnson,Miami Dolphins,Active,2026-12-05T00:51Z,,,,,,"Johnson (toe) does not carry an injury designation into Sunday's game against the Broncos, David Furones of the South Florida Sun Sentinel reports.",CB
-4567225,Jaylin Simpson,Miami Dolphins,Active,2026-12-04T21:43Z,,,,,,,S
 3917315,Kyler Murray,Minnesota Vikings,Active,2026-12-08T03:56Z,,,,,,Murray did not appear in Sunday's 30-17 win over the Panthers.,QB
 4567104,Will Reichard,Minnesota Vikings,Active,2026-12-08T01:13Z,,,,,,Reichard went 3-for-4 on field-goal attempts and made all three of his PATs during Sunday's 30-17 win over Carolina.,PK
 3133487,Andrew Van Ginkel,Minnesota Vikings,Questionable,2026-12-08T00:21Z,Shoulder,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,Van Ginkel (shoulder) did not participate in Monday's estimated practice.,LB
