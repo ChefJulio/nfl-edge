@@ -1,4 +1,5 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
+4426844,Elijah Higgins,Arizona Cardinals,Active,2026-12-08T04:23Z,,,,,,Higgins didn't receive a target or a touch in Sunday's 39-38 victory over Philadelphia.,TE
 4363538,Chad Ryland,Arizona Cardinals,Active,2026-12-08T01:21Z,,,,,,Ryland made all four field goals and three extra-point tries in Sunday's 39-38 win over Philadelphia.,PK
 4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-12-07T22:02Z,Ankle,Sprain,Right,2026-12-20,IR-R,"Head coach Mike LaFleur said Monday that Love is ""looking good"" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",RB
 4430841,Carson Beck,Arizona Cardinals,Out,2026-12-07T22:00Z,Back,Spasms,Not Specified,2026-12-20,QUESTIONABLE,"Cardinals coach Mike LaFleur reiterated Monday that Beck (back) should return to the lineup following the team's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",QB
@@ -21,7 +22,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4040983,Mack Wilson Sr.,Arizona Cardinals,Active,2026-12-02T03:06Z,,,,,,Wilson recorded five tackles (four solo) and an interception during the Cardinals' 27-17 loss to the Commanders on Sunday.,LB
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-02T02:58Z,,,,,,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.,S
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
-4426844,Elijah Higgins,Arizona Cardinals,Active,2026-12-01T05:24Z,,,,,,Higgins failed to catch any of his three targets in Sunday's 27-17 loss to the Commanders.,TE
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
 4363408,Starling Thomas V,Arizona Cardinals,Active,2026-11-30T16:07Z,,,,,,,CB
 4870612,Zachariah Branch,Atlanta Falcons,Active,2026-12-08T03:12Z,,,,,,Branch caught two of his five targets for 14 yards during Atlanta's loss to the Lions on Sunday.,WR
@@ -99,6 +99,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4688552,Keleki Latu,Buffalo Bills,Active,2026-11-28T05:09Z,,,,,,"Latu played 18 snaps (seven on offense, 11 on special teams) but didn't show up in the box score otherwise during Thursday's 13-10 win over Kansas City.",TE
 4568624,Dorian Williams,Buffalo Bills,Active,2026-11-26T23:56Z,,,,,,Williams (calf) is active for Thursday's game against the Chiefs.,LB
 4428696,O'Cyrus Torrence,Buffalo Bills,Active,2026-11-26T23:53Z,,,,,,,G
+4683243,Mitchell Evans,Carolina Panthers,Active,2026-12-08T04:30Z,,,,,,Evans caught both of his targets for 27 yards Sunday in the loss to Minnesota.,TE
 4568263,Ryan Fitzgerald,Carolina Panthers,Active,2026-12-08T02:15Z,,,,,,Fitzgerald made his only field-goal try during Sunday's 30-17 loss to the Vikings.,PK
 4874515,Sam Hecht,Carolina Panthers,Active,2026-12-07T16:09Z,,,,,,,C
 4602967,Aaron Hall,Carolina Panthers,Active,2026-12-07T16:09Z,,,,,,,DT
@@ -121,7 +122,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430034,Xavier Legette,Carolina Panthers,Injured Reserve,2026-12-02T19:59Z,Knee,Not Specified,Not Specified,2027-01-03,IR,"The Panthers placed Legette on injured reserve Wednesday due to a knee issue, Darin Gantt of the team's official site reports.",WR
 5151083,Will Lee III,Carolina Panthers,Active,2026-12-02T03:58Z,,,,,,Lee tallied eight tackles (five solo) and forced a fumble in Monday's 38-20 win against Tampa Bay.,CB
 4567096,John Metchie III,Carolina Panthers,Active,2026-12-02T01:30Z,,,,,,Metchie caught his only target for five yards Monday in a 38-20 win over the Buccaneers.,WR
-4683243,Mitchell Evans,Carolina Panthers,Active,2026-12-02T01:08Z,,,,,,Evans caught three of four targets for 19 yards and a touchdown in a 38-20 win over the Buccaneers on Monday Night Football.,TE
 4685350,Trevor Etienne,Carolina Panthers,Active,2026-12-02T00:55Z,,,,,,"Etienne rushed twice for minus-3 yards, returned three punts for 11 yards, returned one kickoff for 28 yards and lost a fumble during Monday's 38-20 win over Tampa Bay.",RB
 4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-01T20:12Z,Quadriceps,Strain,Not Specified,2026-12-13,IR,"Panthers head coach Dave Canales said Tuesday that he is hopeful that Horn (quadriceps) can return to practice soon, Alex Zietlow of The Charlotte Observer reports.",CB
 17427,Cairo Santos,Chicago Bears,Active,2026-12-08T01:39Z,,,,,,Santos went 2-for-3 on field-goal tries and made all three of his PATs during Sunday's 27-9 win over the Jaguars.,PK
@@ -199,7 +199,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242208,Grant Delpit,Cleveland Browns,Active,2026-12-03T21:35Z,,,,,,"Delpit (quadriceps) was a full participant in practice Thursday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",S
 4712579,Dillon Bell,Cleveland Browns,Active,2026-12-01T20:51Z,,,,,,The Browns signed Bell off the Vikings' practice squad Tuesday.,WR
 3040471,Maliek Collins,Cleveland Browns,Active,2026-12-01T16:30Z,,,,,,"Collins recorded four tackles (two solo), including 2.0 sacks, in Sunday night's 16-13 loss to the Raiders.",DT
-4367210,Otito Ogbonnia,Dallas Cowboys,Questionable,2026-12-08T02:36Z,Ankle,,,2026-12-07,QUESTIONABLE,"Ogbonnia (ankle) is questionable to return to Monday night's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",DT
+4367210,Otito Ogbonnia,Dallas Cowboys,Questionable,2026-12-08T02:36Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Ogbonnia (ankle) is questionable to return to Monday night's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",DT
 4685120,T.J. Bass,Dallas Cowboys,Injured Reserve,2026-12-08T01:09Z,Knee,Surgery,Left,2027-01-16,IR,The Cowboys placed Bass (knee) on injured reserve Monday.,G
 4870960,LT Overton,Dallas Cowboys,Injured Reserve,2026-12-08T01:06Z,Shoulder,Not Specified,Not Specified,2027-01-10,IR,The Cowboys (shoulder) placed Overton on injured reserve Monday.,DT
 4685263,Tyler Booker,Dallas Cowboys,Active,2026-12-08T00:06Z,,,,,,"Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",G
@@ -452,7 +452,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428550,Omar Speights,Los Angeles Rams,Doubtful,2026-12-08T01:00Z,Knee - MCL,Sprain,Not Specified,2026-12-13,DOUBTFUL,"Speights (knee) will probably not practice during Week 14 prep, Adam Grosbard of The Orange County Register reported Monday.",LB
 3052180,Coleman Shelton,Los Angeles Rams,Out,2026-12-08T00:57Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Head coach Sean McVay told reporters Monday that he expects Shelton (hamstring) to return to practice during Week 14 prep, Greg Beacham of the Associated Press reports.",C
 5125875,Ethan Evans,Los Angeles Rams,Out,2026-12-08T00:45Z,Kneecap,Dislocated,Not Specified,2027-01-10,OUT,"The Rams placed Evans (kneecap) on injured reserve Monday, Adam Grosbard of The Orange County Register reports.",P
-4430737,Kyren Williams,Los Angeles Rams,Questionable,2026-12-07T18:28Z,Toe,,,2026-12-13,QUESTIONABLE,"When asked whether Williams' toe injury is affecting the plays the Rams can call for him or how much the running back is is able to play, coach Sean McVay acknowledged Monday that the issue has ""limited the overall workload"" he's handled, Stu Jackson of the team's official site reports.",RB
+4430737,Kyren Williams,Los Angeles Rams,Questionable,2026-12-07T18:28Z,Toe,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"When asked whether Williams' toe injury is affecting the plays the Rams can call for him or how much the running back is able to play, head coach Sean McVay acknowledged Monday that the issue has ""limited the overall workload"" the running back has handled, Stu Jackson of the team's official site rep",RB
 3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-07T17:37Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Rams head coach Sean McVay said that he expects Garrett (hamstrings) to play Sunday against the 49ers, though the team plans on taking a day-by-day approach with him during Week 14 prep, Adam Grosbard of The Orange County Register reports.",DE
 16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-07T17:30Z,Hamstring,Surgery,Left,2026-12-20,IR,"Rams head coach Sean McVay said that Adams (hamstring) won't have his 21-day practice window opened during Week 14, Greg Beacham of the Associated Press reports.",WR
 4598574,Darryl Peterson III,Los Angeles Rams,Active,2026-12-07T16:31Z,,,,,,,LB
@@ -524,6 +524,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4259252,James Pierre,Minnesota Vikings,Active,2026-12-01T20:49Z,,,,,,Pierre recorded seven tackles (five solo) and an interception on two pass breakups in Sunday's 28-14 win over the Falcons.,CB
 4878695,Max Bredeson,Minnesota Vikings,Active,2026-12-01T17:47Z,,,,,,Bredeson played 16 of the Vikings' 64 snaps on offense and went without a carry or target in Sunday's 28-14 win over the Falcons.,FB
 4708049,Gavin Bartholomew,Minnesota Vikings,Active,2026-12-01T04:43Z,,,,,,Bartholomew wasn't targeted in Sunday's 28-14 win over the Falcons.,TE
+4431431,Corey Kiner,New England Patriots,Active,2026-12-08T04:37Z,,,,,,Kiner finished with six carries for 16 yards and didn't log a passing target in Sunday's 26-24 win over Buffalo. He also returned one kickoff for 25 yards.,RB
 4241720,Marcus Jones,New England Patriots,Questionable,2026-12-08T02:06Z,Ankle,,,2026-12-10,QUESTIONABLE,Jones (ankle) was a limited participant in Monday's walkthrough practice.,CB
 4245273,Christian Elliss,New England Patriots,Questionable,2026-12-08T02:00Z,Foot,,,2026-12-10,QUESTIONABLE,Elliss (foot) was a limited participant in Monday's walkthrough practice.,LB
 4569923,Andy Borregales,New England Patriots,Active,2026-12-08T00:55Z,,,,,,Borregales made all four of his field goal tries while converting on both extra-point attempts in Sunday's 26-24 win over Buffalo.,PK
@@ -548,7 +549,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4599198,Jared Wilson,New England Patriots,Active,2026-12-06T20:00Z,,,,,,,C
 4047646,A.J. Brown,New England Patriots,Injured Reserve,2026-12-03T15:32Z,Hamstring,Not Specified,Not Specified,2026-12-27,IR,"Patriots head coach Mike Vrabel was non-committal Wednesday when asked if Brown (hamstring) will return from injured reserve this season. ""We'll have to make decisions on that and see where he is and weigh who we feel can help us here down the stretch,"" Vrabel said.",WR
 4428394,Walter Rouse,New England Patriots,Active,2026-12-03T03:07Z,,,,,,Rouse was not listed on Wednesday's injury report.,OL
-4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-02T18:44Z,Illness,Not Specified,Not Specified,2026-12-21,IR,"Patriots head coach Mike Vrabel said Wednesday that Henderson (illness) is ""doing good"" and has been in the Patriots facility attending meetings and working out, Mark Daniels of MassLive.com reports.",RB
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-12-08T02:55Z,,,,,,Kamara rushed once for a loss of three yards and caught his only target for eight yards during Sunday's 33-20 loss to the Packers.,RB
 4257580,Christian Braswell,New Orleans Saints,Active,2026-12-08T01:12Z,,,,,,The Saints signed Braswell from the Eagles' practice squad to the active roster Monday.,CB
 5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-08T00:48Z,,,,,,Smyth made both of his field-goal attempts and both of his extra-point tries during the Saints' 33-20 loss to the Packers on Sunday.,PK
@@ -699,6 +699,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4565200,Upton Stout,San Francisco 49ers,Active,2026-12-04T22:36Z,,,,,,,CB
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-02T19:36Z,Ankle,Surgery,Left,2026-12-27,IR,"The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports.",WR
 4575665,Jacob Cowing,San Francisco 49ers,Active,2026-12-02T03:06Z,,,,,,Cowing didn't register a touch or target Sunday in a 20-17 victory versus Seattle. He called for a fair catch on all three of his punt-return chances.,WR
+4430878,Jaxon Smith-Njigba,Seattle Seahawks,Active,2026-12-08T04:39Z,,,,,,Smith-Njigba brought in two of three targets for 32 yards in the Seahawks' 36-10 win over the Cowboys on Monday night.,WR
 3059989,Nick Mullens,Seattle Seahawks,Out,2026-12-08T00:02Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,Mullens (coach's decision) is inactive for Monday's game against Dallas but will serve as the emergency quarterback.,QB
 4245171,Abraham Lucas,Seattle Seahawks,Out,2026-12-07T23:47Z,Ankle,Sprain,Not Specified,2026-12-13,INACTIVE,inactive,OT
 4427843,Chase Lundt,Seattle Seahawks,Out,2026-12-07T23:47Z,Coach's Decision,Not Specified,Not Specified,2026-12-13,INACTIVE,inactive,OT
@@ -723,7 +724,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2473037,Jason Myers,Seattle Seahawks,Active,2026-12-01T02:00Z,,,,,,Myers made his lone field-goal attempt and both PATs in Sunday's 20-17 loss to the 49ers.,PK
 3912547,Sam Darnold,Seattle Seahawks,Active,2026-11-30T23:11Z,,,,,,"Head coach Mike Macdonald said Monday that Darnold remains the Seahawks' starting quarterback, Curtis Crabtree of Fox 13 Seattle reports.",QB
 4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-11-30T05:30Z,,,,,,Shaheed failed to catch his lone target in Sunday's 20-17 loss to the 49ers. He added 96 yards on four kick returns and 45 yards on four punt returns while logging one fumble that was recovered by Seattle.,WR
-4576297,AJ Barner,Seattle Seahawks,Active,2026-11-30T05:26Z,,,,,,Barner caught four of six targets for 16 yards in Sunday's 20-17 loss to the 49ers.,TE
 3150744,Chase McLaughlin,Tampa Bay Buccaneers,Active,2026-12-08T01:27Z,,,,,,McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 20-12 win over the Chargers.,PK
 4248533,Josh Hayes,Tampa Bay Buccaneers,Active,2026-12-08T01:15Z,,,,,,The Buccaneers activated Hayes (knee) from injured reserve Monday.,CB
 4568024,Josh Williams,Tampa Bay Buccaneers,Active,2026-12-08T00:35Z,,,,,,"Williams reverted to the Buccaneers' practice squad Monday, per the NFL's transaction log.",RB
