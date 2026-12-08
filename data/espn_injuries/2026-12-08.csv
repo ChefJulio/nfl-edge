@@ -101,7 +101,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4568624,Dorian Williams,Buffalo Bills,Active,2026-11-26T23:56Z,,,,,,Williams (calf) is active for Thursday's game against the Chiefs.,LB
 4360763,Brycen Tremayne,Carolina Panthers,Active,2026-12-08T16:22Z,,,,,,Tremayne failed to haul in his lone target while playing four of the Panthers' 58 snaps on offense in Sunday's 30-17 loss to the Vikings.,WR
 4683243,Mitchell Evans,Carolina Panthers,Active,2026-12-08T04:30Z,,,,,,Evans caught both of his targets for 27 yards Sunday in the loss to Minnesota.,TE
-4568263,Ryan Fitzgerald,Carolina Panthers,Active,2026-12-08T02:15Z,,,,,,Fitzgerald made his only field-goal try during Sunday's 30-17 loss to the Vikings.,PK
+4568263,Ryan Fitzgerald,Carolina Panthers,Active,2026-12-08T02:15Z,,,,,,Fitzgerald made his only field-goal try and didn't attempt an extra point during Sunday's 30-17 loss to the Vikings.,PK
 4874515,Sam Hecht,Carolina Panthers,Active,2026-12-07T16:09Z,,,,,,,C
 4602967,Aaron Hall,Carolina Panthers,Active,2026-12-07T16:09Z,,,,,,,DT
 4431077,TeRah Edwards,Carolina Panthers,Active,2026-12-07T16:09Z,,,,,,,DT
@@ -281,7 +281,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4819231,Kaleb Johnson,Green Bay Packers,Active,2026-12-07T17:13Z,,,,,,Johnson rushed five times for 12 yards in Sunday's 33-20 win over the Saints.,RB
 4360887,Donovan Jennings,Green Bay Packers,Active,2026-12-07T16:19Z,,,,,,,G
 4240677,Jordon Riley,Green Bay Packers,Active,2026-12-07T16:19Z,,,,,,,DT
-4240090,Mekhi Becton,Green Bay Packers,Active,2026-12-07T16:19Z,,,,,,,G
 4258206,Benjamin St-Juste,Green Bay Packers,Active,2026-12-07T16:19Z,,,,,,,CB
 4572680,Tucker Kraft,Green Bay Packers,Active,2026-12-07T01:15Z,,,,,,Kraft caught both of his targets for 17 yards in Sunday's 33-20 win over New Orleans.,TE
 4047365,Josh Jacobs,Green Bay Packers,Active,2026-12-07T01:12Z,,,,,,Jacobs carried the ball 18 times for 69 yards and caught three of four targets for eight yards in Sunday's 33-20 win over the Saints.,RB
@@ -299,6 +298,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429023,MarShawn Lloyd,Green Bay Packers,Active,2026-12-06T17:06Z,,,,,,"Lloyd (coach's decision) is a inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",RB
 4259762,Jonathan Ford,Green Bay Packers,Injured Reserve,2026-12-06T02:29Z,Calf,Not Specified,Not Specified,2026-12-13,IR-R,Ford (calf) has been downgraded to out for Sunday's game against the Saints.,DT
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-05T01:30Z,,,,,,Parsons (knee) doesn't have an injury designation for Sunday's game against the Saints.,DE
+4820574,Chris McClellan,Green Bay Packers,Active,2026-12-04T22:25Z,,,,,,,DT
+4362478,Emari Demercado,Houston Texans,Active,2026-12-08T21:13Z,,,,,,Demercado logged three special teams and one offensive snap in Houston's 13-10 loss to the Steelers on Sunday.,RB
 4429693,Aireontae Ersery,Houston Texans,Questionable,2026-12-08T19:54Z,Groin,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Ersery suffered a Grade 2 groin strain Sunday against the Steelers, Jeremy Fowler of ESPN.com reports Tuesday.",OT
 4372716,Nikko Remigio,Houston Texans,Questionable,2026-12-08T12:17Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,questionable,WR
 4033812,Jake Hansen,Houston Texans,Questionable,2026-12-08T12:17Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,LB
@@ -323,7 +324,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685724,Will Anderson Jr.,Houston Texans,Active,2026-12-05T01:29Z,,,,,,Anderson (eye) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.,DE
 4362504,Brevin Jordan,Houston Texans,Active,2026-12-05T01:12Z,,,,,,Jordan (finger/foot) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.,TE
 4839498,Keylan Rutledge,Houston Texans,Active,2026-12-04T01:10Z,,,,,,Rutledge (neck/shoulder) was a full participant at the Texans' practice Thursday.,G
-4242227,Ed Ingram,Houston Texans,Active,2026-12-04T01:09Z,,,,,,Ingram (neck/shoulder) was a full participant at practice Thursday.,G
 3863182,Jerry Tillery,Indianapolis Colts,Questionable,2026-12-08T12:17Z,Calf,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 4892240,Jalen Travis,Indianapolis Colts,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4037361,Charvarius Ward,Indianapolis Colts,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,CB
@@ -474,9 +474,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-02T20:17Z,,,,,,"Curl holds no injury designation ahead of Thursday night's matchup against the Chiefs, Sarah Barshop of ESPN.com reports.",S
 4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:43Z,,,,,,Avila (hamstring) was a full participant in practice Tuesday,G
 4250621,Kobie Turner,Los Angeles Rams,Active,2026-11-29T18:34Z,,,,,,Turner made three tackles (one solo) in the Rams' 26-13 win over the Packers on Wednesday.,DE
-4869579,Chris Johnson,Miami Dolphins,Out,2026-12-08T20:46Z,Shoulder,Not Specified,Not Specified,2027-02-15,OUT,out,CB
+4714379,Seydou Traore,Miami Dolphins,Injured Reserve,2026-12-08T21:24Z,Calf,Not Specified,Not Specified,2027-01-10,IR,ir,TE
+2977680,Bradley Pinion,Miami Dolphins,Injured Reserve,2026-12-08T21:21Z,Groin,Not Specified,Right,2027-01-10,IR,ir,P
+4869579,Chris Johnson,Miami Dolphins,Injured Reserve,2026-12-08T20:55Z,Shoulder,Surgery,Left,2027-02-15,IR,"Johnson underwent an MRI Monday that confirmed he suffered a season-ending shoulder injury in Week 13 versus Denver, Barry Jackson of the Miami Herald reports.",CB
 4430681,Jared Wayne,Miami Dolphins,Questionable,2026-12-08T12:17Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,WR
-2977680,Bradley Pinion,Miami Dolphins,Questionable,2026-12-08T12:17Z,Groin,Not Specified,Right,2026-12-13,QUESTIONABLE,questionable,P
 4259804,Willie Gay Jr.,Miami Dolphins,Questionable,2026-12-08T12:17Z,Neck,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,LB
 4271632,Austin Jackson,Miami Dolphins,Questionable,2026-12-08T12:17Z,Elbow,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4360488,JuJu Brents,Miami Dolphins,Questionable,2026-12-08T12:17Z,Neck,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,CB
@@ -484,8 +485,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685246,Kaytron Allen,Miami Dolphins,Active,2026-12-08T03:54Z,,,,,,Allen rushed four times for 20 yards and caught his sole target for one yard in the Dolphins' 41-10 loss to the Broncos on Sunday.,RB
 4682745,Jaylen Wright,Miami Dolphins,Active,2026-12-08T03:40Z,,,,,,"Wright rushed four times for one yard, caught two of his three targets for three yards and returned four kickoffs for 89 yards in the Dolphins' 41-10 loss to the Broncos on Sunday.",RB
 3051909,Daniel Carlson,Miami Dolphins,Active,2026-12-08T01:56Z,,,,,,Carlson made his lone field-goal attempt and his only extra-point try during the Dolphins' 41-10 loss to the Broncos on Sunday.,PK
-4433974,Rodney McGraw,Miami Dolphins,Out,2026-12-08T01:03Z,Ankle,Not Specified,Not Specified,2026-12-20,OUT,"Head coach Jeff Hafley said Monday that McGraw (ankle) will not play in Week 14 against the Bears on Sunday, C. Isaiah Smalls II of the Miami Herald reports.",DE
-4714379,Seydou Traore,Miami Dolphins,Out,2026-12-07T20:33Z,Calf,Not Specified,Not Specified,2026-12-20,OUT,"Traore (calf) has been ruled out for Sunday's game against the Bears, C. Isaiah Smalls II of the Miami Herald reports.",TE
+4433974,Rodney McGraw,Miami Dolphins,Injured Reserve,2026-12-08T01:03Z,Ankle,Not Specified,Not Specified,2027-01-10,IR,"Head coach Jeff Hafley said Monday that McGraw (ankle) will not play in Week 14 against the Bears on Sunday, C. Isaiah Smalls II of the Miami Herald reports.",DE
 4879212,Trey Moore,Miami Dolphins,Injured Reserve,2026-12-07T20:29Z,Ankle,Surgery,Not Specified,2026-12-20,IR-R,"Dolphins coach Jeff Hafley said Monday that Moore (ankle) will be designated for return from injured reserve this week but will not play next Sunday against the Bears, Marcel Louis-Jacques of ESPN.com reports.",LB
 4711533,Ollie Gordon II,Miami Dolphins,Questionable,2026-12-07T19:39Z,Ankle,Soreness,Left,2026-12-13,QUESTIONABLE,"Head coach Jeff Hafley said Monday that Gordon is dealing with a sore left ankle and will be evaluated on a day-to-day basis in Week 14, Travis Wingfield of the Dolphins' official site reports.",RB
 4242512,Malik Willis,Miami Dolphins,Injured Reserve,2026-12-07T19:20Z,Groin,Not Specified,Not Specified,2026-12-13,IR,"Dolphins head coach Jeff Hafley said Monday that Willis (core) will be designated for return from injured reserve this week, Barry Jackson of the Miami Herald reports. ""He is progressing nicely,"" Hafley noted. ""Is he fully there and ready to play this week? I don't know yet. A lot of factors play in",QB
