@@ -5,7 +5,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4367199,Jon Gaines II,Arizona Cardinals,Out,2026-12-08T12:18Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,out,G
 4430841,Carson Beck,Arizona Cardinals,Out,2026-12-08T12:18Z,Back,Spasms,Not Specified,2026-12-20,QUESTIONABLE,out,QB
 4426844,Elijah Higgins,Arizona Cardinals,Active,2026-12-08T04:23Z,,,,,,Higgins didn't receive a target or a touch in Sunday's 39-38 victory over Philadelphia.,TE
-4363538,Chad Ryland,Arizona Cardinals,Active,2026-12-08T01:21Z,,,,,,Ryland made all four field goals and three extra-point tries in Sunday's 39-38 win over Philadelphia.,PK
+4363538,Chad Ryland,Arizona Cardinals,Active,2026-12-08T01:21Z,,,,,,Ryland made all four field-goal attempts and all three extra-point tries in Sunday's 39-38 win over Philadelphia.,PK
 4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-12-07T22:02Z,Ankle,Sprain,Right,2026-12-20,IR-R,"Head coach Mike LaFleur said Monday that Love is ""looking good"" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",RB
 4360739,Simi Fehoko,Arizona Cardinals,Active,2026-12-07T17:21Z,,,,,,Fehoko played 53 of the Cardinals' 70 offensive snaps and hauled in his lone target for a six-yard reception in Sunday's 39-38 win over the Eagles.,WR
 4427728,Bam Knight,Arizona Cardinals,Out,2026-12-07T16:06Z,Back,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,out,RB
@@ -474,6 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-02T20:17Z,,,,,,"Curl holds no injury designation ahead of Thursday night's matchup against the Chiefs, Sarah Barshop of ESPN.com reports.",S
 4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:43Z,,,,,,Avila (hamstring) was a full participant in practice Tuesday,G
 4250621,Kobie Turner,Los Angeles Rams,Active,2026-11-29T18:34Z,,,,,,Turner made three tackles (one solo) in the Rams' 26-13 win over the Packers on Wednesday.,DE
+4869579,Chris Johnson,Miami Dolphins,Out,2026-12-08T20:46Z,Shoulder,Not Specified,Not Specified,2027-02-15,OUT,out,CB
 4430681,Jared Wayne,Miami Dolphins,Questionable,2026-12-08T12:17Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,WR
 2977680,Bradley Pinion,Miami Dolphins,Questionable,2026-12-08T12:17Z,Groin,Not Specified,Right,2026-12-13,QUESTIONABLE,questionable,P
 4259804,Willie Gay Jr.,Miami Dolphins,Questionable,2026-12-08T12:17Z,Neck,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,LB
@@ -498,7 +499,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4040537,Aaron Brewer,Miami Dolphins,Active,2026-12-06T19:51Z,,,,,,,C
 4566094,Jacob Rodriguez,Miami Dolphins,Active,2026-12-05T00:59Z,,,,,,"Rodriguez (hand) does not have an injury designation heading into Sunday's game against the Broncos, David Furones of the South Florida Sun Sentinel reports.",LB
 4432730,Jason Marshall Jr.,Miami Dolphins,Active,2026-12-05T00:55Z,,,,,,"Marshall (shoulder) does not have an injury designation ahead of Sunday's game against Denver, David Furones of the South Florida Sun Sentinel reports.",CB
-4869579,Chris Johnson,Miami Dolphins,Active,2026-12-05T00:51Z,,,,,,"Johnson (toe) does not carry an injury designation into Sunday's game against the Broncos, David Furones of the South Florida Sun Sentinel reports.",CB
 3133487,Andrew Van Ginkel,Minnesota Vikings,Out,2026-12-08T16:09Z,Shoulder,Surgery,Right,2027-02-15,OUT,"Van Ginkel will undergo surgery on his right shoulder next week and will miss the remainder of the season, Tom Pelissero of Netflix reports.",LB
 4044540,Isaiah Rodgers,Minnesota Vikings,Questionable,2026-12-08T12:17Z,Thigh,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,CB
 3917315,Kyler Murray,Minnesota Vikings,Active,2026-12-08T03:56Z,,,,,,Murray did not appear in Sunday's 30-17 win over the Panthers.,QB
@@ -528,10 +528,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4372030,Christian Barmore,New England Patriots,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,DT
 4431431,Corey Kiner,New England Patriots,Active,2026-12-08T04:37Z,,,,,,Kiner finished with six carries for 16 yards and didn't log a passing target in Sunday's 26-24 win over Buffalo. He also returned one kickoff for 25 yards.,RB
 4241720,Marcus Jones,New England Patriots,Questionable,2026-12-08T02:06Z,Ankle,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,Jones (ankle) was a limited participant in Monday's walkthrough practice.,CB
-4245273,Christian Elliss,New England Patriots,Questionable,2026-12-08T02:00Z,Foot,,,2026-12-10,QUESTIONABLE,Elliss (foot) was a limited participant in Monday's walkthrough practice.,LB
+4245273,Christian Elliss,New England Patriots,Questionable,2026-12-08T02:00Z,Foot,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,Elliss (foot) was a limited participant in Monday's walkthrough practice.,LB
 4569923,Andy Borregales,New England Patriots,Active,2026-12-08T00:55Z,,,,,,Borregales made all four of his field goal tries while converting on both extra-point attempts in Sunday's 26-24 win over Buffalo.,PK
-4427095,DeMario Douglas,New England Patriots,Questionable,2026-12-07T23:54Z,Ankle,,,2026-12-10,QUESTIONABLE,"Douglas (ankle) was listed as limited in Monday's walkthrough, Chad Graff of The Athletic reports.",WR
-4368113,Charles Woods,New England Patriots,Questionable,2026-12-07T23:44Z,Ankle,,,2026-12-10,QUESTIONABLE,questionable,CB
+4427095,DeMario Douglas,New England Patriots,Questionable,2026-12-07T23:54Z,Ankle,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,"Douglas (ankle) was listed as limited in Monday's walkthrough, Chad Graff of The Athletic reports.",WR
+4368113,Charles Woods,New England Patriots,Questionable,2026-12-07T23:44Z,Ankle,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,CB
 16771,Morgan Moses,New England Patriots,Questionable,2026-12-07T23:44Z,Foot,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,OT
 4039505,Reggie Gilliam,New England Patriots,Questionable,2026-12-07T23:43Z,Knee,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,FB
 4431452,Drake Maye,New England Patriots,Out,2026-12-07T16:40Z,Lower Leg,Fracture,Right,2026-12-27,OUT,out,QB
@@ -676,7 +676,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3932886,Sean Murphy-Bunting,Pittsburgh Steelers,Active,2026-11-30T16:34Z,,,,,,,CB
 5092959,Dominick Puni,San Francisco 49ers,Questionable,2026-12-08T12:17Z,Knee,Bruise,Not Specified,2026-12-13,QUESTIONABLE,questionable,G
 4696044,Kaelon Black,San Francisco 49ers,Active,2026-12-08T03:16Z,,,,,,Black carried the ball six times for 25 yards and caught his lone target for an additional six yards during San Francisco's win over the Giants on Sunday.,RB
-4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-12-08T01:42Z,,,,,,Pineiro made both field goal tries and missed one of his four extra-point attempts in Sunday's 33-23 win over the Giants.,PK
+4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-12-08T01:42Z,,,,,,Pineiro made both field-goal tries and missed one of his four extra-point attempts in Sunday's 33-23 win over the Giants.,PK
 4686308,C.J. West,San Francisco 49ers,Out,2026-12-08T01:22Z,Knee - MCL,Sprain,Not Specified,2026-12-27,OUT,"San Francisco head coach Kyle Shanahan said that West (knee) is expected to miss 3-to-4 weeks after sustaining an MCL sprain in Sunday's 33-23 win over the Giants, Nick Wagoner of ESPN.com reports.",DT
 4696211,Malik Mustapha,San Francisco 49ers,Out,2026-12-08T00:12Z,Forearm,Surgery,Right,2027-01-03,OUT,"San Francisco head coach Kyle Shanahan said Monday that Mustapha (forearm) is expected to be sidelined for 4-to-6 weeks, David Lombardi of SFStandard.com reports.",S
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-07T23:13Z,Shoulder,Soreness,Not Specified,2026-12-13,QUESTIONABLE,"Head coach Kyle Shanahan said Monday that it's ""too early to tell"" if Samuel (shoulder) will practice this week, Nick Wagoner of ESPN reports.",WR
