@@ -249,6 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5085625,Gavin Ortega,Denver Broncos,Active,2026-11-30T16:40Z,,,,,,,OT
 4360853,Talanoa Hufanga,Denver Broncos,Active,2026-11-29T04:01Z,,,,,,Hufanga logged eight tackles (one solo) Friday in a loss to the Steelers.,S
 2612151,Alex Singleton,Denver Broncos,Active,2026-11-29T03:56Z,,,,,,Singleton tallied 13 tackles (three solo) Friday in a loss to the Steelers.,LB
+4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2026-12-09T17:42Z,Ankle,Sprain,Not Specified,2026-12-13,QUESTIONABLE,"Lions head coach Dan Campbell said that Gibbs (ankle) is showing improvement but won't participate in Wednesday's walkthrough practice, Colton Pouncy of The Athletic reports.",RB
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-09T01:32Z,,,,,,Saylors played two offensive snaps and didn't touch the ball in Sunday's 20-12 win over the Falcons.,RB
 2580216,DeAndre Carter,Detroit Lions,Active,2026-12-08T17:26Z,,,,,,"Carter played all 11 of his snaps on special teams in Sunday's 20-12 win over the Falcons, bringing back two kickoffs for 52 yards and four punts for 20 yards.",WR
 4245144,Tay Martin,Detroit Lions,Active,2026-12-08T17:17Z,,,,,,Martin went without a target while playing seven of the Lions' 64 snaps on offense in Sunday's 20-12 win over the Falcons.,WR
@@ -257,7 +258,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Questionable,2026-12-08T12:17Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,CB
 4689936,Jake Bates,Detroit Lions,Active,2026-12-08T01:46Z,,,,,,Bates went 2-for-3 on field-goal tries and made both of his extra-point attempts during Sunday's 20-12 win over the Falcons.,PK
 4373825,Penei Sewell,Detroit Lions,Out,2026-12-07T19:25Z,Knee - MCL,Sprain,Right,2027-01-10,OUT,"Lions coach Dan Campbell said Monday there's a ""chance"" Sewell (knee) is able to return in six weeks and be available for the playoffs, Dave Birkett of the Detroit Free Press reports.",OT
-4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2026-12-07T18:04Z,Ankle,Sprain,Not Specified,2026-12-13,QUESTIONABLE,"Gibbs was diagnosed with a low-ankle sprain after undergoing tests Monday, Adam Schefter and Ian Rapoport of ESPN report.",RB
 5093004,Keith Abney II,Detroit Lions,Active,2026-12-07T16:19Z,,,,,,,CB
 4912274,Sione Vaki,Detroit Lions,Active,2026-12-07T01:42Z,,,,,,Vaki rushed nine times for 50 yards while reeling in his only target for four yards during Sunday's 20-12 win over the Falcons.,RB
 5123663,Isaac TeSlaa,Detroit Lions,Active,2026-12-06T23:25Z,,,,,,TeSlaa caught his only target for a 38-yard touchdown during Sunday's 20-12 win over Atlanta.,WR
@@ -274,6 +274,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569465,Jack Campbell,Detroit Lions,Injured Reserve,2026-12-01T00:33Z,Neck,Not Specified,Not Specified,2026-12-28,IR,"Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday.",LB
 4689333,Tyrus Wheat,Detroit Lions,Active,2026-11-30T16:17Z,,,,,,,LB
 3915486,Tyler Conklin,Detroit Lions,Active,2026-11-28T04:45Z,,,,,,Conklin brought in his lone target for nine yards during Thursday's 39-35 loss to the Bears. He also recorded a tackle.,TE
+4701936,Matthew Golden,Green Bay Packers,Questionable,2026-12-09T17:52Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Packers head coach Matt LaFleur said that Golden is ""doing fine"" after battling an ankle injury during Sunday's 33-20 win over the Saints, Rob Demovsky of ESPN.com reports.",WR
 4635009,J. Michael Sturdivant,Green Bay Packers,Active,2026-12-09T01:58Z,,,,,,Sturdivant didn't record a target or touch and returned a fumble for 25 yards in Sunday's 33-20 win over the Saints.,WR
 14931,Kevin Zeitler,Green Bay Packers,Questionable,2026-12-08T12:17Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,G
 4431487,Savion Williams,Green Bay Packers,Active,2026-12-08T04:11Z,,,,,,Williams gained two yards on one run and caught his only target for 19 yards in Sunday's 33-20 win over the Saints.,WR
@@ -285,7 +286,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4258206,Benjamin St-Juste,Green Bay Packers,Active,2026-12-07T16:19Z,,,,,,,CB
 4572680,Tucker Kraft,Green Bay Packers,Active,2026-12-07T01:15Z,,,,,,Kraft caught both of his targets for 17 yards in Sunday's 33-20 win over New Orleans.,TE
 4047365,Josh Jacobs,Green Bay Packers,Active,2026-12-07T01:12Z,,,,,,Jacobs carried the ball 18 times for 69 yards and caught three of four targets for eight yards in Sunday's 33-20 win over the Saints.,RB
-4701936,Matthew Golden,Green Bay Packers,Active,2026-12-07T01:08Z,,,,,,Golden caught six of nine targets for 136 yards and a touchdown in Sunday's 33-20 win over the Saints.,WR
 4248528,Christian Watson,Green Bay Packers,Active,2026-12-07T00:24Z,,,,,,Watson caught four of seven targets for 103 yards and a touchdown in Sunday's 33-20 win over the Saints.,WR
 4036378,Jordan Love,Green Bay Packers,Active,2026-12-07T00:17Z,,,,,,Love completed 19 of 31 passes for 344 yards and three touchdowns with one interception in Sunday's 33-20 win over the Saints.,QB
 4259305,Bo Melton,Green Bay Packers,Active,2026-12-06T23:51Z,,,,,,Melton brought in one of three passes for a 15-yard touchdown during the Packers' 33-20 win over the Saints on Sunday.,WR
@@ -299,8 +299,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429023,MarShawn Lloyd,Green Bay Packers,Active,2026-12-06T17:06Z,,,,,,"Lloyd (coach's decision) is a inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",RB
 4259762,Jonathan Ford,Green Bay Packers,Injured Reserve,2026-12-06T02:29Z,Calf,Not Specified,Not Specified,2026-12-13,IR-R,Ford (calf) has been downgraded to out for Sunday's game against the Saints.,DT
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-05T01:30Z,,,,,,Parsons (knee) doesn't have an injury designation for Sunday's game against the Saints.,DE
+4429059,Woody Marks,Houston Texans,Active,2026-12-09T17:58Z,,,,,,"With fellow running back David Montgomery having been placed on IR with what Adam Schefter of ESPN reports is a season-ending foot injury, Marks is in line to lead Houston's backfield Sunday against the Commanders, and beyond.",RB
 4429939,Jawhar Jordan,Houston Texans,Active,2026-12-09T17:03Z,,,,,,,RB
-4035538,David Montgomery,Houston Texans,Injured Reserve,2026-12-09T16:55Z,Foot,,,2027-01-10,IR,Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.,RB
+4035538,David Montgomery,Houston Texans,Injured Reserve,2026-12-09T16:55Z,Foot,Not Specified,Not Specified,2027-02-15,IR,Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.,RB
 4429693,Aireontae Ersery,Houston Texans,Doubtful,2026-12-09T16:48Z,Groin,Strain,Not Specified,2026-12-13,DOUBTFUL,doubtful,OT
 4362478,Emari Demercado,Houston Texans,Active,2026-12-08T21:13Z,,,,,,Demercado logged three special teams and one offensive snap in Houston's 13-10 loss to the Steelers on Sunday.,RB
 4372716,Nikko Remigio,Houston Texans,Questionable,2026-12-08T12:17Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,questionable,WR
@@ -314,7 +315,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3045474,Wyatt Teller,Houston Texans,Active,2026-12-07T16:21Z,,,,,,,G
 3121595,Braden Smith,Houston Texans,Active,2026-12-07T16:21Z,,,,,,,OT
 4686422,Xavier Hutchinson,Houston Texans,Active,2026-12-07T05:04Z,,,,,,Hutchinson caught four of seven targets for 83 yards during Sunday night's 13-10 loss to the Steelers.,WR
-4429059,Woody Marks,Houston Texans,Active,2026-12-07T04:52Z,,,,,,Marks rushed 10 times for 45 yards and caught two of three targets for 14 yards during Sunday night's 13-10 loss to Pittsburgh.,RB
 4432708,Marvin Harrison Jr.,Houston Texans,Active,2026-12-07T04:47Z,,,,,,Harrison caught four of six targets for 48 yards during Sunday night's 13-10 loss to the Steelers.,WR
 4432577,C.J. Stroud,Houston Texans,Active,2026-12-07T04:43Z,,,,,,"Stroud completed 25 of 39 passes for 238 yards, one touchdown and one interception while taking two carries for three yards during Sunday's 13-10 defeat at Pittsburgh.",QB
 4258173,Nico Collins,Houston Texans,Active,2026-12-07T04:18Z,,,,,,Collins corralled three of seven targets for 15 yards during Sunday's 13-10 loss at Pittsburgh.,WR
@@ -774,6 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870805,Anthony Hill Jr.,Tennessee Titans,Active,2026-12-02T03:14Z,,,,,,"Hill notched 11 tackles (four solo), including one for a loss, Sunday in the Week 12 loss to Jacksonville.",LB
 4426698,Tatum Bethune,Tennessee Titans,Active,2026-12-01T01:38Z,,,,,,"The Titans claimed Bethune off waivers from the 49ers on Monday, Jim Wyatt of the Titans' official site reports.",LB
 4426987,Brandon Crenshaw-Dickson,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,OT
+4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-09T17:56Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,"Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed reports.",QB
 4690923,Ben Sinnott,Washington Commanders,Active,2026-12-09T02:04Z,,,,,,Sinnott caught both of his passes for 29 yards during the Commanders' 27-20 loss to the Titans on Sunday.,TE
 3930066,Van Jefferson,Washington Commanders,Active,2026-12-09T01:58Z,,,,,,Jefferson caught one of four passes for 27 yards during the Commanders' 27-20 loss to the Titans on Sunday.,WR
 4239694,Amik Robertson,Washington Commanders,Questionable,2026-12-08T12:17Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,CB
@@ -781,7 +782,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361577,Dyami Brown,Washington Commanders,Active,2026-12-08T02:19Z,,,,,,Brown caught one of three passes for 35 yards during the Commanders' 27-20 loss to the Titans on Sunday.,WR
 4697815,Rachaad White,Washington Commanders,Active,2026-12-08T02:13Z,,,,,,White returned one kickoff for 22 yards during the Commanders' 27-20 loss to the Titans on Sunday.,RB
 5081335,Drew Stevens,Washington Commanders,Active,2026-12-08T01:28Z,,,,,,Stevens made both of his field-goal attempts and each of his two extra-point tries during the Commanders' 27-20 loss to the Titans on Sunday.,PK
-4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-07T20:07Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,"Commanders head coach Dan Quinn said that Daniels will practice this week an MRI on his left ankle came back clean Monday, Nicki Jhabvala of The Athletic reports.",QB
 5081432,Antonio Williams,Washington Commanders,Out,2026-12-07T16:49Z,Knee - Meniscus,Surgery,Not Specified,2026-12-20,OUT,out,WR
 5153070,Esa Pole,Washington Commanders,Active,2026-12-07T16:49Z,,,,,,,OT
 4605488,Tanoa Togiai,Washington Commanders,Active,2026-12-07T16:49Z,,,,,,,G
