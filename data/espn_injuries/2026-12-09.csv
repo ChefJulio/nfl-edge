@@ -99,6 +99,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4036134,Amani Hooker,Buffalo Bills,Active,2026-11-29T18:12Z,,,,,,Hooker logged one solo tackle and one pass defensed over 53 defensive snaps in the Bills' 13-10 win over the Chiefs on Thursday night.,S
 4688552,Keleki Latu,Buffalo Bills,Active,2026-11-28T05:09Z,,,,,,"Latu played 18 snaps (seven on offense, 11 on special teams) but didn't show up in the box score otherwise during Thursday's 13-10 win over Kansas City.",TE
 4568624,Dorian Williams,Buffalo Bills,Active,2026-11-26T23:56Z,,,,,,Williams (calf) is active for Thursday's game against the Chiefs.,LB
+4427132,Ikem Ekwonu,Carolina Panthers,Out,2026-12-09T19:30Z,Knee,Surgery,Right,2026-12-13,PUP-R,"The Panthers designated Ekwonu (knee) to return from the reserve/PUP list Wednesday, Darin Gantt of the Panthers' official site reports.",OT
 4567096,John Metchie III,Carolina Panthers,Active,2026-12-09T02:34Z,,,,,,Metchie brought in both of his targets for eight yards during the Panthers' 30-17 loss to the Vikings on Sunday.,WR
 4685350,Trevor Etienne,Carolina Panthers,Active,2026-12-09T02:24Z,,,,,,Etienne returned six kickoffs for 164 yards during the Panthers' 30-17 loss to the Vikings on Sunday.,RB
 4360763,Brycen Tremayne,Carolina Panthers,Active,2026-12-08T16:22Z,,,,,,Tremayne failed to haul in his lone target while playing four of the Panthers' 58 snaps on offense in Sunday's 30-17 loss to the Vikings.,WR
@@ -123,7 +124,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242975,Jaelan Phillips,Carolina Panthers,Active,2026-12-04T17:52Z,,,,,,,LB
 4036063,Patrick Jones II,Carolina Panthers,Active,2026-12-03T20:10Z,,,,,,"Jones (ankle) was a full participant in Thursday's practice, Joe Person of The Athletic reports.",LB
 4430034,Xavier Legette,Carolina Panthers,Injured Reserve,2026-12-02T19:59Z,Knee,Not Specified,Not Specified,2027-01-03,IR,"The Panthers placed Legette on injured reserve Wednesday due to a knee issue, Darin Gantt of the team's official site reports.",WR
-5151083,Will Lee III,Carolina Panthers,Active,2026-12-02T03:58Z,,,,,,Lee tallied eight tackles (five solo) and forced a fumble in Monday's 38-20 win against Tampa Bay.,CB
 4240459,Josh Blackwell,Chicago Bears,Out,2026-12-09T17:28Z,Ankle,Not Specified,Left,2026-12-19,OUT,out,CB
 4426386,Roschon Johnson,Chicago Bears,Active,2026-12-09T01:49Z,,,,,,Johnson didn't log any offensive snaps in Sunday' 27-9 win over the Jaguars.,RB
 2973405,Kalif Raymond,Chicago Bears,Active,2026-12-09T01:46Z,,,,,,Raymond caught two passes for eight yards on four targets in Sunday's 27-9 win over the Jaguars.,WR
@@ -299,8 +299,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429023,MarShawn Lloyd,Green Bay Packers,Active,2026-12-06T17:06Z,,,,,,"Lloyd (coach's decision) is a inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",RB
 4259762,Jonathan Ford,Green Bay Packers,Injured Reserve,2026-12-06T02:29Z,Calf,Not Specified,Not Specified,2026-12-13,IR-R,Ford (calf) has been downgraded to out for Sunday's game against the Saints.,DT
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-05T01:30Z,,,,,,Parsons (knee) doesn't have an injury designation for Sunday's game against the Saints.,DE
-4429059,Woody Marks,Houston Texans,Active,2026-12-09T17:58Z,,,,,,"With fellow running back David Montgomery having been placed on IR with what Adam Schefter of ESPN reports is a season-ending foot injury, Marks is in line to lead Houston's backfield Sunday against the Commanders, and beyond.",RB
-4429939,Jawhar Jordan,Houston Texans,Active,2026-12-09T17:03Z,,,,,,,RB
+4429059,Woody Marks,Houston Texans,Active,2026-12-09T17:58Z,,,,,,"Marks is in line to serve as the Texans' lead back for Sunday's game against the Commanders and beyond after David Montgomery was placed on injured reserve Wednesday with what Adam Schefter of ESPN relays is a season-ending foot injury, DJ Bien-Aime of ESPN.com reports.",RB
 4035538,David Montgomery,Houston Texans,Injured Reserve,2026-12-09T16:55Z,Foot,Not Specified,Not Specified,2027-02-15,IR,Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.,RB
 4429693,Aireontae Ersery,Houston Texans,Doubtful,2026-12-09T16:48Z,Groin,Strain,Not Specified,2026-12-13,DOUBTFUL,doubtful,OT
 4362478,Emari Demercado,Houston Texans,Active,2026-12-08T21:13Z,,,,,,Demercado logged three special teams and one offensive snap in Houston's 13-10 loss to the Steelers on Sunday.,RB
@@ -324,7 +323,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4837286,Wade Woodaz,Houston Texans,Active,2026-12-05T02:28Z,,,,,,Woodaz (ankle) doesn't have an injury designation for Sunday night's game against the Steelers.,LB
 4685724,Will Anderson Jr.,Houston Texans,Active,2026-12-05T01:29Z,,,,,,Anderson (eye) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.,DE
 4362504,Brevin Jordan,Houston Texans,Active,2026-12-05T01:12Z,,,,,,Jordan (finger/foot) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.,TE
-4686468,Seth McGowan,Indianapolis Colts,Questionable,2026-12-09T16:49Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Coach Shane Steichen's noted Wednesday that McGowan (hamstring) has a chance to practice this week, Jake Arthur of Roundtable.ioreports.",RB
+4839498,Keylan Rutledge,Houston Texans,Active,2026-12-04T01:10Z,,,,,,Rutledge (neck/shoulder) was a full participant at the Texans' practice Thursday.,G
+4686468,Seth McGowan,Indianapolis Colts,Questionable,2026-12-09T19:19Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"McGowan (hamstring) is participating in practice Wednesday, James Boyd of The Athletic reports.",RB
 3863182,Jerry Tillery,Indianapolis Colts,Questionable,2026-12-08T12:17Z,Calf,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 4892240,Jalen Travis,Indianapolis Colts,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4037361,Charvarius Ward,Indianapolis Colts,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,CB
@@ -399,11 +399,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3139477,Patrick Mahomes,Kansas City Chiefs,Active,2026-12-04T04:22Z,,,,,,Mahomes completed 28 of 43 passes for 315 yards with no touchdowns and two interceptions while adding five rushes for 26 yards in the Chiefs' 17-10 win over the Rams on Thursday.,QB
 5081927,R Mason Thomas,Kansas City Chiefs,Questionable,2026-12-04T03:04Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Thomas (ankle) has been ruled out for the remainder of Thursday night's contest against the Rams.,DE
 4379401,John FitzPatrick,Kansas City Chiefs,Active,2026-12-03T02:26Z,,,,,,The Chiefs signed FitzPatrick to their active roster from the practice squad Wednesday.,TE
+4432665,Brock Bowers,Las Vegas Raiders,Questionable,2026-12-09T19:30Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Bowers (ankle) was on the field for the media-access portion of Wednesday's practice, Ryan McFadden of ESPN.com reports.",TE
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,CB
 4430896,JJ Pegues,Las Vegas Raiders,Questionable,2026-12-08T12:17Z,Elbow,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 2972342,Adam Butler,Las Vegas Raiders,Questionable,2026-12-08T12:17Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 4429109,Tonka Hemingway,Las Vegas Raiders,Questionable,2026-12-08T12:17Z,Upper Body,Stinger,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
-4432665,Brock Bowers,Las Vegas Raiders,Questionable,2026-12-08T12:17Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,TE
 4426340,Nakobe Dean,Las Vegas Raiders,Active,2026-12-02T03:38Z,,,,,,Dean finished Sunday's 16-13 win over the Browns with 10 tackles (five solo) and a pass defense.,LB
 4241961,Connor Heyward,Las Vegas Raiders,Active,2026-12-01T17:20Z,,,,,,Heyward gained two yards on his lone carry and recorded an eight-yard reception across two targets in Sunday's 16-13 win over the Browns.,FB
 4603186,Jack Bech,Las Vegas Raiders,Active,2026-12-01T02:50Z,,,,,,Bech caught his sole target for three yards in the Raiders' 16-13 win over the Browns on Sunday.,WR
@@ -412,7 +412,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428718,Tre Tucker,Las Vegas Raiders,Active,2026-12-01T02:37Z,,,,,,Tucker caught one of two targets for 24 yards during Sunday's 16-13 win at Cleveland.,WR
 4249087,Matt Gay,Las Vegas Raiders,Active,2026-12-01T01:52Z,,,,,,Gay went 3-for-3 on field-goal attempts and made his only extra-point try during Sunday night's 16-13 win over Cleveland.,PK
 4875295,Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,2026-12-01T01:51Z,Achilles,Surgery,Not Specified,2027-02-15,IR,"Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports.",G
-5157289,Jermod McCoy,Las Vegas Raiders,Questionable,2026-12-01T00:13Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"McCoy didn't play a single snap during Sunday's 16-13 win over the Browns after experiencing discomfort in his knee just before kickoff, Adam Hill of the Las Vegas Review-Journal reports.",CB
+5157289,Jermod McCoy,Las Vegas Raiders,Questionable,2026-12-01T00:13Z,Knee,Soreness,Not Specified,2026-12-13,QUESTIONABLE,"McCoy didn't play a single snap during Sunday's 16-13 win over the Browns after experiencing discomfort in his knee just before kickoff, Adam Hill of the Las Vegas Review-Journal reports.",CB
 4682488,Dalton Johnson,Las Vegas Raiders,Active,2026-11-30T16:24Z,,,,,,,S
 4432775,Dont'e Thornton Jr.,Las Vegas Raiders,Active,2026-11-30T16:24Z,,,,,,,WR
 4429086,Michael Mayer,Las Vegas Raiders,Active,2026-11-30T05:37Z,,,,,,Mayer caught all five of his targets for 73 yards and a touchdown in Sunday's 16-13 win over the Browns.,TE
@@ -674,6 +674,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4693370,Riley Nowakowski,Pittsburgh Steelers,Active,2026-12-01T17:56Z,,,,,,Nowakowski recorded a tackle on special teams and played nine of the Steelers' 48 snaps on offense in Friday's 27-5 win over the Broncos.,FB
 4682980,Derrick Harmon,Pittsburgh Steelers,Injured Reserve,2026-12-01T17:40Z,Foot,Not Specified,Not Specified,2027-01-03,IR,"The Steelers placed Harmon (foot) on injured reserve Tuesday, Teresa Varley of the team's official site reports.",DT
 3932886,Sean Murphy-Bunting,Pittsburgh Steelers,Active,2026-11-30T16:34Z,,,,,,,CB
+3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-09T19:31Z,Shoulder,Soreness,Not Specified,2026-12-13,QUESTIONABLE,"Head coach Kyle Shanahan said Samuel (shoulder) won't practice Wednesday, Nick Wagoner of ESPN reports.",WR
+16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-09T19:26Z,Achilles,Tendinitis,Right,2026-12-13,QUESTIONABLE,questionable,WR
 4575665,Jacob Cowing,San Francisco 49ers,Active,2026-12-09T01:44Z,,,,,,Cowing returned one punt for seven yards during the 49ers' 33-23 win over the Giants on Sunday.,WR
 3043116,Demarcus Robinson,San Francisco 49ers,Active,2026-12-09T01:40Z,,,,,,"Robinson played 24 snaps (19 on offense, five on special teams) but did not show up on the box score otherwise during the 49ers' 33-23 win over the Giants on Sunday.",WR
 4685397,Jordan James,San Francisco 49ers,Active,2026-12-09T01:32Z,,,,,,James returned three kickoffs for 59 yards and recorded one assisted tackle on special teams during the 49ers' 33-23 win over the Giants on Sunday.,RB
@@ -682,14 +684,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4696044,Kaelon Black,San Francisco 49ers,Active,2026-12-08T03:16Z,,,,,,Black carried the ball six times for 25 yards and caught his lone target for an additional six yards during San Francisco's win over the Giants on Sunday.,RB
 4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-12-08T01:42Z,,,,,,Pineiro made both field-goal tries and missed one of his four extra-point attempts in Sunday's 33-23 win over the Giants.,PK
 4686308,C.J. West,San Francisco 49ers,Out,2026-12-08T01:22Z,Knee - MCL,Sprain,Not Specified,2026-12-27,OUT,"San Francisco head coach Kyle Shanahan said that West (knee) is expected to miss 3-to-4 weeks after sustaining an MCL sprain in Sunday's 33-23 win over the Giants, Nick Wagoner of ESPN.com reports.",DT
-3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-07T23:13Z,Shoulder,Soreness,Not Specified,2026-12-13,QUESTIONABLE,"Head coach Kyle Shanahan said Monday that it's ""too early to tell"" if Samuel (shoulder) will practice this week, Nick Wagoner of ESPN reports.",WR
 4039029,Khalid Kareem,San Francisco 49ers,Active,2026-12-07T16:46Z,,,,,,,DE
 4685523,Ephesians Prysock,San Francisco 49ers,Active,2026-12-07T16:46Z,,,,,,,CB
 4430431,Kurtis Rourke,San Francisco 49ers,Active,2026-12-07T16:46Z,,,,,,,QB
 4431466,Jordan Watkins,San Francisco 49ers,Active,2026-12-07T01:56Z,,,,,,Watkins caught all three of his targets for 30 yards and rushed once for nine yards while also adding 49 yards as a kick returner during Sunday's 33-23 win over the Giants.,WR
 4040612,Luke Farrell,San Francisco 49ers,Active,2026-12-06T23:47Z,,,,,,Farrell caught both of his targets for 18 yards and a touchdown during Sunday's 33-23 win over the Giants.,TE
 3040151,George Kittle,San Francisco 49ers,Active,2026-12-06T22:34Z,,,,,,Kittle caught three of five targets for 58 yards and a touchdown in Sunday's 33-23 win over the Giants.,TE
-16737,Mike Evans,San Francisco 49ers,Active,2026-12-06T22:33Z,,,,,,Evans (Achilles) caught four of six targets for 54 yards in Sunday's 33-23 win over the Giants.,WR
 15818,Keenan Allen,San Francisco 49ers,Active,2026-12-06T22:27Z,,,,,,Allen caught all seven of his targets for 99 yards and a touchdown in Sunday's 33-23 win over the Giants.,WR
 4361741,Brock Purdy,San Francisco 49ers,Active,2026-12-06T21:52Z,,,,,,Purdy (ankle/personal) completed 25 of 34 passes for 308 yards and four touchdowns in Sunday's 33-23 win over the Giants. He added five rushing attempts for 10 yards.,QB
 3117251,Christian McCaffrey,San Francisco 49ers,Active,2026-12-06T21:51Z,,,,,,McCaffrey rushed 15 times for 95 yards while catching five of eight targets for 43 yards and a touchdown in Sunday's 33-23 win over the Giants.,RB
