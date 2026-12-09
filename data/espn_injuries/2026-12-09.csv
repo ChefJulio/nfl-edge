@@ -124,12 +124,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4036063,Patrick Jones II,Carolina Panthers,Active,2026-12-03T20:10Z,,,,,,"Jones (ankle) was a full participant in Thursday's practice, Joe Person of The Athletic reports.",LB
 4430034,Xavier Legette,Carolina Panthers,Injured Reserve,2026-12-02T19:59Z,Knee,Not Specified,Not Specified,2027-01-03,IR,"The Panthers placed Legette on injured reserve Wednesday due to a knee issue, Darin Gantt of the team's official site reports.",WR
 5151083,Will Lee III,Carolina Panthers,Active,2026-12-02T03:58Z,,,,,,Lee tallied eight tackles (five solo) and forced a fumble in Monday's 38-20 win against Tampa Bay.,CB
+4240459,Josh Blackwell,Chicago Bears,Out,2026-12-09T17:28Z,Ankle,Not Specified,Left,2026-12-19,OUT,out,CB
 4426386,Roschon Johnson,Chicago Bears,Active,2026-12-09T01:49Z,,,,,,Johnson didn't log any offensive snaps in Sunday' 27-9 win over the Jaguars.,RB
 2973405,Kalif Raymond,Chicago Bears,Active,2026-12-09T01:46Z,,,,,,Raymond caught two passes for eight yards on four targets in Sunday's 27-9 win over the Jaguars.,WR
 5160110,Jahdae Walker,Chicago Bears,Active,2026-12-08T16:27Z,,,,,,Walker wasn't targeted while taking the field for six of the Bears' 64 snaps on offense in Sunday's 27-9 win over the Jaguars.,WR
 4361093,Kyler Gordon,Chicago Bears,Questionable,2026-12-08T12:17Z,Shoulder,Not Specified,Left,2026-12-13,QUESTIONABLE,questionable,CB
 17427,Cairo Santos,Chicago Bears,Active,2026-12-08T01:39Z,,,,,,Santos went 2-for-3 on field-goal tries and made all three of his PATs during Sunday's 27-9 win over the Jaguars.,PK
-4240459,Josh Blackwell,Chicago Bears,Questionable,2026-12-08T00:39Z,Ankle,Not Specified,Left,2026-12-19,OUT,"Blackwell (ankle) underwent an MRI on Monday, Courtney Cronin of ESPN.com reports.",CB
 4723086,Colston Loveland,Chicago Bears,Out,2026-12-07T16:10Z,Knee,Not Specified,Left,2026-12-19,OUT,out,TE
 4911952,Keyshaun Elliott,Chicago Bears,Active,2026-12-07T16:10Z,,,,,,,LB
 4877376,Jayden Loving,Chicago Bears,Active,2026-12-07T16:10Z,,,,,,,DT
@@ -174,7 +174,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-01T03:23Z,,,,,,Sample hauled in his lone target for two yards during the Bengals' win over the Saints on Sunday.,TE
 4429000,Myles Hinton,Cincinnati Bengals,Active,2026-11-30T16:12Z,,,,,,,OT
 4401811,Kyle Dugger,Cincinnati Bengals,Active,2026-11-26T03:40Z,,,,,,Dugger (quadriceps) was not listed on the Bengals' injury report Wednesday.,S
-4685702,Quinshon Judkins,Cleveland Browns,Questionable,2026-12-09T17:10Z,Concussion,,,2026-12-13,QUESTIONABLE,questionable,RB
+4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-09T17:32Z,Quadriceps,,,2026-12-13,QUESTIONABLE,questionable,WR
+5083076,Harold Fannin Jr.,Cleveland Browns,Questionable,2026-12-09T17:29Z,Groin,,,2026-12-13,QUESTIONABLE,"Fannin (groin) isn't practicing Wednesday, Daniel Oyefusi of ESPN.com reports.",TE
+4685702,Quinshon Judkins,Cleveland Browns,Questionable,2026-12-09T17:17Z,Concussion,,,2026-12-13,QUESTIONABLE,"Judkins (concussion) isn't slated to practice Wednesday, Daniel Oyefusi of ESPN.com reports.",RB
 4241424,Tylan Wallace,Cleveland Browns,Active,2026-12-09T01:52Z,,,,,,Wallace wasn't targeted in Sunday's 27-10 win over the Bengals.,WR
 4876006,Zaire Mitchell-Paden,Cleveland Browns,Active,2026-12-08T20:12Z,,,,,,The Browns signed Mitchell-Paden to the active roster off the practice squad Tuesday.,TE
 4876017,Carson Schwesinger,Cleveland Browns,Injured Reserve,2026-12-08T19:54Z,Lower Leg,Surgery,Right,2027-02-15,IR,The Browns placed Schwesinger (fibula/tibia) on injured reserve Tuesday.,LB
@@ -187,8 +189,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5150249,Justin Jefferson,Cleveland Browns,Active,2026-12-07T16:13Z,,,,,,,LB
 4242516,Noah Igbinoghene,Cleveland Browns,Active,2026-12-07T16:13Z,,,,,,,CB
 4431325,Taylen Green,Cleveland Browns,Active,2026-12-07T16:13Z,,,,,,,QB
-4832800,Denzel Boston,Cleveland Browns,Active,2026-12-07T01:10Z,Quadriceps,,,2026-12-13,QUESTIONABLE,Boston brought in his lone target for 19 yards in the Browns' 27-10 win over the Bengals on Sunday.,WR
-5083076,Harold Fannin Jr.,Cleveland Browns,Active,2026-12-07T01:07Z,Groin,,,2026-12-13,QUESTIONABLE,Fannin brought in five of nine targets for 61 yards in the Browns' 27-10 win over the Bengals on Sunday.,TE
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-06T23:58Z,,,,,,Concepcion secured all three targets for 84 yards and a touchdown in the Browns' 27-10 win over the Bengals on Sunday.,WR
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-12-06T23:48Z,,,,,,Sanders completed 14 of 21 passes for 209 yards with two touchdowns and no interceptions and rushed 11 times for 75 yards in the Browns' 27-10 win over the Bengals on Sunday. He also lost a fumble.,QB
 4241463,Jerry Jeudy,Cleveland Browns,Active,2026-12-06T23:32Z,,,,,,Jeudy caught both of his targets for 12 yards and a touchdown during the Browns' 27-10 win over the Bengals on Sunday.,WR
@@ -724,6 +724,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4259606,Chris Stoll,Seattle Seahawks,Injured Reserve,2026-12-03T20:22Z,Neck,Stinger,Not Specified,2027-01-03,IR,"The Seahawks placed Stoll (neck) on injured reserve Thursday, John Boyle of the Seahawks' official site reports.",LS
 4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-12-03T00:15Z,,,,,,"The Seahawks signed Jones from the practice squad to the active roster Wednesday, John Boyle of the team's official site reports.",RB
 4243176,Brady Russell,Seattle Seahawks,Active,2026-12-02T15:39Z,,,,,,Russell played one of the Seahawks' 67 snaps on offense and 23 snaps on special teams in Sunday's 20-17 loss to the 49ers.,FB
+3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-09T17:35Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Godwin wasn't spotted on the field for the media-access portion of Wednesday's practice, according to PewterReport.com.",WR
 4568024,Josh Williams,Tampa Bay Buccaneers,Active,2026-12-09T16:46Z,,,,,,"The Buccaneers signed Williams off their practice squad Wednesday, Brianna Dix of the team's official site reports.",RB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-08T12:17Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,S
 3150744,Chase McLaughlin,Tampa Bay Buccaneers,Active,2026-12-08T01:27Z,,,,,,McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 20-12 win over the Chargers.,PK
@@ -734,7 +735,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5220680,Ted Hurst III,Tampa Bay Buccaneers,Active,2026-12-07T16:36Z,,,,,,Hurst caught two of three targets for 37 yards in Sunday's 20-12 win over the Chargers.,WR
 4430871,Sean Tucker,Tampa Bay Buccaneers,Active,2026-12-07T14:45Z,,,,,,Tucker played all five of his snaps on special teams and returned three kickoffs for 88 yards in Sunday's 20-12 win over the Chargers.,RB
 4243331,Cade Otton,Tampa Bay Buccaneers,Active,2026-12-07T00:08Z,,,,,,Otton caught all four of his targets for 58 yards in Sunday's 20-12 win over the Chargers.,TE
-3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Active,2026-12-07T00:03Z,,,,,,Godwin caught four of five targets for 34 yards in Sunday's 20-12 win over the Chargers. He also lost a fumble.,WR
 4567750,Emeka Egbuka,Tampa Bay Buccaneers,Active,2026-12-06T23:57Z,,,,,,Egbuka caught five of seven targets for 57 yards in Sunday's 20-12 win over the Chargers.,WR
 3052587,Baker Mayfield,Tampa Bay Buccaneers,Active,2026-12-06T23:48Z,,,,,,Mayfield completed 19 of 27 passes for 234 yards and a touchdown with an interception in Sunday's 20-12 win over the Chargers. He added 20 rushing yards and a TD on seven carries.,QB
 4596448,Bucky Irving,Tampa Bay Buccaneers,Active,2026-12-06T23:04Z,,,,,,Irving carried the ball 30 times for 85 yards and caught all three of his targets for 33 yards and a touchdown in Sunday's 20-12 win over the Chargers.,RB
