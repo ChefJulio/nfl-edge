@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
 4363408,Starling Thomas V,Arizona Cardinals,Active,2026-11-30T16:07Z,,,,,,,CB
+4360248,Kyle Pitts Sr.,Atlanta Falcons,Questionable,2026-12-09T20:47Z,Foot,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,TE
 3045527,Samson Ebukam,Atlanta Falcons,Injured Reserve,2026-12-09T20:04Z,Hamstring,Not Specified,Not Specified,2026-12-13,IR-R,"The Falcons designated Ebukam (hamstring) to return from injured reserve Wednesday, Will McFadden of the Falcons' official site reports.",DE
 4241474,Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,2026-12-09T18:27Z,Hamstring,Not Specified,Not Specified,2026-12-20,IR,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",RB
 5344782,Jack Strand,Atlanta Falcons,Active,2026-12-09T17:25Z,,,,,,"Head coach Kevin Stefanski said Wednesday that Strand will be inactive as the Falcons' emergency No. 3 quarterback for Sunday's game at Cleveland, Daniel Flick of The Atlanta Journal-Constitution reports.",QB
@@ -39,7 +40,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685590,Cameron Williams,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,OL
 4261606,Darren Hall,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,S
 4575860,Robert Longerbeam,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,CB
-4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-12-06T22:43Z,,,,,,Pitts brought in three of six targets for 44 yards in the Falcons' 20-12 loss to the Lions on Sunday.,TE
 4426502,Drake London,Atlanta Falcons,Active,2026-12-06T21:35Z,,,,,,London brought in eight of 11 targets for 88 yards and a touchdown in the Falcons' 20-12 loss to the Lions on Sunday.,WR
 4430807,Bijan Robinson,Atlanta Falcons,Active,2026-12-06T21:29Z,,,,,,Robinson rushed 15 times for 18 yards and brought in six of 11 targets for 74 yards in the Falcons' 20-12 loss to the Lions on Sunday. He also committed a fumble that remained with Atlanta.,RB
 4431210,Beaux Collins,Atlanta Falcons,Questionable,2026-12-06T19:54Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,"Collins (concussion) has been ruled out for the rest of Sunday's game against the Lions, William McFadden of the Falcons' official site reports.",WR
@@ -424,9 +424,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5155825,Carter Runyon,Las Vegas Raiders,Active,2026-11-29T01:02Z,,,,,,The Raiders signed Runyon from the practice squad Saturday.,TE
 4401805,Dareke Young,Las Vegas Raiders,Active,2026-11-26T01:44Z,,,,,,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",WR
 4043169,Jeremy Chinn,Las Vegas Raiders,Active,2026-11-25T01:49Z,,,,,,Chinn recorded seven total tackles (five solo) during Sunday's 38-24 loss to the Broncos.,S
+4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-09T20:48Z,Back,,,2026-12-13,QUESTIONABLE,"Coach Jim Harbaugh said that Harris (back) won't practice Wednesday, Eric Smith of the Chargers' official site reports.",WR
 4430968,Kimani Vidal,Los Angeles Chargers,Doubtful,2026-12-09T20:44Z,Knee - MCL,Sprain,Not Specified,2026-12-13,DOUBTFUL,"Vidal (knee) isn't participating in Thursday's practice, Alex Insdorf of BoltBeat.com reports.",RB
 3123076,David Njoku,Los Angeles Chargers,Questionable,2026-12-09T20:42Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Njoku (shoulder) isn't participating in Wednesday's practice, Alex Insdorf of BoltBeat.com reports.",TE
-4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-09T20:38Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,WR
 4241263,Charlie Kolar,Los Angeles Chargers,Active,2026-12-09T01:43Z,,,,,,Kolar caught his only target for six yards in Sunday's 20-12 loss to Tampa Bay.,TE
 4595342,Oronde Gadsden,Los Angeles Chargers,Active,2026-12-09T01:28Z,,,,,,Gadsden failed to haul in his lone target and recorded a tackle during the Chargers' 20-12 loss to the Buccaneers on Sunday.,TE
 4682789,Logan Taylor,Los Angeles Chargers,Questionable,2026-12-08T12:17Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,questionable,G
@@ -474,6 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-02T20:17Z,,,,,,"Curl holds no injury designation ahead of Thursday night's matchup against the Chiefs, Sarah Barshop of ESPN.com reports.",S
 4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:43Z,,,,,,Avila (hamstring) was a full participant in practice Tuesday,G
 4250621,Kobie Turner,Los Angeles Rams,Active,2026-11-29T18:34Z,,,,,,Turner made three tackles (one solo) in the Rams' 26-13 win over the Packers on Wednesday.,DE
+4430681,Jared Wayne,Miami Dolphins,Questionable,2026-12-09T20:54Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Wayne (quadriceps) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports.",WR
 4433971,Kyle McCord,Miami Dolphins,Active,2026-12-09T16:56Z,,,,,,"Head coach Jeff Hafley said that McCord will share first-team reps at quarterback with Malik Willis (core) during Wednesday's practice, Travis Wingfield of the Dolphins' official site reports.",QB
 4242512,Malik Willis,Miami Dolphins,Injured Reserve,2026-12-09T16:42Z,Groin,Not Specified,Not Specified,2026-12-13,IR-R,"Head coach Jeff Hafley said that Willis (core) will practice Wednesday, Travis Wingfield of the Dolphins' official site reports.",QB
 4711533,Ollie Gordon II,Miami Dolphins,Questionable,2026-12-09T16:34Z,Ankle,Soreness,Left,2026-12-13,QUESTIONABLE,"Gordon (ankle) won't practice Wednesday, Travis Wingfield of the Dolphins' official site reports.",RB
@@ -483,7 +484,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4433974,Rodney McGraw,Miami Dolphins,Injured Reserve,2026-12-09T01:09Z,Ankle,Not Specified,Not Specified,2027-01-10,IR,The Dolphins placed McGraw (ankle) on injured reserve Tuesday.,DE
 4714379,Seydou Traore,Miami Dolphins,Injured Reserve,2026-12-08T22:37Z,Calf,Not Specified,Not Specified,2027-01-10,IR,Traore (calf) was placed on injured reserve Tuesday.,TE
 4869579,Chris Johnson,Miami Dolphins,Injured Reserve,2026-12-08T22:28Z,Shoulder,Surgery,Left,2027-02-15,IR,The Dolphins placed Johnson (shoulder) on injured reserve Tuesday.,CB
-4430681,Jared Wayne,Miami Dolphins,Questionable,2026-12-08T12:17Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,WR
 4259804,Willie Gay Jr.,Miami Dolphins,Questionable,2026-12-08T12:17Z,Neck,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,LB
 4271632,Austin Jackson,Miami Dolphins,Questionable,2026-12-08T12:17Z,Elbow,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4360488,JuJu Brents,Miami Dolphins,Questionable,2026-12-08T12:17Z,Neck,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,CB
@@ -535,7 +535,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4613202,Kyle Williams,New England Patriots,Active,2026-12-09T02:34Z,,,,,,Williams failed to haul in his lone target during New England's win over the Bills on Sunday.,WR
 4698253,Lan Larison,New England Patriots,Active,2026-12-09T02:28Z,,,,,,Larison returned two kicks for 77 yards during New England's win over the Bills on Sunday.,RB
 4241720,Marcus Jones,New England Patriots,Active,2026-12-09T00:41Z,,,,,,Jones (ankle) was a full participant in Tuesday's practice.,CB
-4427095,DeMario Douglas,New England Patriots,Questionable,2026-12-09T00:23Z,Ankle,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,Douglas (ankle) was a limited participant in practice Tuesday.,WR
+4427095,DeMario Douglas,New England Patriots,Active,2026-12-09T00:23Z,,,,,,Douglas (ankle) was a limited participant in practice Tuesday.,WR
 4431431,Corey Kiner,New England Patriots,Active,2026-12-08T04:37Z,,,,,,Kiner finished with six carries for 16 yards and didn't log a passing target in Sunday's 26-24 win over Buffalo. He also returned one kickoff for 25 yards.,RB
 4569923,Andy Borregales,New England Patriots,Active,2026-12-08T00:55Z,,,,,,Borregales made all four of his field goal tries while converting on both extra-point attempts in Sunday's 26-24 win over Buffalo.,PK
 4606666,Karon Prunty,New England Patriots,Active,2026-12-07T16:40Z,,,,,,,CB
