@@ -24,6 +24,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
 4363408,Starling Thomas V,Arizona Cardinals,Active,2026-11-30T16:07Z,,,,,,,CB
+5344782,Jack Strand,Atlanta Falcons,Active,2026-12-09T17:25Z,,,,,,"Head coach Kevin Stefanski said Wednesday that Strand will be inactive as the Falcons' emergency No. 3 quarterback for Sunday's game at Cleveland, Daniel Flick of The Atlanta Journal-Constitution reports.",QB
+14012,Andy Dalton,Atlanta Falcons,Active,2026-12-09T17:16Z,,,,,,"Atlanta head coach Kevin Stefanski confirmed Wednesday that Dalton will start at quarterback in Sunday's game against the Browns, while Daniel Jones will be called up from the practice squad to serve as his backup, Will McFadden of the Falcons' official site reports.",QB
 4360423,Michael Penix Jr.,Atlanta Falcons,Injured Reserve,2026-12-09T16:40Z,Shoulder,Not Specified,Left,2027-01-10,IR,"Atlanta placed Penix (shoulder) on injured reserve Wednesday, Will McFadden of the Falcons' official site reports.",QB
 4369886,Chris Blair,Atlanta Falcons,Active,2026-12-09T01:39Z,,,,,,Blair caught two passes for 19 yards on four targets in Sunday's 20-12 loss to the Lions.,WR
 4035886,Khalil Herbert,Atlanta Falcons,Active,2026-12-09T01:35Z,,,,,,Herbert didn't touch the ball on seven offensive snaps in Sunday's 20-12 loss to the Lions.,RB
@@ -32,7 +34,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431194,Billy Bowman Jr.,Atlanta Falcons,Questionable,2026-12-08T12:17Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,CB
 4870612,Zachariah Branch,Atlanta Falcons,Active,2026-12-08T03:12Z,,,,,,Branch caught two of his five targets for 14 yards during Atlanta's loss to the Lions on Sunday.,WR
 4372066,Jake Moody,Atlanta Falcons,Active,2026-12-08T02:07Z,,,,,,Moody made his only field-goal attempt and extra-point try during Sunday's 20-12 loss to the Lions.,PK
-14012,Andy Dalton,Atlanta Falcons,Active,2026-12-07T18:03Z,,,,,,"Dalton is in line to start Sunday's game at Cleveland after Atlanta head coach Kevin Stefanski announced Monday that Michael Penix (shoulder) has been ruled out for Week 14, Daniel Flick of The Atlanta Journal-Constitution reports.",QB
 4685590,Cameron Williams,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,OL
 4261606,Darren Hall,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,S
 4575860,Robert Longerbeam,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,CB
@@ -43,7 +44,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3043275,Austin Hooper,Atlanta Falcons,Questionable,2026-12-06T19:27Z,Head,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Hooper is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Lions, William McFadden of the Falcons' official site reports.",TE
 4360386,Sydney Brown,Atlanta Falcons,Questionable,2026-12-06T19:01Z,Calf,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Brown (calf) is questionable to return to Sunday's game against the Lions, Marc Raimondi of ESPN.com reports.",S
 4568510,Matthew Bergeron,Atlanta Falcons,Active,2026-12-06T17:32Z,,,,,,"Bergeron (back) is active for Sunday's game against the Lions, Marc Raimondi of ESPN.com reports.",G
-5344782,Jack Strand,Atlanta Falcons,Active,2026-12-06T17:17Z,,,,,,"Strand (coach's decision) is inactive but will serve as the emergency third quarterback against the Lions, Will McFadden of the Falcons' official site reports.",QB
 4567111,DeMarcco Hellams,Atlanta Falcons,Active,2026-12-06T17:11Z,,,,,,"Hellams (foot) is active for Sunday's matchup against the Lions, Marc Raimondi of ESPN.com reports.",S
 4361510,Cameron Thomas,Atlanta Falcons,Active,2026-12-06T16:35Z,,,,,,,DE
 4037626,Divine Deablo,Atlanta Falcons,Injured Reserve,2026-12-06T01:15Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,"The Falcons placed Deablo (hamstring) on injured reserve Saturday, Will McFadden of the team's official site reports.",LB
@@ -129,7 +129,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5160110,Jahdae Walker,Chicago Bears,Active,2026-12-08T16:27Z,,,,,,Walker wasn't targeted while taking the field for six of the Bears' 64 snaps on offense in Sunday's 27-9 win over the Jaguars.,WR
 4361093,Kyler Gordon,Chicago Bears,Questionable,2026-12-08T12:17Z,Shoulder,Not Specified,Left,2026-12-13,QUESTIONABLE,questionable,CB
 17427,Cairo Santos,Chicago Bears,Active,2026-12-08T01:39Z,,,,,,Santos went 2-for-3 on field-goal tries and made all three of his PATs during Sunday's 27-9 win over the Jaguars.,PK
-4240459,Josh Blackwell,Chicago Bears,Questionable,2026-12-08T00:39Z,Ankle,Not Specified,Left,2026-12-13,QUESTIONABLE,"Blackwell (ankle) underwent an MRI on Monday, Courtney Cronin of ESPN.com reports.",CB
+4240459,Josh Blackwell,Chicago Bears,Questionable,2026-12-08T00:39Z,Ankle,Not Specified,Left,2026-12-19,OUT,"Blackwell (ankle) underwent an MRI on Monday, Courtney Cronin of ESPN.com reports.",CB
 4723086,Colston Loveland,Chicago Bears,Out,2026-12-07T16:10Z,Knee,Not Specified,Left,2026-12-19,OUT,out,TE
 4911952,Keyshaun Elliott,Chicago Bears,Active,2026-12-07T16:10Z,,,,,,,LB
 4877376,Jayden Loving,Chicago Bears,Active,2026-12-07T16:10Z,,,,,,,DT
@@ -187,8 +187,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5150249,Justin Jefferson,Cleveland Browns,Active,2026-12-07T16:13Z,,,,,,,LB
 4242516,Noah Igbinoghene,Cleveland Browns,Active,2026-12-07T16:13Z,,,,,,,CB
 4431325,Taylen Green,Cleveland Browns,Active,2026-12-07T16:13Z,,,,,,,QB
-4832800,Denzel Boston,Cleveland Browns,Active,2026-12-07T01:10Z,,,,,,Boston brought in his lone target for 19 yards in the Browns' 27-10 win over the Bengals on Sunday.,WR
-5083076,Harold Fannin Jr.,Cleveland Browns,Active,2026-12-07T01:07Z,,,,,,Fannin brought in five of nine targets for 61 yards in the Browns' 27-10 win over the Bengals on Sunday.,TE
+4832800,Denzel Boston,Cleveland Browns,Active,2026-12-07T01:10Z,Quadriceps,,,2026-12-13,QUESTIONABLE,Boston brought in his lone target for 19 yards in the Browns' 27-10 win over the Bengals on Sunday.,WR
+5083076,Harold Fannin Jr.,Cleveland Browns,Active,2026-12-07T01:07Z,Groin,,,2026-12-13,QUESTIONABLE,Fannin brought in five of nine targets for 61 yards in the Browns' 27-10 win over the Bengals on Sunday.,TE
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-06T23:58Z,,,,,,Concepcion secured all three targets for 84 yards and a touchdown in the Browns' 27-10 win over the Bengals on Sunday.,WR
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-12-06T23:48Z,,,,,,Sanders completed 14 of 21 passes for 209 yards with two touchdowns and no interceptions and rushed 11 times for 75 yards in the Browns' 27-10 win over the Bengals on Sunday. He also lost a fumble.,QB
 4241463,Jerry Jeudy,Cleveland Browns,Active,2026-12-06T23:32Z,,,,,,Jeudy caught both of his targets for 12 yards and a touchdown during the Browns' 27-10 win over the Bengals on Sunday.,WR
