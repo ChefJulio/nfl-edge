@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
 4363408,Starling Thomas V,Arizona Cardinals,Active,2026-11-30T16:07Z,,,,,,,CB
+4241474,Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,2026-12-09T18:27Z,Hamstring,Not Specified,Not Specified,2026-12-20,IR,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",RB
 5344782,Jack Strand,Atlanta Falcons,Active,2026-12-09T17:25Z,,,,,,"Head coach Kevin Stefanski said Wednesday that Strand will be inactive as the Falcons' emergency No. 3 quarterback for Sunday's game at Cleveland, Daniel Flick of The Atlanta Journal-Constitution reports.",QB
 14012,Andy Dalton,Atlanta Falcons,Active,2026-12-09T17:16Z,,,,,,"Atlanta head coach Kevin Stefanski confirmed Wednesday that Dalton will start at quarterback in Sunday's game against the Browns, while Daniel Jones will be called up from the practice squad to serve as his backup, Will McFadden of the Falcons' official site reports.",QB
 4360423,Michael Penix Jr.,Atlanta Falcons,Injured Reserve,2026-12-09T16:40Z,Shoulder,Not Specified,Left,2027-01-10,IR,"Atlanta placed Penix (shoulder) on injured reserve Wednesday, Will McFadden of the Falcons' official site reports.",QB
@@ -48,7 +49,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361510,Cameron Thomas,Atlanta Falcons,Active,2026-12-06T16:35Z,,,,,,,DE
 4037626,Divine Deablo,Atlanta Falcons,Injured Reserve,2026-12-06T01:15Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,"The Falcons placed Deablo (hamstring) on injured reserve Saturday, Will McFadden of the team's official site reports.",LB
 4685477,Jam Miller,Atlanta Falcons,Active,2026-12-06T01:11Z,,,,,,"The Falcons signed Miller off the practice squad to the active roster Saturday, Will McFadden of the team's official site reports.",RB
-4595343,Kendal Daniels,Atlanta Falcons,Active,2026-12-04T19:02Z,,,,,,,LB
 4035245,Nnamdi Madubuike,Baltimore Ravens,Questionable,2026-12-08T12:17Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 3858276,Jaylinn Hawkins,Baltimore Ravens,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Left,2026-12-13,QUESTIONABLE,questionable,S
 4832793,Olaivavega Ioane,Baltimore Ravens,Questionable,2026-12-08T12:17Z,Hand,Not Specified,Left,2026-12-13,QUESTIONABLE,questionable,G
@@ -62,7 +62,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360939,Rashod Bateman,Baltimore Ravens,Active,2026-12-01T02:25Z,,,,,,Bateman did not catch his only target during Sunday's 26-23 loss at Houston.,WR
 4432260,Matt Hibner,Baltimore Ravens,Active,2026-12-01T02:21Z,,,,,,Hibner caught two of three targets for 37 yards during Sunday's 26-23 overtime loss to the Texans.,TE
 4243371,Riley Patterson,Baltimore Ravens,Active,2026-12-01T01:50Z,,,,,,Patterson made three of four field-goal tries and both PATs in Sunday's 26-23 overtime loss to the Texans.,PK
-4697745,Tyler Loop,Baltimore Ravens,Injured Reserve,2026-12-01T00:28Z,Groin,Not Specified,Right,2026-12-13,IR,"Head coach Jesse Minter told reporters Monday that the Ravens will make a decision after the Week 13 bye on whether to activate Loop (groin) from injured reserve, Jamison Hensley of ESPN.com reports.",PK
+4697745,Tyler Loop,Baltimore Ravens,Injured Reserve,2026-12-01T00:28Z,Groin,Not Specified,Right,2026-12-13,IR-R,"Head coach Jesse Minter told reporters Monday that the Ravens will make a decision after the Week 13 bye on whether to activate Loop (groin) from injured reserve, Jamison Hensley of ESPN.com reports.",PK
 3916387,Lamar Jackson,Baltimore Ravens,Injured Reserve,2026-11-30T20:50Z,Thumb,Surgery,Right,2026-12-27,IR,"GM Eric DeCosta said Monday that Jackson is in the ""early stages"" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",QB
 4565311,Aeneas Peebles,Baltimore Ravens,Active,2026-11-30T16:09Z,,,,,,,DT
 4685526,Adam Randall,Baltimore Ravens,Active,2026-11-30T16:09Z,,,,,,,RB
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3917660,David Edwards,New Orleans Saints,Active,2026-12-04T20:12Z,,,,,,,G
 4775268,Mike Reid,New Orleans Saints,Active,2026-11-29T16:43Z,,,,,,,CB
 4241993,Pete Werner,New Orleans Saints,Active,2026-11-28T00:19Z,,,,,,Werner (hamstring) does not carry an official injury designation ahead of Sunday's game at Cincinnati.,LB
+4696981,Cam Skattebo,New York Giants,Questionable,2026-12-09T18:44Z,Calf,Not Specified,Right,2026-12-13,QUESTIONABLE,"Skattebo (calf) was in uniform but working in the ""rehab area"" at Wednesday's practice, Connor Hughes of SNY.tv reports.",RB
 4692590,Jalin Hyatt,New York Giants,Active,2026-12-09T16:13Z,,,,,,Hyatt went without a target while playing three of the Giants' 63 snaps on offense in Sunday's 33-23 loss to the 49ers.,WR
 4691889,Greg Desrosiers Jr.,New York Giants,Active,2026-12-09T01:49Z,,,,,,"Desrosiers turned two carries into four yards, caught his lone target for three yards and returned one kickoff for 22 yards during the Giants' 33-23 loss to the 49ers on Sunday.",RB
 4334405,Tavierre Thomas,New York Giants,Questionable,2026-12-08T12:17Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,S
@@ -582,7 +583,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5082424,Dominic Zvada,New York Giants,Active,2026-12-08T02:21Z,,,,,,Zvada made his sole field-goal attempt and two of his three PATs in the Giants' 33-23 loss to the 49ers on Sunday.,PK
 4595348,Malik Nabers,New York Giants,Active,2026-12-07T22:29Z,,,,,,"In the wake of Sunday's 33-23 loss to the 49ers, a game in which the wide receiver caught just two of his six targets for 27 yards, head coach John Harbaugh acknowledged Monday that the Giants have ""to get Nabers targeted more and just get the ball to him"" in the coming weeks, Dan Duggan of The Athl",WR
 4360516,Tyrone Tracy Jr.,New York Giants,Injured Reserve,2026-12-07T21:04Z,Hamstring,Strain,Not Specified,2026-12-13,IR-R,"Giants head coach John Harbaugh said Monday that he's ""pretty optimistic"" about Tracy's (hamstring) chances of returning from injured reserve this week but acknowledged that the running back's status for Sunday's game versus the Seahawks is ""up in the air right now,"" Dan Duggan of The Athletic repor",RB
-4696981,Cam Skattebo,New York Giants,Questionable,2026-12-07T20:54Z,Calf,Not Specified,Right,2026-12-13,QUESTIONABLE,"Giants head coach John Harbaugh said Monday that he's ""pretty optimistic"" about Skattebo's recovery from a calf injury and hopes he'll available to play Week 14 versus the Seahawks, Dan Duggan of The Athletic reports. ""Hopefully [Skattebo's return] will be [in Week 14],"" Harbaugh said. ""That's up in",RB
 4429148,Theo Johnson,New York Giants,Active,2026-12-07T16:43Z,,,,,,,TE
 5082353,J.C. Davis,New York Giants,Active,2026-12-07T16:43Z,,,,,,,OT
 2969939,Jameis Winston,New York Giants,Active,2026-12-07T16:32Z,,,,,,Winston rushed two times for three yards and a touchdown in the Giants' 33-23 loss to the 49ers on Sunday.,QB
