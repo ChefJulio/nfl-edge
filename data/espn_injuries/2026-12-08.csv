@@ -199,6 +199,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3115485,Elgton Jenkins,Cleveland Browns,Active,2026-12-04T23:08Z,,,,,,,C
 4597310,Austin Barber,Cleveland Browns,Active,2026-12-04T23:08Z,,,,,,,OT
 4242208,Grant Delpit,Cleveland Browns,Active,2026-12-03T21:35Z,,,,,,"Delpit (quadriceps) was a full participant in practice Thursday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",S
+4599739,Kendre Miller,Dallas Cowboys,Active,2026-12-09T00:20Z,,,,,,The Cowboys reverted Miller to the practice squad Tuesday.,RB
+4360967,Brevyn Spann-Ford,Dallas Cowboys,Active,2026-12-09T00:07Z,,,,,,Spann-Ford caught two passes for 25 yards on three targets in Monday night's 36-10 loss to the Seahawks.,TE
 4426875,Sam Howell,Dallas Cowboys,Active,2026-12-08T17:03Z,,,,,,Howell completed two of three pass attempts for 20 yards while playing eight snaps on offense in Monday's 36-10 loss to the Seahawks.,QB
 3676833,KaVontae Turpin,Dallas Cowboys,Out,2026-12-08T12:19Z,Toe,Not Specified,Left,2026-12-20,QUESTIONABLE,out,WR
 4426485,Jonathan Mingo,Dallas Cowboys,Out,2026-12-08T12:19Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,out,WR
@@ -218,12 +220,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685263,Tyler Booker,Dallas Cowboys,Active,2026-12-08T00:06Z,,,,,,"Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",G
 4710067,Malachi Lawrence,Dallas Cowboys,Active,2026-12-08T00:03Z,,,,,,"Lawrence (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",LB
 3051738,Marquez Valdes-Scantling,Dallas Cowboys,Active,2026-12-07T21:26Z,,,,,,"The Cowboys elevated Valdes-Scantling from the practice squad ahead of Monday night's game against the Seahawks, Jon Machota of The Athletic reports.",WR
-4599739,Kendre Miller,Dallas Cowboys,Active,2026-12-07T21:11Z,,,,,,"The Cowboys elevated Miller from the practice squad ahead of Monday night's game against the Seahawks, Jon Machota of The Athletic reports.",RB
 3929850,P.J. Locke,Dallas Cowboys,Active,2026-12-06T02:17Z,,,,,,"Locke (concussion) carries no injury designation into Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",S
 4040982,Quinnen Williams,Dallas Cowboys,Active,2026-12-06T01:41Z,,,,,,"Williams (oblique) has no injury designation for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",DT
 4808759,Camden Brown,Dallas Cowboys,Active,2026-12-05T21:51Z,,,,,,,WR
 4240603,Malik Davis,Dallas Cowboys,Injured Reserve,2026-12-05T00:34Z,Hip,Surgery,Not Specified,2027-02-15,IR,"Davis is progressing in his recovery from the season-ending non-contact hip injury he suffered during practice back in September, Patrik Walker of the Cowboys' official site reports.",RB
-4383396,Hunter Luepke,Dallas Cowboys,Active,2026-12-01T17:05Z,,,,,,Luepke hauled in his lone target for a three-yard reception while playing 17 of the Cowboys' 77 snaps on offense in Thursday's 39-38 loss to the Eagles.,FB
 3892775,Jarrett Stidham,Denver Broncos,Active,2026-12-08T17:10Z,,,,,,Stidham completed one of two pass attempts for 14 yards and carried twice for minus-2 yards in Sunday's 41-10 win over the Dolphins.,QB
 3911853,Adam Trautman,Denver Broncos,Active,2026-12-08T03:35Z,,,,,,Trautman failed to catch his only target during Sunday's 41-10 win over the Dolphins.,TE
 3051876,Evan Engram,Denver Broncos,Active,2026-12-08T03:21Z,,,,,,Engram didn't garner a target and added a one-yard rushing touchdown during Sunday's 41-10 win over Miami.,TE
@@ -499,15 +499,15 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4040537,Aaron Brewer,Miami Dolphins,Active,2026-12-06T19:51Z,,,,,,,C
 4566094,Jacob Rodriguez,Miami Dolphins,Active,2026-12-05T00:59Z,,,,,,"Rodriguez (hand) does not have an injury designation heading into Sunday's game against the Broncos, David Furones of the South Florida Sun Sentinel reports.",LB
 4432730,Jason Marshall Jr.,Miami Dolphins,Active,2026-12-05T00:55Z,,,,,,"Marshall (shoulder) does not have an injury designation ahead of Sunday's game against Denver, David Furones of the South Florida Sun Sentinel reports.",CB
+4690210,Joe Huber,Minnesota Vikings,Active,2026-12-09T00:13Z,,,,,,,G
+4361985,Christian Darrisaw,Minnesota Vikings,Active,2026-12-09T00:13Z,,,,,,,OT
+5091793,Charles Demmings,Minnesota Vikings,Active,2026-12-09T00:13Z,,,,,,,CB
 3133487,Andrew Van Ginkel,Minnesota Vikings,Out,2026-12-08T16:09Z,Shoulder,Surgery,Right,2027-02-15,OUT,"Van Ginkel will undergo surgery on his right shoulder next week and will miss the remainder of the season, Tom Pelissero of Netflix reports.",LB
 4044540,Isaiah Rodgers,Minnesota Vikings,Questionable,2026-12-08T12:17Z,Thigh,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,CB
 3917315,Kyler Murray,Minnesota Vikings,Active,2026-12-08T03:56Z,,,,,,Murray did not appear in Sunday's 30-17 win over the Panthers.,QB
 4567104,Will Reichard,Minnesota Vikings,Active,2026-12-08T01:13Z,,,,,,Reichard went 3-for-4 on field-goal attempts and made all three of his PATs during Sunday's 30-17 win over Carolina.,PK
 3728281,Blake Cashman,Minnesota Vikings,Questionable,2026-12-08T00:14Z,Back,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,Cashman (back) was a limited participant in Monday's estimated practice.,LB
 4430656,Myles Price,Minnesota Vikings,Questionable,2026-12-08T00:10Z,Groin,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,Price (groin) did not participate in Monday's estimated practice.,WR
-5091793,Charles Demmings,Minnesota Vikings,Questionable,2026-12-07T23:24Z,Shoulder,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,CB
-4690210,Joe Huber,Minnesota Vikings,Questionable,2026-12-07T23:24Z,Knee,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,G
-4361985,Christian Darrisaw,Minnesota Vikings,Questionable,2026-12-07T23:23Z,Shoulder,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,OT
 4429205,Jordan Addison,Minnesota Vikings,Questionable,2026-12-07T23:22Z,Thumb,Surgery,Not Specified,2026-12-10,QUESTIONABLE,Addison (thumb) was listed as a limited participant on Monday's estimated injury report.,WR
 4367995,Henry Byrd,Minnesota Vikings,Active,2026-12-07T16:39Z,,,,,,,G
 4573398,Max Brosmer,Minnesota Vikings,Active,2026-12-07T16:39Z,,,,,,,QB
@@ -527,7 +527,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916923,Carlton Davis III,New England Patriots,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,CB
 4372030,Christian Barmore,New England Patriots,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,questionable,DT
 4431431,Corey Kiner,New England Patriots,Active,2026-12-08T04:37Z,,,,,,Kiner finished with six carries for 16 yards and didn't log a passing target in Sunday's 26-24 win over Buffalo. He also returned one kickoff for 25 yards.,RB
-4241720,Marcus Jones,New England Patriots,Questionable,2026-12-08T02:06Z,Ankle,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,Jones (ankle) was a limited participant in Monday's walkthrough practice.,CB
+4241720,Marcus Jones,New England Patriots,Active,2026-12-08T02:06Z,,,,,,Jones (ankle) was a limited participant in Monday's walkthrough practice.,CB
 4245273,Christian Elliss,New England Patriots,Questionable,2026-12-08T02:00Z,Foot,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,Elliss (foot) was a limited participant in Monday's walkthrough practice.,LB
 4569923,Andy Borregales,New England Patriots,Active,2026-12-08T00:55Z,,,,,,Borregales made all four of his field goal tries while converting on both extra-point attempts in Sunday's 26-24 win over Buffalo.,PK
 4427095,DeMario Douglas,New England Patriots,Questionable,2026-12-07T23:54Z,Ankle,Not Specified,Not Specified,2026-12-10,QUESTIONABLE,"Douglas (ankle) was listed as limited in Monday's walkthrough, Chad Graff of The Athletic reports.",WR
@@ -699,6 +699,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4565200,Upton Stout,San Francisco 49ers,Active,2026-12-04T22:36Z,,,,,,,CB
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-02T19:36Z,Ankle,Surgery,Left,2026-12-27,IR,"The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports.",WR
 4575665,Jacob Cowing,San Francisco 49ers,Active,2026-12-02T03:06Z,,,,,,Cowing didn't register a touch or target Sunday in a 20-17 victory versus Seattle. He called for a fair catch on all three of his punt-return chances.,WR
+4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-12-09T00:10Z,,,,,,Shaheed caught two passes for 22 yards on three targets in Monday night's 36-10 win over the Cowboys.,WR
+2977187,Cooper Kupp,Seattle Seahawks,Active,2026-12-09T00:04Z,,,,,,Kupp brought in his lone target for 12 yards during the Seahawks' 36-10 win over the Cowboys on Monday.,WR
 4245171,Abraham Lucas,Seattle Seahawks,Questionable,2026-12-08T12:17Z,Ankle,Sprain,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 3115312,Jarran Reed,Seattle Seahawks,Questionable,2026-12-08T12:17Z,Toe,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 4685512,Jadarian Price,Seattle Seahawks,Out,2026-12-08T12:16Z,Knee - ACL,Surgery,Not Specified,2027-02-15,OUT,out,RB
@@ -714,7 +716,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3120358,Uchenna Nwosu,Seattle Seahawks,Active,2026-12-06T01:02Z,,,,,,"Nwosu (ankle) does not have an injury designation for Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-12-06T00:59Z,,,,,,"Lawrence (shoulder) does not have an injury designation ahead of Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-12-06T00:57Z,,,,,,"Jones (knee) does not carry an injury designation into Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
-2977187,Cooper Kupp,Seattle Seahawks,Active,2026-12-05T22:04Z,,,,,,"Kupp (hip) does not carry an injury designation into Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",WR
 2971622,Leonard Williams,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,DT
 4597703,Tory Horton,Seattle Seahawks,Active,2026-12-05T15:39Z,,,,,,"Offensive coordinator Brian Fleurry told reporters Friday that Horton will take on an increased role in the Seahawks' offense moving forward, Bob Condotta of The Seattle Times reports.",WR
 3129308,Quenton Nelson,Seattle Seahawks,Active,2026-12-05T02:38Z,,,,,,"Nelson (knee) was a full participant in Friday's practice, John Boyle of the Seahawks' official site reports.",G
@@ -723,7 +724,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4259606,Chris Stoll,Seattle Seahawks,Injured Reserve,2026-12-03T20:22Z,Neck,Stinger,Not Specified,2027-01-03,IR,"The Seahawks placed Stoll (neck) on injured reserve Thursday, John Boyle of the Seahawks' official site reports.",LS
 4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-12-03T00:15Z,,,,,,"The Seahawks signed Jones from the practice squad to the active roster Wednesday, John Boyle of the team's official site reports.",RB
 4243176,Brady Russell,Seattle Seahawks,Active,2026-12-02T15:39Z,,,,,,Russell played one of the Seahawks' 67 snaps on offense and 23 snaps on special teams in Sunday's 20-17 loss to the 49ers.,FB
-4372020,Josh Jobe,Seattle Seahawks,Active,2026-12-02T03:16Z,,,,,,Jobe registered six tackles (three solo) and an interception during the Seahawks' 20-17 loss to the 49ers on Sunday.,CB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-08T12:17Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,S
 3150744,Chase McLaughlin,Tampa Bay Buccaneers,Active,2026-12-08T01:27Z,,,,,,McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 20-12 win over the Chargers.,PK
 4248533,Josh Hayes,Tampa Bay Buccaneers,Active,2026-12-08T01:15Z,,,,,,The Buccaneers activated Hayes (knee) from injured reserve Monday.,CB
