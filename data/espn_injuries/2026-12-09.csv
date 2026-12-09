@@ -74,10 +74,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429615,Zay Flowers,Baltimore Ravens,Active,2026-11-30T00:42Z,,,,,,Flowers caught five of seven targets for 110 yards and a touchdown in Sunday's 26-23 overtime loss to Houston.,WR
 3043078,Derrick Henry,Baltimore Ravens,Active,2026-11-30T00:37Z,,,,,,Henry carried the ball 20 times for 83 yards and caught one of three targets for three yards in Sunday's 26-23 overtime loss to the Texans.,RB
 3126356,Marlon Humphrey,Baltimore Ravens,Active,2026-11-29T17:41Z,,,,,,"Humphrey is warming up with Ravens' starters at cornerback ahead of Sunday's matchup against the Texans, Jamison Hensley of ESPN.com reports.",CB
+4684527,T.J. Sanders,Buffalo Bills,Active,2026-12-09T22:25Z,,,,,,,DT
+4259166,Terrel Bernard,Buffalo Bills,Active,2026-12-09T22:25Z,,,,,,,LB
 4362506,Greg Rousseau,Buffalo Bills,Questionable,2026-12-09T20:40Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Rousseau (knee) did not participate in practice Wednesday, Chris Brown of the Bills Radio Network reports.",LB
 4242433,Joshua Palmer,Buffalo Bills,Injured Reserve,2026-12-09T18:56Z,Hamstring,Not Specified,Right,2026-12-19,IR,"Palmer's (hamstring) practice window won't be opened this week, Chris Brown of the Bills Radio Network reports.",WR
 4037235,Greg Dortch,Buffalo Bills,Active,2026-12-08T16:07Z,,,,,,Dortch carried once for seven yards while playing four of the Bills' 61 snaps on offense in Sunday's 26-24 loss to the Patriots. He also returned two kickoffs for 54 yards and one punt for four yards.,WR
-4684527,T.J. Sanders,Buffalo Bills,Questionable,2026-12-08T12:17Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 4241476,Tyrell Shavers,Buffalo Bills,Active,2026-12-08T02:44Z,,,,,,Shavers caught one of three targets for 10 yards during Sunday's 26-24 loss to New England.,WR
 3930086,Dawson Knox,Buffalo Bills,Active,2026-12-08T02:37Z,,,,,,Knox caught one of three targets for 20 yards during Sunday's 26-24 loss to the Patriots.,TE
 4429501,Ray Davis,Buffalo Bills,Active,2026-12-08T02:31Z,,,,,,Davis didn't record any stats on offense while adding 48 yards as a kick returner during Sunday's 26-24 loss to the Patriots.,RB
@@ -92,7 +93,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373678,Khalil Shakir,Buffalo Bills,Active,2026-12-07T00:58Z,,,,,,Shakir caught five of seven targets for 90 yards and a touchdown during the Bills' 26-24 loss to the Patriots on Sunday.,WR
 4379399,James Cook III,Buffalo Bills,Active,2026-12-07T00:44Z,,,,,,Cook turned 15 carries into 53 yards and a touchdown and caught both of his targets for 10 yards during the Bills' 26-24 loss to the Patriots on Sunday.,RB
 3918298,Josh Allen,Buffalo Bills,Active,2026-12-07T00:35Z,,,,,,"Allen completed 18 of 31 passes for 217 yards, two touchdowns and one interception and turned eight carries into 70 yards during the Bills' 26-24 loss to the Patriots on Sunday.",QB
-4259166,Terrel Bernard,Buffalo Bills,Questionable,2026-12-06T23:53Z,Hip,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Bernard (hip) is probable to return to Sunday's game against the Patriots.,LB
 4379778,Christian Benford,Buffalo Bills,Active,2026-12-06T20:21Z,,,,,,Benford (groin) is active for Sunday's game against the Patriots.,CB
 4683153,Skyler Bell,Buffalo Bills,Active,2026-11-30T16:10Z,,,,,,,WR
 3127294,Greg Gaines,Buffalo Bills,Active,2026-11-30T16:10Z,,,,,,,DT
@@ -274,8 +274,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3045463,Chuck Clark,Detroit Lions,Active,2026-12-03T00:39Z,,,,,,Clark (hamstring) was a full participant at the Lions' practice Wednesday.,S
 4569465,Jack Campbell,Detroit Lions,Injured Reserve,2026-12-01T00:33Z,Neck,Not Specified,Not Specified,2026-12-28,IR,"Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday.",LB
 4689333,Tyrus Wheat,Detroit Lions,Active,2026-11-30T16:17Z,,,,,,,LB
+4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-09T22:23Z,Finger,Fracture,Not Specified,2026-12-13,QUESTIONABLE,"Jacobs (finger/ankle) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",RB
 4248528,Christian Watson,Green Bay Packers,Questionable,2026-12-09T22:17Z,Ribs,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Watson (ribs) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",WR
-4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-09T22:11Z,Finger,Fracture,Not Specified,2026-12-13,QUESTIONABLE,questionable,RB
 4701936,Matthew Golden,Green Bay Packers,Questionable,2026-12-09T17:52Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Packers head coach Matt LaFleur said that Golden is ""doing fine"" after battling an ankle injury during Sunday's 33-20 win over the Saints, Rob Demovsky of ESPN.com reports.",WR
 4635009,J. Michael Sturdivant,Green Bay Packers,Active,2026-12-09T01:58Z,,,,,,Sturdivant didn't record a target or touch and returned a fumble for 25 yards in Sunday's 33-20 win over the Saints.,WR
 14931,Kevin Zeitler,Green Bay Packers,Questionable,2026-12-08T12:17Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,G
@@ -317,7 +317,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432708,Marvin Harrison Jr.,Houston Texans,Active,2026-12-07T04:47Z,,,,,,Harrison caught four of six targets for 48 yards during Sunday night's 13-10 loss to the Steelers.,WR
 4432577,C.J. Stroud,Houston Texans,Active,2026-12-07T04:43Z,,,,,,"Stroud completed 25 of 39 passes for 238 yards, one touchdown and one interception while taking two carries for three yards during Sunday's 13-10 defeat at Pittsburgh.",QB
 4258173,Nico Collins,Houston Texans,Active,2026-12-07T04:18Z,,,,,,Collins corralled three of seven targets for 15 yards during Sunday's 13-10 loss at Pittsburgh.,WR
-4366031,Tank Dell,Houston Texans,Active,2026-12-07T01:45Z,,,,,,"Dell (shoulder) has returned to Sunday night's contest against Pittsburgh, Adam Schefter of ESPN reports.",WR
+4366031,Tank Dell,Houston Texans,Active,2026-12-07T01:45Z,Shoulder,,,2026-12-13,QUESTIONABLE,"Dell (shoulder) has returned to Sunday night's contest against Pittsburgh, Adam Schefter of ESPN reports.",WR
 4361707,Chad Muma,Houston Texans,Active,2026-12-05T19:56Z,,,,,,The Texans signed Muma off the practice squad to the active roster Saturday.,LB
 4241250,Jake Hummel,Houston Texans,Injured Reserve,2026-12-05T19:54Z,Abdomen,Not Specified,Not Specified,2027-01-04,IR,The Texans placed Hummel (abdomen) on injured reserve Saturday.,LB
 4837286,Wade Woodaz,Houston Texans,Active,2026-12-05T02:28Z,,,,,,Woodaz (ankle) doesn't have an injury designation for Sunday night's game against the Steelers.,LB
@@ -574,7 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3917660,David Edwards,New Orleans Saints,Active,2026-12-04T20:12Z,,,,,,,G
 4775268,Mike Reid,New Orleans Saints,Active,2026-11-29T16:43Z,,,,,,,CB
 4241993,Pete Werner,New Orleans Saints,Active,2026-11-28T00:19Z,,,,,,Werner (hamstring) does not carry an official injury designation ahead of Sunday's game at Cincinnati.,LB
-3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-09T22:20Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
+3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-09T22:21Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4360516,Tyrone Tracy Jr.,New York Giants,Injured Reserve,2026-12-09T21:30Z,Hamstring,Strain,Not Specified,2026-12-13,IR-R,"Tracy (hamstring) practiced in a limited capacity Wednesday, Dan Salomone of the Giants' official site reports.",RB
 4595348,Malik Nabers,New York Giants,Questionable,2026-12-09T21:19Z,Heel,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Nabers (heel) was listed as a limited participant on Wednesday's injury report.,WR
 4696981,Cam Skattebo,New York Giants,Questionable,2026-12-09T21:18Z,Calf,Not Specified,Right,2026-12-13,QUESTIONABLE,"Skattebo (calf) didn't practice Wednesday, Dan Salomone of the Giants' official site reports.",RB
@@ -600,9 +600,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4260224,Jordan Stout,New York Giants,Active,2026-12-04T22:19Z,,,,,,,P
 4373809,Jevon Holland,New York Giants,Active,2026-12-03T21:20Z,,,,,,,S
 4723820,Omar Cooper Jr.,New York Jets,Questionable,2026-12-09T22:16Z,Ankle,Not Specified,Right,2026-12-13,QUESTIONABLE,Cooper (ankle/groin) was listed as a full participant in Wednesday's practice.,WR
-4361331,Jamien Sherwood,New York Jets,Questionable,2026-12-09T22:04Z,Toe,,,2026-12-13,QUESTIONABLE,questionable,LB
-4692024,Malachi Moore,New York Jets,Questionable,2026-12-09T22:04Z,Knee,,,2026-12-13,QUESTIONABLE,questionable,S
-3117255,Harrison Phillips,New York Jets,Questionable,2026-12-09T22:04Z,Ankle,,,2026-12-13,QUESTIONABLE,questionable,DT
+4361331,Jamien Sherwood,New York Jets,Questionable,2026-12-09T22:04Z,Toe,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,LB
+4692024,Malachi Moore,New York Jets,Questionable,2026-12-09T22:04Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,S
+3117255,Harrison Phillips,New York Jets,Questionable,2026-12-09T22:04Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 4429636,Blake Freeland,New York Jets,Questionable,2026-12-09T22:04Z,Back,,,2026-12-13,QUESTIONABLE,questionable,OL
 4685248,David Bailey,New York Jets,Active,2026-12-09T22:03Z,,,,,,,LB
 4002046,David Onyemata,New York Jets,Active,2026-12-08T19:26Z,,,,,,"The Jets activated Onyemata (abdomen) off injured reserve Tuesday, Amanda Vogt of the Jets' official site reports.",DT
@@ -774,7 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870805,Anthony Hill Jr.,Tennessee Titans,Active,2026-12-02T03:14Z,,,,,,"Hill notched 11 tackles (four solo), including one for a loss, Sunday in the Week 12 loss to Jacksonville.",LB
 4426698,Tatum Bethune,Tennessee Titans,Active,2026-12-01T01:38Z,,,,,,"The Titans claimed Bethune off waivers from the 49ers on Monday, Jim Wyatt of the Titans' official site reports.",LB
 4426987,Brandon Crenshaw-Dickson,Tennessee Titans,Active,2026-11-30T16:39Z,,,,,,,OT
-3051890,Laremy Tunsil,Washington Commanders,Injured Reserve,2026-12-09T19:44Z,Triceps,Surgery,Right,2026-12-20,IR,"Commanders head coach Dan Quinn confirmed Wednesday that Tunsil (triceps) is not expected to return for the remainder of the 2026 season, Tashan Reed of The Washington Post reports.",OT
+3051890,Laremy Tunsil,Washington Commanders,Injured Reserve,2026-12-09T19:44Z,Triceps,Surgery,Right,2027-01-16,IR,"Commanders head coach Dan Quinn confirmed Wednesday that Tunsil (triceps) won't be activated from injured reserve before the end of the regular season, Tashan Reed of The Washington Post reports.",OT
 5081432,Antonio Williams,Washington Commanders,Out,2026-12-09T18:08Z,Knee - Meniscus,Surgery,Not Specified,2026-12-20,OUT,"Commanders head coach Dan Quinn said that Williams (knee) won't be available for Sunday's game against the Texans but will avoid a stint on injured reserve, Tashan Reed of The Washington Post reports.",WR
 4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-09T17:56Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,"Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed of The Washington Post reports.",QB
 4690923,Ben Sinnott,Washington Commanders,Active,2026-12-09T02:04Z,,,,,,Sinnott caught both of his passes for 29 yards during the Commanders' 27-20 loss to the Titans on Sunday.,TE
