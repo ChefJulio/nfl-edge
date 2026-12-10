@@ -49,14 +49,14 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4372066,Jake Moody,Atlanta Falcons,Active,2026-12-08T02:07Z,,,,,,Moody made his only field-goal attempt and extra-point try during Sunday's 20-12 loss to the Lions.,PK
 4261606,Darren Hall,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,S
 4575860,Robert Longerbeam,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,CB
+4832793,Olaivavega Ioane,Baltimore Ravens,Active,2026-12-10T21:27Z,,,,,,,G
 4360939,Rashod Bateman,Baltimore Ravens,Questionable,2026-12-10T18:34Z,Illness,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Bateman (illness) remained a non-participant at practice Thursday, Brian Wacker of The Baltimore Sun reports.",WR
 5083656,Bilhal Kone,Baltimore Ravens,Injured Reserve,2026-12-10T01:52Z,Quadriceps,Not Specified,Not Specified,2026-12-13,IR-R,The Ravens designated Kone (quadriceps) to return from injured reserve Wednesday.,CB
 4035245,Nnamdi Madubuike,Baltimore Ravens,Questionable,2026-12-10T00:31Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Madubuike (hamstring) was a limited participant in Wednesday's practice.,DT
-3858276,Jaylinn Hawkins,Baltimore Ravens,Questionable,2026-12-10T00:31Z,Knee,Not Specified,Left,2026-12-13,QUESTIONABLE,Hawkins (knee) was a limited participant at the Ravens' practice Wednesday.,S
+3858276,Jaylinn Hawkins,Baltimore Ravens,Active,2026-12-10T00:31Z,,,,,,Hawkins (knee) was a limited participant at the Ravens' practice Wednesday.,S
 4243371,Riley Patterson,Baltimore Ravens,Active,2026-12-10T00:09Z,,,,,,"Patterson could be nearing the end of his time as Baltimore's starting kicker, Ryan Mink of the Ravens' official website reports.",PK
 3052743,Trey Hendrickson,Baltimore Ravens,Questionable,2026-12-10T00:08Z,Elbow,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Hendrickson (elbow) did not practice Wednesday, Sam Cohn of The Baltimore Sun reports.",LB
 4697745,Tyler Loop,Baltimore Ravens,Injured Reserve,2026-12-09T21:34Z,Groin,Not Specified,Right,2026-12-13,IR-R,Loop (groin) was listed as a limited participant in Wednesday's practice.,PK
-4832793,Olaivavega Ioane,Baltimore Ravens,Questionable,2026-12-08T12:17Z,Hand,Not Specified,Left,2026-12-13,QUESTIONABLE,questionable,G
 3915189,Roquan Smith,Baltimore Ravens,Active,2026-12-01T18:07Z,,,,,,"Smith recorded nine tackles (one solo), including 0.5 sacks, in Sunday's 26-23 overtime loss to the Texans.",LB
 4575483,T.J. Tampa,Baltimore Ravens,Active,2026-12-01T18:05Z,,,,,,Tampa recorded 11 tackles (five solo) and two pass breakups in Sunday's 26-23 overtime loss to the Texans.,CB
 4908867,Ethan Burke,Baltimore Ravens,Active,2026-12-01T18:01Z,,,,,,"Burke recorded six tackles (two solo), including 2.5 sacks, in Sunday's 26-23 overtimes loss to the Texans.",LB
@@ -299,6 +299,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4259305,Bo Melton,Green Bay Packers,Active,2026-12-06T23:51Z,,,,,,Melton brought in one of three passes for a 15-yard touchdown during the Packers' 33-20 win over the Saints on Sunday.,WR
 4242390,Aaron Banks,Green Bay Packers,Questionable,2026-12-06T20:30Z,Elbow,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Banks (elbow) is questionable to return to Sunday's game against the Saints.,G
 4426411,Sean Rhyan,Green Bay Packers,Active,2026-12-06T19:01Z,,,,,,"Rhyan (ankle) has returned to Sunday's game against the Saints, Rob Demovsky of ESPN.com reports.",G
+4870893,Kayden McDonald,Houston Texans,Questionable,2026-12-10T21:32Z,Knee,,,2026-12-13,QUESTIONABLE,questionable,DT
 3043109,Trent Brown,Houston Texans,Doubtful,2026-12-10T16:10Z,Finger,Surgery,Not Specified,2026-12-13,DOUBTFUL,"Brown underwent surgery on a dislocated finger and is likely to miss Sunday's game against the Commanders, Aaron Wilson of KPRC 2 Houston reports.",OT
 4602699,Kamari Lassiter,Houston Texans,Active,2026-12-10T03:18Z,,,,,,Lassiter recorded seven tackles (four solo) and had one pass defensed for an interception in the Texans' 13-10 loss to the Steelers on Sunday.,CB
 4685724,Will Anderson Jr.,Houston Texans,Active,2026-12-10T03:11Z,,,,,,"Anderson posted two solo tackles, including one tackle for loss, in the Texans' 13-10 loss to the Steelers on Sunday.",DE
@@ -323,7 +324,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4258173,Nico Collins,Houston Texans,Active,2026-12-07T04:18Z,,,,,,Collins corralled three of seven targets for 15 yards during Sunday's 13-10 loss at Pittsburgh.,WR
 4361707,Chad Muma,Houston Texans,Active,2026-12-05T19:56Z,,,,,,The Texans signed Muma off the practice squad to the active roster Saturday.,LB
 4241250,Jake Hummel,Houston Texans,Injured Reserve,2026-12-05T19:54Z,Abdomen,Not Specified,Not Specified,2027-01-04,IR,The Texans placed Hummel (abdomen) on injured reserve Saturday.,LB
-4837286,Wade Woodaz,Houston Texans,Active,2026-12-05T02:28Z,,,,,,Woodaz (ankle) doesn't have an injury designation for Sunday night's game against the Steelers.,LB
 4686468,Seth McGowan,Indianapolis Colts,Questionable,2026-12-10T20:50Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,McGowan (hamstring) was deemed a non-participant in Thursday's practice.,RB
 4722908,Drew Ogletree,Indianapolis Colts,Questionable,2026-12-10T20:44Z,Knee,,,2026-12-13,QUESTIONABLE,questionable,TE
 4362523,Will Mallory,Indianapolis Colts,Questionable,2026-12-10T19:30Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Mallory (hamstring) doesn't appear to be practicing Thursday, Nathan Brown of The Indianapolis Star reports.",TE
