@@ -299,7 +299,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4259305,Bo Melton,Green Bay Packers,Active,2026-12-06T23:51Z,,,,,,Melton brought in one of three passes for a 15-yard touchdown during the Packers' 33-20 win over the Saints on Sunday.,WR
 4242390,Aaron Banks,Green Bay Packers,Questionable,2026-12-06T20:30Z,Elbow,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Banks (elbow) is questionable to return to Sunday's game against the Saints.,G
 4426411,Sean Rhyan,Green Bay Packers,Active,2026-12-06T19:01Z,,,,,,"Rhyan (ankle) has returned to Sunday's game against the Saints, Rob Demovsky of ESPN.com reports.",G
-3043109,Trent Brown,Houston Texans,Doubtful,2026-12-10T15:16Z,Finger,Surgery,Not Specified,2026-12-13,DOUBTFUL,doubtful,OT
+3043109,Trent Brown,Houston Texans,Doubtful,2026-12-10T16:10Z,Finger,Surgery,Not Specified,2026-12-13,DOUBTFUL,"Brown underwent surgery on a dislocated finger and is likely to miss Sunday's game against the Commanders, Aaron Wilson of KPRC 2 Houston reports.",OT
 4602699,Kamari Lassiter,Houston Texans,Active,2026-12-10T03:18Z,,,,,,Lassiter recorded seven tackles (four solo) and had one pass defensed for an interception in the Texans' 13-10 loss to the Steelers on Sunday.,CB
 4685724,Will Anderson Jr.,Houston Texans,Active,2026-12-10T03:11Z,,,,,,"Anderson posted two solo tackles, including one tackle for loss, in the Texans' 13-10 loss to the Steelers on Sunday.",DE
 4429693,Aireontae Ersery,Houston Texans,Doubtful,2026-12-10T01:40Z,Groin,Strain,Not Specified,2026-12-13,DOUBTFUL,"Ersery could miss at least two weeks due to a Grade 2 groin strain that he sustained against the Steelers on Sunday, Aaron Wilson of KPRC 2 Houston reports.",OT
@@ -349,6 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685324,Caden Curry,Indianapolis Colts,Injured Reserve,2026-11-26T02:48Z,Wrist,Surgery,Not Specified,2027-02-15,IR,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",LB
 4427250,Sauce Gardner,Indianapolis Colts,Active,2026-11-26T00:48Z,,,,,,Gardner (calf) was a full participant in Wednesday's practice.,CB
 3051911,Carl Lawson,Indianapolis Colts,Active,2026-11-25T01:32Z,,,,,,Indianapolis signed Lawson from its practice squad to its 53-man roster Tuesday.,DE
+3134316,Matt Dickerson,Jacksonville Jaguars,Injured Reserve,2026-12-10T16:14Z,Neck,Not Specified,Not Specified,2027-01-11,IR,"Head coach Liam Coen revealed Thursday that Dickerson was placed on injured reserve due to a neck injury, Ray O'Halloran of The Florida Times-Union reports.",DE
 3919512,Jessie Bates III,Jacksonville Jaguars,Active,2026-12-10T03:06Z,,,,,,"Bates recorded eight total tackles (seven solo), including 1.0 sacks, and a forced fumble during Sunday's 27-9 loss to the Bears.",S
 3050073,Foyesade Oluokun,Jacksonville Jaguars,Active,2026-12-10T02:52Z,,,,,,Oluokun recorded seven total tackles (five solo) during Sunday's 27-9 loss to the Bears.,LB
 4911851,LeQuint Allen Jr.,Jacksonville Jaguars,Active,2026-12-09T01:44Z,,,,,,Allen didn't touch the ball on 16 offensive snaps in Sunday's 27-9 loss to the Bears.,RB
@@ -360,7 +361,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4917427,Tanner Koziol,Jacksonville Jaguars,Active,2026-12-08T03:47Z,,,,,,Koziol caught two of his three targets for 18 yards during Jacksonville's loss versus Chicago on Sunday.,TE
 4686248,Nate Boerkircher,Jacksonville Jaguars,Active,2026-12-08T03:25Z,,,,,,Boerkircher caught two his three targets for 10 yards during Jacksonville's loss to the Bears on Sunday.,TE
 4686361,Cam Little,Jacksonville Jaguars,Active,2026-12-08T02:12Z,,,,,,Little converted his only field-goal attempt but missed his lone extra-point try during Jacksonville's 27-9 loss to the Bears on Sunday.,PK
-3134316,Matt Dickerson,Jacksonville Jaguars,Injured Reserve,2026-12-08T01:17Z,Undisclosed,Not Specified,Not Specified,2027-01-11,IR,"The Jaguars placed Dickerson (undisclosed) on injured reserve Monday, Ryan O'Halloran of The Florida Times-Union reports.",DE
 4685415,Travis Hunter,Jacksonville Jaguars,Active,2026-12-07T17:17Z,,,,,,Hunter failed to catch any of his three targets in Sunday's 27-9 loss to the Bears.,WR
 4912185,Jalen Huskey,Jacksonville Jaguars,Active,2026-12-07T16:24Z,,,,,,,S
 4612298,Albert Regis,Jacksonville Jaguars,Active,2026-12-07T16:24Z,,,,,,,DT
@@ -424,7 +424,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431414,Tim Keenan III,Las Vegas Raiders,Injured Reserve,2026-11-29T01:46Z,Knee,Not Specified,Not Specified,2027-01-03,IR,The Raiders placed Keenan (knee) on injured reserve Saturday.,DT
 5155825,Carter Runyon,Las Vegas Raiders,Active,2026-11-29T01:02Z,,,,,,The Raiders signed Runyon from the practice squad Saturday.,TE
 4401805,Dareke Young,Las Vegas Raiders,Active,2026-11-26T01:44Z,,,,,,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",WR
-4426535,Theo Wease Jr.,Los Angeles Chargers,Questionable,2026-12-10T01:25Z,Groin,,,2026-12-13,QUESTIONABLE,Wease (groin) was a limited participant at the Chargers' practice Wednesday.,WR
+4426535,Theo Wease Jr.,Los Angeles Chargers,Questionable,2026-12-10T01:25Z,Groin,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Wease (groin) was a limited participant at the Chargers' practice Wednesday.,WR
 4362477,Derius Davis,Los Angeles Chargers,Questionable,2026-12-10T01:21Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,Davis (concussion) was a limited participant in Wednesday's practice.,WR
 4241597,Daiyan Henley,Los Angeles Chargers,Questionable,2026-12-10T00:10Z,Knee,Soreness,Not Specified,2026-12-13,QUESTIONABLE,"Henley (knee) did not practice Wednesday, Eric Smith of the Chargers' official site reports.",LB
 4876658,Travis Burke,Los Angeles Chargers,Questionable,2026-12-09T23:16Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
@@ -574,7 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569559,Devaughn Vele,New Orleans Saints,Active,2026-12-06T23:20Z,,,,,,Vele caught three of five passes for 30 yards and a touchdown during the Saints' 33-20 loss to the Packers on Sunday.,WR
 4361259,Zach Wilson,New Orleans Saints,Active,2026-12-06T17:02Z,,,,,,Wilson is active for Sunday's game against the Packers and is serving as the Saints' No. 2 quarterback.,QB
 4606711,Taliese Fuaga,New Orleans Saints,Active,2026-12-05T02:07Z,,,,,,Fuaga (knee) does not carry an official injury designation ahead of Sunday's game versus the Packers.,OT
-3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-10T15:45Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
+3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-10T16:06Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4371961,Micah McFadden,New York Giants,Active,2026-12-10T02:40Z,,,,,,McFadden recorded nine total tackles (four solo) during Sunday's 33-23 loss to San Francisco.,LB
 4950400,Arvell Reese,New York Giants,Active,2026-12-10T02:32Z,,,,,,Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers.,LB
 4725996,Abdul Carter,New York Giants,Questionable,2026-12-10T00:47Z,Neck,Stinger,Not Specified,2026-12-13,QUESTIONABLE,"Carter (neck) was a limited participant at the Giants' practice Wednesday, Dan Salomone of the team's official site reports.",LB
@@ -774,6 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429607,Cor'Dale Flott,Tennessee Titans,Active,2026-12-03T00:50Z,,,,,,Flott (neck) was a full participant at the Titans' practice Wednesday.,CB
 3138764,Jacob Martin,Tennessee Titans,Active,2026-12-02T03:42Z,,,,,,Martin's lone tackle during Sunday's 37-20 loss to the Jaguars was a six-yard sack on Trevor Lawrence in the third quarter.,DE
 4426698,Tatum Bethune,Tennessee Titans,Active,2026-12-01T01:38Z,,,,,,"The Titans claimed Bethune off waivers from the 49ers on Monday, Jim Wyatt of the Titans' official site reports.",LB
+4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-10T16:13Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,"Offensive coordinator David Blough said that Daniels (ankle/left hand/left elbow) is set to be a full participant in Thursday's practice, Nicki Jhabvala of The Athletic reports.",QB
 3125248,Jeremy Reaves,Washington Commanders,Active,2026-12-10T02:47Z,,,,,,Reaves recorded 13 tackles (nine solo) during Sunday's 27-20 loss at Tennessee.,S
 5081807,Sonny Styles,Washington Commanders,Active,2026-12-10T02:42Z,,,,,,Styles recorded 13 tackles (seven solo) and a pass defensed during Sunday's 27-20 loss at Tennessee.,LB
 4239694,Amik Robertson,Washington Commanders,Questionable,2026-12-10T01:12Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Robertson (ankle) did not practice Wednesday.,CB
@@ -784,7 +785,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4262199,Sam Cosmi,Washington Commanders,Questionable,2026-12-09T22:54Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,G
 3051890,Laremy Tunsil,Washington Commanders,Injured Reserve,2026-12-09T19:44Z,Triceps,Surgery,Right,2027-01-16,IR,"Commanders head coach Dan Quinn confirmed Wednesday that Tunsil (triceps) won't be activated from injured reserve before the end of the regular season, Tashan Reed of The Washington Post reports.",OT
 5081432,Antonio Williams,Washington Commanders,Out,2026-12-09T18:08Z,Knee - Meniscus,Surgery,Not Specified,2026-12-20,OUT,"Commanders head coach Dan Quinn said that Williams (knee) won't be available for Sunday's game against the Texans but will avoid a stint on injured reserve, Tashan Reed of The Washington Post reports.",WR
-4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-09T17:56Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,"Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed of The Washington Post reports.",QB
 4690923,Ben Sinnott,Washington Commanders,Active,2026-12-09T02:04Z,,,,,,Sinnott caught both of his passes for 29 yards during the Commanders' 27-20 loss to the Titans on Sunday.,TE
 3930066,Van Jefferson,Washington Commanders,Active,2026-12-09T01:58Z,,,,,,Jefferson caught one of four passes for 27 yards during the Commanders' 27-20 loss to the Titans on Sunday.,WR
 4361577,Dyami Brown,Washington Commanders,Active,2026-12-08T02:19Z,,,,,,Brown caught one of three passes for 35 yards during the Commanders' 27-20 loss to the Titans on Sunday.,WR
