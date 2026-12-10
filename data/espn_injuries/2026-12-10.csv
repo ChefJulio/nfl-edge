@@ -174,6 +174,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4247726,Bryan Cook,Cincinnati Bengals,Active,2026-12-02T03:39Z,,,,,,"Cook finished Sunday's 19-9 win over New Orleans with five tackles (three solo) and two defensed passes, including an interception.",S
 3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-01T03:23Z,,,,,,Sample hauled in his lone target for two yards during the Bengals' win over the Saints on Sunday.,TE
 4429000,Myles Hinton,Cincinnati Bengals,Active,2026-11-30T16:12Z,,,,,,,OT
+5083076,Harold Fannin Jr.,Cleveland Browns,Questionable,2026-12-10T18:07Z,Groin,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Fannin (groin) is back at practice Thursday, Daniel Oyefusi of ESPN.com reports.",TE
+4685702,Quinshon Judkins,Cleveland Browns,Questionable,2026-12-10T18:05Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,"Judkins (concussion) isn't participating in Thursday's practice, Daniel Oyefusi of ESPN.com reports.",RB
+4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-10T16:46Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Boston noted Thursday that his quad is feeling a lot better than it did last week, Daniel Oyefusi of ESPN reports.",WR
 3915535,Denzel Ward,Cleveland Browns,Active,2026-12-10T03:33Z,,,,,,"Ward recorded six tackles (four solo), an interception on three pass breakups and one fumble recovery in Sunday's 27-10 win over the Bengals.",CB
 3110565,Quincy Williams,Cleveland Browns,Questionable,2026-12-10T00:41Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Williams (ankle) was a limited participant in Wednesday's practice, Mary Kay Cabot of The Cleveland Plain Dealer reports.",LB
 4873232,Mason Graham,Cleveland Browns,Questionable,2026-12-10T00:39Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Graham (shoulder) didn't practice Wednesday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",DT
@@ -183,9 +186,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4600415,Mike Hall Jr.,Cleveland Browns,Questionable,2026-12-09T21:45Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 3115485,Elgton Jenkins,Cleveland Browns,Questionable,2026-12-09T21:45Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,C
 4870653,KC Concepcion,Cleveland Browns,Questionable,2026-12-09T21:37Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Concepcion (hamstring) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journal reports.",WR
-4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-09T17:36Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Boston (quadriceps) will practice Wednesday, Scott Petrak of the Elyria Chronicle-Telegram reports.",WR
-5083076,Harold Fannin Jr.,Cleveland Browns,Questionable,2026-12-09T17:29Z,Groin,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Fannin (groin) isn't practicing Wednesday, Daniel Oyefusi of ESPN.com reports.",TE
-4685702,Quinshon Judkins,Cleveland Browns,Questionable,2026-12-09T17:17Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,"Judkins (concussion) isn't slated to practice Wednesday, Daniel Oyefusi of ESPN.com reports.",RB
 4241424,Tylan Wallace,Cleveland Browns,Active,2026-12-09T01:52Z,,,,,,Wallace wasn't targeted in Sunday's 27-10 win over the Bengals.,WR
 4876006,Zaire Mitchell-Paden,Cleveland Browns,Active,2026-12-08T20:12Z,,,,,,The Browns signed Mitchell-Paden to the active roster off the practice squad Tuesday.,TE
 4876017,Carson Schwesinger,Cleveland Browns,Injured Reserve,2026-12-08T19:54Z,Lower Leg,Surgery,Right,2027-02-15,IR,The Browns placed Schwesinger (fibula/tibia) on injured reserve Tuesday.,LB
@@ -274,18 +274,18 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3045463,Chuck Clark,Detroit Lions,Active,2026-12-03T00:39Z,,,,,,Clark (hamstring) was a full participant at the Lions' practice Wednesday.,S
 4569465,Jack Campbell,Detroit Lions,Injured Reserve,2026-12-01T00:33Z,Neck,Not Specified,Not Specified,2026-12-28,IR,"Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday.",LB
 4689333,Tyrus Wheat,Detroit Lions,Active,2026-11-30T16:17Z,,,,,,,LB
+4701936,Matthew Golden,Green Bay Packers,Questionable,2026-12-10T18:18Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Golden (ankle) is practicing Thursday, Matt Schneidman of The Athletic reports.",WR
+4248528,Christian Watson,Green Bay Packers,Questionable,2026-12-10T18:13Z,Ribs,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Watson (ribs) is practicing Thursday, Matt Schneidman of The Athletic reports.",WR
+4686906,Lukas Van Ness,Green Bay Packers,Questionable,2026-12-10T17:14Z,Toe,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Van Ness (biceps/toe) will miss a second consecutive practice Thursday, but head coach Matt LaFleur said Thursday that he ""would anticipate"" Van Ness will be available Sunday against the Bills, Weston Hodkiewicz of the Packers' official site reports.",DE
 4241470,Xavier McKinney,Green Bay Packers,Active,2026-12-10T03:37Z,,,,,,McKinney recorded five total tackles (four solo) and an interception during Sunday's 33-20 win over the Saints.,S
 4567406,Ty'Ron Hopper,Green Bay Packers,Active,2026-12-10T03:28Z,,,,,,"Hopper recorded seven total tackles (five solo), including 1.0 sacks, while also adding a pass defensed and fumble recovery during Sunday's 33-20 win over New Orleans.",LB
 4428863,Evan Williams,Green Bay Packers,Active,2026-12-10T03:12Z,,,,,,Williams recorded 11 total tackles (six solo) during Sunday's 33-20 win over the Saints.,S
 4683059,Collin Oliver,Green Bay Packers,Injured Reserve,2026-12-10T02:08Z,Achilles,Not Specified,Not Specified,2026-12-13,IR-R,"The Packers designated Oliver (Achilles/calf) to return from injured reserve Wednesday, per the NFL's transaction log.",DE
 4428037,Jacob Monk,Green Bay Packers,Injured Reserve,2026-12-10T02:05Z,Quadriceps,Not Specified,Not Specified,2026-12-13,IR-R,"The Packers designated Monk (quadriceps) to return from injured reserve Wednesday, Aaron Wilson of KPRC 2 Houston reports.",C
 14931,Kevin Zeitler,Green Bay Packers,Active,2026-12-10T01:59Z,,,,,,Zeitler (back) logged a full practice Wednesday.,G
-4686906,Lukas Van Ness,Green Bay Packers,Questionable,2026-12-10T01:17Z,Toe,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Van Ness (toe) did not participate at the Packers' walkthrough practice Wednesday.,DE
 4361423,Micah Parsons,Green Bay Packers,Questionable,2026-12-10T01:08Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Parsons (knee) was a limited participant at the Packers' walkthrough practice Wednesday.,DE
 4430191,Skyy Moore,Green Bay Packers,Questionable,2026-12-10T01:04Z,Ribs,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Moore (ribs) was listed as a non-participant at the Packers' walkthrough practice Wednesday.,WR
-4701936,Matthew Golden,Green Bay Packers,Questionable,2026-12-09T22:30Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Golden (ankle) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",WR
 4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-09T22:23Z,Finger,Fracture,Not Specified,2026-12-13,QUESTIONABLE,"Jacobs (finger/ankle) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",RB
-4248528,Christian Watson,Green Bay Packers,Questionable,2026-12-09T22:17Z,Ribs,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Watson (ribs) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",WR
 4635009,J. Michael Sturdivant,Green Bay Packers,Active,2026-12-09T01:58Z,,,,,,Sturdivant didn't record a target or touch and returned a fumble for 25 yards in Sunday's 33-20 win over the Saints.,WR
 4431487,Savion Williams,Green Bay Packers,Active,2026-12-08T04:11Z,,,,,,Williams gained two yards on one run and caught his only target for 19 yards in Sunday's 33-20 win over the Saints.,WR
 3149687,Chris Brooks,Green Bay Packers,Active,2026-12-08T04:03Z,,,,,,Brooks carried twice for seven yards and caught one pass for 29 yards on two targets Sunday in the 33-20 win over New Orleans.,RB
@@ -324,13 +324,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361707,Chad Muma,Houston Texans,Active,2026-12-05T19:56Z,,,,,,The Texans signed Muma off the practice squad to the active roster Saturday.,LB
 4241250,Jake Hummel,Houston Texans,Injured Reserve,2026-12-05T19:54Z,Abdomen,Not Specified,Not Specified,2027-01-04,IR,The Texans placed Hummel (abdomen) on injured reserve Saturday.,LB
 4837286,Wade Woodaz,Houston Texans,Active,2026-12-05T02:28Z,,,,,,Woodaz (ankle) doesn't have an injury designation for Sunday night's game against the Steelers.,LB
+4686468,Seth McGowan,Indianapolis Colts,Questionable,2026-12-10T18:26Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"McGowan (hamstring) didn't appear to be participating in the early portion of Thursday's practice, according to Jake Arthur of Roundtable.io.",RB
 4240896,Micheal Clemons,Indianapolis Colts,Injured Reserve,2026-12-10T02:12Z,Toe,Not Specified,Not Specified,2026-12-13,IR-R,"The Colts designated Clemons (toe) to return from injured reserve Wednesday, Abby Halpin of the Colts' official site reports.",DE
 4892240,Jalen Travis,Indianapolis Colts,Active,2026-12-10T02:04Z,,,,,,Travis (knee) was a full participant in Wednesday's practice.,OT
 3863182,Jerry Tillery,Indianapolis Colts,Active,2026-12-10T02:00Z,,,,,,Tillery (calf) was a full participant in Wednesday's practice.,DT
 4037361,Charvarius Ward,Indianapolis Colts,Active,2026-12-10T00:40Z,,,,,,Ward (knee) was a full participant in Wednesday's practice.,CB
 4362523,Will Mallory,Indianapolis Colts,Questionable,2026-12-10T00:34Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Mallory (hamstring) did not participate in Wednesday's practice.,TE
 3843843,Arden Key,Indianapolis Colts,Questionable,2026-12-10T00:28Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Key (calf) did not participate in Wednesday's practice.,DE
-4686468,Seth McGowan,Indianapolis Colts,Questionable,2026-12-09T21:24Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,McGowan (hamstring) was listed as a limited participant in Wednesday's practice.,RB
 4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-12-07T19:55Z,Heel,Not Specified,Left,2027-01-03,IR,"Colts head coach Shane Steichen said Monday that Pierce (heel) isn't expected to practice during Week 14, Jake Arthur of Roundtable.io reports.",WR
 4429084,Anthony Richardson Sr.,Indianapolis Colts,Active,2026-12-07T19:46Z,,,,,,"Colts coach Shane Steichen said Monday that Richardson is expected to remain the starting quarterback for the rest of the season, Jake Arthur of Colts Roundtable reports.",QB
 5088571,Bryce Boettcher,Indianapolis Colts,Active,2026-12-02T03:32Z,,,,,,Boettcher recorded 10 tackles (three solo) during the Colts' 34-30 loss to the Giants on Sunday.,LB
@@ -349,13 +349,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685324,Caden Curry,Indianapolis Colts,Injured Reserve,2026-11-26T02:48Z,Wrist,Surgery,Not Specified,2027-02-15,IR,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",LB
 4427250,Sauce Gardner,Indianapolis Colts,Active,2026-11-26T00:48Z,,,,,,Gardner (calf) was a full participant in Wednesday's practice.,CB
 3051911,Carl Lawson,Indianapolis Colts,Active,2026-11-25T01:32Z,,,,,,Indianapolis signed Lawson from its practice squad to its 53-man roster Tuesday.,DE
+4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-10T17:59Z,Ankle,Not Specified,Right,2026-12-14,QUESTIONABLE,"Tuten (ankle/foot) was spotted working off to the side during Thursday's practice, Ryan O'Halloran of the Florida Times-Union reports.",RB
+4430539,Brenton Strange,Jacksonville Jaguars,Questionable,2026-12-10T17:59Z,Concussion,Concussion,Not Specified,2026-12-14,QUESTIONABLE,"Strange (concussion) was on the field for the media-access portion of Thursday's practice, Demetrius Harvey of The Florida Times-Union reports.",TE
+4432620,Parker Washington,Jacksonville Jaguars,Questionable,2026-12-10T17:53Z,Shoulder - AC Joint,Sprain,Right,2026-12-14,QUESTIONABLE,"Washington (shoulder) was spotted on the field in full pads for the media-access portion of Thursday's practice, Demetrius Harvey of The Florida Times-Union reports.",WR
 3134316,Matt Dickerson,Jacksonville Jaguars,Injured Reserve,2026-12-10T16:14Z,Neck,Not Specified,Not Specified,2027-01-11,IR,"Head coach Liam Coen revealed Thursday that Dickerson was placed on injured reserve due to a neck injury, Ray O'Halloran of The Florida Times-Union reports.",DE
 3919512,Jessie Bates III,Jacksonville Jaguars,Active,2026-12-10T03:06Z,,,,,,"Bates recorded eight total tackles (seven solo), including 1.0 sacks, and a forced fumble during Sunday's 27-9 loss to the Bears.",S
 3050073,Foyesade Oluokun,Jacksonville Jaguars,Active,2026-12-10T02:52Z,,,,,,Oluokun recorded seven total tackles (five solo) during Sunday's 27-9 loss to the Bears.,LB
 4911851,LeQuint Allen Jr.,Jacksonville Jaguars,Active,2026-12-09T01:44Z,,,,,,Allen didn't touch the ball on 16 offensive snaps in Sunday's 27-9 loss to the Bears.,RB
-4430539,Brenton Strange,Jacksonville Jaguars,Questionable,2026-12-08T12:17Z,Concussion,Concussion,Not Specified,2026-12-14,QUESTIONABLE,questionable,TE
-4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-08T12:17Z,Ankle,Not Specified,Right,2026-12-14,QUESTIONABLE,questionable,RB
-4432620,Parker Washington,Jacksonville Jaguars,Questionable,2026-12-08T12:17Z,Shoulder,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,questionable,WR
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Questionable,2026-12-08T12:17Z,Foot,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,questionable,S
 4431463,Wyatt Milum,Jacksonville Jaguars,Questionable,2026-12-08T12:17Z,Concussion,Concussion,Not Specified,2026-12-14,QUESTIONABLE,questionable,G
 4917427,Tanner Koziol,Jacksonville Jaguars,Active,2026-12-08T03:47Z,,,,,,Koziol caught two of his three targets for 18 yards during Jacksonville's loss versus Chicago on Sunday.,TE
@@ -474,6 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429096,Blake Corum,Los Angeles Rams,Active,2026-12-04T04:29Z,,,,,,Corum rushed 19 times for 107 yards and brought in both targets for three yards in the Rams' 17-10 loss to the Chiefs on Thursday.,RB
 4362474,Steve Avila,Los Angeles Rams,Active,2026-12-01T20:43Z,,,,,,Avila (hamstring) was a full participant in practice Tuesday,G
 4250621,Kobie Turner,Los Angeles Rams,Active,2026-11-29T18:34Z,,,,,,Turner made three tackles (one solo) in the Rams' 26-13 win over the Packers on Wednesday.,DE
+4711533,Ollie Gordon II,Miami Dolphins,Questionable,2026-12-10T18:05Z,Ankle,Soreness,Left,2026-12-13,QUESTIONABLE,"Gordon (ankle) isn't practicing Thursday, David Furones of the South Florida Sun Sentinel reports.",RB
 4566094,Jacob Rodriguez,Miami Dolphins,Active,2026-12-10T02:35Z,,,,,,"Rodriguez recorded 11 tackles (five solo), including one tackle for loss, in the Dolphins' 41-10 loss to the Broncos on Sunday.",LB
 4043130,Jordyn Brooks,Miami Dolphins,Active,2026-12-10T02:31Z,,,,,,Brooks recorded eight tackles (three solo) and one pass defensed in the Dolphins' 41-10 loss to the Broncos on Sunday.,LB
 4879212,Trey Moore,Miami Dolphins,Injured Reserve,2026-12-10T02:10Z,Ankle,Surgery,Not Specified,2026-12-20,IR-R,"The Dolphins designated Moore (ankle) to return from injured reserve Wednesday, per the NFL's transaction log.",LB
@@ -484,7 +485,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3932335,Zayne Anderson,Miami Dolphins,Questionable,2026-12-09T22:53Z,Neck,,,2026-12-13,QUESTIONABLE,questionable,S
 4430681,Jared Wayne,Miami Dolphins,Questionable,2026-12-09T20:54Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Wayne (quadriceps) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports.",WR
 4433971,Kyle McCord,Miami Dolphins,Active,2026-12-09T16:56Z,,,,,,"Head coach Jeff Hafley said that McCord will share first-team reps at quarterback with Malik Willis (core) during Wednesday's practice, Travis Wingfield of the Dolphins' official site reports.",QB
-4711533,Ollie Gordon II,Miami Dolphins,Questionable,2026-12-09T16:34Z,Ankle,Soreness,Left,2026-12-13,QUESTIONABLE,"Gordon (ankle) won't practice Wednesday, Travis Wingfield of the Dolphins' official site reports.",RB
 4249417,Jalen Tolbert,Miami Dolphins,Active,2026-12-09T02:14Z,,,,,,Tolbert caught one of two targets for 12 yards during Miami's loss to the Broncos on Sunday.,WR
 4912052,Justin Joly,Miami Dolphins,Active,2026-12-09T02:09Z,,,,,,Joly (coach's decision) was inactive for Sunday's 41-10 loss to the Broncos.,TE
 2977680,Bradley Pinion,Miami Dolphins,Injured Reserve,2026-12-09T01:12Z,Groin,Not Specified,Right,2027-01-10,IR,Miami placed Pinion (groin) on injured reserve Tuesday.,P
@@ -574,7 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569559,Devaughn Vele,New Orleans Saints,Active,2026-12-06T23:20Z,,,,,,Vele caught three of five passes for 30 yards and a touchdown during the Saints' 33-20 loss to the Packers on Sunday.,WR
 4361259,Zach Wilson,New Orleans Saints,Active,2026-12-06T17:02Z,,,,,,Wilson is active for Sunday's game against the Packers and is serving as the Saints' No. 2 quarterback.,QB
 4606711,Taliese Fuaga,New Orleans Saints,Active,2026-12-05T02:07Z,,,,,,Fuaga (knee) does not carry an official injury designation ahead of Sunday's game versus the Packers.,OT
-3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-10T16:06Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
+3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-10T18:10Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4371961,Micah McFadden,New York Giants,Active,2026-12-10T02:40Z,,,,,,McFadden recorded nine total tackles (four solo) during Sunday's 33-23 loss to San Francisco.,LB
 4950400,Arvell Reese,New York Giants,Active,2026-12-10T02:32Z,,,,,,Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers.,LB
 4725996,Abdul Carter,New York Giants,Questionable,2026-12-10T00:47Z,Neck,Stinger,Not Specified,2026-12-13,QUESTIONABLE,"Carter (neck) was a limited participant at the Giants' practice Wednesday, Dan Salomone of the team's official site reports.",LB
@@ -674,6 +674,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3116689,Cole Holcomb,Pittsburgh Steelers,Active,2026-12-03T03:08Z,,,,,,"Holcomb was not listed on Wednesday's injury report, Teresa Varley of the Steelers' official site reports.",LB
 4037333,Alex Highsmith,Pittsburgh Steelers,Active,2026-12-03T01:41Z,,,,,,"Highsmith (ankle) was a full participant at the Steelers' practice Wednesday, Teresa Varley of the team's official website reports.",LB
 4693370,Riley Nowakowski,Pittsburgh Steelers,Active,2026-12-01T17:56Z,,,,,,Nowakowski recorded a tackle on special teams and played nine of the Steelers' 48 snaps on offense in Friday's 27-5 win over the Broncos.,FB
+4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-10T16:34Z,Ankle,Surgery,Left,2026-12-27,IR,"San Francisco GM John Lynch said Thursday that Stribling (ankle) is expected to be designated for return from injured reserve in Week 16, David Lombardi of SFStandard.com reports.",WR
 4693644,Ji'Ayir Brown,San Francisco 49ers,Active,2026-12-10T02:25Z,,,,,,"Brown recorded seven total tackles (five solo) and three passes defensed, including an interception, during Sunday's 33-23 win over the Giants.",S
 3916903,Dre Greenlaw,San Francisco 49ers,Active,2026-12-10T01:58Z,,,,,,"Greenlaw recorded nine total tackles (four solo) and two passes defensed, including an interception, while also losing a fumble during Sunday's 33-23 win over the Giants.",LB
 3138826,Fred Warner,San Francisco 49ers,Active,2026-12-10T01:51Z,,,,,,Warner recorded six total tackles (two solo) during Sunday's 33-23 win over the Giants.,LB
@@ -698,7 +699,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4040612,Luke Farrell,San Francisco 49ers,Active,2026-12-06T23:47Z,,,,,,Farrell caught both of his targets for 18 yards and a touchdown during Sunday's 33-23 win over the Giants.,TE
 3040151,George Kittle,San Francisco 49ers,Active,2026-12-06T22:34Z,,,,,,Kittle caught three of five targets for 58 yards and a touchdown in Sunday's 33-23 win over the Giants.,TE
 15818,Keenan Allen,San Francisco 49ers,Active,2026-12-06T22:27Z,,,,,,Allen caught all seven of his targets for 99 yards and a touchdown in Sunday's 33-23 win over the Giants.,WR
-4361741,Brock Purdy,San Francisco 49ers,Active,2026-12-06T21:52Z,,,,,,Purdy (ankle/personal) completed 25 of 34 passes for 308 yards and four touchdowns in Sunday's 33-23 win over the Giants. He added five rushing attempts for 10 yards.,QB
 4362851,Ernest Jones IV,Seattle Seahawks,Questionable,2026-12-10T02:20Z,Knee,,,2026-12-13,QUESTIONABLE,Jones was limited at Wednesday's walkthrough due to a knee injury.,LB
 3929636,Irv Charles,Seattle Seahawks,Questionable,2026-12-10T02:15Z,Knee,,,2026-12-13,QUESTIONABLE,"Charles (knee) was estimated as a limited participant on the Seahawks' official injury report Wednesday, Bob Condotta of The Seattle Times reports.",WR
 3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-10T02:11Z,,,,,,"Reed (toe) was not listed on the Seahawks' official injury report Wednesday, Bob Condotta of The Seattle Times reports.",DT
@@ -724,11 +724,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2971622,Leonard Williams,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,DT
 4430838,Rylie Mills,Seattle Seahawks,Active,2026-12-05T00:21Z,,,,,,,DT
 3924327,Drew Lock,Seattle Seahawks,Injured Reserve,2026-12-04T19:38Z,Elbow,Surgery,Right,2027-02-15,IR,"Lock is scheduled to have season-ending surgery on his right throwing elbow next week, Adam Schefter of ESPN reports.",QB
+3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-10T17:20Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Godwin (shoulder) returned to practice Thursday, according to PewterReport.com.",WR
 4870998,Josiah Trotter,Tampa Bay Buccaneers,Active,2026-12-10T02:37Z,,,,,,Trotter recorded nine tackles (five solo) including 0.5 sacks during Sunday's 20-12 win versus the Chargers.,LB
 4428522,Tykee Smith,Tampa Bay Buccaneers,Active,2026-12-10T02:32Z,,,,,,"Smith recorded seven tackles (six solo) and two passes defensed, including an interception, during Sunday's 20-12 win versus the Chargers.",S
 4427673,Calijah Kancey,Tampa Bay Buccaneers,Questionable,2026-12-09T22:08Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,DT
 4248545,Cody Mauch,Tampa Bay Buccaneers,Questionable,2026-12-09T22:08Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,G
-3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-09T21:39Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Godwin (shoulder) was a non-participant at Wednesday's practice, Scott Smith of the Buccaneers' official site reports.",WR
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-09T20:18Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Buccaneers head coach Todd Bowles said Wednesday that the team is uncertain if Winfield (ankle) will return this season, Brianna Dix of the Buccaneers' official site reports.",S
 4568024,Josh Williams,Tampa Bay Buccaneers,Active,2026-12-09T16:46Z,,,,,,"The Buccaneers signed Williams off their practice squad Wednesday, Brianna Dix of the team's official site reports.",RB
 3150744,Chase McLaughlin,Tampa Bay Buccaneers,Active,2026-12-08T01:27Z,,,,,,McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 20-12 win over the Chargers.,PK
@@ -774,7 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429607,Cor'Dale Flott,Tennessee Titans,Active,2026-12-03T00:50Z,,,,,,Flott (neck) was a full participant at the Titans' practice Wednesday.,CB
 3138764,Jacob Martin,Tennessee Titans,Active,2026-12-02T03:42Z,,,,,,Martin's lone tackle during Sunday's 37-20 loss to the Jaguars was a six-yard sack on Trevor Lawrence in the third quarter.,DE
 4426698,Tatum Bethune,Tennessee Titans,Active,2026-12-01T01:38Z,,,,,,"The Titans claimed Bethune off waivers from the 49ers on Monday, Jim Wyatt of the Titans' official site reports.",LB
-4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-10T16:13Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,"Offensive coordinator David Blough said that Daniels (ankle/left hand/left elbow) is set to be a full participant in Thursday's practice, Nicki Jhabvala of The Athletic reports.",QB
+4426348,Jayden Daniels,Washington Commanders,Questionable,2026-12-10T16:13Z,Ankle,Sprain,Left,2026-12-13,QUESTIONABLE,"Washington offensive coordinator David Blough said that Daniels (ankle/hand/elbow) is set to be a full participant in Thursday's practice, Nicki Jhabvala of The Athletic reports.",QB
 3125248,Jeremy Reaves,Washington Commanders,Active,2026-12-10T02:47Z,,,,,,Reaves recorded 13 tackles (nine solo) during Sunday's 27-20 loss at Tennessee.,S
 5081807,Sonny Styles,Washington Commanders,Active,2026-12-10T02:42Z,,,,,,Styles recorded 13 tackles (seven solo) and a pass defensed during Sunday's 27-20 loss at Tennessee.,LB
 4239694,Amik Robertson,Washington Commanders,Questionable,2026-12-10T01:12Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Robertson (ankle) did not practice Wednesday.,CB
