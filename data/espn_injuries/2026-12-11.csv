@@ -274,10 +274,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4692025,Brian Branch,Detroit Lions,Active,2026-12-06T16:50Z,,,,,,Branch (shoulder) is officially active for Sunday's game against the Falcons.,S
 4241411,Malcolm Rodriguez,Detroit Lions,Injured Reserve,2026-12-06T01:33Z,Ankle,Not Specified,Not Specified,2027-01-03,IR,"Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports.",LB
 3045463,Chuck Clark,Detroit Lions,Active,2026-12-03T00:39Z,,,,,,Clark (hamstring) was a full participant at the Lions' practice Wednesday.,S
+4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-11T20:52Z,Finger,Surgery,Right,2026-12-13,QUESTIONABLE,Jacobs (finger/ankle) is listed as questionable for Sunday's game against the Bills.,RB
+4701936,Matthew Golden,Green Bay Packers,Active,2026-12-11T20:50Z,,,,,,Golden (ankle) does not have an injury designation for Sunday's game against the Bills.,WR
+4248528,Christian Watson,Green Bay Packers,Active,2026-12-11T20:48Z,,,,,,"Watson (ribs) doesn't have an injury designation for Sunday's game against the Bills, according to the Packers' official injury report.",WR
 4242390,Aaron Banks,Green Bay Packers,Questionable,2026-12-11T02:13Z,Elbow,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Banks (elbow/shoulder) was a limited participant at practice Thursday.,G
-4248528,Christian Watson,Green Bay Packers,Active,2026-12-10T22:05Z,,,,,,"Watson (rib) was a limited participant in Thursday's practice, Tom Silverstein of the Milwaukee Journal Sentinel reports.",WR
-4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-10T22:03Z,Finger,Surgery,Right,2026-12-13,QUESTIONABLE,"Jacobs (finger/ankle) remained a limited participant in Thursday's practice, Tom Silverstein of the Milwaukee Journal Sentinel reports.",RB
-4701936,Matthew Golden,Green Bay Packers,Active,2026-12-10T22:02Z,,,,,,"Golden (ankle) remained listed as a limited participant on Thursday's injury report, Tom Silverstein of the Milwaukee Journal Sentinel reports.",WR
 4430191,Skyy Moore,Green Bay Packers,Questionable,2026-12-10T19:06Z,Ribs,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Moore (ribs) isn't taking part in Thursday's practice, Donique Yates of the Milwaukee Journal Sentinel reports.",WR
 4686906,Lukas Van Ness,Green Bay Packers,Questionable,2026-12-10T17:14Z,Toe,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Van Ness (biceps/toe) will miss a second consecutive practice Thursday, but head coach Matt LaFleur said Thursday that he ""would anticipate"" Van Ness will be available Sunday against the Bills, Weston Hodkiewicz of the Packers' official site reports.",DE
 4241470,Xavier McKinney,Green Bay Packers,Active,2026-12-10T03:37Z,,,,,,McKinney recorded five total tackles (four solo) and an interception during Sunday's 33-20 win over the Saints.,S
@@ -499,7 +499,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685307,Kevin Coleman Jr.,Miami Dolphins,Active,2026-12-08T03:57Z,,,,,,Coleman reeled in two of his three targets for 19 yards in Sunday's 41-10 loss to the Broncos.,WR
 3051909,Daniel Carlson,Miami Dolphins,Active,2026-12-08T01:56Z,,,,,,Carlson made his lone field-goal attempt and his only extra-point try during the Dolphins' 41-10 loss to the Broncos on Sunday.,PK
 4367209,Greg Dulcich,Miami Dolphins,Active,2026-12-07T17:51Z,,,,,,Dulcich caught two passes for 20 yards on two targets in Sunday's 41-10 loss to the Broncos.,TE
-4708049,Gavin Bartholomew,Minnesota Vikings,Out,2026-12-11T18:09Z,Knee,Not Specified,Not Specified,2026-12-27,OUT,"Bartholomew is set to undergo further tests on a knee injury Friday, Ben Goessling of The Minnesota Star Tribune reports.",TE
+4708049,Gavin Bartholomew,Minnesota Vikings,Out,2026-12-11T20:53Z,Knee,Not Specified,Not Specified,2026-12-27,OUT,"Vikings head coach Kevin O'Connell said Friday that Bartholomew will miss ""extended time"" with a knee injury, Alec Lewis of The Athletic reports.",TE
 4036133,T.J. Hockenson,Minnesota Vikings,Active,2026-12-11T05:10Z,,,,,,Hockenson brought in five of eight targets for 48 yards in the Vikings' 10-9 win over the Patriots on Thursday.,TE
 4429205,Jordan Addison,Minnesota Vikings,Active,2026-12-11T04:56Z,,,,,,Addison brought in four of five targets for 60 yards and rushed once for no gain in the Vikings' 10-9 win over the Patriots on Thursday.,WR
 14880,Kirk Cousins,Minnesota Vikings,Active,2026-12-11T04:51Z,,,,,,Cousins completed 24 of 38 passes for 266 yards with no touchdowns and two interceptions and rushed twice for minus-1 yard in the Vikings' 10-9 win over the Patriots on Thursday. He also lost a fumble.,QB
@@ -624,13 +624,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427366,Breece Hall,New York Jets,Active,2026-11-29T23:02Z,,,,,,Hall rushed 11 times for 23 yards while failing to catch either of his two targets in Sunday's 23-12 win over the Dolphins.,RB
 4569618,Garrett Wilson,New York Jets,Active,2026-11-29T22:51Z,,,,,,Wilson caught four of five targets for 94 yards and lost a fumble in Sunday's 23-12 win over the Dolphins.,WR
 4428617,T'Vondre Sweat,New York Jets,Active,2026-11-29T01:08Z,,,,,,The Jets activated Sweat (knee) from injured reserve Saturday.,DT
-3121023,Dallas Goedert,Philadelphia Eagles,Doubtful,2026-12-11T17:34Z,Shoulder,Not Specified,Right,2026-12-13,DOUBTFUL,"Goedert (shoulder) remained off to the side during Friday's practice session, Dave Zangaro of NBC Sports Philadelphia reports.",TE
+3121023,Dallas Goedert,Philadelphia Eagles,Out,2026-12-11T20:56Z,Shoulder,Not Specified,Right,2026-12-19,OUT,Goedert (shoulder) has been ruled out for Sunday's game against the Colts after he did not practice Friday.,TE
+4241478,DeVonta Smith,Philadelphia Eagles,Active,2026-12-11T20:54Z,,,,,,Smith (glute/elbow) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the Colts.,WR
 4693345,Cole Wisniewski,Philadelphia Eagles,Active,2026-12-11T03:11Z,,,,,,Wisniewski recorded 10 total tackles (three solo) during Sunday's 39-38 loss to Arizona.,S
 4426331,Nolan Smith Jr.,Philadelphia Eagles,Active,2026-12-11T02:59Z,,,,,,"Smith recorded seven total tackles (four solo), including 2.0 sacks, while also forcing and recovering a fumble during Sunday's 39-38 loss to the Cardinals.",LB
 4682618,Cooper DeJean,Philadelphia Eagles,Active,2026-12-11T02:43Z,,,,,,"DeJean recorded 10 total tackles (five solo), including 1.0 sacks, while also forcing a fumble during Sunday's 39-38 loss to the Cardinals.",CB
 4685759,Jalen Carter,Philadelphia Eagles,Active,2026-12-11T02:35Z,,,,,,"Carter recorded four total tackles (three solo), a pick-six and a forced fumble during Sunday's 39-38 loss to the Cardinals.",DT
 3139368,Marcus Epps,Philadelphia Eagles,Questionable,2026-12-11T01:16Z,Foot,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Epps (foot) was a limited participant at the Eagles' practice Thursday.,S
-4241478,DeVonta Smith,Philadelphia Eagles,Active,2026-12-10T22:24Z,,,,,,Smith (glute/elbow) was a limited participant in Thursday's practice.,WR
 4571162,Jalyx Hunt,Philadelphia Eagles,Active,2026-12-10T22:23Z,,,,,,,LB
 4334215,Jordan Mailata,Philadelphia Eagles,Active,2026-12-10T22:23Z,,,,,,,OT
 4372414,Elijah Moore,Philadelphia Eagles,Active,2026-12-10T22:23Z,,,,,,,WR
