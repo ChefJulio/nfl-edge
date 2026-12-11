@@ -299,7 +299,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4259305,Bo Melton,Green Bay Packers,Active,2026-12-06T23:51Z,,,,,,Melton brought in one of three passes for a 15-yard touchdown during the Packers' 33-20 win over the Saints on Sunday.,WR
 4242390,Aaron Banks,Green Bay Packers,Questionable,2026-12-06T20:30Z,Elbow,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Banks (elbow) is questionable to return to Sunday's game against the Saints.,G
 4426411,Sean Rhyan,Green Bay Packers,Active,2026-12-06T19:01Z,,,,,,"Rhyan (ankle) has returned to Sunday's game against the Saints, Rob Demovsky of ESPN.com reports.",G
-4366031,Tank Dell,Houston Texans,Questionable,2026-12-10T21:45Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Dell (shoulder) was a limtied participant at Thursday's practice.,WR
+4366031,Tank Dell,Houston Texans,Questionable,2026-12-10T21:45Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Dell (shoulder) was a limited participant at Thursday's practice.,WR
 4429022,Kayshon Boutte,Houston Texans,Questionable,2026-12-10T21:37Z,Hip,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Boutte (hip) remained a non-participant at practice Thursday.,WR
 4870893,Kayden McDonald,Houston Texans,Questionable,2026-12-10T21:32Z,Knee,,,2026-12-13,QUESTIONABLE,questionable,DT
 3043109,Trent Brown,Houston Texans,Doubtful,2026-12-10T16:10Z,Finger,Surgery,Not Specified,2026-12-13,DOUBTFUL,"Brown underwent surgery on a dislocated finger and is likely to miss Sunday's game against the Commanders, Aaron Wilson of KPRC 2 Houston reports.",OT
@@ -524,7 +524,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360277,Jalen Redmond,Minnesota Vikings,Active,2026-12-03T21:53Z,,,,,,,DT
 4430280,Ivan Pace Jr.,Minnesota Vikings,Active,2026-12-01T21:08Z,,,,,,Pace recorded 10 tackles (seven solo) in Sunday's 28-14 win over the Falcons.,LB
 4038999,Byron Murphy Jr.,Minnesota Vikings,Active,2026-12-01T21:04Z,,,,,,Murphy recorded five tackles (four solo) and an interception in Sunday's 28-14 win over the Falcons.,CB
-4613202,Kyle Williams,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,,,2026-12-21,INACTIVE,inactive,WR
+4613202,Kyle Williams,New England Patriots,Out,2026-12-10T23:58Z,Coach's Decision,,,2026-12-21,INACTIVE,"Williams is inactive for Thursday night's game against the Vikings, Evan Lazar of the Patriots' official site reports.",WR
 4431452,Drake Maye,New England Patriots,Out,2026-12-10T23:51Z,Lower Leg,Fracture,Right,2027-01-03,INACTIVE,inactive,QB
 4565293,Marcus Bryant,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,,,2026-12-21,INACTIVE,inactive,OT
 4688779,Channing Canada,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,,,2026-12-21,INACTIVE,inactive,CB
@@ -574,7 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569559,Devaughn Vele,New Orleans Saints,Active,2026-12-06T23:20Z,,,,,,Vele caught three of five passes for 30 yards and a touchdown during the Saints' 33-20 loss to the Packers on Sunday.,WR
 4361259,Zach Wilson,New Orleans Saints,Active,2026-12-06T17:02Z,,,,,,Wilson is active for Sunday's game against the Packers and is serving as the Saints' No. 2 quarterback.,QB
 4606711,Taliese Fuaga,New Orleans Saints,Active,2026-12-05T02:07Z,,,,,,Fuaga (knee) does not carry an official injury designation ahead of Sunday's game versus the Packers.,OT
-3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-10T23:59Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
+3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-11T00:00Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4360516,Tyrone Tracy Jr.,New York Giants,Injured Reserve,2026-12-10T21:26Z,Hamstring,Strain,Not Specified,2026-12-13,IR-R,"Tracy (hamstring) was a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",RB
 4334405,Tavierre Thomas,New York Giants,Active,2026-12-10T21:24Z,,,,,,,S
 4870914,Francis Mauigoa,New York Giants,Active,2026-12-10T21:24Z,,,,,,,OT
@@ -699,12 +699,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4040612,Luke Farrell,San Francisco 49ers,Active,2026-12-06T23:47Z,,,,,,Farrell caught both of his targets for 18 yards and a touchdown during Sunday's 33-23 win over the Giants.,TE
 3040151,George Kittle,San Francisco 49ers,Active,2026-12-06T22:34Z,,,,,,Kittle caught three of five targets for 58 yards and a touchdown in Sunday's 33-23 win over the Giants.,TE
 15818,Keenan Allen,San Francisco 49ers,Active,2026-12-06T22:27Z,,,,,,Allen caught all seven of his targets for 99 yards and a touchdown in Sunday's 33-23 win over the Giants.,WR
+4887558,Emanuel Wilson,Seattle Seahawks,Questionable,2026-12-11T00:06Z,Shoulder,,,2026-12-13,QUESTIONABLE,"Wilson (shoulder) was upgraded to a limited participant on Thursday's injury report, John Boyle of the Seahawks' official site reports.",RB
 4364623,Patrick O'Connell,Seattle Seahawks,Active,2026-12-10T23:53Z,,,,,,,LB
 4362851,Ernest Jones IV,Seattle Seahawks,Questionable,2026-12-10T02:20Z,Knee,,,2026-12-13,QUESTIONABLE,Jones was limited at Wednesday's walkthrough due to a knee injury.,LB
 3929636,Irv Charles,Seattle Seahawks,Questionable,2026-12-10T02:15Z,Knee,,,2026-12-13,QUESTIONABLE,"Charles (knee) was estimated as a limited participant on the Seahawks' official injury report Wednesday, Bob Condotta of The Seattle Times reports.",WR
 3115312,Jarran Reed,Seattle Seahawks,Questionable,2026-12-10T02:11Z,Toe,,,2026-12-13,QUESTIONABLE,"Reed (toe) was not listed on the Seahawks' official injury report Wednesday, Bob Condotta of The Seattle Times reports.",DT
 4429211,Anthony Bradford,Seattle Seahawks,Injured Reserve,2026-12-10T01:48Z,Knee,Surgery,Not Specified,2027-02-15,IR,"The Seahawks placed Bradford (knee) on injured reserve Wednesday, John Boyle of the team's official site reports.",G
-4887558,Emanuel Wilson,Seattle Seahawks,Questionable,2026-12-10T01:47Z,Shoulder,,,2026-12-13,QUESTIONABLE,"Wilson (shoulder) did not practice Wednesday, Bob Condotta of The Seattle Times reports.",RB
 4567222,Nehemiah Pritchett,Seattle Seahawks,Questionable,2026-12-10T01:47Z,Hamstring,,,2026-12-13,QUESTIONABLE,questionable,CB
 3129308,Quenton Nelson,Seattle Seahawks,Questionable,2026-12-10T01:47Z,Knee,,,2026-12-13,QUESTIONABLE,questionable,G
 4685512,Jadarian Price,Seattle Seahawks,Injured Reserve,2026-12-09T18:22Z,Knee - ACL,Surgery,Not Specified,2027-02-15,IR,"The Seahawks placed Price (knee) on injured reserve Wednesday, John Boyle of the team's official site reports.",RB
