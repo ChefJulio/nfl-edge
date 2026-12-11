@@ -174,11 +174,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4247726,Bryan Cook,Cincinnati Bengals,Active,2026-12-02T03:39Z,,,,,,"Cook finished Sunday's 19-9 win over New Orleans with five tackles (three solo) and two defensed passes, including an interception.",S
 3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-01T03:23Z,,,,,,Sample hauled in his lone target for two yards during the Bengals' win over the Saints on Sunday.,TE
 4429000,Myles Hinton,Cincinnati Bengals,Active,2026-11-30T16:12Z,,,,,,,OT
-4685702,Quinshon Judkins,Cleveland Browns,Questionable,2026-12-11T17:06Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,"Judkins (concussion) remained sidelined at practice Friday, Scott Petrak of the Elyria Chronicle-Telegram reports.",RB
 4873232,Mason Graham,Cleveland Browns,Questionable,2026-12-11T01:29Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Graham (shoulder) was limited in Thursday's practice.,DT
 4870653,KC Concepcion,Cleveland Browns,Questionable,2026-12-10T23:26Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Concepcion (hamstring) remained limited at practice Thursday.,WR
 4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-10T23:20Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Boston (quad) remained limited at practice Thursday.,WR
 5083076,Harold Fannin Jr.,Cleveland Browns,Questionable,2026-12-10T22:56Z,Groin,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Fannin (groin) logged a limited practice Thursday, Chris Easterling of the Akron Beacon Journal reports.",TE
+4685702,Quinshon Judkins,Cleveland Browns,Questionable,2026-12-10T22:48Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,"Judkins (concussion) remained a non-participant in practice Thursday, Chris Easterling of the Akron Beacon Journal reports.",RB
 3915535,Denzel Ward,Cleveland Browns,Active,2026-12-10T03:33Z,,,,,,"Ward recorded six tackles (four solo), an interception on three pass breakups and one fumble recovery in Sunday's 27-10 win over the Bengals.",CB
 3110565,Quincy Williams,Cleveland Browns,Questionable,2026-12-10T00:41Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Williams (ankle) was a limited participant in Wednesday's practice, Mary Kay Cabot of The Cleveland Plain Dealer reports.",LB
 4613104,Malachi Corley,Cleveland Browns,Questionable,2026-12-10T00:34Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Corley (quadriceps) was a limited participant in Wednesday's practice, Mary Kay Cabot of The Cleveland Plain Dealer reports.",WR
@@ -349,6 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685324,Caden Curry,Indianapolis Colts,Injured Reserve,2026-11-26T02:48Z,Wrist,Surgery,Not Specified,2027-02-15,IR,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",LB
 4427250,Sauce Gardner,Indianapolis Colts,Active,2026-11-26T00:48Z,,,,,,Gardner (calf) was a full participant in Wednesday's practice.,CB
 3051911,Carl Lawson,Indianapolis Colts,Active,2026-11-25T01:32Z,,,,,,Indianapolis signed Lawson from its practice squad to its 53-man roster Tuesday.,DE
+4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-11T17:25Z,Ankle,Not Specified,Right,2026-12-14,QUESTIONABLE,"Tuten (ankle/foot) wasn't wearing a helmet during the initial stage of Friday's practice, Ryan O'Halloran of the Florida Times-Union reports.",RB
 4334300,Dennis Gardeck,Jacksonville Jaguars,Questionable,2026-12-11T16:46Z,Neck,,,2026-12-14,QUESTIONABLE,questionable,LB
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Active,2026-12-11T02:18Z,,,,,,Merriweather (foot) was a full participant at the Jaguars' practice Thursday.,S
 4244049,Quintin Morris,Jacksonville Jaguars,Questionable,2026-12-11T01:26Z,Ankle,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,Morris (ankle) was a limited participant at the Jaguars' practice Thursday.,TE
@@ -356,7 +357,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916433,Jakobi Meyers,Jacksonville Jaguars,Questionable,2026-12-10T23:10Z,Ankle,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,Meyers (ankle) was a limited participant in Thursday's practice.,WR
 4431463,Wyatt Milum,Jacksonville Jaguars,Active,2026-12-10T23:06Z,,,,,,Milum (concussion) was a full participant in Thursday's practice.,G
 4430539,Brenton Strange,Jacksonville Jaguars,Active,2026-12-10T23:02Z,,,,,,Strange (concussion) was listed as a full participant in Thursday's practice.,TE
-4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-10T22:41Z,Ankle,Not Specified,Right,2026-12-14,QUESTIONABLE,Tuten (ankle/foot) returned to a limited practice Thursday.,RB
 4432620,Parker Washington,Jacksonville Jaguars,Questionable,2026-12-10T22:36Z,Shoulder - AC Joint,Sprain,Right,2026-12-14,QUESTIONABLE,Washington (shoulder) was listed as a limited participant in Thursday's practice.,WR
 4685415,Travis Hunter,Jacksonville Jaguars,Active,2026-12-10T21:50Z,,,,,,"Hunter has set season highs in routes run and offensive snaps during each of Jacksonville's last two games, John Shipley of SI.com reports.",WR
 3134316,Matt Dickerson,Jacksonville Jaguars,Injured Reserve,2026-12-10T16:14Z,Neck,Not Specified,Not Specified,2027-01-11,IR,"Head coach Liam Coen revealed Thursday that Dickerson was placed on injured reserve due to a neck injury, Ray O'Halloran of The Florida Times-Union reports.",DE
@@ -531,7 +531,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569173,Rhamondre Stevenson,New England Patriots,Active,2026-12-11T04:45Z,,,,,,Stevenson rushed 13 times for 34 yards and secured four of five targets for one yard in the Patriots' 10-9 loss to the Vikings on Thursday.,RB
 3916923,Carlton Davis III,New England Patriots,Active,2026-12-11T03:41Z,,,,,,,CB
 4921438,Caleb Lomu,New England Patriots,Questionable,2026-12-11T03:18Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,Lomu (knee) will not return to Thursday night's game against the Vikings.,OT
-16771,Morgan Moses,New England Patriots,Active,2026-12-11T02:07Z,,,,,,"Moses (knee) has returned to Thursday nigh's game against the Vikings, Mike Reiss of ESPN.com reports",OT
+16771,Morgan Moses,New England Patriots,Active,2026-12-11T02:07Z,,,,,,"Moses (knee) has returned to Thursday night's game against the Vikings, Mike Reiss of ESPN.com reports",OT
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-11T00:16Z,Illness,Not Specified,Not Specified,2026-12-21,IR,"Henderson (illness) has been present in the locker room recently, and he is eligible to be activated from injured reserve in Week 15, Evam Lazar of the Patriots' official website reports.",RB
 4613202,Kyle Williams,New England Patriots,Out,2026-12-10T23:58Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,"Williams is inactive for Thursday night's game against the Vikings, Evan Lazar of the Patriots' official site reports.",WR
 4431452,Drake Maye,New England Patriots,Out,2026-12-10T23:51Z,Lower Leg,Fracture,Right,2027-01-03,INACTIVE,inactive,QB
@@ -724,7 +724,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2971622,Leonard Williams,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,DT
 4430838,Rylie Mills,Seattle Seahawks,Active,2026-12-05T00:21Z,,,,,,,DT
 3924327,Drew Lock,Seattle Seahawks,Injured Reserve,2026-12-04T19:38Z,Elbow,Surgery,Right,2027-02-15,IR,"Lock is scheduled to have season-ending surgery on his right throwing elbow next week, Adam Schefter of ESPN reports.",QB
-3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-11T16:21Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Godwin (shoulder) is participating in Friday's practice, Greg Auman of Fox Sports reports.",WR
+3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-11T17:17Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Godwin (shoulder) is questionable for Sunday's game against the Ravens, Brianna Dix of the Buccaneers' official site reports.",WR
 3915777,Justin Skule,Tampa Bay Buccaneers,Questionable,2026-12-10T21:58Z,Calf,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4427673,Calijah Kancey,Tampa Bay Buccaneers,Active,2026-12-10T21:56Z,,,,,,,DT
 4430871,Sean Tucker,Tampa Bay Buccaneers,Active,2026-12-10T19:17Z,,,,,,"Tampa Bay offensive coordinator Zac Robinson acknowledged Thursday that he plans to get Tucker more involved on offense in future games, Scott Smith of the Buccaneers' official site reports.",RB
