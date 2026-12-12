@@ -174,6 +174,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4247726,Bryan Cook,Cincinnati Bengals,Active,2026-12-02T03:39Z,,,,,,"Cook finished Sunday's 19-9 win over New Orleans with five tackles (three solo) and two defensed passes, including an interception.",S
 3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-01T03:23Z,,,,,,Sample hauled in his lone target for two yards during the Bengals' win over the Saints on Sunday.,TE
 4429000,Myles Hinton,Cincinnati Bengals,Active,2026-11-30T16:12Z,,,,,,,OT
+4372071,Hassan Haskins,Cleveland Browns,Active,2026-12-12T19:36Z,,,,,,"Haskins was elevated from the practice squad Saturday ahead of Sunday's game against the Falcons, Chris Easterling of the Akron Beacon Journal reports.",RB
 4698598,Toriano Pride Jr.,Cleveland Browns,Active,2026-12-12T01:27Z,,,,,,"Pride (concussion) does not have any injury designation ahead of Sunday's game against the Falcons, Mary Kay Cabot of The Cleveland Plain Dealer reports.",CB
 3115336,Derek Barnett,Cleveland Browns,Active,2026-12-12T01:25Z,,,,,,"Barnett (hamstring) does not have any injury designation ahead of Sunday's game against the Falcons, Mary Kay Cabot of The Cleveland Plain Dealer reports.",DE
 4600415,Mike Hall Jr.,Cleveland Browns,Questionable,2026-12-12T00:55Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Hall (ankle) is listed as questionable for Sunday's game against the Falcons, Mary Kay Cabot of The Cleveland Plain Dealer reports.",DT
@@ -198,7 +199,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5085888,Easton Mascarenas-Arnold,Cleveland Browns,Active,2026-12-07T22:32Z,,,,,,"Mascarenas-Arnold is expected move into a starting role at linebacker after Carson Schwesinger sustained a season-ending leg fracture in Sunday's 27-10 win over the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports.",LB
 4816090,Parker Brailsford,Cleveland Browns,Active,2026-12-07T16:13Z,,,,,,,C
 5150249,Justin Jefferson,Cleveland Browns,Active,2026-12-07T16:13Z,,,,,,,LB
-4242516,Noah Igbinoghene,Cleveland Browns,Active,2026-12-07T16:13Z,,,,,,,CB
 4383396,Hunter Luepke,Dallas Cowboys,Active,2026-12-09T02:52Z,,,,,,Luepke rushed one time for four yards in Monday night's 36-10 loss to the Seahawks.,FB
 4372096,Luke Schoonmaker,Dallas Cowboys,Active,2026-12-09T02:48Z,,,,,,Schoonmaker caught one pass for 19 yards on one target in Monday night's 36-10 loss to the Seahawks.,TE
 4361579,Javonte Williams,Dallas Cowboys,Questionable,2026-12-09T00:52Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Williams emerged from Monday's loss to the Seahawks with an ankle injury but is expected to suit up for the Cowboys' game against the Rams on Dec. 20, Todd Archer of ESPN.com reports.",RB
@@ -349,7 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361196,Cam Taylor-Britt,Indianapolis Colts,Active,2026-11-29T16:45Z,,,,,,Taylor-Britt (groin) is active for Sunday's game against the Giants.,CB
 4362580,Bernhard Raimann,Indianapolis Colts,Active,2026-11-28T01:55Z,,,,,,"Raimann (concussion) doesn't have an injury designation for Sunday's game against the Giants, Mike Chappell of Fox 59 News Indianapolis reports.",OT
 4685324,Caden Curry,Indianapolis Colts,Injured Reserve,2026-11-26T02:48Z,Wrist,Surgery,Not Specified,2027-02-15,IR,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",LB
-4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-12T18:43Z,Ankle,Not Specified,Right,2026-12-14,QUESTIONABLE,"Tuten (ankle/foot) said he is ""feeling pretty good"" but is unsure if he will play Monday against the Steelers, John Shipley of SI.com reports.",RB
+4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-12T18:43Z,Ankle,Not Specified,Right,2026-12-14,QUESTIONABLE,"Tuten (ankle/foot) said Saturday he is ""feeling pretty good"" but is unsure if he will play Monday against the Steelers, John Shipley of SI.com reports.",RB
 4241985,J.K. Dobbins,Jacksonville Jaguars,Active,2026-12-12T16:03Z,,,,,,"Coach Liam Coen said Saturday that Dobbins will be active for Monday night's game against the Steelers,  Ryan O'Halloran of the Florida Times-Union reports.",RB
 4432620,Parker Washington,Jacksonville Jaguars,Questionable,2026-12-12T15:46Z,Shoulder - AC Joint,Sprain,Right,2026-12-14,QUESTIONABLE,"Coach Liam Coen noted Saturday that both Washington (shoulder) and RB Bhayshul Tuten (ankle/foot) ""did some good things and buzzed around,"" in practice the past two days and are ""definitely close (to playing)"" Monday night against the Steelers, Ryan O'Halloran of the Florida Times-Union  reports.",WR
 3916433,Jakobi Meyers,Jacksonville Jaguars,Questionable,2026-12-11T21:54Z,Ankle,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,Meyers (ankle) remained listed as limited at practice Friday.,WR
@@ -649,15 +649,15 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3052096,Johnny Mundt,Philadelphia Eagles,Active,2026-12-09T02:21Z,,,,,,Mundt wasn't targeted during Philadelphia's loss to the Cardinals on Sunday.,TE
 3050478,Jake Elliott,Philadelphia Eagles,Active,2026-12-08T01:40Z,,,,,,Elliott made his lone field-goal attempt and all five of his extra-point tries during the Eagles' 39-38 loss to the Cardinals on Sunday.,PK
 4040715,Jalen Hurts,Philadelphia Eagles,Injured Reserve,2026-12-07T22:11Z,Calf,Not Specified,Left,2027-02-15,IR,"Hurts' agent, Nicole Lynn, announced Monday via social media that the quarterback underwent additional routine testing last week that showed ""positive progress in his recovery,"" including a decrease in his number of blood clots.",QB
+2975674,Robert Tonyan,Pittsburgh Steelers,Active,2026-12-12T19:48Z,,,,,,,TE
+4038815,Rico Dowdle,Pittsburgh Steelers,Questionable,2026-12-12T19:44Z,Concussion,Concussion,Not Specified,2026-12-14,QUESTIONABLE,"Dowdle (concussion/illness) is listed as questionable for Monday's game against the Jaguars, Mike DeFabo of The Athletic reports.",RB
+4431590,Jack Sawyer,Pittsburgh Steelers,Out,2026-12-12T19:42Z,Knee,Not Specified,Not Specified,2026-12-20,OUT,out,LB
+4567979,Brandin Echols,Pittsburgh Steelers,Out,2026-12-12T19:42Z,Quadriceps,Not Specified,Not Specified,2026-12-20,OUT,out,CB
 4368304,Mason McCormick,Pittsburgh Steelers,Injured Reserve,2026-12-12T00:50Z,Ankle,Dislocated,Not Specified,2027-01-03,IR,"McCormick (ankle) is ahead of schedule with his rehab, Nick Farabaugh of PennLive.com reported Friday.",G
-2975674,Robert Tonyan,Pittsburgh Steelers,Questionable,2026-12-11T23:32Z,Illness,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,"Tonyan (illness) was a limited participant in Friday's practice, Teresa Varley of the Steelers' official site reports.",TE
 4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-12-11T21:59Z,,,,,,Washington (knee) returned to practice Friday and was a full participant.,TE
-4038815,Rico Dowdle,Pittsburgh Steelers,Questionable,2026-12-11T20:29Z,Concussion,Concussion,Not Specified,2026-12-14,QUESTIONABLE,"Dowdle (concussion) was a full participant at Friday's practice, Nick Farabaugh of PennLive.com reports.",RB
-4608004,Donte Kent,Pittsburgh Steelers,Out,2026-12-11T02:25Z,Knee - ACL,Surgery,Not Specified,2026-12-14,PUP-R,Kent (knee) was a limited participant at the Steelers' practice Thursday.,CB
+4608004,Donte Kent,Pittsburgh Steelers,Out,2026-12-11T02:25Z,Knee - ACL,Surgery,Not Specified,2026-12-20,PUP-R,Kent (knee) was a limited participant at the Steelers' practice Thursday.,CB
 3873935,Jamel Dean,Pittsburgh Steelers,Active,2026-12-10T03:47Z,,,,,,Dean logged six tackles (four solo) and notched one pass defensed for an interception in the Steelers' 13-10 win over the Texans on Sunday.,CB
 4361652,Payton Wilson,Pittsburgh Steelers,Active,2026-12-10T03:37Z,,,,,,"Wilson posted 12 tackles (five solo), including one tackle for loss, in the Steelers' 13-10 win over the Texans on Sunday.",LB
-4431590,Jack Sawyer,Pittsburgh Steelers,Questionable,2026-12-08T12:17Z,Knee,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,questionable,LB
-4567979,Brandin Echols,Pittsburgh Steelers,Questionable,2026-12-08T12:17Z,Quadriceps,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,questionable,CB
 4694237,Max Hurleman,Pittsburgh Steelers,Active,2026-12-08T03:15Z,,,,,,"Hurleman caught two of his three targets for 56 yards, returned two punts for 12 yards and returned two kickoffs for 48 yards in the Steelers' 13-10 win over the Texans on Sunday.",WR
 4431492,Roman Wilson,Pittsburgh Steelers,Active,2026-12-08T03:01Z,,,,,,Wilson caught his lone pass for 31 yards during the Steelers' 13-10 win over the Texans on Sunday.,WR
 4428119,Lew Nichols,Pittsburgh Steelers,Active,2026-12-08T03:01Z,,,,,,Nichols rushed twice for three yards in the Steelers' 13-10 win over the Texans on Sunday night.,RB
@@ -749,7 +749,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4371733,Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,2026-12-02T21:06Z,Shoulder,Not Specified,Not Specified,2027-01-03,IR,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",RB
 4890373,Bauer Sharp,Tampa Bay Buccaneers,Active,2026-12-02T02:03Z,,,,,,Sharp caught three of four targets for 36 yards Monday in a Week 12 loss to the Panthers.,TE
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-02T01:48Z,,,,,,Johnson caught one of three targets for 23 yards in Monday's loss to Carolina. He added 17 yards on two punt returns.,WR
-3916566,K.J. Osborn,Tennessee Titans,Active,2026-12-12T18:51Z,,,,,,"Osborn was elevated from the practice squad for Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports.",WR
+3916566,K.J. Osborn,Tennessee Titans,Active,2026-12-12T18:51Z,,,,,,"Osborn was elevated from the practice squad Saturday ahead of Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports.",WR
 4710661,Chandler Zavala,Tennessee Titans,Questionable,2026-12-12T02:10Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Zavala (hamstring) is questionable for Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports.",G
 4695280,Micah Robinson,Tennessee Titans,Questionable,2026-12-12T02:07Z,Illness,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Robinson (illness) is listed as questionable for Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports.",CB
 4367828,Truman Jones,Tennessee Titans,Out,2026-12-12T00:52Z,Hamstring,Not Specified,Not Specified,2026-12-20,OUT,"Jones (hamstring) has been ruled out for Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports.",DE
