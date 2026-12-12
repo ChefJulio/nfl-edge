@@ -49,6 +49,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3917914,Olamide Zaccheaus,Atlanta Falcons,Active,2026-12-08T15:45Z,,,,,,Zaccheaus went without a target while playing 18 of the Falcons' 65 snaps on offense in Sunday's 20-12 loss to the Lions. He also returned one punt for four yards.,WR
 4261606,Darren Hall,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,S
 4575860,Robert Longerbeam,Atlanta Falcons,Active,2026-12-07T16:07Z,,,,,,,CB
+3916387,Lamar Jackson,Baltimore Ravens,Injured Reserve,2026-12-12T14:57Z,Thumb,Surgery,Right,2026-12-27,IR,"The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports.",QB
 4832793,Olaivavega Ioane,Baltimore Ravens,Questionable,2026-12-12T02:40Z,Hand,,,2026-12-13,QUESTIONABLE,Ioane (hand) is questionable for Sunday's game against the Buccaneers.,G
 4035245,Nnamdi Madubuike,Baltimore Ravens,Active,2026-12-11T22:21Z,,,,,,Madubuike (hamstring) does not have an injury designation for Sunday's game against the Buccaneers.,DT
 4360939,Rashod Bateman,Baltimore Ravens,Doubtful,2026-12-11T21:04Z,Illness,Not Specified,Not Specified,2026-12-13,DOUBTFUL,Bateman (illness) is listed as doubtful for Sunday's game against the Buccaneers.,WR
@@ -65,7 +66,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870847,Ja'Kobi Lane,Baltimore Ravens,Active,2026-12-01T02:49Z,,,,,,Lane wasn't targeted during Baltimore's overtime loss to the Texans on Sunday.,WR
 4696882,Devontez Walker,Baltimore Ravens,Active,2026-12-01T02:38Z,,,,,,Walker hauled in his lone target for 57 yards and returned five kickoffs for 119 yards during Baltimore's overtime loss to the Texans on Sunday.,WR
 4432260,Matt Hibner,Baltimore Ravens,Active,2026-12-01T02:21Z,,,,,,Hibner caught two of three targets for 37 yards during Sunday's 26-23 overtime loss to the Texans.,TE
-3916387,Lamar Jackson,Baltimore Ravens,Injured Reserve,2026-11-30T20:50Z,Thumb,Surgery,Right,2026-12-27,IR,"GM Eric DeCosta said Monday that Jackson is in the ""early stages"" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",QB
 4565311,Aeneas Peebles,Baltimore Ravens,Active,2026-11-30T16:09Z,,,,,,,DT
 4685526,Adam Randall,Baltimore Ravens,Active,2026-11-30T16:09Z,,,,,,,RB
 4702918,Chandler Rivers,Baltimore Ravens,Active,2026-11-30T16:09Z,,,,,,,CB
@@ -349,9 +349,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685324,Caden Curry,Indianapolis Colts,Injured Reserve,2026-11-26T02:48Z,Wrist,Surgery,Not Specified,2027-02-15,IR,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",LB
 4427250,Sauce Gardner,Indianapolis Colts,Active,2026-11-26T00:48Z,,,,,,Gardner (calf) was a full participant in Wednesday's practice.,CB
 3051911,Carl Lawson,Indianapolis Colts,Active,2026-11-25T01:32Z,,,,,,Indianapolis signed Lawson from its practice squad to its 53-man roster Tuesday.,DE
+4241985,J.K. Dobbins,Jacksonville Jaguars,Active,2026-12-12T16:03Z,,,,,,"Coach Liam Coen said Saturday that Dobbins will be active for Monday night's game against the Steelers,  Ryan O'Halloran of the Florida Times-Union reports.",RB
+4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-12T15:55Z,Ankle,Not Specified,Right,2026-12-14,QUESTIONABLE,"Coach Liam Coen indicated Saturday that both Tuten (ankle/foot) and WR Parker Washington (shoulder) ""did some good things and buzzed around,"" during practice the past two days and are ""definitely close (to playing)"" Monday night versus Pittsburgh, Ryan O'Halloran of the Florida Times-Union  reports.",RB
+4432620,Parker Washington,Jacksonville Jaguars,Questionable,2026-12-12T15:46Z,Shoulder - AC Joint,Sprain,Right,2026-12-14,QUESTIONABLE,"Coach Liam Coen noted Saturday that both Washington (shoulder) and RB Bhayshul Tuten (ankle/foot) ""did some good things and buzzed around,"" in practice the past two days and are ""definitely close (to playing)"" Monday night against the Steelers, Ryan O'Halloran of the Florida Times-Union  reports.",WR
 3916433,Jakobi Meyers,Jacksonville Jaguars,Questionable,2026-12-11T21:54Z,Ankle,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,Meyers (ankle) remained listed as limited at practice Friday.,WR
-4432620,Parker Washington,Jacksonville Jaguars,Questionable,2026-12-11T21:10Z,Shoulder - AC Joint,Sprain,Right,2026-12-14,QUESTIONABLE,Washington (shoulder) remained limited at practice Friday.,WR
-4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-11T21:08Z,Ankle,Not Specified,Right,2026-12-14,QUESTIONABLE,Tuten (ankle) remained a limited participant on Friday's injury report.,RB
 4334300,Dennis Gardeck,Jacksonville Jaguars,Questionable,2026-12-11T16:46Z,Neck,,,2026-12-14,QUESTIONABLE,questionable,LB
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Active,2026-12-11T02:18Z,,,,,,Merriweather (foot) was a full participant at the Jaguars' practice Thursday.,S
 4244049,Quintin Morris,Jacksonville Jaguars,Questionable,2026-12-11T01:26Z,Ankle,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,Morris (ankle) was a limited participant at the Jaguars' practice Thursday.,TE
@@ -368,7 +369,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4686361,Cam Little,Jacksonville Jaguars,Active,2026-12-08T02:12Z,,,,,,Little converted his only field-goal attempt but missed his lone extra-point try during Jacksonville's 27-9 loss to the Bears on Sunday.,PK
 4912185,Jalen Huskey,Jacksonville Jaguars,Active,2026-12-07T16:24Z,,,,,,,S
 4612298,Albert Regis,Jacksonville Jaguars,Active,2026-12-07T16:24Z,,,,,,,DT
-4241985,J.K. Dobbins,Jacksonville Jaguars,Active,2026-12-07T15:56Z,,,,,,"Dobbins agreed to a one-year deal with Jacksonville on Monday, Ian Rapoport of NFL Network reports.",RB
 4879194,Josh Cameron,Jacksonville Jaguars,Active,2026-12-07T04:24Z,,,,,,Cameron caught two of six targets for 15 yards during Sunday's 27-9 loss to the Bears.,WR
 4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Active,2026-12-07T01:25Z,,,,,,Rodriguez rushed seven times for 17 yards and secured his only target for five yards in the Jaguars' 27-9 loss to the Bears on Sunday.,RB
 2576336,Ameer Abdullah,Jacksonville Jaguars,Active,2026-12-07T01:11Z,,,,,,Abdullah rushed 12 times for 51 yards and caught both of his targets for 18 yards during Sunday's 27-9 loss to the Bears.,RB
@@ -774,6 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431268,Chimere Dike,Tennessee Titans,Injured Reserve,2026-12-05T21:15Z,Shoulder,Not Specified,Not Specified,2027-02-15,IR,"The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports.",WR
 4876319,Jackson Slater,Tennessee Titans,Injured Reserve,2026-12-05T02:15Z,Foot,Not Specified,Not Specified,2026-12-13,IR-R,"Slater (foot) is officially listed as out for Sunday's game versus the Commanders, Jim Wyatt of the Titans' official site reports.",G
 3138764,Jacob Martin,Tennessee Titans,Active,2026-12-02T03:42Z,,,,,,Martin's lone tackle during Sunday's 37-20 loss to the Jaguars was a six-yard sack on Trevor Lawrence in the third quarter.,DE
+4360438,Brandon Aiyuk,Washington Commanders,Active,2026-12-12T15:34Z,,,,,,"The Commanders do not intend to activate Aiyuk from their practice squad ahead of Sunday's game against the Texans, Adam Schefter of ESPN reports.",WR
 3929865,Charles Omenihu,Washington Commanders,Out,2026-12-12T00:35Z,Calf,Not Specified,Not Specified,2026-12-20,OUT,"Omenihu (calf) has been ruled out ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports.",DE
 4239694,Amik Robertson,Washington Commanders,Active,2026-12-12T00:29Z,,,,,,"Robertson (ankle) does not have any injury designation ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports.",CB
 3127273,Frankie Luvu,Washington Commanders,Active,2026-12-12T00:23Z,,,,,,"Luvu (illness) does not have any injury designation ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports.",LB
@@ -798,4 +799,3 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567156,Treylon Burks,Washington Commanders,Active,2026-12-06T21:57Z,,,,,,Burks caught two of three targets for 76 yards in Sunday's 27-20 loss to the Titans.,WR
 2976212,Stefon Diggs,Washington Commanders,Active,2026-12-06T21:50Z,,,,,,Diggs caught three of five targets for 30 yards in Sunday's 27-20 loss to the Titans.,WR
 4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-12-06T21:45Z,,,,,,Croskey-Merritt carried the ball 14 times for 45 yards and a touchdown and caught his only target for four yards in Sunday's 27-20 loss to the Titans.,RB
-2576980,Marcus Mariota,Washington Commanders,Active,2026-12-06T21:39Z,,,,,,Mariota completed 14 of 24 passes for 240 yards without a touchdown or interception in Sunday's 27-20 loss to the Titans. He added 59 rushing yards and a TD on five carries and lost a fumble.,QB
