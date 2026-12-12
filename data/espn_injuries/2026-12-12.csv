@@ -25,7 +25,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
 3917792,Daniel Jones,Atlanta Falcons,Active,2026-12-12T21:19Z,,,,,,The Falcons elevated Jones from the practice squad to the active roster Saturday ahead of Sunday's game at Cleveland.,QB
-3045527,Samson Ebukam,Atlanta Falcons,Injured Reserve,2026-12-11T20:46Z,Hamstring,Not Specified,Not Specified,2026-12-13,IR-R,"Ebukam (hamstring) is listed as questionable for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",DE
+3045527,Samson Ebukam,Atlanta Falcons,Injured Reserve,2026-12-11T20:46Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Ebukam (hamstring) is listed as questionable for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",DE
 4431194,Billy Bowman Jr.,Atlanta Falcons,Out,2026-12-11T20:33Z,Hamstring,Not Specified,Not Specified,2026-12-20,OUT,"The Falcons ruled out Bowman (hamstring) for Sunday's matchup against the Browns, Will McFadden of the Falcons' official site reports.",CB
 4429014,Gervon Dexter Sr.,Atlanta Falcons,Questionable,2026-12-11T20:24Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"The Falcons list Dexter (knee) as questionable for Sunday's matchup versus the Browns, Will McFadden of the Falcons' official site reports.",DT
 4376288,LaCale London,Atlanta Falcons,Out,2026-12-11T20:16Z,Hip,Not Specified,Not Specified,2026-12-20,OUT,"The Falcons ruled out London (hip) for Sunday's matchup against the Browns, Will McFadden of the Falcons' official site reports.",DE
@@ -249,13 +249,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3929914,Adam Prentice,Denver Broncos,Active,2026-12-01T17:15Z,,,,,,Prentice played nine of the Broncos' 71 snaps on offense and carried once for four yards in Friday's 27-5 loss to the Steelers.,FB
 5085625,Gavin Ortega,Denver Broncos,Active,2026-11-30T16:40Z,,,,,,,OT
 4360853,Talanoa Hufanga,Denver Broncos,Active,2026-11-29T04:01Z,,,,,,Hufanga logged eight tackles (one solo) Friday in a loss to the Steelers.,S
-2580216,DeAndre Carter,Detroit Lions,Questionable,2026-12-12T18:15Z,Abdomen,,,2026-12-13,QUESTIONABLE,Carter was added to the injury report Saturday with an abdominal injury and is questionable for Sunday's game against the Titans.,WR
+4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-12T21:25Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"The Lions activated Pacheco (back) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Titans.",RB
+2580216,DeAndre Carter,Detroit Lions,Questionable,2026-12-12T18:15Z,Abdomen,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Carter was added to the injury report Saturday with an abdominal injury and is questionable for Sunday's game against the Titans.,WR
 4361861,Tyler Lacy,Detroit Lions,Out,2026-12-12T02:09Z,Shoulder,Not Specified,Not Specified,2026-12-20,OUT,Lacy (shoulder) has been ruled out ahead of Sunday's game against the Titans.,DT
 4036507,Joe Bachie,Detroit Lions,Out,2026-12-12T02:08Z,Knee,Not Specified,Not Specified,2026-12-20,OUT,Bachie (knee) has been ruled out ahead of Sunday's game against the Titans.,LB
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Questionable,2026-12-12T02:01Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Rakestraw (shoulder) is listed as questionable for Sunday's game against the Titans.,CB
 4685461,Derrick Moore,Detroit Lions,Questionable,2026-12-11T23:24Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Moore (ankle) is listed as questionable for Sunday's game against the Titans.,DE
 4912274,Sione Vaki,Detroit Lions,Active,2026-12-11T23:15Z,,,,,,"Vaki has a chance to be the Lions' lead running back Sunday against the Titans with position mates Jahmyr Gibbs (ankle) and Isiah Pacheco (back, IR) listed as questionable for that contest, Tim Twentyman of the team's official site reports.",RB
-4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-11T21:43Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Pacheco (back) and Jahmyr Gibbs (ankle) are listed as questionable for Sunday's game against Tennessee.,RB
 4429187,Seth McLaughlin,Detroit Lions,Questionable,2026-12-11T21:24Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,C
 4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2026-12-11T21:03Z,Ankle,Sprain,Not Specified,2026-12-13,QUESTIONABLE,Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.,RB
 4430027,Sam LaPorta,Detroit Lions,Active,2026-12-11T20:43Z,,,,,,"LaPorta and Detroit have agreed to a four-year, $76 million extension with $37 million guaranteed at signing, Jeremy Fowler of ESPN reports.",TE
@@ -264,7 +264,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-09T01:32Z,,,,,,Saylors played two offensive snaps and didn't touch the ball in Sunday's 20-12 win over the Falcons.,RB
 4245144,Tay Martin,Detroit Lions,Active,2026-12-08T17:17Z,,,,,,Martin went without a target while playing seven of the Lions' 64 snaps on offense in Sunday's 20-12 win over the Falcons.,WR
 4689936,Jake Bates,Detroit Lions,Active,2026-12-08T01:46Z,,,,,,Bates went 2-for-3 on field-goal tries and made both of his extra-point attempts during Sunday's 20-12 win over the Falcons.,PK
-4373825,Penei Sewell,Detroit Lions,Out,2026-12-07T19:25Z,Knee - MCL,Sprain,Right,2027-01-10,OUT,"Lions coach Dan Campbell said Monday there's a ""chance"" Sewell (knee) is able to return in six weeks and be available for the playoffs, Dave Birkett of the Detroit Free Press reports.",OT
+4373825,Penei Sewell,Detroit Lions,Out,2026-12-07T19:25Z,Knee - MCL,Sprain,Right,2027-01-10,IR,"Lions coach Dan Campbell said Monday there's a ""chance"" Sewell (knee) is able to return in six weeks and be available for the playoffs, Dave Birkett of the Detroit Free Press reports.",OT
 5093004,Keith Abney II,Detroit Lions,Active,2026-12-07T16:19Z,,,,,,,CB
 5123663,Isaac TeSlaa,Detroit Lions,Active,2026-12-06T23:25Z,,,,,,TeSlaa caught his only target for a 38-yard touchdown during Sunday's 20-12 win over Atlanta.,WR
 4426388,Jameson Williams,Detroit Lions,Active,2026-12-06T22:51Z,,,,,,Williams brought in one of two targets for 28 yards in the Lions' 20-12 win over the Falcons on Sunday.,WR
@@ -349,10 +349,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361196,Cam Taylor-Britt,Indianapolis Colts,Active,2026-11-29T16:45Z,,,,,,Taylor-Britt (groin) is active for Sunday's game against the Giants.,CB
 4362580,Bernhard Raimann,Indianapolis Colts,Active,2026-11-28T01:55Z,,,,,,"Raimann (concussion) doesn't have an injury designation for Sunday's game against the Giants, Mike Chappell of Fox 59 News Indianapolis reports.",OT
 4685324,Caden Curry,Indianapolis Colts,Injured Reserve,2026-11-26T02:48Z,Wrist,Surgery,Not Specified,2027-02-15,IR,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",LB
+3916433,Jakobi Meyers,Jacksonville Jaguars,Active,2026-12-12T21:37Z,,,,,,"Meyers (ankle) doesn't have a designation for Monday's contest against the Bears, Michael DiRocco of ESPN.com reports.",WR
 4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-12T20:56Z,Ankle,Not Specified,Right,2026-12-14,QUESTIONABLE,"Tuten (ankle/foot) is listed as questionable for Monday's game versus the Steelers, Michael DiRocco of ESPN reports.",RB
 4432620,Parker Washington,Jacksonville Jaguars,Out,2026-12-12T20:50Z,Shoulder - AC Joint,Sprain,Right,2026-12-20,OUT,"Washington (shoulder) has been ruled out for Monday's game against the Steelers, Ryan O'Halloran of The Florida Times-Union reports.",WR
 4241985,J.K. Dobbins,Jacksonville Jaguars,Active,2026-12-12T16:03Z,,,,,,"Coach Liam Coen said Saturday that Dobbins will be active for Monday night's game against the Steelers,  Ryan O'Halloran of the Florida Times-Union reports.",RB
-3916433,Jakobi Meyers,Jacksonville Jaguars,Active,2026-12-11T21:54Z,,,,,,Meyers (ankle) remained listed as limited at practice Friday.,WR
 4334300,Dennis Gardeck,Jacksonville Jaguars,Questionable,2026-12-11T16:46Z,Neck,,,2026-12-14,QUESTIONABLE,questionable,LB
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Active,2026-12-11T02:18Z,,,,,,Merriweather (foot) was a full participant at the Jaguars' practice Thursday.,S
 4244049,Quintin Morris,Jacksonville Jaguars,Questionable,2026-12-11T01:26Z,Ankle,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,Morris (ankle) was a limited participant at the Jaguars' practice Thursday.,TE
@@ -574,12 +574,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4880281,Jordyn Tyson,New Orleans Saints,Active,2026-12-07T00:41Z,,,,,,Tyson caught both of his targets for 38 yards during Sunday's 33-20 loss to the Packers.,WR
 3929645,Juwan Johnson,New Orleans Saints,Active,2026-12-07T00:23Z,,,,,,Johnson caught one of two targets for three yards during Sunday's 33-20 loss to the Packers.,TE
 4036131,Noah Fant,New Orleans Saints,Active,2026-12-06T23:36Z,,,,,,Fant caught three of four targets for 20 yards and a touchdown during the Saints' 33-20 loss to the Packers on Sunday.,TE
+4360516,Tyrone Tracy Jr.,New York Giants,Questionable,2026-12-12T21:50Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,questionable,RB
 4921249,Colton Hood,New York Giants,Active,2026-12-12T04:35Z,,,,,,"Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports.",CB
 4725996,Abdul Carter,New York Giants,Active,2026-12-12T00:22Z,,,,,,Carter (neck) does not have an injury designation for Sunday's game against the Seahawks.,LB
 4430261,Tyler Nubin,New York Giants,Active,2026-12-11T22:30Z,,,,,,,S
 3115303,Jermaine Eluemunor,New York Giants,Active,2026-12-11T22:30Z,,,,,,,OT
 4689114,Jaxson Dart,New York Giants,Injured Reserve,2026-12-11T22:03Z,Knee - Meniscus,Surgery,Left,2027-02-15,IR,"Giants head coach John Harbaugh said Friday that it would ""be a stretch"" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.",QB
-4360516,Tyrone Tracy Jr.,New York Giants,Injured Reserve,2026-12-11T21:50Z,Hamstring,Strain,Not Specified,2026-12-13,IR-R,"Tracy (hamstring) is listed as questionable for Sunday's game at Seattle, after head coach John Harbaugh said he expects the running back to play, Dan Duggan of The Athletic reports.",RB
 4696981,Cam Skattebo,New York Giants,Active,2026-12-11T21:44Z,,,,,,Skattebo (calf) doesn't have a designation for Sunday's game in Seattle.,RB
 4595348,Malik Nabers,New York Giants,Active,2026-12-11T17:32Z,,,,,,"Nabers (heel) didn't participate in Friday's practice but may still play Sunday at Seattle, Jordan Raanan of ESPN reports.",WR
 4870914,Francis Mauigoa,New York Giants,Active,2026-12-11T02:00Z,,,,,,"Mauigoa (neck) was a full participant at practice Thursday, Matt Citak of the Giants' official site reports.",OT
@@ -674,12 +674,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4035687,Michael Pittman Jr.,Pittsburgh Steelers,Active,2026-12-07T00:02Z,,,,,,"Pittman (foot) is active for Sunday's game versus the Texans, Teresa Varley of the Steelers' official site reports.",WR
 4431258,Gennings Dunker,Pittsburgh Steelers,Active,2026-12-05T20:54Z,,,,,,"The Steelers activated Dunker (knee) from injured reserve Saturday, Teresa Varley of the team's official site reports.",G
 3929846,DeShon Elliott,Pittsburgh Steelers,Injured Reserve,2026-12-03T19:46Z,Knee,Surgery,Not Specified,2027-02-15,IR,The Steelers placed Elliott (knee) on injured reserve Thursday.,S
+3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-12T21:32Z,Shoulder,Soreness,Not Specified,2026-12-13,QUESTIONABLE,"Samuel (shoulder) is likely to play Sunday versus the Rams, Matt Zenitz of CBS Sports reports.",WR
+16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-12T21:29Z,Achilles,Tendinitis,Right,2026-12-13,QUESTIONABLE,"Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports.",WR
 5092959,Dominick Puni,San Francisco 49ers,Questionable,2026-12-12T02:37Z,Knee,Bruise,Not Specified,2026-12-13,QUESTIONABLE,"Puni (knee) is questionable for Sunday's game against the Rams, Matt Barrows of The Athletic reports.",G
 4565200,Upton Stout,San Francisco 49ers,Questionable,2026-12-12T00:44Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Stout (shoulder) is listed as questionable for Sunday's game against the Rams, Matt Barrows of The Athletic reports.",CB
 4241464,Mac Jones,San Francisco 49ers,Active,2026-12-11T23:07Z,,,,,,"Jones (ankle) doesn't have an injury designation for Sunday's game against the Rams, Matt Barrows of The Athletic reports.",QB
 3057524,Siran Neal,San Francisco 49ers,Active,2026-12-11T22:45Z,,,,,,,S
-3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-11T22:06Z,Shoulder,Soreness,Not Specified,2026-12-13,QUESTIONABLE,"Samuel (shoulder) is listed as questionable for Sunday's contest against the Rams, Nick Wagoner of ESPN reports.",WR
-16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-11T21:06Z,Achilles,Tendinitis,Right,2026-12-13,QUESTIONABLE,"Evans (Achilles) is back at practice Friday, Matt Maiocco of NBC Sports Bay Area reports.",WR
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-10T16:34Z,Ankle,Surgery,Left,2026-12-27,IR,"San Francisco GM John Lynch said Thursday that Stribling (ankle) is expected to be designated for return from injured reserve in Week 16, David Lombardi of SFStandard.com reports.",WR
 4693644,Ji'Ayir Brown,San Francisco 49ers,Active,2026-12-10T02:25Z,,,,,,"Brown recorded seven total tackles (five solo) and three passes defensed, including an interception, during Sunday's 33-23 win over the Giants.",S
 3916903,Dre Greenlaw,San Francisco 49ers,Active,2026-12-10T01:58Z,,,,,,"Greenlaw recorded nine total tackles (four solo) and two passes defensed, including an interception, while also losing a fumble during Sunday's 33-23 win over the Giants.",LB
