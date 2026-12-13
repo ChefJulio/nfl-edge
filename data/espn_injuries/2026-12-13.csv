@@ -449,7 +449,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685553,Brenen Thompson,Los Angeles Chargers,Injured Reserve,2026-12-06T00:28Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,The Chargers placed Thompson (hamstring) on injured reserve Saturday.,WR
 4429190,Akheem Mesidor,Los Angeles Chargers,Active,2026-12-05T00:08Z,,,,,,"Mesidor (ankle) doesn't have an injury designation for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",LB
 2979860,Dalvin Tomlinson,Los Angeles Chargers,Active,2026-12-04T19:20Z,,,,,,,DT
-16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-13T15:59Z,Hamstring,Surgery,Left,2026-12-20,IR,,WR
+16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-13T15:59Z,Hamstring,Surgery,Left,2026-12-20,IR,"Ian Rapoport of NFL Network noted Sunday on NFL GameDay Morning that ""there's a chance"" Adams  (hamstring), who remains on IR ahead of Week 14, practices this coming week.",WR
 12483,Matthew Stafford,Los Angeles Rams,Active,2026-12-13T12:31Z,,,,,,"Stafford, who does not carry a Week 14 injury designation, has been playing through a UCL sprain in his throwing elbow, according to Ian Rapoport of NFL Network.",QB
 3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-13T11:55Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Garrett (hamstring/knee) is expected to play Sunday against the 49ers, Tom Pelissero of Netflix reports.",DE
 4428550,Omar Speights,Los Angeles Rams,Out,2026-12-12T00:40Z,Knee - MCL,Sprain,Not Specified,2026-12-20,OUT,"Speights (knee) has been ruled out for Sunday's game against the 49ers, Sarah Barshop of ESPN.com reports.",LB
@@ -749,6 +749,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4371733,Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,2026-12-02T21:06Z,Shoulder,Not Specified,Not Specified,2027-01-03,IR,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",RB
 4890373,Bauer Sharp,Tampa Bay Buccaneers,Active,2026-12-02T02:03Z,,,,,,Sharp caught three of four targets for 36 yards Monday in a Week 12 loss to the Panthers.,TE
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-02T01:48Z,,,,,,Johnson caught one of three targets for 23 yards in Monday's loss to Carolina. He added 17 yards on two punt returns.,WR
+4573318,Dorian Mausi,Tennessee Titans,Questionable,2026-12-13T16:16Z,Illness,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,LB
 4876319,Jackson Slater,Tennessee Titans,Injured Reserve,2026-12-13T00:28Z,Foot,Not Specified,Not Specified,2026-12-20,IR-R,"The Titans didn't activate Slater (foot) from injured reserve Saturday, Jim Wyatt of the team's official site reports.",G
 3916566,K.J. Osborn,Tennessee Titans,Active,2026-12-12T18:51Z,,,,,,"Osborn was elevated from the practice squad to the active roster Saturday ahead of Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports.",WR
 4710661,Chandler Zavala,Tennessee Titans,Questionable,2026-12-12T02:10Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Zavala (hamstring) is questionable for Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports.",G
@@ -773,7 +774,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4871023,Carnell Tate,Tennessee Titans,Active,2026-12-06T22:12Z,,,,,,Tate caught six of nine targets for 187 yards and a touchdown in Sunday's 27-20 win over the Commanders.,WR
 3916148,Tony Pollard,Tennessee Titans,Active,2026-12-06T22:07Z,,,,,,Pollard carried the ball 37 times for 105 yards and caught one of two targets for two yards in Sunday's 27-20 win over the Commanders.,RB
 4710000,Fernando Carmona,Tennessee Titans,Active,2026-12-06T01:52Z,,,,,,"The Titans activated Carmona (ankle) from injured reserve Saturday, and he no longer carries an injury designation ahead of Sunday's game against the Commanders, Jim Wyatt of the Titans' official site reports.",G
-4431268,Chimere Dike,Tennessee Titans,Injured Reserve,2026-12-05T21:15Z,Shoulder,Not Specified,Not Specified,2027-02-15,IR,"The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports.",WR
 4683111,Jaden Bradley,Washington Commanders,Active,2026-12-12T22:50Z,,,,,,The Commanders elevated Bradley from the practice squad to the active roster Saturday ahead of Sunday's game against the Titans.,WR
 4426948,Luke McCaffrey,Washington Commanders,Injured Reserve,2026-12-12T22:43Z,Neck,Stinger,Not Specified,2027-01-10,IR,The Commanders placed McCaffrey (neck) on injured reserve Saturday.,WR
 4360438,Brandon Aiyuk,Washington Commanders,Active,2026-12-12T15:34Z,,,,,,"The Commanders won't elevate Aiyuk from their practice squad ahead of Sunday's game against the Texans, Adam Schefter of ESPN reports.",WR
