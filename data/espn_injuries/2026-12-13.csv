@@ -224,8 +224,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3929850,P.J. Locke,Dallas Cowboys,Active,2026-12-06T02:17Z,,,,,,"Locke (concussion) carries no injury designation into Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",S
 4040982,Quinnen Williams,Dallas Cowboys,Active,2026-12-06T01:41Z,,,,,,"Williams (oblique) has no injury designation for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",DT
 4808759,Camden Brown,Dallas Cowboys,Active,2026-12-05T21:51Z,,,,,,,WR
+4039007,Taylor Rapp,Denver Broncos,Out,2026-12-13T13:47Z,Personal,Not Specified,Not Specified,2026-12-20,OUT,out,S
 4066109,Eyioma Uwazurike,Denver Broncos,Questionable,2026-12-13T00:17Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"The Broncos activated Uwazurike (shoulder) from injured reserve Saturday, but he remains questionable for Sunday's game at the Jets, Aric DiLalla of the team's official site reports.",DE
-4039007,Taylor Rapp,Denver Broncos,Questionable,2026-12-12T01:17Z,Personal,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,S
 2612151,Alex Singleton,Denver Broncos,Active,2026-12-10T01:42Z,,,,,,"Singleton recorded six total tackles (three solo), including 1.0 sacks, during Sunday's 41-10 win over the Dolphins.",LB
 4432208,Caleb Lohner,Denver Broncos,Injured Reserve,2026-12-10T00:06Z,Foot,Surgery,Not Specified,2027-02-15,IR,"The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports.",TE
 4362748,Tyler Badie,Denver Broncos,Active,2026-12-09T02:18Z,,,,,,Badie turned eight carries into 24 yards and recorded one solo tackle on special teams during the Broncos' 41-10 win over the Dolphins on Sunday.,RB
@@ -424,6 +424,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243916,Patrick Johnson,Las Vegas Raiders,Active,2026-11-30T00:25Z,,,,,,Johnson (neck) is active for Sunday's game versus the Browns.,DE
 4431414,Tim Keenan III,Las Vegas Raiders,Injured Reserve,2026-11-29T01:46Z,Knee,Not Specified,Not Specified,2027-01-03,IR,The Raiders placed Keenan (knee) on injured reserve Saturday.,DT
 5155825,Carter Runyon,Las Vegas Raiders,Active,2026-11-29T01:02Z,,,,,,The Raiders signed Runyon from the practice squad Saturday.,TE
+4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-13T14:07Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Harris (back) remains listed as questionable but is expected to play Sunday versus the Raiders, Jeremy Fowler of ESPN.com reports.",WR
 4433830,Luke Grimm,Los Angeles Chargers,Active,2026-12-12T23:44Z,,,,,,The Chargers elevated Grimm from the practice squad to the active roster Saturday ahead of Sunday's contest in Las Vegas.,WR
 4878878,Amar Johnson,Los Angeles Chargers,Active,2026-12-12T23:40Z,,,,,,The Chargers elevated Johnson from the practice squad to the active roster Saturday ahead of Sunday's game in Las Vegas.,RB
 2576702,Bud Dupree,Los Angeles Chargers,Active,2026-12-12T02:18Z,,,,,,Dupree (rest) does not have any injury designation ahead of Sunday's game against the Raiders.,LB
@@ -433,7 +434,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4374269,Teair Tart,Los Angeles Chargers,Active,2026-12-11T22:04Z,,,,,,,DT
 3123076,David Njoku,Los Angeles Chargers,Active,2026-12-11T21:56Z,,,,,,"Noku (shoulder) doesn't have an injury designation for Sunday's game against the Raiders, Noah Furtado of The Athletic reports.",TE
 4430968,Kimani Vidal,Los Angeles Chargers,Out,2026-12-11T21:54Z,Knee - MCL,Sprain,Not Specified,2026-12-17,OUT,Vidal (knee) has been ruled out for Sunday's game at Las Vegas.,RB
-4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-11T21:53Z,Back,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Harris (back) didn't practice Friday and is listed as listed as questionable for Sunday's game against the Raiders.,WR
 4876658,Travis Burke,Los Angeles Chargers,Questionable,2026-12-09T23:16Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,OT
 4241263,Charlie Kolar,Los Angeles Chargers,Active,2026-12-09T01:43Z,,,,,,Kolar caught his only target for six yards in Sunday's 20-12 loss to Tampa Bay.,TE
 4595342,Oronde Gadsden,Los Angeles Chargers,Active,2026-12-09T01:28Z,,,,,,Gadsden failed to haul in his lone target and recorded a tackle during the Chargers' 20-12 loss to the Buccaneers on Sunday.,TE
@@ -724,9 +724,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-12-06T00:59Z,,,,,,"Lawrence (shoulder) does not have an injury designation ahead of Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
 2971622,Leonard Williams,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,DT
 4430838,Rylie Mills,Seattle Seahawks,Active,2026-12-05T00:21Z,,,,,,,DT
+3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-13T14:02Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Godwin (shoulder) remains listed as questionable but is expected to play Sunday against the Ravens, Jeremy Fowler of ESPN.com reports.",WR
 3915777,Justin Skule,Tampa Bay Buccaneers,Out,2026-12-12T01:08Z,Calf,Not Specified,Not Specified,2026-12-20,OUT,Skule (calf) has been ruled out ahead of Sunday's game against the Ravens.,OT
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Out,2026-12-11T22:26Z,Ankle,Not Specified,Not Specified,2026-12-20,OUT,Winfield (ankle) has been ruled out for Sunday's game against Baltimore.,S
-3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-11T17:17Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Godwin (shoulder) is questionable for Sunday's game against the Ravens, Brianna Dix of the Buccaneers' official site reports.",WR
 4427673,Calijah Kancey,Tampa Bay Buccaneers,Active,2026-12-10T21:56Z,,,,,,,DT
 4430871,Sean Tucker,Tampa Bay Buccaneers,Active,2026-12-10T19:17Z,,,,,,"Tampa Bay offensive coordinator Zac Robinson acknowledged Thursday that he plans to get Tucker more involved on offense in future games, Scott Smith of the Buccaneers' official site reports.",RB
 4870998,Josiah Trotter,Tampa Bay Buccaneers,Active,2026-12-10T02:37Z,,,,,,Trotter recorded nine tackles (five solo) including 0.5 sacks during Sunday's 20-12 win versus the Chargers.,LB
