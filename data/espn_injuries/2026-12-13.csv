@@ -51,10 +51,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241474,Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,2026-12-09T18:27Z,Hamstring,Not Specified,Not Specified,2026-12-20,IR,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",RB
 3043078,Derrick Henry,Baltimore Ravens,Active,2026-12-13T22:45Z,,,,,,Henry rushed 15 times for 26 yards and a touchdown and failed to bring in his only target in the Ravens' 33-32 loss to the Buccaneers on Sunday.,RB
 4429615,Zay Flowers,Baltimore Ravens,Active,2026-12-13T22:34Z,,,,,,Flowers brought in four of nine targets for 104 yards and a touchdown and rushed once for four yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.,WR
-4694334,Keyon Martin,Baltimore Ravens,Questionable,2026-12-13T21:02Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,Martin is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.,CB
-4601278,Nate Wiggins,Baltimore Ravens,Questionable,2026-12-13T20:56Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,Wiggins is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.,CB
-3701582,Chuma Edoga,Baltimore Ravens,Questionable,2026-12-13T20:43Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Edoga sustained a knee injury during Sunday's game against the Buccaneers.,OT
-4696882,Devontez Walker,Baltimore Ravens,Questionable,2026-12-13T20:32Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Walker (knee) is questionable to return to Sunday's game against the Buccaneers.,WR
+4694334,Keyon Martin,Baltimore Ravens,Questionable,2026-12-13T21:02Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,Martin is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.,CB
+4601278,Nate Wiggins,Baltimore Ravens,Questionable,2026-12-13T20:56Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,Wiggins is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.,CB
+3701582,Chuma Edoga,Baltimore Ravens,Questionable,2026-12-13T20:43Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Edoga sustained a knee injury during Sunday's game against the Buccaneers.,OT
+4696882,Devontez Walker,Baltimore Ravens,Questionable,2026-12-13T20:32Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Walker (knee) is questionable to return to Sunday's game against the Buccaneers.,WR
 3858276,Jaylinn Hawkins,Baltimore Ravens,Active,2026-12-13T18:42Z,,,,,,"Hawkins (head) has returned to Sunday's game against the Buccaneers, Jonas Shaffer of TheBaltimoreBanner.com reports.",S
 4832793,Olaivavega Ioane,Baltimore Ravens,Out,2026-12-13T17:55Z,Hand,Not Specified,Not Specified,2026-12-20,INACTIVE,Ioane (hand) is inactive for Sunday's game against the Buccaneers.,G
 4360939,Rashod Bateman,Baltimore Ravens,Out,2026-12-13T16:49Z,Illness,Not Specified,Not Specified,2026-12-20,INACTIVE,Bateman (illness) is inactive for Sunday's game against the Buccaneers.,WR
@@ -126,7 +126,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241416,Chuba Hubbard,Carolina Panthers,Active,2026-12-07T01:23Z,,,,,,Hubbard recorded 11 carries for 51 yards and secured four of six targets for 41 yards during Sunday's 30-17 loss in Minnesota.,RB
 4036261,Devin Bush,Chicago Bears,Questionable,2026-12-13T22:37Z,Knee,Not Specified,Right,2026-12-19,QUESTIONABLE,"Bush (knee) is on crutches with a wrapped knee following the Bears' 29-23 win over the Dolphins on Sunday, Adam Jahns of AllCHGO.com reports.",LB
 4608686,Kyle Monangai,Chicago Bears,Active,2026-12-13T22:27Z,,,,,,Monangai rushed 21 times for 82 yards and a touchdown and brought in one of two targets for 10 yards in the Bears' 29-23 win over the Dolphins on Sunday.,RB
-4683553,Austin Booker,Chicago Bears,Questionable,2026-12-13T20:58Z,Oblique,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Booker (oblique) is questionable to return to Sunday's game against the Dolphins.,DE
+4683553,Austin Booker,Chicago Bears,Questionable,2026-12-13T20:58Z,Oblique,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,Booker (oblique) is questionable to return to Sunday's game against the Dolphins.,DE
 3916577,Cam Lewis,Chicago Bears,Questionable,2026-12-13T19:48Z,Ankle,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,Lewis (ankle) has been ruled out for the remainder of Sunday's game against the Dolphins.,CB
 3948283,Stephen Carlson,Chicago Bears,Questionable,2026-12-13T18:21Z,Knee,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,Carlson (knee) is doubtful to return to Sunday's game against the Dolphins.,TE
 15168,Case Keenum,Chicago Bears,Out,2026-12-13T17:40Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,Keenum (coach's decision) is inactive but will serve as Chicago's emergency third quarterback Sunday versus the Dolphins.,QB
@@ -226,7 +226,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4808759,Camden Brown,Dallas Cowboys,Active,2026-12-05T21:51Z,,,,,,,WR
 4702555,Jonah Coleman,Denver Broncos,Active,2026-12-13T22:47Z,,,,,,Coleman rushed 14 times for 39 yards and a touchdown while catching his only target for no gain in Sunday's 24-22 win over the Jets.,RB
 4426338,Bo Nix,Denver Broncos,Active,2026-12-13T22:45Z,,,,,,"Nix completed 24 of 37 passes for 314 yards, one touchdown and one interception in Sunday's 24-22 win over the Jets. He added five rushing attempts for six yards.",QB
-4040608,Jonathon Cooper,Denver Broncos,Questionable,2026-12-13T20:35Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Cooper (ankle) is questionable to return to Sunday's game against the Jets, Sam Jane of The Denver Post reports.",LB
+4040608,Jonathon Cooper,Denver Broncos,Questionable,2026-12-13T20:35Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Cooper (ankle) is questionable to return to Sunday's game against the Jets, Sam Jane of The Denver Post reports.",LB
 3919548,Justin Strnad,Denver Broncos,Active,2026-12-13T19:53Z,,,,,,"Strnad (shoulder) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",LB
 4039018,Luke Wattenberg,Denver Broncos,Active,2026-12-13T18:53Z,,,,,,"Wattenberg (elbow) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",C
 4066109,Eyioma Uwazurike,Denver Broncos,Active,2026-12-13T17:40Z,,,,,,"Uwazurike (shoulder) is active for Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",DE
@@ -299,8 +299,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4258206,Benjamin St-Juste,Green Bay Packers,Active,2026-12-07T16:19Z,,,,,,,CB
 4572680,Tucker Kraft,Green Bay Packers,Active,2026-12-07T01:15Z,,,,,,Kraft caught both of his targets for 17 yards in Sunday's 33-20 win over New Orleans.,TE
 4036378,Jordan Love,Green Bay Packers,Active,2026-12-07T00:17Z,,,,,,Love completed 19 of 31 passes for 344 yards and three touchdowns with one interception in Sunday's 33-20 win over the Saints.,QB
-4432699,Blake Fisher,Houston Texans,Questionable,2026-12-13T21:08Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Fisher (hamstring) is questionable to return to Sunday's game against the Commanders.,OT
-4242227,Ed Ingram,Houston Texans,Questionable,2026-12-13T20:45Z,Ankle,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Ingram suffered an ankle injury during Sunday's game at Washington.,G
+4432699,Blake Fisher,Houston Texans,Questionable,2026-12-13T21:08Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Fisher (hamstring) is questionable to return to Sunday's game against the Commanders.,OT
+4242227,Ed Ingram,Houston Texans,Questionable,2026-12-13T20:45Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Ingram suffered an ankle injury during Sunday's game at Washington.,G
 4695705,Marlin Klein,Houston Texans,Questionable,2026-12-13T19:40Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,Klein is being evaluated for a concussion and is questionable to return to Sunday's game against the Commanders.,TE
 4366031,Tank Dell,Houston Texans,Active,2026-12-13T16:41Z,,,,,,Dell (shoulder) is active for Sunday's Week 14 matchup against the Commanders.,WR
 3045474,Wyatt Teller,Houston Texans,Out,2026-12-13T16:33Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,G
@@ -328,7 +328,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431459,Tyler Warren,Indianapolis Colts,Active,2026-12-13T21:37Z,,,,,,Warren caught three of six targets for 34 yards in Sunday's 27-0 rout of the Eagles.,TE
 4429084,Anthony Richardson Sr.,Indianapolis Colts,Active,2026-12-13T21:33Z,,,,,,Richardson completed 19 of 31 passes for 210 yards and three touchdowns in Sunday's 27-0 win over the Eagles. He added 61 rushing yards on nine carries.,QB
 4242335,Jonathan Taylor,Indianapolis Colts,Active,2026-12-13T21:26Z,,,,,,Taylor carried the ball 31 times for 107 yards and caught all four of his targets for 28 yards and a touchdown in Sunday's 27-0 win over the Eagles.,RB
-4061956,Ashton Dulin,Indianapolis Colts,Questionable,2026-12-13T20:52Z,Toe,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Dulin was forced out of Sunday's 27-0 win over the Eagles in the fourth quarter due to a toe injury and didn't return.,WR
+4061956,Ashton Dulin,Indianapolis Colts,Questionable,2026-12-13T20:52Z,Toe,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Dulin was forced out of Sunday's 27-0 win over the Eagles in the fourth quarter due to a toe injury and didn't return.,WR
 4427250,Sauce Gardner,Indianapolis Colts,Questionable,2026-12-13T19:51Z,Neck,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Gardner (neck) has been ruled out for the remainder of Sunday's game against the Eagles, James Boyd of The Athletic reports.",CB
 4039034,Shane Buechele,Indianapolis Colts,Out,2026-12-13T17:43Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,Buechele (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles.,QB
 4722908,Drew Ogletree,Indianapolis Colts,Active,2026-12-13T17:05Z,,,,,,Ogletree (knee) is active for Sunday's game against the Eagles.,TE
@@ -549,11 +549,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431452,Drake Maye,New England Patriots,Out,2026-12-10T23:51Z,Lower Leg,Fracture,Right,2027-01-03,INACTIVE,inactive,QB
 4565293,Marcus Bryant,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,OT
 4688779,Channing Canada,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-13T22:42Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-13T23:01Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4426339,Spencer Rattler,New Orleans Saints,Active,2026-12-13T22:22Z,,,,,,Rattler completed 24 of 35 passes for 327 yards and two touchdowns with two interceptions in Sunday's 52-35 loss to Carolina. He added 18 yards and two TDs on four carries.,QB
 4360689,Tyler Shough,New Orleans Saints,Out,2026-12-13T22:14Z,Shoulder - AC Joint,Sprain,Right,2026-12-27,INACTIVE,"Saints head coach Kellen Moore said after Sunday's 52-35 loss to the Panthers that he doesn't expect Shough (shoulder) to be available for a Week 15 game versus the Buccaneers and reiterated that no decision has been made on the quarterback's availability for the remainder of the season, Katherine T",QB
 4361370,Chris Olave,New Orleans Saints,Active,2026-12-13T22:14Z,,,,,,Olave caught seven of 11 targets for 146 yards and a touchdown in Sunday's 52-35 loss to the Panthers.,WR
-4241993,Pete Werner,New Orleans Saints,Questionable,2026-12-13T21:06Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Werner (hamstring) is questionable to return to Sunday's game against the Panthers.,LB
+4241993,Pete Werner,New Orleans Saints,Questionable,2026-12-13T21:06Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Werner (hamstring) is questionable to return to Sunday's game against the Panthers.,LB
 4879276,Bryce Lance,New Orleans Saints,Out,2026-12-13T17:37Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,Lance (coach's decision) is inactive for Sunday's game against the Panthers.,WR
 3918310,Carl Granderson,New Orleans Saints,Active,2026-12-13T17:36Z,,,,,,Granderson (hip) is active for Sunday's game against the Panthers.,DE
 5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-13T16:45Z,,,,,,Smyth (hip) is active for Sunday's game against the Panthers.,PK
@@ -749,9 +749,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4371733,Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,2026-12-02T21:06Z,Shoulder,Not Specified,Not Specified,2027-01-03,IR,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",RB
 4890373,Bauer Sharp,Tampa Bay Buccaneers,Active,2026-12-02T02:03Z,,,,,,Sharp caught three of four targets for 36 yards Monday in a Week 12 loss to the Panthers.,TE
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-02T01:48Z,,,,,,Johnson caught one of three targets for 23 yards in Monday's loss to Carolina. He added 17 yards on two punt returns.,WR
+3916148,Tony Pollard,Tennessee Titans,Active,2026-12-13T22:55Z,,,,,,Pollard rushed 18 times for 62 yards and a touchdown and brought in all five targets for 16 yards and another score in the Titans' 31-24 loss to the Lions on Sunday.,RB
 4871023,Carnell Tate,Tennessee Titans,Active,2026-12-13T22:05Z,,,,,,Tate brought in six of 11 targets for 112 yards and a touchdown in the Titans' 31-24 loss to the Lions on Sunday.,WR
 4431437,JC Latham,Tennessee Titans,Questionable,2026-12-13T21:30Z,Shoulder - AC Joint,Sprain,Right,2026-12-20,QUESTIONABLE,"Latham (shoulder) sustained an AC Joint sprain in Sunday's 31-24 loss to the Lions, Turron Davenport of ESPN.com reports.",OT
-4240532,Tony Adams,Tennessee Titans,Questionable,2026-12-13T19:37Z,Hand,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Adams (hand) is questionable to return to Sunday's game against the Lions.,S
+4240532,Tony Adams,Tennessee Titans,Questionable,2026-12-13T19:37Z,Hand,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Adams (hand) is questionable to return to Sunday's game against the Lions.,S
 4710661,Chandler Zavala,Tennessee Titans,Active,2026-12-13T17:50Z,,,,,,Zavala (hamstring) is active  for Sunday's game against the Lions.,G
 4573318,Dorian Mausi,Tennessee Titans,Out,2026-12-13T17:49Z,Illness,Not Specified,Not Specified,2026-12-20,INACTIVE,Mausi (illness) is inactive for Sunday's game against the Lions.,LB
 4695280,Micah Robinson,Tennessee Titans,Active,2026-12-13T17:33Z,,,,,,Robinson (illness) is active for Sunday's matchup against the Lions.,CB
@@ -773,7 +774,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361516,Daniel Bellinger,Tennessee Titans,Active,2026-12-08T02:45Z,,,,,,Bellinger caught three of four passes for 23 yards during the Titans' 27-20 win over the Commanders on Sunday.,TE
 3925357,Calvin Ridley,Tennessee Titans,Active,2026-12-08T02:35Z,,,,,,Ridley played 24 offensive snaps but didn't show up in the box score otherwise during the Titans' 27-20 win over the Commanders.,WR
 4686728,Gunnar Helm,Tennessee Titans,Active,2026-12-08T02:26Z,,,,,,Helm failed to haul in his lone target during the Titans' 27-20 win over the Commanders on Sunday.,TE
-3124084,Joey Slye,Tennessee Titans,Active,2026-12-08T01:31Z,,,,,,Slye made both of his field-goal attempts and went 3-for-3 on extra-point tries during the Titans' 27-20 win over the Commanders on Sunday.,PK
 4262199,Sam Cosmi,Washington Commanders,Questionable,2026-12-13T21:54Z,Ankle,Not Specified,Left,2026-12-20,QUESTIONABLE,"Cosmi (ankle) was seen in a walking boot after Sunday's 22-19 overtime win over the Texans, Tashan Reed of The Washington Post reports.",G
 4361577,Dyami Brown,Washington Commanders,Questionable,2026-12-13T19:37Z,Knee,Not Specified,Right,2026-12-20,QUESTIONABLE,Brown (knee) won't return to Sunday's game versus the Texans.,WR
 4567156,Treylon Burks,Washington Commanders,Active,2026-12-13T16:50Z,,,,,,Burks is set to operate as the Commanders' No. 2 receiver again in Sunday's Week 14 matchup against the Texans due to Antonio Williams (knee) being listed as inactive for the contest.,WR
