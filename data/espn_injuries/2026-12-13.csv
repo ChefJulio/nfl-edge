@@ -24,6 +24,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-02T02:58Z,,,,,,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.,S
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
+4426502,Drake London,Atlanta Falcons,Active,2026-12-13T21:51Z,,,,,,London caught eight of 12 targets for 126 yards and a touchdown in Sunday's 27-13 loss to the Browns.,WR
+4430807,Bijan Robinson,Atlanta Falcons,Active,2026-12-13T21:48Z,,,,,,Robinson rushed eight times for 31 yards while catching three of four targets for 23 yards and a touchdown in Sunday's 27-13 loss to the Browns.,RB
 3045527,Samson Ebukam,Atlanta Falcons,Active,2026-12-13T18:06Z,,,,,,"Ebukam (hamstring) is active for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",DE
 4685590,Cameron Williams,Atlanta Falcons,Out,2026-12-13T17:53Z,Illness,Not Specified,Not Specified,2026-12-20,INACTIVE,Williams (illness) is inactive for Sunday's game against the Browns.,OL
 5344782,Jack Strand,Atlanta Falcons,Out,2026-12-13T17:39Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,"Strand (coach's decision) is inactive for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",QB
@@ -47,8 +49,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3043275,Austin Hooper,Atlanta Falcons,Active,2026-12-10T00:20Z,,,,,,"Hooper (head) was not listed on Wednesday's injury report, Tori McElhaney of the Falcons' official site reports.",TE
 4241474,Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,2026-12-09T18:27Z,Hamstring,Not Specified,Not Specified,2026-12-20,IR,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",RB
 14012,Andy Dalton,Atlanta Falcons,Active,2026-12-09T17:16Z,,,,,,"Atlanta head coach Kevin Stefanski confirmed Wednesday that Dalton will start at quarterback in Sunday's game against the Browns, while Daniel Jones will be called up from the practice squad to serve as his backup, Will McFadden of the Falcons' official site reports.",QB
-4369886,Chris Blair,Atlanta Falcons,Active,2026-12-09T01:39Z,,,,,,Blair caught two passes for 19 yards on four targets in Sunday's 20-12 loss to the Lions.,WR
-4035886,Khalil Herbert,Atlanta Falcons,Active,2026-12-09T01:35Z,,,,,,Herbert didn't touch the ball on seven offensive snaps in Sunday's 20-12 loss to the Lions.,RB
 4694334,Keyon Martin,Baltimore Ravens,Questionable,2026-12-13T21:02Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,Martin is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.,CB
 4601278,Nate Wiggins,Baltimore Ravens,Questionable,2026-12-13T20:56Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,Wiggins is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.,CB
 3701582,Chuma Edoga,Baltimore Ravens,Questionable,2026-12-13T20:43Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Edoga sustained a knee injury during Sunday's game against the Buccaneers.,OT
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431452,Drake Maye,New England Patriots,Out,2026-12-10T23:51Z,Lower Leg,Fracture,Right,2027-01-03,INACTIVE,inactive,QB
 4565293,Marcus Bryant,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,OT
 4688779,Channing Canada,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-13T21:34Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-13T21:54Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4241993,Pete Werner,New Orleans Saints,Questionable,2026-12-13T21:06Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Werner (hamstring) is questionable to return to Sunday's game against the Panthers.,LB
 4879276,Bryce Lance,New Orleans Saints,Out,2026-12-13T17:37Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,Lance (coach's decision) is inactive for Sunday's game against the Panthers.,WR
 3918310,Carl Granderson,New Orleans Saints,Active,2026-12-13T17:36Z,,,,,,Granderson (hip) is active for Sunday's game against the Panthers.,DE
@@ -624,6 +624,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4597500,Adonai Mitchell,New York Jets,Active,2026-11-29T23:58Z,,,,,,Mitchell caught three of four targets for 65 yards and a touchdown in Sunday's 23-12 win over the Dolphins.,WR
 4685247,Braelon Allen,New York Jets,Active,2026-11-29T23:03Z,,,,,,Allen rushed 13 times for 54 yards while catching one of two targets for 20 yards in Sunday's 23-12 win over the Dolphins.,RB
 4427366,Breece Hall,New York Jets,Active,2026-11-29T23:02Z,,,,,,Hall rushed 11 times for 23 yards while failing to catch either of his two targets in Sunday's 23-12 win over the Dolphins.,RB
+3929630,Saquon Barkley,Philadelphia Eagles,Active,2026-12-13T21:46Z,,,,,,Barkley carried the ball 10 times for 43 yards and caught his only target for eight yards in Sunday's 27-0 loss to the Colts.,RB
 4685759,Jalen Carter,Philadelphia Eagles,Active,2026-12-13T20:30Z,,,,,,"Carter (neck) has returned to Sunday's game against the Colts, Brooks Kubena of The Athletic reports.",DT
 4571162,Jalyx Hunt,Philadelphia Eagles,Questionable,2026-12-13T20:14Z,Hand,Not Specified,Right,2026-12-19,QUESTIONABLE,Hunt (hand) has been ruled out for the remainder of Sunday's game against the Colts.,LB
 4240456,Michael Carter II,Philadelphia Eagles,Questionable,2026-12-13T20:09Z,Ribs,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,"Carter (ribs) has been ruled out for the remainder of Sunday's game against the Colts, Dave Zangaro of NBC Sports Philadelphia reports.",CB
@@ -648,7 +649,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4334215,Jordan Mailata,Philadelphia Eagles,Active,2026-12-10T22:23Z,,,,,,,OT
 4372414,Elijah Moore,Philadelphia Eagles,Active,2026-12-10T22:23Z,,,,,,,WR
 4691903,Mason Reiger,Philadelphia Eagles,Active,2026-12-10T19:36Z,,,,,,Reiger signed with the Eagles on Thursday.,LB
-3052096,Johnny Mundt,Philadelphia Eagles,Active,2026-12-09T02:21Z,,,,,,Mundt wasn't targeted during Philadelphia's loss to the Cardinals on Sunday.,TE
 4608004,Donte Kent,Pittsburgh Steelers,Out,2026-12-12T20:41Z,Knee - ACL,Surgery,Not Specified,2026-12-20,PUP-R,"Kent (knee) has been ruled out for Monday's contest at Jacksonville, Mike DeFabo of The Athletic reports.",CB
 4431590,Jack Sawyer,Pittsburgh Steelers,Out,2026-12-12T20:36Z,Knee,Not Specified,Not Specified,2026-12-20,OUT,"Sawyer (knee) has been ruled out for Monday's game in Jacksonville, Mike DeFabo of The Athletic reports.",LB
 4567979,Brandin Echols,Pittsburgh Steelers,Out,2026-12-12T20:33Z,Quadriceps,Not Specified,Not Specified,2026-12-20,OUT,"Echols (quadriceps) has been ruled out for Monday's game at Jacksonville, Mike DeFabo of The Athletic reports.",CB
@@ -699,6 +699,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431466,Jordan Watkins,San Francisco 49ers,Active,2026-12-07T01:56Z,,,,,,Watkins caught all three of his targets for 30 yards and rushed once for nine yards while also adding 49 yards as a kick returner during Sunday's 33-23 win over the Giants.,WR
 4040612,Luke Farrell,San Francisco 49ers,Active,2026-12-06T23:47Z,,,,,,Farrell caught both of his targets for 18 yards and a touchdown during Sunday's 33-23 win over the Giants.,TE
 3040151,George Kittle,San Francisco 49ers,Active,2026-12-06T22:34Z,,,,,,Kittle caught three of five targets for 58 yards and a touchdown in Sunday's 33-23 win over the Giants.,TE
+3929636,Irv Charles,Seattle Seahawks,Questionable,2026-12-13T21:54Z,Concussion,Concussion,Not Specified,2026-12-13,QUESTIONABLE,questionable,WR
 3129308,Quenton Nelson,Seattle Seahawks,Active,2026-12-13T20:39Z,,,,,,Nelson (knee) is active for Sunday's game against the Giants.,G
 3059989,Nick Mullens,Seattle Seahawks,Out,2026-12-13T20:20Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,Mullens (coach's decision) is inactive for Sunday's game against the Giants but will serve as the emergency quarterback.,QB
 3115312,Jarran Reed,Seattle Seahawks,Out,2026-12-13T20:17Z,Toe,Not Specified,Not Specified,2026-12-19,INACTIVE,Reed (toe) is inactive for Sunday's game against the Giants.,DT
@@ -708,7 +709,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4609203,Deven Eastern,Seattle Seahawks,Out,2026-12-13T20:03Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,inactive,DT
 3929851,Michael Dickson,Seattle Seahawks,Active,2026-12-13T20:03Z,,,,,,,P
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-12-12T00:27Z,,,,,,"Jones (knee) does not have an injury designation for Sunday's game against the Giants, John Boyle of the Seahawks' official site reports.",LB
-3929636,Irv Charles,Seattle Seahawks,Active,2026-12-12T00:25Z,,,,,,"Charles (knee) does not have an injury designation for Sunday's game against the Giants, John Boyle of the Seahawks' official site reports.",WR
 4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-12-11T21:51Z,,,,,,"Wilson (shoulder) doesn't have a designation for Sunday's game against the Giants, Bob Condotta of The Seattle Times reports.",RB
 4364623,Patrick O'Connell,Seattle Seahawks,Active,2026-12-10T23:53Z,,,,,,,LB
 4429211,Anthony Bradford,Seattle Seahawks,Injured Reserve,2026-12-10T01:48Z,Knee,Surgery,Not Specified,2027-02-15,IR,"The Seahawks placed Bradford (knee) on injured reserve Wednesday, John Boyle of the team's official site reports.",G
