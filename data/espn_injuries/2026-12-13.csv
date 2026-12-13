@@ -274,6 +274,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429035,Tate Ratledge,Detroit Lions,Active,2026-12-06T17:35Z,,,,,,Ratledge (knee) is active for Sunday's game against the Falcons.,G
 4038849,DJ Wonnum,Detroit Lions,Active,2026-12-06T17:20Z,,,,,,Wonnum (back) is  active for Sunday's game against the Falcons.,LB
 4692025,Brian Branch,Detroit Lions,Active,2026-12-06T16:50Z,,,,,,Branch (shoulder) is officially active for Sunday's game against the Falcons.,S
+4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-13T12:06Z,Finger,Surgery,Right,2026-12-13,QUESTIONABLE,"Jacobs (finger/ankle) is ""good to go"" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports.",RB
 4428037,Jacob Monk,Green Bay Packers,Questionable,2026-12-13T00:59Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills.",C
 4259762,Jonathan Ford,Green Bay Packers,Questionable,2026-12-13T00:55Z,Calf,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"The Packers activated Ford (calf) from injured reserve Saturday, but he remains questionable for Sunday's game against the Bills.",DT
 4578436,Coleman Owen,Green Bay Packers,Active,2026-12-12T23:00Z,,,,,,The Packers elevated Owen from the practice squad to the active roster Saturday ahead of Sunday's game against the Bills.,WR
@@ -283,7 +284,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4686906,Lukas Van Ness,Green Bay Packers,Active,2026-12-11T23:12Z,,,,,,"Van Ness (biceps/toe) does not have an injury designation for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-11T23:10Z,,,,,,"Parsons (knee) does not carry an injury designation into Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
 4430191,Skyy Moore,Green Bay Packers,Out,2026-12-11T23:04Z,Ribs,Not Specified,Not Specified,2026-12-20,OUT,"Moore (ribs) has been ruled out for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",WR
-4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-11T20:52Z,Finger,Surgery,Right,2026-12-13,QUESTIONABLE,Jacobs (finger/ankle) is listed as questionable for Sunday's game against the Bills.,RB
 4701936,Matthew Golden,Green Bay Packers,Active,2026-12-11T20:50Z,,,,,,Golden (ankle) doesn't have an injury designation for Sunday's game against the Bills.,WR
 4248528,Christian Watson,Green Bay Packers,Active,2026-12-11T20:48Z,,,,,,"Watson (ribs) doesn't have an injury designation for Sunday's game against the Bills, according to the Packers' official injury report.",WR
 4241470,Xavier McKinney,Green Bay Packers,Active,2026-12-10T03:37Z,,,,,,McKinney recorded five total tackles (four solo) and an interception during Sunday's 33-20 win over the Saints.,S
@@ -449,11 +449,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685553,Brenen Thompson,Los Angeles Chargers,Injured Reserve,2026-12-06T00:28Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,The Chargers placed Thompson (hamstring) on injured reserve Saturday.,WR
 4429190,Akheem Mesidor,Los Angeles Chargers,Active,2026-12-05T00:08Z,,,,,,"Mesidor (ankle) doesn't have an injury designation for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",LB
 2979860,Dalvin Tomlinson,Los Angeles Chargers,Active,2026-12-04T19:20Z,,,,,,,DT
+3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-13T11:55Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Garrett (hamstring/knee) is expected to play Sunday against the 49ers, Tom Pelissero of Netflix reports.",DE
 4428550,Omar Speights,Los Angeles Rams,Out,2026-12-12T00:40Z,Knee - MCL,Sprain,Not Specified,2026-12-20,OUT,"Speights (knee) has been ruled out for Sunday's game against the 49ers, Sarah Barshop of ESPN.com reports.",LB
 4572371,Josh Wallace,Los Angeles Rams,Doubtful,2026-12-12T00:35Z,Hamstring,Not Specified,Not Specified,2026-12-13,DOUBTFUL,"Wallace (hamstring) is listed as doubtful for Sunday's game against the 49ers, Nate Atkins of The Athletic reports.",CB
 4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Active,2026-12-11T22:41Z,,,,,,,CB
 4430737,Kyren Williams,Los Angeles Rams,Active,2026-12-11T22:25Z,,,,,,"Williams (toe) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the 49ers, Sarah Barshop of ESPN.com reports.",RB
-3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-11T19:22Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Head coach Sean McVay said Friday that Garrett (hamstring) will be listed as questionable for Sunday's game at San Francisco, but the pass rusher has ""a good chance to play,"" Nate Atkins of The Athletic reports.",DE
 3052180,Coleman Shelton,Los Angeles Rams,Active,2026-12-11T02:21Z,,,,,,"Shelton (hamstring) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",C
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-11T01:41Z,,,,,,"Curl (toe) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",S
 4360797,Tutu Atwell,Los Angeles Rams,Active,2026-12-11T00:19Z,,,,,,"Atwell (illness) was a full participant at practice Thursday, Adam Caplan of SiriusXM NFL Radio reports.",WR
@@ -674,8 +674,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4035687,Michael Pittman Jr.,Pittsburgh Steelers,Active,2026-12-07T00:02Z,,,,,,"Pittman (foot) is active for Sunday's game versus the Texans, Teresa Varley of the Steelers' official site reports.",WR
 4431258,Gennings Dunker,Pittsburgh Steelers,Active,2026-12-05T20:54Z,,,,,,"The Steelers activated Dunker (knee) from injured reserve Saturday, Teresa Varley of the team's official site reports.",G
 3929846,DeShon Elliott,Pittsburgh Steelers,Injured Reserve,2026-12-03T19:46Z,Knee,Surgery,Not Specified,2027-02-15,IR,The Steelers placed Elliott (knee) on injured reserve Thursday.,S
+16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-13T12:02Z,Achilles,Tendinitis,Right,2026-12-13,QUESTIONABLE,"The 49ers are expecting Evans (Achilles) to play Sunday against the Rams, but he'll be tested pregame to make sure, per Adam Schefter of ESPN.",WR
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-12T21:32Z,Shoulder,Soreness,Not Specified,2026-12-13,QUESTIONABLE,"Samuel (shoulder) is likely to play Sunday versus the Rams, Matt Zenitz of CBS Sports reports.",WR
-16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-12T21:29Z,Achilles,Tendinitis,Right,2026-12-13,QUESTIONABLE,"Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports.",WR
 5092959,Dominick Puni,San Francisco 49ers,Questionable,2026-12-12T02:37Z,Knee,Bruise,Not Specified,2026-12-13,QUESTIONABLE,"Puni (knee) is questionable for Sunday's game against the Rams, Matt Barrows of The Athletic reports.",G
 4565200,Upton Stout,San Francisco 49ers,Questionable,2026-12-12T00:44Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Stout (shoulder) is listed as questionable for Sunday's game against the Rams, Matt Barrows of The Athletic reports.",CB
 4241464,Mac Jones,San Francisco 49ers,Active,2026-12-11T23:07Z,,,,,,"Jones (ankle) doesn't have an injury designation for Sunday's game against the Rams, Matt Barrows of The Athletic reports.",QB
