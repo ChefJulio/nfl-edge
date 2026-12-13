@@ -399,6 +399,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567048,Kenneth Walker III,Kansas City Chiefs,Active,2026-12-04T04:37Z,,,,,,Walker rushed 20 times for 60 yards and a touchdown and brought in all three targets for 40 yards in the Chiefs' 17-10 win over the Rams on Thursday.,RB
 3139477,Patrick Mahomes,Kansas City Chiefs,Active,2026-12-04T04:22Z,,,,,,Mahomes completed 28 of 43 passes for 315 yards with no touchdowns and two interceptions while adding five rushes for 26 yards in the Chiefs' 17-10 win over the Rams on Thursday.,QB
 4379401,John FitzPatrick,Kansas City Chiefs,Active,2026-12-03T02:26Z,,,,,,The Chiefs signed FitzPatrick to their active roster from the practice squad Wednesday.,TE
+4374187,Deven Thompkins,Las Vegas Raiders,Active,2026-12-12T23:50Z,,,,,,The Raiders elevated Thompkins from the practice squad to the active roster Saturday ahead of Sunday's game against the Chargers.,WR
 4430896,JJ Pegues,Las Vegas Raiders,Out,2026-12-12T02:14Z,Elbow,,,2026-12-20,OUT,"Pegues (elbow) has been ruled out ahead of Sunday's game against the Chargers, Sam Warren of The Athletic reports.",DT
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Out,2026-12-12T02:13Z,Hamstring,Not Specified,Not Specified,2026-12-20,OUT,"Luter (hamstring) has been ruled out for Sunday's game against the Chargers, Sam Warren of The Athletic reports.",CB
 3916655,Maxx Crosby,Las Vegas Raiders,Active,2026-12-11T23:46Z,,,,,,"Crosby (back) does not have an injury designation for Sunday's game against the Chargers, Sam Warren of The Athletic reports.",DE
@@ -423,10 +424,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243916,Patrick Johnson,Las Vegas Raiders,Active,2026-11-30T00:25Z,,,,,,Johnson (neck) is active for Sunday's game versus the Browns.,DE
 4431414,Tim Keenan III,Las Vegas Raiders,Injured Reserve,2026-11-29T01:46Z,Knee,Not Specified,Not Specified,2027-01-03,IR,The Raiders placed Keenan (knee) on injured reserve Saturday.,DT
 5155825,Carter Runyon,Las Vegas Raiders,Active,2026-11-29T01:02Z,,,,,,The Raiders signed Runyon from the practice squad Saturday.,TE
-4401805,Dareke Young,Las Vegas Raiders,Active,2026-11-26T01:44Z,,,,,,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",WR
+4433830,Luke Grimm,Los Angeles Chargers,Active,2026-12-12T23:44Z,,,,,,The Chargers elevated Grimm from the practice squad to the active roster Saturday ahead of Sunday's contest in Las Vegas.,WR
+4878878,Amar Johnson,Los Angeles Chargers,Active,2026-12-12T23:40Z,,,,,,The Chargers elevated Johnson from the practice squad to the active roster Saturday ahead of Sunday's game in Las Vegas.,RB
 2576702,Bud Dupree,Los Angeles Chargers,Active,2026-12-12T02:18Z,,,,,,Dupree (rest) does not have any injury designation ahead of Sunday's game against the Raiders.,LB
 4682789,Logan Taylor,Los Angeles Chargers,Active,2026-12-12T02:16Z,,,,,,Taylor (concussion) does not have an injury designation for Sunday's game against the Raiders.,G
-4426535,Theo Wease Jr.,Los Angeles Chargers,Questionable,2026-12-11T23:54Z,Groin,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Wease (groin) is listed as questionable for Sunday's game against the Raiders.,WR
 4241597,Daiyan Henley,Los Angeles Chargers,Out,2026-12-11T23:50Z,Knee,Soreness,Not Specified,2026-12-17,OUT,Henley (knee) has been ruled out for Sunday's game against Las Vegas.,LB
 4362477,Derius Davis,Los Angeles Chargers,Active,2026-12-11T23:48Z,,,,,,Davis (concussion) does not have an injury designation for Sunday's game against the Raiders.,WR
 4374269,Teair Tart,Los Angeles Chargers,Active,2026-12-11T22:04Z,,,,,,,DT
@@ -448,7 +449,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685553,Brenen Thompson,Los Angeles Chargers,Injured Reserve,2026-12-06T00:28Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,The Chargers placed Thompson (hamstring) on injured reserve Saturday.,WR
 4429190,Akheem Mesidor,Los Angeles Chargers,Active,2026-12-05T00:08Z,,,,,,"Mesidor (ankle) doesn't have an injury designation for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",LB
 2979860,Dalvin Tomlinson,Los Angeles Chargers,Active,2026-12-04T19:20Z,,,,,,,DT
-4431442,Tuli Tuipulotu,Los Angeles Chargers,Active,2026-12-04T00:38Z,,,,,,"Tuipulotu (ankle) was a full participant at practice Thursday, Omar Navarro of the Chargers' official site reports.",LB
 4428550,Omar Speights,Los Angeles Rams,Out,2026-12-12T00:40Z,Knee - MCL,Sprain,Not Specified,2026-12-20,OUT,"Speights (knee) has been ruled out for Sunday's game against the 49ers, Sarah Barshop of ESPN.com reports.",LB
 4572371,Josh Wallace,Los Angeles Rams,Doubtful,2026-12-12T00:35Z,Hamstring,Not Specified,Not Specified,2026-12-13,DOUBTFUL,"Wallace (hamstring) is listed as doubtful for Sunday's game against the 49ers, Nate Atkins of The Athletic reports.",CB
 4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Active,2026-12-11T22:41Z,,,,,,,CB
@@ -587,7 +587,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4371961,Micah McFadden,New York Giants,Active,2026-12-10T02:40Z,,,,,,McFadden recorded nine total tackles (four solo) during Sunday's 33-23 loss to San Francisco.,LB
 4950400,Arvell Reese,New York Giants,Active,2026-12-10T02:32Z,,,,,,Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers.,LB
 4692590,Jalin Hyatt,New York Giants,Active,2026-12-09T16:13Z,,,,,,Hyatt went without a target while playing three of the Giants' 63 snaps on offense in Sunday's 33-23 loss to the 49ers.,WR
-4691889,Greg Desrosiers Jr.,New York Giants,Active,2026-12-09T01:49Z,,,,,,"Desrosiers turned two carries into four yards, caught his lone target for three yards and returned one kickoff for 22 yards during the Giants' 33-23 loss to the 49ers on Sunday.",RB
 5082424,Dominic Zvada,New York Giants,Active,2026-12-08T02:21Z,,,,,,Zvada made his sole field-goal attempt and two of his three PATs in the Giants' 33-23 loss to the 49ers on Sunday.,PK
 4429148,Theo Johnson,New York Giants,Active,2026-12-07T16:43Z,,,,,,,TE
 5082353,J.C. Davis,New York Giants,Active,2026-12-07T16:43Z,,,,,,,OT
@@ -599,6 +598,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431321,Dru Phillips,New York Giants,Active,2026-12-06T20:48Z,,,,,,"Phillips (head) was cleared to return to Sunday's game against the 49ers, Dan Duggan of The Athletic reports.",CB
 4428328,Deonte Banks,New York Giants,Active,2026-12-06T17:13Z,,,,,,"Banks (hamstring) is active for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",CB
 4429281,Korie Black,New York Giants,Injured Reserve,2026-12-06T02:41Z,Groin,Not Specified,Not Specified,2026-12-13,IR-R,"Black (groin) has been ruled out for Sunday's game against the 49ers, Dan Salomone and Matt Citak of the Giants' official site report.",CB
+3932901,Elijah Campbell,New York Giants,Active,2026-12-05T02:26Z,,,,,,Campbell (hamstring) does not carry an injury designation ahead of Sunday's game against the 49ers.,S
 4429636,Blake Freeland,New York Jets,Out,2026-12-12T02:05Z,Back,Not Specified,Not Specified,2026-12-20,OUT,Freeland (back) has been ruled out for Sunday's game against the Broncos.,OL
 4692024,Malachi Moore,New York Jets,Questionable,2026-12-11T23:29Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Moore (knee) is listed as questionable for Sunday's game against Denver.,S
 4361331,Jamien Sherwood,New York Jets,Questionable,2026-12-11T23:27Z,Toe,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,Sherwood (toe) is listed as questionable for Sunday's game against the Broncos.,LB
