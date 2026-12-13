@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-02T02:58Z,,,,,,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.,S
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
+5344782,Jack Strand,Atlanta Falcons,Active,2026-12-13T15:32Z,,,,,,"Strand is set to be inactive for Sunday's game against the Browns, Daniel Flick of The Atlanta Journal-Constitution reports.",QB
 4360248,Kyle Pitts Sr.,Atlanta Falcons,Questionable,2026-12-13T12:17Z,Foot,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Pitts (foot) is expected to play Sunday against the Browns, Ian Rapoport of NFL Network reports.",TE
 3045527,Samson Ebukam,Atlanta Falcons,Questionable,2026-12-12T23:18Z,Hamstring,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"The Falcons activated Ebukam (hamstring) from injured reserve Saturday, but he remains questionable for Sunday's contest at Cleveland, Tori McElhaney of the team's official site reports.",DE
 3917792,Daniel Jones,Atlanta Falcons,Active,2026-12-12T21:19Z,,,,,,The Falcons elevated Jones from the practice squad to the active roster Saturday ahead of Sunday's game at Cleveland.,QB
@@ -43,7 +44,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431005,Xavier Watts,Atlanta Falcons,Active,2026-12-10T03:34Z,,,,,,Watts recorded 10 tackles (seven solo) and a pass defensed during Sunday's 20-12 loss versus the Lions.,S
 3043275,Austin Hooper,Atlanta Falcons,Active,2026-12-10T00:20Z,,,,,,"Hooper (head) was not listed on Wednesday's injury report, Tori McElhaney of the Falcons' official site reports.",TE
 4241474,Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,2026-12-09T18:27Z,Hamstring,Not Specified,Not Specified,2026-12-20,IR,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",RB
-5344782,Jack Strand,Atlanta Falcons,Active,2026-12-09T17:25Z,,,,,,"Head coach Kevin Stefanski said Wednesday that Strand will be inactive as the Falcons' emergency No. 3 quarterback for Sunday's game at Cleveland, Daniel Flick of The Atlanta Journal-Constitution reports.",QB
 14012,Andy Dalton,Atlanta Falcons,Active,2026-12-09T17:16Z,,,,,,"Atlanta head coach Kevin Stefanski confirmed Wednesday that Dalton will start at quarterback in Sunday's game against the Browns, while Daniel Jones will be called up from the practice squad to serve as his backup, Will McFadden of the Falcons' official site reports.",QB
 4369886,Chris Blair,Atlanta Falcons,Active,2026-12-09T01:39Z,,,,,,Blair caught two passes for 19 yards on four targets in Sunday's 20-12 loss to the Lions.,WR
 4035886,Khalil Herbert,Atlanta Falcons,Active,2026-12-09T01:35Z,,,,,,Herbert didn't touch the ball on seven offensive snaps in Sunday's 20-12 loss to the Lions.,RB
@@ -449,6 +449,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685553,Brenen Thompson,Los Angeles Chargers,Injured Reserve,2026-12-06T00:28Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,The Chargers placed Thompson (hamstring) on injured reserve Saturday.,WR
 4429190,Akheem Mesidor,Los Angeles Chargers,Active,2026-12-05T00:08Z,,,,,,"Mesidor (ankle) doesn't have an injury designation for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",LB
 2979860,Dalvin Tomlinson,Los Angeles Chargers,Active,2026-12-04T19:20Z,,,,,,,DT
+16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-13T15:59Z,Hamstring,Surgery,Left,2026-12-20,IR,,WR
 12483,Matthew Stafford,Los Angeles Rams,Active,2026-12-13T12:31Z,,,,,,"Stafford, who does not carry a Week 14 injury designation, has been playing through a UCL sprain in his throwing elbow, according to Ian Rapoport of NFL Network.",QB
 3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-13T11:55Z,Hamstring,Strain,Not Specified,2026-12-13,QUESTIONABLE,"Garrett (hamstring/knee) is expected to play Sunday against the 49ers, Tom Pelissero of Netflix reports.",DE
 4428550,Omar Speights,Los Angeles Rams,Out,2026-12-12T00:40Z,Knee - MCL,Sprain,Not Specified,2026-12-20,OUT,"Speights (knee) has been ruled out for Sunday's game against the 49ers, Sarah Barshop of ESPN.com reports.",LB
@@ -460,7 +461,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360797,Tutu Atwell,Los Angeles Rams,Active,2026-12-11T00:19Z,,,,,,"Atwell (illness) was a full participant at practice Thursday, Adam Caplan of SiriusXM NFL Radio reports.",WR
 4710855,Konata Mumpfield,Los Angeles Rams,Active,2026-12-09T00:33Z,,,,,,"Mumpfield is slated to continue working as the Rams' top wideout in Week 14 against San Francisco, as Davante Adams (hamstring) will not return from IR for the contest, Stu Jackson of the team's official site reports.",WR
 5125875,Ethan Evans,Los Angeles Rams,Injured Reserve,2026-12-08T19:40Z,Kneecap,Dislocated,Not Specified,2027-01-10,IR,The Rams placed Evans (kneecap) on injured reserve Tuesday.,P
-16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-07T17:30Z,Hamstring,Surgery,Left,2026-12-20,IR,"Rams head coach Sean McVay said that Adams (hamstring) won't have his 21-day practice window opened during Week 14, Greg Beacham of the Associated Press reports.",WR
 4598574,Darryl Peterson III,Los Angeles Rams,Active,2026-12-07T16:31Z,,,,,,,LB
 4240123,Larrell Murchison,Los Angeles Rams,Active,2026-12-07T16:31Z,,,,,,,DE
 4685522,Ty Simpson,Los Angeles Rams,Active,2026-12-07T16:31Z,,,,,,,QB
@@ -724,6 +724,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-12-06T00:59Z,,,,,,"Lawrence (shoulder) does not have an injury designation ahead of Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
 2971622,Leonard Williams,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,DT
 4430838,Rylie Mills,Seattle Seahawks,Active,2026-12-05T00:21Z,,,,,,,DT
+4248545,Cody Mauch,Tampa Bay Buccaneers,Questionable,2026-12-13T15:37Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Mauch (knee/hamstring) is expected to suit up for Sunday's game against the Ravens, PewterReport.com states.",G
 3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-13T15:15Z,Shoulder,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Godwin has experienced some soreness in his shoulder, and the Buccaneers may include the wide receiver among their Week 14 inactives Sunday at Baltimore, Jeremy Fowler of ESPN reports.",WR
 3915777,Justin Skule,Tampa Bay Buccaneers,Out,2026-12-12T01:08Z,Calf,Not Specified,Not Specified,2026-12-20,OUT,Skule (calf) has been ruled out ahead of Sunday's game against the Ravens.,OT
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Out,2026-12-11T22:26Z,Ankle,Not Specified,Not Specified,2026-12-20,OUT,Winfield (ankle) has been ruled out for Sunday's game against Baltimore.,S
@@ -731,7 +732,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430871,Sean Tucker,Tampa Bay Buccaneers,Active,2026-12-10T19:17Z,,,,,,"Tampa Bay offensive coordinator Zac Robinson acknowledged Thursday that he plans to get Tucker more involved on offense in future games, Scott Smith of the Buccaneers' official site reports.",RB
 4870998,Josiah Trotter,Tampa Bay Buccaneers,Active,2026-12-10T02:37Z,,,,,,Trotter recorded nine tackles (five solo) including 0.5 sacks during Sunday's 20-12 win versus the Chargers.,LB
 4428522,Tykee Smith,Tampa Bay Buccaneers,Active,2026-12-10T02:32Z,,,,,,"Smith recorded seven tackles (six solo) and two passes defensed, including an interception, during Sunday's 20-12 win versus the Chargers.",S
-4248545,Cody Mauch,Tampa Bay Buccaneers,Questionable,2026-12-09T22:08Z,Knee,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,questionable,G
 4568024,Josh Williams,Tampa Bay Buccaneers,Active,2026-12-09T16:46Z,,,,,,"The Buccaneers signed Williams off their practice squad Wednesday, Brianna Dix of the team's official site reports.",RB
 3150744,Chase McLaughlin,Tampa Bay Buccaneers,Active,2026-12-08T01:27Z,,,,,,McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 20-12 win over the Chargers.,PK
 4690795,Elijah Roberts,Tampa Bay Buccaneers,Active,2026-12-07T16:47Z,,,,,,,DE
