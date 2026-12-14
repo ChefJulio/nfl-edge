@@ -49,6 +49,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431005,Xavier Watts,Atlanta Falcons,Active,2026-12-10T03:34Z,,,,,,Watts recorded 10 tackles (seven solo) and a pass defensed during Sunday's 20-12 loss versus the Lions.,S
 3043275,Austin Hooper,Atlanta Falcons,Active,2026-12-10T00:20Z,,,,,,"Hooper (head) was not listed on Wednesday's injury report, Tori McElhaney of the Falcons' official site reports.",TE
 4241474,Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,2026-12-09T18:27Z,Hamstring,Not Specified,Not Specified,2026-12-20,IR,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",RB
+4038441,Justice Hill,Baltimore Ravens,Active,2026-12-14T02:31Z,,,,,,Hill rushed four times for 84 yards and brought in all three targets for 15 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.,RB
+2578570,Jacoby Brissett,Baltimore Ravens,Active,2026-12-14T02:02Z,,,,,,Brissett completed 19 of 28 passes for 303 yards with three touchdowns and one interception while adding two rushes for minus-6 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.,QB
 4870847,Ja'Kobi Lane,Baltimore Ravens,Active,2026-12-14T01:26Z,,,,,,Lane caught three of four targets for 80 yards during the Ravens' 33-32 loss to the Buccaneers on Sunday.,WR
 4876132,Josh Cuevas,Baltimore Ravens,Active,2026-12-14T01:13Z,,,,,,Cuevas brought in all four of his targets for 25 yards and two touchdowns during the Ravens' 33-32 loss to the Buccaneers on Sunday.,TE
 3043078,Derrick Henry,Baltimore Ravens,Active,2026-12-13T22:45Z,,,,,,Henry rushed 15 times for 26 yards and a touchdown and failed to bring in his only target in the Ravens' 33-32 loss to the Buccaneers on Sunday.,RB
@@ -72,8 +74,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243371,Riley Patterson,Baltimore Ravens,Active,2026-12-10T00:09Z,,,,,,"Patterson could be nearing the end of his time as Baltimore's starting kicker, Ryan Mink of the Ravens' official website reports.",PK
 3915189,Roquan Smith,Baltimore Ravens,Active,2026-12-01T18:07Z,,,,,,"Smith recorded nine tackles (one solo), including 0.5 sacks, in Sunday's 26-23 overtime loss to the Texans.",LB
 4575483,T.J. Tampa,Baltimore Ravens,Active,2026-12-01T18:05Z,,,,,,Tampa recorded 11 tackles (five solo) and two pass breakups in Sunday's 26-23 overtime loss to the Texans.,CB
-4908867,Ethan Burke,Baltimore Ravens,Active,2026-12-01T18:01Z,,,,,,"Burke recorded six tackles (two solo), including 2.5 sacks, in Sunday's 26-23 overtimes loss to the Texans.",LB
-4683188,Mike Green,Baltimore Ravens,Active,2026-12-01T17:40Z,,,,,,"Green recorded seven tackles (three solo), including 2.5 sacks, in Sunday's 26-23 overtime loss to the Texans.",LB
 4362506,Greg Rousseau,Buffalo Bills,Out,2026-12-13T23:56Z,Knee,Not Specified,Not Specified,2026-12-19,INACTIVE,inactive,LB
 4432715,Landon Jackson,Buffalo Bills,Out,2026-12-13T23:56Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,inactive,DE
 5076951,Jalon Kilgore,Buffalo Bills,Out,2026-12-13T23:56Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,inactive,S
@@ -399,6 +399,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426659,George Karlaftis,Kansas City Chiefs,Active,2026-12-05T04:00Z,,,,,,"Karlaftis made three tackles (two solo), including 1.0 sacks, in the Chiefs' 17-10 win over the Rams on Thursday night.",DE
 3044859,Chris Jones,Kansas City Chiefs,Active,2026-12-05T03:57Z,,,,,,"Jones logged three tackles (two solo), including 2.0 sacks, in the Chiefs' 17-10 win over the Rams on Thursday night.",DT
 4685489,Jaydn Ott,Kansas City Chiefs,Active,2026-12-05T02:22Z,,,,,,Ott played three snaps on special teams and didn't show up in the box score otherwise during the Chiefs' 17-10 win over the Rams on Thursday.,RB
+4837248,Fernando Mendoza,Las Vegas Raiders,Active,2026-12-14T02:25Z,,,,,,"Mendoza completed 17 of 33 passes for 211 yards, no touchdowns and no interceptions and rushed twice for 19 yards during Sunday's 41-18 loss to the Chargers.",QB
 4890973,Ashton Jeanty,Las Vegas Raiders,Active,2026-12-14T01:53Z,,,,,,"Jeanty had 16 carries for 54 yards, hauled in four of nine targets for 29 yards and completed his only pass for five yards during Sunday's 41-18 defeat to the Chargers.",RB
 4432665,Brock Bowers,Las Vegas Raiders,Active,2026-12-14T00:54Z,,,,,,Bowers posted three catches (on seven targets) for 55 yards during Sunday's 41-18 loss to the Chargers.,TE
 4603186,Jack Bech,Las Vegas Raiders,Questionable,2026-12-14T00:32Z,Concussion,,,2026-12-20,QUESTIONABLE,"Bech suffered a concussion during Sunday's 41-18 loss to the Chargers, Sam Warren of The Athletic reports.",WR
@@ -423,7 +424,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428718,Tre Tucker,Las Vegas Raiders,Active,2026-12-01T02:37Z,,,,,,Tucker caught one of two targets for 24 yards during Sunday's 16-13 win at Cleveland.,WR
 4249087,Matt Gay,Las Vegas Raiders,Active,2026-12-01T01:52Z,,,,,,Gay went 3-for-3 on field-goal attempts and made his only extra-point try during Sunday night's 16-13 win over Cleveland.,PK
 4875295,Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,2026-12-01T01:51Z,Achilles,Surgery,Not Specified,2027-02-15,IR,"Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports.",G
-4429086,Michael Mayer,Las Vegas Raiders,Active,2026-11-30T05:37Z,,,,,,Mayer caught all five of his targets for 73 yards and a touchdown in Sunday's 16-13 win over the Browns.,TE
 4595342,Oronde Gadsden,Los Angeles Chargers,Active,2026-12-14T02:11Z,,,,,,Gadsden brought in both of his targets for 23 yards and a touchdown during the Chargers' 41-18 win over the Raiders on Sunday.,TE
 4038941,Justin Herbert,Los Angeles Chargers,Active,2026-12-14T01:08Z,,,,,,"Herbert completed 18 of 26 passes for 272 yards, three touchdowns and one interception in Sunday's 41-18 win over the Raiders. He also rushed nine times for 57 yards and a touchdown.",QB
 4685382,Omarion Hampton,Los Angeles Chargers,Active,2026-12-14T01:07Z,,,,,,Hampton rushed 16 times for 52 yards and a touchdown while catching his lone target for seven yards in Sunday's 41-18 win over the Raiders.,RB
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431452,Drake Maye,New England Patriots,Out,2026-12-10T23:51Z,Lower Leg,Fracture,Right,2027-01-03,INACTIVE,inactive,QB
 4565293,Marcus Bryant,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,OT
 4688779,Channing Canada,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-14T02:01Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-14T02:18Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 3929645,Juwan Johnson,New Orleans Saints,Active,2026-12-13T23:25Z,,,,,,Johnson caught six of eight targets for 70 yards in Sunday's 52-35 loss to the Panthers.,TE
 4880281,Jordyn Tyson,New Orleans Saints,Active,2026-12-13T23:20Z,,,,,,Tyson caught three of five targets for 26 yards and a touchdown in Sunday's 52-35 loss to the Panthers.,WR
 4239996,Travis Etienne Jr.,New Orleans Saints,Active,2026-12-13T23:13Z,,,,,,Etienne carried the ball 10 times for 22 yards and a touchdown and caught all three of his targets for 37 yards in Sunday's 52-35 loss to the Panthers.,RB
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-12-08T02:55Z,,,,,,Kamara rushed once for a loss of three yards and caught his only target for eight yards during Sunday's 33-20 loss to the Packers.,RB
 4566088,Jaylan Ford,New Orleans Saints,Active,2026-12-07T16:41Z,,,,,,,LB
 4569682,Audric Estime,New Orleans Saints,Active,2026-12-07T01:40Z,,,,,,Estime carried the ball 19 times for 106 yards in Sunday's 33-20 loss to the Packers.,RB
+4433970,J.J. McCarthy,New York Giants,Active,2026-12-14T02:09Z,,,,,,"McCarthy was 17-for-30 passing for 166 yards, one touchdown and one interception and turned two carries into 35 yards during Sunday's 38-10 defeat in Seattle.",QB
 4361050,Isaiah Likely,New York Giants,Active,2026-12-14T01:59Z,,,,,,Likely secured seven of 12 targets for 66 yards and one touchdown during Sunday's 38-10 defeat at Seattle.,TE
 4696981,Cam Skattebo,New York Giants,Active,2026-12-14T01:47Z,,,,,,Skattebo rushed 11 times for 45 yards and added one catch (on one target) for seven yards during Sunday's 38-10 loss in Seattle.,RB
 4595348,Malik Nabers,New York Giants,Active,2026-12-14T01:37Z,,,,,,Nabers tallied seven catches (on nine targets) for 66 yards during Sunday's 38-10 loss at Seattle.,WR
@@ -597,8 +598,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4692590,Jalin Hyatt,New York Giants,Active,2026-12-09T16:13Z,,,,,,Hyatt went without a target while playing three of the Giants' 63 snaps on offense in Sunday's 33-23 loss to the 49ers.,WR
 2969939,Jameis Winston,New York Giants,Active,2026-12-07T16:32Z,,,,,,Winston rushed two times for three yards and a touchdown in the Giants' 33-23 loss to the 49ers on Sunday.,QB
 4682648,Malachi Fields,New York Giants,Active,2026-12-07T16:19Z,,,,,,Fields caught just two of seven targets for 24 yards in Sunday's 33-23 loss to the 49ers.,WR
-4433970,J.J. McCarthy,New York Giants,Active,2026-12-06T22:36Z,,,,,,"McCarthy completed 19 of 34 passes for 238 yards, two touchdowns and two interceptions in Sunday's 33-23 loss to the 49ers. He also rushed twice for five yards.",QB
 4431321,Dru Phillips,New York Giants,Active,2026-12-06T20:48Z,,,,,,"Phillips (head) was cleared to return to Sunday's game against the 49ers, Dan Duggan of The Athletic reports.",CB
+4808766,Mason Taylor,New York Jets,Active,2026-12-14T02:17Z,,,,,,Taylor caught four of five targets for 54 yards during Sunday's 24-22 loss to the Broncos.,TE
 15864,Geno Smith,New York Jets,Active,2026-12-14T00:15Z,,,,,,Smith completed 20 of 39 passes for 171 yards and a touchdown in Sunday's 24-22 loss to the Broncos. He also rushed three times for 26 yards.,QB
 4685247,Braelon Allen,New York Jets,Active,2026-12-14T00:13Z,,,,,,Allen rushed 16 times for 62 yards and caught one of three targets for 11 yards in Sunday's 24-22 loss to the Broncos.,RB
 4569618,Garrett Wilson,New York Jets,Active,2026-12-13T22:28Z,,,,,,Wilson caught five of eight targets for 46 yards in Sunday's 24-22 loss to the Broncos.,WR
@@ -622,7 +623,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569371,Isaiah Williams,New York Jets,Active,2026-12-01T03:01Z,,,,,,Williams caught one of two targets for five yards and rushed once for a loss of three yards during Sunday's 23-12 win over the Dolphins.,WR
 3125107,Andrew Beck,New York Jets,Active,2026-12-01T02:31Z,,,,,,Beck carried the ball two times for three yards and a touchdown during the Jets' win over the Dolphins on Sunday.,FB
 3124679,Jason Sanders,New York Jets,Active,2026-12-01T01:54Z,,,,,,Sanders made three of four field-goal tries and both PATs in Sunday's 23-12 win over the Dolphins.,PK
-4808766,Mason Taylor,New York Jets,Active,2026-11-30T05:47Z,,,,,,Taylor caught all three targets for 50 yards in Sunday's 23-12 win over the Dolphins.,TE
 5083315,Kenyon Sadiq,New York Jets,Active,2026-11-30T05:40Z,,,,,,Sadiq caught two passes for nine yards on two targets in Sunday's 23-12 win over the Dolphins.,TE
 4870795,Makai Lemon,Philadelphia Eagles,Active,2026-12-13T22:07Z,,,,,,Lemon caught four of five targets for 47 yards in Sunday's 27-0 loss to the Colts.,WR
 4360698,Joe Milton III,Philadelphia Eagles,Active,2026-12-13T22:01Z,,,,,,Milton completed 10 of 18 targets for 69 yards and an interception in Sunday's 27-0 loss to the Colts. He added 12 yards on two carries.,QB
@@ -724,6 +724,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2473037,Jason Myers,Seattle Seahawks,Active,2026-12-08T04:58Z,,,,,,Myers made all three of his field-goal attempts and went 3-for-4 on point-after tries Monday in the 36-10 win over Dallas.,PK
 3120358,Uchenna Nwosu,Seattle Seahawks,Active,2026-12-06T01:02Z,,,,,,"Nwosu (ankle) does not have an injury designation for Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-12-06T00:59Z,,,,,,"Lawrence (shoulder) does not have an injury designation ahead of Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
+4567750,Emeka Egbuka,Tampa Bay Buccaneers,Active,2026-12-14T02:21Z,,,,,,Egbuka brought in five of six targets for 39 yards in the Buccaneers' 33-32 win over the Ravens on Sunday.,WR
+5220680,Ted Hurst III,Tampa Bay Buccaneers,Active,2026-12-14T02:12Z,,,,,,Hurst brought in six of nine targets for 75 yards and two touchdowns in the Buccaneers' 33-32 win over the Ravens on Sunday.,WR
 4430834,Jalen McMillan,Tampa Bay Buccaneers,Active,2026-12-14T01:19Z,,,,,,McMillan caught three of four targets for 22 yards during the Buccaneers' 33-32 win over the Ravens on Sunday.,WR
 4596448,Bucky Irving,Tampa Bay Buccaneers,Active,2026-12-13T22:49Z,,,,,,Irving rushed 17 times for 48 yards and brought in all four targets for 10 yards in the Buccaneers' 33-32 win over the Ravens on Sunday.,RB
 3052587,Baker Mayfield,Tampa Bay Buccaneers,Active,2026-12-13T22:39Z,,,,,,Mayfield completed 35 of 47 passes for 306 yards with four touchdowns and no interceptions in the Buccaneers' 33-32 win over the Ravens on Sunday.,QB
@@ -742,9 +744,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4690795,Elijah Roberts,Tampa Bay Buccaneers,Active,2026-12-07T16:47Z,,,,,,,DE
 4566165,JJ Roberts,Tampa Bay Buccaneers,Active,2026-12-07T16:47Z,,,,,,,S
 4685549,Billy Schrauth,Tampa Bay Buccaneers,Active,2026-12-07T16:47Z,,,,,,,G
-5220680,Ted Hurst III,Tampa Bay Buccaneers,Active,2026-12-07T16:36Z,,,,,,Hurst caught two of three targets for 37 yards in Sunday's 20-12 win over the Chargers.,WR
 4243331,Cade Otton,Tampa Bay Buccaneers,Active,2026-12-07T00:08Z,,,,,,Otton caught all four of his targets for 58 yards in Sunday's 20-12 win over the Chargers.,TE
-4567750,Emeka Egbuka,Tampa Bay Buccaneers,Active,2026-12-06T23:57Z,,,,,,Egbuka caught five of seven targets for 57 yards in Sunday's 20-12 win over the Chargers.,WR
 4429511,SirVocea Dennis,Tampa Bay Buccaneers,Active,2026-12-04T01:12Z,,,,,,Dennis (back) logged a full practice Thursday.,LB
 4371733,Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,2026-12-02T21:06Z,Shoulder,Not Specified,Not Specified,2027-01-03,IR,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",RB
 4890373,Bauer Sharp,Tampa Bay Buccaneers,Active,2026-12-02T02:03Z,,,,,,Sharp caught three of four targets for 36 yards Monday in a Week 12 loss to the Panthers.,TE
@@ -774,6 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4369835,Alontae Taylor,Tennessee Titans,Active,2026-12-10T00:24Z,,,,,,"Taylor (neck) was a full participant at the Titans' practice Wednesday, John Glennon of NashvillePost.com reports.",CB
 4685555,Nicholas Singleton,Tennessee Titans,Active,2026-12-08T02:51Z,,,,,,Singleton turned his lone carry into four yards during the Titans' 27-20 win over the Commanders on Sunday.,RB
 4361516,Daniel Bellinger,Tennessee Titans,Active,2026-12-08T02:45Z,,,,,,Bellinger caught three of four passes for 23 yards during the Titans' 27-20 win over the Commanders on Sunday.,TE
+3068267,Austin Ekeler,Washington Commanders,Active,2026-12-14T02:21Z,,,,,,Ekeler turned five carries into 26 yards and a touchdown and brought in his lone target for two yards during the Commanders' 22-19 overtime win over the Texans on Sunday. He also returned one kickoff for 24 yards.,RB
 2976212,Stefon Diggs,Washington Commanders,Active,2026-12-14T00:40Z,,,,,,Diggs caught four of five targets for 48 yards in Sunday's 22-19 overtime win over the Texans.,WR
 4426348,Jayden Daniels,Washington Commanders,Active,2026-12-14T00:34Z,,,,,,Daniels completed 12 of 17 passes for 79 yards and a touchdown and added 75 rushing yards on nine carries in Sunday's 22-19 overtime win over the Texans.,QB
 4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-12-14T00:29Z,,,,,,Croskey-Merritt carried the ball 17 times for 130 yards and caught his only target for four yards in Sunday's 22-19 overtime win over the Texans.,RB
@@ -798,4 +799,3 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5081807,Sonny Styles,Washington Commanders,Active,2026-12-10T02:42Z,,,,,,Styles recorded 13 tackles (seven solo) and a pass defensed during Sunday's 27-20 loss at Tennessee.,LB
 3051890,Laremy Tunsil,Washington Commanders,Injured Reserve,2026-12-09T19:44Z,Triceps,Surgery,Right,2027-01-16,IR,"Commanders head coach Dan Quinn confirmed Wednesday that Tunsil (triceps) won't be activated from injured reserve before the end of the regular season, Tashan Reed of The Washington Post reports.",OT
 4690923,Ben Sinnott,Washington Commanders,Active,2026-12-09T02:04Z,,,,,,Sinnott caught both of his passes for 29 yards during the Commanders' 27-20 loss to the Titans on Sunday.,TE
-3930066,Van Jefferson,Washington Commanders,Active,2026-12-09T01:58Z,,,,,,Jefferson caught one of four passes for 27 yards during the Commanders' 27-20 loss to the Titans on Sunday.,WR
