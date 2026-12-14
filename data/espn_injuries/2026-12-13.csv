@@ -74,7 +74,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683188,Mike Green,Baltimore Ravens,Active,2026-12-01T17:40Z,,,,,,"Green recorded seven tackles (three solo), including 2.5 sacks, in Sunday's 26-23 overtime loss to the Texans.",LB
 4876132,Josh Cuevas,Baltimore Ravens,Active,2026-12-01T02:58Z,,,,,,Cuevas didn't garner any targets during Baltimore's overtime loss to the Texans on Sunday.,TE
 4870847,Ja'Kobi Lane,Baltimore Ravens,Active,2026-12-01T02:49Z,,,,,,Lane wasn't targeted during Baltimore's overtime loss to the Texans on Sunday.,WR
-4362506,Greg Rousseau,Buffalo Bills,Out,2026-12-11T19:06Z,Knee,Not Specified,Not Specified,2026-12-19,INACTIVE,"Bills head coach Joe Brady said Friday that Rousseau (knee) won't play Sunday against the Packers, Mike Garafolo of NFL Network reports.",LB
+4362506,Greg Rousseau,Buffalo Bills,Out,2026-12-13T23:56Z,Knee,Not Specified,Not Specified,2026-12-19,INACTIVE,inactive,LB
+4432715,Landon Jackson,Buffalo Bills,Out,2026-12-13T23:56Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,inactive,DE
+5076951,Jalon Kilgore,Buffalo Bills,Out,2026-12-13T23:56Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,inactive,S
+4683153,Skyler Bell,Buffalo Bills,Out,2026-12-13T23:56Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,inactive,WR
+4869533,Jude Bowry,Buffalo Bills,Out,2026-12-13T23:56Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,inactive,OT
 4039303,Ed Oliver,Buffalo Bills,Active,2026-12-10T04:05Z,,,,,,"Oliver recorded six tackles (three solo), including 1.5 sacks, in Sunday's loss to the Patriots.",DT
 4259166,Terrel Bernard,Buffalo Bills,Active,2026-12-10T00:56Z,,,,,,Bernard (hip) was not listed on Wednesday's injury report.,LB
 4684527,T.J. Sanders,Buffalo Bills,Active,2026-12-10T00:54Z,,,,,,Sanders (shoulder) was a full participant at the Bills' practice Wednesday.,DT
@@ -86,8 +90,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3915411,Ty Johnson,Buffalo Bills,Active,2026-12-08T02:24Z,,,,,,Johnson rushed twice for six yards and caught one of two targets for 11 yards during Sunday's 26-24 loss to the Patriots.,RB
 3917232,Tyler Bass,Buffalo Bills,Active,2026-12-08T02:00Z,,,,,,Bass made his only field-goal attempt and made all three of his PATs during Sunday's 26-24 loss to the Patriots.,PK
 3915487,Mike Danna,Buffalo Bills,Active,2026-12-07T16:09Z,,,,,,,DE
-4869533,Jude Bowry,Buffalo Bills,Active,2026-12-07T16:09Z,,,,,,,OT
-5076951,Jalon Kilgore,Buffalo Bills,Active,2026-12-07T16:09Z,,,,,,,S
 4635008,Keon Coleman,Buffalo Bills,Active,2026-12-07T01:29Z,,,,,,"Head coach Joe Brady said after Sunday's 26-24 loss to the Patriots that Coleman will be active for the Bills' Week 14 matchup with the Packers, Lance Lysowski of The Buffalo News reports.",WR
 3915416,DJ Moore,Buffalo Bills,Active,2026-12-07T01:12Z,,,,,,Moore caught four of five targets for 35 yards during the Bills' 26-24 loss to the Patriots on Sunday.,WR
 4385690,Dalton Kincaid,Buffalo Bills,Active,2026-12-07T01:04Z,,,,,,Kincaid caught four of seven passes for 41 yards and a touchdown during Buffalo's 26-24 loss to New England on Sunday.,TE
@@ -95,10 +97,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4379399,James Cook III,Buffalo Bills,Active,2026-12-07T00:44Z,,,,,,Cook turned 15 carries into 53 yards and a touchdown and caught both of his targets for 10 yards during the Bills' 26-24 loss to the Patriots on Sunday.,RB
 3918298,Josh Allen,Buffalo Bills,Active,2026-12-07T00:35Z,,,,,,"Allen completed 18 of 31 passes for 217 yards, two touchdowns and one interception and turned eight carries into 70 yards during the Bills' 26-24 loss to the Patriots on Sunday.",QB
 4379778,Christian Benford,Buffalo Bills,Active,2026-12-06T20:21Z,,,,,,Benford (groin) is active for Sunday's game against the Patriots.,CB
-4683153,Skyler Bell,Buffalo Bills,Active,2026-11-30T16:10Z,,,,,,,WR
 3127294,Greg Gaines,Buffalo Bills,Active,2026-11-30T16:10Z,,,,,,,DT
 4036134,Amani Hooker,Buffalo Bills,Active,2026-11-29T18:12Z,,,,,,Hooker logged one solo tackle and one pass defensed over 53 defensive snaps in the Bills' 13-10 win over the Chiefs on Thursday night.,S
-4688552,Keleki Latu,Buffalo Bills,Active,2026-11-28T05:09Z,,,,,,"Latu played 18 snaps (seven on offense, 11 on special teams) but didn't show up in the box score otherwise during Thursday's 13-10 win over Kansas City.",TE
 4695883,Jalen Coker,Carolina Panthers,Active,2026-12-13T23:50Z,,,,,,Coker caught eight of nine targets for 90 yards in Sunday's 52-35 win over the Saints.,WR
 4372780,Tommy Tremble,Carolina Panthers,Active,2026-12-13T23:47Z,,,,,,Tremble caught five of seven targets for 87 yards and two touchdowns in Sunday's 52-35 win over the Saints.,TE
 4685472,Tetairoa McMillan,Carolina Panthers,Active,2026-12-13T23:41Z,,,,,,McMillan caught five of six targets for 71 yards and a touchdown in Sunday's 52-35 win over the Saints.,WR
@@ -274,16 +274,21 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4689936,Jake Bates,Detroit Lions,Active,2026-12-08T01:46Z,,,,,,Bates went 2-for-3 on field-goal tries and made both of his extra-point attempts during Sunday's 20-12 win over the Falcons.,PK
 5123663,Isaac TeSlaa,Detroit Lions,Active,2026-12-06T23:25Z,,,,,,TeSlaa caught his only target for a 38-yard touchdown during Sunday's 20-12 win over Atlanta.,WR
 4429035,Tate Ratledge,Detroit Lions,Active,2026-12-06T17:35Z,,,,,,Ratledge (knee) is active for Sunday's game against the Falcons.,G
-4047365,Josh Jacobs,Green Bay Packers,Active,2026-12-13T12:06Z,,,,,,"Jacobs (finger/ankle) is ""good to go"" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports.",RB
-4428037,Jacob Monk,Green Bay Packers,Questionable,2026-12-13T00:59Z,Quadriceps,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills.",C
+4429023,MarShawn Lloyd,Green Bay Packers,Out,2026-12-14T00:00Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,Lloyd (coach's decision) is listed as inactive Sunday versus the Bills.,RB
+4430191,Skyy Moore,Green Bay Packers,Out,2026-12-13T23:55Z,Ribs,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,WR
+4258206,Benjamin St-Juste,Green Bay Packers,Out,2026-12-13T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,CB
+4360887,Donovan Jennings,Green Bay Packers,Out,2026-12-13T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,G
+4569661,Jager Burton,Green Bay Packers,Out,2026-12-13T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,C
+4887255,Anthony Campbell,Green Bay Packers,Out,2026-12-13T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,DT
+4426411,Sean Rhyan,Green Bay Packers,Active,2026-12-13T23:55Z,,,,,,,G
+4242390,Aaron Banks,Green Bay Packers,Out,2026-12-13T23:55Z,Elbow,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,G
+4047365,Josh Jacobs,Green Bay Packers,Active,2026-12-13T23:52Z,,,,,,Jacobs (finger/ankle) is active for Sunday's contest against the Bills.,RB
+4428037,Jacob Monk,Green Bay Packers,Active,2026-12-13T00:59Z,,,,,,"The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills.",C
 4259762,Jonathan Ford,Green Bay Packers,Active,2026-12-13T00:55Z,,,,,,"The Packers activated Ford (calf) from injured reserve Saturday, but he remains questionable for Sunday's game against the Bills.",DT
 4578436,Coleman Owen,Green Bay Packers,Active,2026-12-12T23:00Z,,,,,,The Packers elevated Owen from the practice squad to the active roster Saturday ahead of Sunday's game against the Bills.,WR
-4426411,Sean Rhyan,Green Bay Packers,Questionable,2026-12-12T01:46Z,Ankle,,,2026-12-13,QUESTIONABLE,"Rhyan (ankle) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",G
-4242390,Aaron Banks,Green Bay Packers,Questionable,2026-12-12T01:42Z,Elbow,Not Specified,Not Specified,2026-12-13,QUESTIONABLE,"Banks (elbow) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",G
 4683059,Collin Oliver,Green Bay Packers,Injured Reserve,2026-12-12T01:37Z,Calf,Not Specified,Not Specified,2026-12-20,IR-R,"Oliver (Achilles/calf, IR) has been ruled out ahead of Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
 4686906,Lukas Van Ness,Green Bay Packers,Active,2026-12-11T23:12Z,,,,,,"Van Ness (biceps/toe) does not have an injury designation for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-11T23:10Z,,,,,,"Parsons (knee) does not carry an injury designation into Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
-4430191,Skyy Moore,Green Bay Packers,Out,2026-12-11T23:04Z,Ribs,Not Specified,Not Specified,2026-12-20,OUT,"Moore (ribs) has been ruled out for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",WR
 4701936,Matthew Golden,Green Bay Packers,Active,2026-12-11T20:50Z,,,,,,Golden (ankle) doesn't have an injury designation for Sunday's game against the Bills.,WR
 4248528,Christian Watson,Green Bay Packers,Active,2026-12-11T20:48Z,,,,,,"Watson (ribs) doesn't have an injury designation for Sunday's game against the Bills, according to the Packers' official injury report.",WR
 4241470,Xavier McKinney,Green Bay Packers,Active,2026-12-10T03:37Z,,,,,,McKinney recorded five total tackles (four solo) and an interception during Sunday's 33-20 win over the Saints.,S
@@ -294,11 +299,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431487,Savion Williams,Green Bay Packers,Active,2026-12-08T04:11Z,,,,,,Williams gained two yards on one run and caught his only target for 19 yards in Sunday's 33-20 win over the Saints.,WR
 3149687,Chris Brooks,Green Bay Packers,Active,2026-12-08T04:03Z,,,,,,Brooks carried twice for seven yards and caught one pass for 29 yards on two targets Sunday in the 33-20 win over New Orleans.,RB
 4869461,Trey Smack,Green Bay Packers,Active,2026-12-08T00:41Z,,,,,,Smack made all four of his field-goal attempts and each of his three extra-point tries during the Packers' 33-20 win over the Saints on Sunday.,PK
-4819231,Kaleb Johnson,Green Bay Packers,Active,2026-12-07T17:13Z,,,,,,Johnson rushed five times for 12 yards in Sunday's 33-20 win over the Saints.,RB
-4360887,Donovan Jennings,Green Bay Packers,Active,2026-12-07T16:19Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,,G
-4258206,Benjamin St-Juste,Green Bay Packers,Active,2026-12-07T16:19Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,,CB
-4572680,Tucker Kraft,Green Bay Packers,Active,2026-12-07T01:15Z,,,,,,Kraft caught both of his targets for 17 yards in Sunday's 33-20 win over New Orleans.,TE
-4036378,Jordan Love,Green Bay Packers,Active,2026-12-07T00:17Z,,,,,,Love completed 19 of 31 passes for 344 yards and three touchdowns with one interception in Sunday's 33-20 win over the Saints.,QB
 4432699,Blake Fisher,Houston Texans,Questionable,2026-12-13T21:08Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Fisher (hamstring) is questionable to return to Sunday's game against the Commanders.,OT
 4242227,Ed Ingram,Houston Texans,Questionable,2026-12-13T20:45Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Ingram suffered an ankle injury during Sunday's game at Washington.,G
 4695705,Marlin Klein,Houston Texans,Questionable,2026-12-13T19:40Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,Klein is being evaluated for a concussion and is questionable to return to Sunday's game against the Commanders.,TE
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431452,Drake Maye,New England Patriots,Out,2026-12-10T23:51Z,Lower Leg,Fracture,Right,2027-01-03,INACTIVE,inactive,QB
 4565293,Marcus Bryant,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,OT
 4688779,Channing Canada,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-13T23:44Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-13T23:56Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 3929645,Juwan Johnson,New Orleans Saints,Active,2026-12-13T23:25Z,,,,,,Johnson caught six of eight targets for 70 yards in Sunday's 52-35 loss to the Panthers.,TE
 4880281,Jordyn Tyson,New Orleans Saints,Active,2026-12-13T23:20Z,,,,,,Tyson caught three of five targets for 26 yards and a touchdown in Sunday's 52-35 loss to the Panthers.,WR
 4239996,Travis Etienne Jr.,New Orleans Saints,Active,2026-12-13T23:13Z,,,,,,Etienne carried the ball 10 times for 22 yards and a touchdown and caught all three of his targets for 37 yards in Sunday's 52-35 loss to the Panthers.,RB
