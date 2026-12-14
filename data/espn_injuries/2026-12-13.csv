@@ -24,7 +24,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-02T02:58Z,,,,,,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.,S
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
 3059722,Zay Jones,Arizona Cardinals,Active,2026-12-01T01:07Z,,,,,,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log.",WR
-14012,Andy Dalton,Atlanta Falcons,Active,2026-12-13T21:53Z,,,,,,"Head coach Kevin Stefanski said after Sunday's 27-13 loss to the Browns that he expects Dalton to remain the Falcons' starting quarterback for the team's Week 15 game versus the Commanders, Marc Raimondi of ESPN.com reports.",QB
+4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-12-13T23:53Z,,,,,,Pitts (foot) caught four of seven targets for 28 yards in Sunday's 27-13 loss to the Browns.,TE
+14012,Andy Dalton,Atlanta Falcons,Active,2026-12-13T23:53Z,,,,,,Dalton completed 23 of 41 passes for 250 yards and two touchdowns in Sunday's 27-13 loss to the Browns.,QB
 4426502,Drake London,Atlanta Falcons,Active,2026-12-13T21:51Z,,,,,,London caught eight of 12 targets for 126 yards and a touchdown in Sunday's 27-13 loss to the Browns.,WR
 4430807,Bijan Robinson,Atlanta Falcons,Active,2026-12-13T21:48Z,,,,,,Robinson rushed eight times for 31 yards while catching three of four targets for 23 yards and a touchdown in Sunday's 27-13 loss to the Browns.,RB
 3045527,Samson Ebukam,Atlanta Falcons,Active,2026-12-13T18:06Z,,,,,,"Ebukam (hamstring) is active for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",DE
@@ -32,7 +33,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5344782,Jack Strand,Atlanta Falcons,Out,2026-12-13T17:39Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,"Strand (coach's decision) is inactive for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",QB
 4360386,Sydney Brown,Atlanta Falcons,Active,2026-12-13T17:10Z,,,,,,Brown (calf) is active for Sunday's game against the Browns.,S
 4429014,Gervon Dexter Sr.,Atlanta Falcons,Active,2026-12-13T17:06Z,,,,,,Dexter (knee) is listed as active for Sunday's matchup against the Browns.,DT
-4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-12-13T16:37Z,,,,,,Pitts (foot) is listed as active for Sunday's game against the Browns.,TE
 4376288,LaCale London,Atlanta Falcons,Out,2026-12-13T16:35Z,Hip,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,DE
 4575860,Robert Longerbeam,Atlanta Falcons,Out,2026-12-13T16:35Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,CB
 4431210,Beaux Collins,Atlanta Falcons,Out,2026-12-13T16:35Z,Concussion,Concussion,Not Specified,2026-12-20,INACTIVE,inactive,WR
@@ -228,7 +228,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4372016,Jaylen Waddle,Denver Broncos,Active,2026-12-13T23:10Z,,,,,,Waddle caught all four of his targets for 57 yards in Sunday's 24-22 win over the Jets.,WR
 4568490,RJ Harvey,Denver Broncos,Active,2026-12-13T23:09Z,,,,,,Harvey rushed twice for 15 yards and caught all seven of his targets for 66 yards in Sunday's 24-22 win over the Jets.,RB
 4702555,Jonah Coleman,Denver Broncos,Active,2026-12-13T22:47Z,,,,,,Coleman rushed 14 times for 39 yards and a touchdown while catching his only target for no gain in Sunday's 24-22 win over the Jets.,RB
-4426338,Bo Nix,Denver Broncos,Active,2026-12-13T22:45Z,,,,,,"Nix completed 24 of 37 passes for 314 yards, one touchdown and one interception in Sunday's 24-22 win over the Jets. He added five rushing attempts for six yards.",QB
+4426338,Bo Nix,Denver Broncos,Active,2026-12-13T22:45Z,,,,,,"Nix completed 24 of 37 passes for 314 yards, one touchdown and one interception in Sunday's 24-22 win over the Jets. He added five rushing attempts for six yards and threw a two-point conversion.",QB
 4040608,Jonathon Cooper,Denver Broncos,Questionable,2026-12-13T20:35Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Cooper (ankle) is questionable to return to Sunday's game against the Jets, Sam Jane of The Denver Post reports.",LB
 3919548,Justin Strnad,Denver Broncos,Active,2026-12-13T19:53Z,,,,,,"Strnad (shoulder) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",LB
 4039018,Luke Wattenberg,Denver Broncos,Active,2026-12-13T18:53Z,,,,,,"Wattenberg (elbow) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",C
@@ -249,6 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2985659,Wil Lutz,Denver Broncos,Active,2026-12-08T01:05Z,,,,,,Lutz made both of his field-goal tries and went 5-for-5 on PATs during Sunday's 41-10 win over the Dolphins.,PK
 3128429,Courtland Sutton,Denver Broncos,Active,2026-12-07T02:56Z,,,,,,Sutton didn't garner a target during Sunday's 41-10 win over the Dolphins.,WR
 4383440,Nate Adkins,Denver Broncos,Active,2026-12-06T21:55Z,,,,,,,TE
+4361529,Isiah Pacheco,Detroit Lions,Active,2026-12-14T00:05Z,,,,,,Pacheco rushed 15 times for 57 yards and brought in his only target for 20 yards in the Lions' 31-24 win over the Titans on Sunday.,RB
 3046779,Jared Goff,Detroit Lions,Active,2026-12-13T23:06Z,,,,,,Goff competed 24 of 33 passes for 286 yards with two touchdowns and no interceptions while adding six rushes for four yards and another score in the Lions' 31-24 win over the Titans on Sunday.,QB
 4426388,Jameson Williams,Detroit Lions,Active,2026-12-13T23:00Z,,,,,,Williams brought in six of 10 targets for 132 yards and a touchdown and rushed once for three yards and another score in the Lions' 31-24 win over the Titans on Sunday.,WR
 5081450,Blake Miller,Detroit Lions,Questionable,2026-12-13T22:16Z,Knee,Not Specified,Left,2026-12-20,QUESTIONABLE,"Miller is dealing with knee pain from an injury he suffered in Sunday's 31-24 win over the Titans, Colton Pouncy of The Athletic reports.",OT
@@ -262,7 +263,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2580216,DeAndre Carter,Detroit Lions,Out,2026-12-13T17:27Z,Abdomen,Not Specified,Not Specified,2026-12-20,INACTIVE,Carter (abdomen) is inactive for Sunday's game against the Titans.,WR
 4361861,Tyler Lacy,Detroit Lions,Out,2026-12-13T16:45Z,Shoulder,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,DT
 5093004,Keith Abney II,Detroit Lions,Out,2026-12-13T16:45Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,CB
-4361529,Isiah Pacheco,Detroit Lions,Active,2026-12-13T16:40Z,,,,,,"Pacheco (back) is active for Sunday's game against the Titans, and with Jahmyr Gibbs (ankle) inactive, the Lions may go with the hot hand between Pacheco and Sione Vaki, according to Tom Pelissero of Netflix.",RB
 4036507,Joe Bachie,Detroit Lions,Injured Reserve,2026-12-13T00:31Z,Knee,Not Specified,Not Specified,2027-01-10,IR,The Lions placed Bachie (knee) on injured reserve Saturday.,LB
 4373825,Penei Sewell,Detroit Lions,Injured Reserve,2026-12-12T23:12Z,Knee - MCL,Sprain,Right,2027-01-10,IR,The Lions placed Sewell (knee) on injured reserve Saturday.,OT
 4596439,Dominic Lovett,Detroit Lions,Active,2026-12-12T23:06Z,,,,,,The Lions elevated Lovett from the practice squad to the active roster Saturday ahead of Sunday's game versus the Titans.,WR
@@ -274,17 +274,17 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4689936,Jake Bates,Detroit Lions,Active,2026-12-08T01:46Z,,,,,,Bates went 2-for-3 on field-goal tries and made both of his extra-point attempts during Sunday's 20-12 win over the Falcons.,PK
 5123663,Isaac TeSlaa,Detroit Lions,Active,2026-12-06T23:25Z,,,,,,TeSlaa caught his only target for a 38-yard touchdown during Sunday's 20-12 win over Atlanta.,WR
 4429035,Tate Ratledge,Detroit Lions,Active,2026-12-06T17:35Z,,,,,,Ratledge (knee) is active for Sunday's game against the Falcons.,G
+4428037,Jacob Monk,Green Bay Packers,Active,2026-12-14T00:14Z,,,,,,Monk (quadriceps) is active for Sunday night's matchup versus the Bills.,C
+4242390,Aaron Banks,Green Bay Packers,Out,2026-12-14T00:10Z,Elbow,Not Specified,Not Specified,2026-12-20,INACTIVE,Banks (elbow) is inactive for Sunday Night Football against the Bills.,G
+4426411,Sean Rhyan,Green Bay Packers,Active,2026-12-14T00:07Z,,,,,,Rhyan (ankle) is active for Sunday night's contest against Buffalo.,G
+4259762,Jonathan Ford,Green Bay Packers,Active,2026-12-14T00:06Z,,,,,,Ford (calf) is active for Sunday night's matchup with the Bills.,DT
 4429023,MarShawn Lloyd,Green Bay Packers,Out,2026-12-14T00:00Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,Lloyd (coach's decision) is listed as inactive Sunday versus the Bills.,RB
 4430191,Skyy Moore,Green Bay Packers,Out,2026-12-13T23:55Z,Ribs,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,WR
 4258206,Benjamin St-Juste,Green Bay Packers,Out,2026-12-13T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,CB
 4360887,Donovan Jennings,Green Bay Packers,Out,2026-12-13T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,G
 4569661,Jager Burton,Green Bay Packers,Out,2026-12-13T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,C
 4887255,Anthony Campbell,Green Bay Packers,Out,2026-12-13T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,DT
-4426411,Sean Rhyan,Green Bay Packers,Active,2026-12-13T23:55Z,,,,,,,G
-4242390,Aaron Banks,Green Bay Packers,Out,2026-12-13T23:55Z,Elbow,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,G
 4047365,Josh Jacobs,Green Bay Packers,Active,2026-12-13T23:52Z,,,,,,Jacobs (finger/ankle) is active for Sunday's contest against the Bills.,RB
-4428037,Jacob Monk,Green Bay Packers,Active,2026-12-13T00:59Z,,,,,,"The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills.",C
-4259762,Jonathan Ford,Green Bay Packers,Active,2026-12-13T00:55Z,,,,,,"The Packers activated Ford (calf) from injured reserve Saturday, but he remains questionable for Sunday's game against the Bills.",DT
 4578436,Coleman Owen,Green Bay Packers,Active,2026-12-12T23:00Z,,,,,,The Packers elevated Owen from the practice squad to the active roster Saturday ahead of Sunday's game against the Bills.,WR
 4683059,Collin Oliver,Green Bay Packers,Injured Reserve,2026-12-12T01:37Z,Calf,Not Specified,Not Specified,2026-12-20,IR-R,"Oliver (Achilles/calf, IR) has been ruled out ahead of Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
 4686906,Lukas Van Ness,Green Bay Packers,Active,2026-12-11T23:12Z,,,,,,"Van Ness (biceps/toe) does not have an injury designation for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
@@ -299,6 +299,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431487,Savion Williams,Green Bay Packers,Active,2026-12-08T04:11Z,,,,,,Williams gained two yards on one run and caught his only target for 19 yards in Sunday's 33-20 win over the Saints.,WR
 3149687,Chris Brooks,Green Bay Packers,Active,2026-12-08T04:03Z,,,,,,Brooks carried twice for seven yards and caught one pass for 29 yards on two targets Sunday in the 33-20 win over New Orleans.,RB
 4869461,Trey Smack,Green Bay Packers,Active,2026-12-08T00:41Z,,,,,,Smack made all four of his field-goal attempts and each of his three extra-point tries during the Packers' 33-20 win over the Saints on Sunday.,PK
+4432577,C.J. Stroud,Houston Texans,Active,2026-12-14T00:01Z,,,,,,Stroud completed 32 of 50 targets for 254 yards and one touchdown with one interception in Sunday's 22-19 loss to the Commanders. He added 11 rushing yards on two carries.,QB
+4258173,Nico Collins,Houston Texans,Active,2026-12-13T23:56Z,,,,,,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 loss to the Commanders.,WR
 4432699,Blake Fisher,Houston Texans,Questionable,2026-12-13T21:08Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Fisher (hamstring) is questionable to return to Sunday's game against the Commanders.,OT
 4242227,Ed Ingram,Houston Texans,Questionable,2026-12-13T20:45Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Ingram suffered an ankle injury during Sunday's game at Washington.,G
 4695705,Marlin Klein,Houston Texans,Questionable,2026-12-13T19:40Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,Klein is being evaluated for a concussion and is questionable to return to Sunday's game against the Commanders.,TE
@@ -322,8 +324,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2971573,Ka'imi Fairbairn,Houston Texans,Active,2026-12-08T01:53Z,,,,,,Fairbairn went 1-for-2 on field-goal attempts and made his lone extra-point try during Sunday's 13-10 loss to the Steelers.,PK
 3117256,Dalton Schultz,Houston Texans,Active,2026-12-07T18:27Z,,,,,,Schultz caught one pass for five yards on two targets in Sunday night's 13-10 loss to the Steelers.,TE
 3121595,Braden Smith,Houston Texans,Active,2026-12-07T16:21Z,,,,,,,OT
-4686422,Xavier Hutchinson,Houston Texans,Active,2026-12-07T05:04Z,,,,,,Hutchinson caught four of seven targets for 83 yards during Sunday night's 13-10 loss to the Steelers.,WR
-4432708,Marvin Harrison Jr.,Houston Texans,Active,2026-12-07T04:47Z,,,,,,Harrison caught four of six targets for 48 yards during Sunday night's 13-10 loss to the Steelers.,WR
 3051889,Laquon Treadwell,Indianapolis Colts,Active,2026-12-13T21:41Z,,,,,,Treadwell caught five of seven targets for 56 yards in Sunday's 27-0 win over the Eagles.,WR
 4431459,Tyler Warren,Indianapolis Colts,Active,2026-12-13T21:37Z,,,,,,Warren caught three of six targets for 34 yards in Sunday's 27-0 rout of the Eagles.,TE
 4429084,Anthony Richardson Sr.,Indianapolis Colts,Active,2026-12-13T21:33Z,,,,,,Richardson completed 19 of 31 passes for 210 yards and three touchdowns in Sunday's 27-0 win over the Eagles. He added 61 rushing yards on nine carries.,QB
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431452,Drake Maye,New England Patriots,Out,2026-12-10T23:51Z,Lower Leg,Fracture,Right,2027-01-03,INACTIVE,inactive,QB
 4565293,Marcus Bryant,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,OT
 4688779,Channing Canada,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-13T23:56Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-14T00:01Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 3929645,Juwan Johnson,New Orleans Saints,Active,2026-12-13T23:25Z,,,,,,Johnson caught six of eight targets for 70 yards in Sunday's 52-35 loss to the Panthers.,TE
 4880281,Jordyn Tyson,New Orleans Saints,Active,2026-12-13T23:20Z,,,,,,Tyson caught three of five targets for 26 yards and a touchdown in Sunday's 52-35 loss to the Panthers.,WR
 4239996,Travis Etienne Jr.,New Orleans Saints,Active,2026-12-13T23:13Z,,,,,,Etienne carried the ball 10 times for 22 yards and a touchdown and caught all three of his targets for 37 yards in Sunday's 52-35 loss to the Panthers.,RB
@@ -599,6 +599,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4433970,J.J. McCarthy,New York Giants,Active,2026-12-06T22:36Z,,,,,,"McCarthy completed 19 of 34 passes for 238 yards, two touchdowns and two interceptions in Sunday's 33-23 loss to the 49ers. He also rushed twice for five yards.",QB
 4361050,Isaiah Likely,New York Giants,Active,2026-12-06T22:26Z,,,,,,Likely caught seven of 11 targets for 57 yards and a touchdown in Sunday's 33-23 loss to the 49ers.,TE
 4431321,Dru Phillips,New York Giants,Active,2026-12-06T20:48Z,,,,,,"Phillips (head) was cleared to return to Sunday's game against the 49ers, Dan Duggan of The Athletic reports.",CB
+15864,Geno Smith,New York Jets,Active,2026-12-14T00:15Z,,,,,,Smith completed 20 of 39 passes for 171 yards and a touchdown in Sunday's 24-22 loss to the Broncos. He also rushed three times for 26 yards.,QB
+4685247,Braelon Allen,New York Jets,Active,2026-12-14T00:13Z,,,,,,Allen rushed 16 times for 62 yards and caught one of three targets for 11 yards in Sunday's 24-22 loss to the Broncos.,RB
 4569618,Garrett Wilson,New York Jets,Active,2026-12-13T22:28Z,,,,,,Wilson caught five of eight targets for 46 yards in Sunday's 24-22 loss to the Broncos.,WR
 4427366,Breece Hall,New York Jets,Active,2026-12-13T22:28Z,,,,,,Hall rushed 11 times for 41 yards while catching three of seven targets for 15 yards in Sunday's 24-22 loss to the Broncos.,RB
 4361331,Jamien Sherwood,New York Jets,Active,2026-12-13T17:01Z,,,,,,Sherwood (toe) is active for Sunday's game against the Broncos.,LB
@@ -614,7 +616,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3117255,Harrison Phillips,New York Jets,Active,2026-12-11T21:30Z,,,,,,,DT
 4685248,David Bailey,New York Jets,Active,2026-12-10T00:47Z,,,,,,Bailey (knee) was not listed on the Jets' injury report Wednesday.,LB
 4002046,David Onyemata,New York Jets,Active,2026-12-08T19:26Z,,,,,,"The Jets activated Onyemata (abdomen) off injured reserve Tuesday, Amanda Vogt of the Jets' official site reports.",DT
-15864,Geno Smith,New York Jets,Active,2026-12-07T19:21Z,,,,,,"When asked Monday if Cade Klubnik would get playing time over the final five weeks of the season, Jets coach Aaron Glenn said Smith will remain the starting quarterback for as long as he's healthy, Rich Cimini of ESPN.com reports.",QB
 4695404,Isaiah Davis,New York Jets,Active,2026-12-02T02:04Z,,,,,,Davis returned his lone kickoff for 93 yards and returned five punts for 53 yards during the Jets' 23-12 win over the Dolphins on Sunday. He also added two tackles on special teams.,RB
 4035824,Brandon Stephens,New York Jets,Active,2026-12-01T19:07Z,,,,,,Stephens recorded six tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,CB
 3925345,Minkah Fitzpatrick,New York Jets,Active,2026-12-01T19:04Z,,,,,,Fitzpatrick recorded eight tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,S
@@ -623,7 +624,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3124679,Jason Sanders,New York Jets,Active,2026-12-01T01:54Z,,,,,,Sanders made three of four field-goal tries and both PATs in Sunday's 23-12 win over the Dolphins.,PK
 4808766,Mason Taylor,New York Jets,Active,2026-11-30T05:47Z,,,,,,Taylor caught all three targets for 50 yards in Sunday's 23-12 win over the Dolphins.,TE
 5083315,Kenyon Sadiq,New York Jets,Active,2026-11-30T05:40Z,,,,,,Sadiq caught two passes for nine yards on two targets in Sunday's 23-12 win over the Dolphins.,TE
-4597500,Adonai Mitchell,New York Jets,Active,2026-11-29T23:58Z,,,,,,Mitchell caught three of four targets for 65 yards and a touchdown in Sunday's 23-12 win over the Dolphins.,WR
 4870795,Makai Lemon,Philadelphia Eagles,Active,2026-12-13T22:07Z,,,,,,Lemon caught four of five targets for 47 yards in Sunday's 27-0 loss to the Colts.,WR
 4360698,Joe Milton III,Philadelphia Eagles,Active,2026-12-13T22:01Z,,,,,,Milton completed 10 of 18 targets for 69 yards and an interception in Sunday's 27-0 loss to the Colts. He added 12 yards on two carries.,QB
 4241478,DeVonta Smith,Philadelphia Eagles,Active,2026-12-13T21:52Z,,,,,,Smith failed to catch any of his four targets in Sunday's 27-0 loss to the Colts.,WR
@@ -699,6 +699,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431466,Jordan Watkins,San Francisco 49ers,Active,2026-12-07T01:56Z,,,,,,Watkins caught all three of his targets for 30 yards and rushed once for nine yards while also adding 49 yards as a kick returner during Sunday's 33-23 win over the Giants.,WR
 4040612,Luke Farrell,San Francisco 49ers,Active,2026-12-06T23:47Z,,,,,,Farrell caught both of his targets for 18 yards and a touchdown during Sunday's 33-23 win over the Giants.,TE
 3040151,George Kittle,San Francisco 49ers,Active,2026-12-06T22:34Z,,,,,,Kittle caught three of five targets for 58 yards and a touchdown in Sunday's 33-23 win over the Giants.,TE
+4247808,Ty Okada,Seattle Seahawks,Questionable,2026-12-14T00:00Z,Knee,,,2026-12-19,QUESTIONABLE,questionable,S
 3929636,Irv Charles,Seattle Seahawks,Questionable,2026-12-13T22:32Z,Concussion,Concussion,Not Specified,2026-12-19,QUESTIONABLE,"Charles (concussion) has been ruled out for the remainder of Sunday's game against the Giants, Corbin K. Smith of EmeraldCitySpectrum.com reports.",WR
 3129308,Quenton Nelson,Seattle Seahawks,Active,2026-12-13T20:39Z,,,,,,Nelson (knee) is active for Sunday's game against the Giants.,G
 3059989,Nick Mullens,Seattle Seahawks,Out,2026-12-13T20:20Z,Coach's Decision,Not Specified,Not Specified,2026-12-19,INACTIVE,Mullens (coach's decision) is inactive for Sunday's game against the Giants but will serve as the emergency quarterback.,QB
@@ -723,7 +724,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430878,Jaxon Smith-Njigba,Seattle Seahawks,Active,2026-12-08T04:39Z,,,,,,Smith-Njigba brought in two of three targets for 32 yards in the Seahawks' 36-10 win over the Cowboys on Monday night.,WR
 3120358,Uchenna Nwosu,Seattle Seahawks,Active,2026-12-06T01:02Z,,,,,,"Nwosu (ankle) does not have an injury designation for Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-12-06T00:59Z,,,,,,"Lawrence (shoulder) does not have an injury designation ahead of Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
-2971622,Leonard Williams,Seattle Seahawks,Active,2026-12-05T21:39Z,,,,,,,DT
 4596448,Bucky Irving,Tampa Bay Buccaneers,Active,2026-12-13T22:49Z,,,,,,Irving rushed 17 times for 48 yards and brought in all four targets for 10 yards in the Buccaneers' 33-32 win over the Ravens on Sunday.,RB
 3052587,Baker Mayfield,Tampa Bay Buccaneers,Active,2026-12-13T22:39Z,,,,,,Mayfield completed 35 of 47 passes for 306 yards with four touchdowns and no interceptions in the Buccaneers' 33-32 win over the Ravens on Sunday.,QB
 4248545,Cody Mauch,Tampa Bay Buccaneers,Active,2026-12-13T17:48Z,,,,,,"Mauch (knee/hamstring) is active for Sunday's game versus Baltimore, Scott Smith of the Buccaneers' official site reports.",G
