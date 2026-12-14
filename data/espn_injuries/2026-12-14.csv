@@ -199,6 +199,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3915535,Denzel Ward,Cleveland Browns,Active,2026-12-10T03:33Z,,,,,,"Ward recorded six tackles (four solo), an interception on three pass breakups and one fumble recovery in Sunday's 27-10 win over the Bengals.",CB
 4241424,Tylan Wallace,Cleveland Browns,Active,2026-12-09T01:52Z,,,,,,Wallace wasn't targeted in Sunday's 27-10 win over the Bengals.,WR
 4876006,Zaire Mitchell-Paden,Cleveland Browns,Active,2026-12-08T20:12Z,,,,,,The Browns signed Mitchell-Paden to the active roster off the practice squad Tuesday.,TE
+4242355,Jake Ferguson,Dallas Cowboys,Out,2026-12-14T17:12Z,Knee - MCL,Sprain,Left,2026-12-20,QUESTIONABLE,"Ferguson (knee/ankle) appeared to be taking part in light work during the Cowboys' bonus practice Monday coming out of a Week 14 bye, Todd Archer of ESPN.com reports.",TE
 4383396,Hunter Luepke,Dallas Cowboys,Active,2026-12-09T02:52Z,,,,,,Luepke rushed one time for four yards in Monday night's 36-10 loss to the Seahawks.,FB
 4372096,Luke Schoonmaker,Dallas Cowboys,Active,2026-12-09T02:48Z,,,,,,Schoonmaker caught one pass for 19 yards on one target in Monday night's 36-10 loss to the Seahawks.,TE
 4361579,Javonte Williams,Dallas Cowboys,Questionable,2026-12-09T00:52Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Williams emerged from Monday's loss to the Seahawks with an ankle injury but is expected to suit up for the Cowboys' game against the Rams on Dec. 20, Todd Archer of ESPN.com reports.",RB
@@ -208,7 +209,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426875,Sam Howell,Dallas Cowboys,Active,2026-12-08T17:03Z,,,,,,Howell completed two of three pass attempts for 20 yards while playing eight snaps on offense in Monday's 36-10 loss to the Seahawks.,QB
 3676833,KaVontae Turpin,Dallas Cowboys,Out,2026-12-08T12:19Z,Toe,Not Specified,Left,2026-12-20,QUESTIONABLE,out,WR
 4426485,Jonathan Mingo,Dallas Cowboys,Out,2026-12-08T12:19Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,out,WR
-4242355,Jake Ferguson,Dallas Cowboys,Out,2026-12-08T12:16Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,out,TE
 4685266,Jaishawn Barham,Dallas Cowboys,Active,2026-12-08T12:16Z,,,,,,,LB
 4702577,Devin Moore,Dallas Cowboys,Active,2026-12-08T12:16Z,,,,,,,CB
 4362066,Elijah Klein,Dallas Cowboys,Active,2026-12-08T12:16Z,,,,,,,G
@@ -449,6 +449,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432571,Tarheeb Still,Los Angeles Chargers,Active,2026-12-06T16:57Z,,,,,,Still (ankle) is active for Sunday's game against the Buccaneers.,CB
 4685553,Brenen Thompson,Los Angeles Chargers,Injured Reserve,2026-12-06T00:28Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR,The Chargers placed Thompson (hamstring) on injured reserve Saturday.,WR
 4429190,Akheem Mesidor,Los Angeles Chargers,Active,2026-12-05T00:08Z,,,,,,"Mesidor (ankle) doesn't have an injury designation for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",LB
+4360797,Tutu Atwell,Los Angeles Rams,Active,2026-12-14T17:24Z,,,,,,Atwell caught three passes for 48 yards on five targets in Sunday's 27-12 loss to the 49ers.,WR
 4428550,Omar Speights,Los Angeles Rams,Out,2026-12-14T16:40Z,Knee - MCL,Sprain,Not Specified,2026-12-20,DOUBTFUL,out,LB
 4240123,Larrell Murchison,Los Angeles Rams,Active,2026-12-14T16:40Z,,,,,,,DE
 4431342,Brennan Presley,Los Angeles Rams,Active,2026-12-14T16:40Z,,,,,,,WR
@@ -466,7 +467,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Active,2026-12-11T22:41Z,,,,,,,CB
 3052180,Coleman Shelton,Los Angeles Rams,Active,2026-12-11T02:21Z,,,,,,"Shelton (hamstring) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",C
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-11T01:41Z,,,,,,"Curl (toe) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",S
-4360797,Tutu Atwell,Los Angeles Rams,Active,2026-12-11T00:19Z,,,,,,"Atwell (illness) was a full participant at practice Thursday, Adam Caplan of SiriusXM NFL Radio reports.",WR
 5125875,Ethan Evans,Los Angeles Rams,Injured Reserve,2026-12-08T19:40Z,Kneecap,Dislocated,Not Specified,2027-01-10,IR,The Rams placed Evans (kneecap) on injured reserve Tuesday.,P
 4598574,Darryl Peterson III,Los Angeles Rams,Active,2026-12-07T16:31Z,,,,,,,LB
 4596363,Kamren Kinchens,Los Angeles Rams,Active,2026-12-05T03:56Z,,,,,,Kinchens recorded five tackles (four solo) and one interception during the Rams' 17-10 loss to the Chiefs on Thursday.,S
@@ -474,6 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4833029,Max Klare,Los Angeles Rams,Active,2026-12-05T02:26Z,,,,,,Klare caught one of two targets for a 16-yard touchdown Thursday in a Week 13 loss to the Chiefs.,TE
 4605951,CJ Daniels,Los Angeles Rams,Active,2026-12-05T02:16Z,,,,,,Daniels failed to bring in either of his two targets during the Rams' 17-10 loss to the Chiefs on Thursday.,WR
 4386544,Xavier Smith,Los Angeles Rams,Active,2026-12-05T02:11Z,,,,,,Smith failed to haul in his lone target and turned one carry into three yards during the Rams' 17-10 loss to the Chiefs on Thursday.,WR
+5144457,Chukwuebuka Godrick,Miami Dolphins,Out,2026-12-14T17:18Z,Elbow,Not Specified,Left,2027-02-15,OUT,out,OT
 4430681,Jared Wayne,Miami Dolphins,Out,2026-12-14T16:41Z,Quadriceps,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,out,WR
 4362135,Christian Haynes,Miami Dolphins,Active,2026-12-14T16:41Z,,,,,,,G
 4875079,Marcellas Dial Jr.,Miami Dolphins,Active,2026-12-14T16:41Z,,,,,,,CB
@@ -487,7 +488,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4869645,Caleb Douglas,Miami Dolphins,Questionable,2026-12-13T22:08Z,Quadriceps,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Dolphins head coach Jeff Hafley said after Sunday's 29-23 loss to the Bears that he had no update on the status of Douglas, who exited in the third quarter with a quadriceps injury, Marcel Louis-Jacques of ESPN.com reports.",WR
 4880236,Will Kacmarek,Miami Dolphins,Questionable,2026-12-13T21:00Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Kacmarek (ankle) is questionable to return to Sunday's game against the Bears.,TE
 4567225,Jaylin Simpson,Miami Dolphins,Questionable,2026-12-13T20:44Z,Illness,Cramps,Not Specified,2026-12-20,QUESTIONABLE,Simpson (illness) is questionable to return to Sunday's game against the Bears.,S
-5144457,Chukwuebuka Godrick,Miami Dolphins,Questionable,2026-12-13T19:45Z,Elbow,Not Specified,Left,2026-12-20,QUESTIONABLE,Godrick (elbow) has been ruled out for the remainder of Sunday's game against the Bears.,OT
 4271632,Austin Jackson,Miami Dolphins,Out,2026-12-13T17:43Z,Elbow,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Jackson (elbow) is inactive for Sunday's game against the Bears.,OT
 4431664,Dante Trader Jr.,Miami Dolphins,Active,2026-12-13T16:51Z,,,,,,Trader (groin) is active for Sunday's game against the Bears.,S
 4248425,Carlos Washington Jr.,Miami Dolphins,Active,2026-12-12T23:24Z,,,,,,The Dolphins elevated Washington from the practice squad to the active roster Saturday ahead of Sunday's game versus the Bears.,RB
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241720,Marcus Jones,New England Patriots,Questionable,2026-12-11T04:53Z,Chest,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"Jones (chest) said after Thursday's loss to Minnesota that he feels he could have returned to the contest if there had been more time, Andrew Callahan of the Boston Herald reports.",CB
 4569173,Rhamondre Stevenson,New England Patriots,Active,2026-12-11T04:45Z,,,,,,Stevenson rushed 13 times for 34 yards and secured four of five targets for one yard in the Patriots' 10-9 loss to the Vikings on Thursday.,RB
 3916923,Carlton Davis III,New England Patriots,Active,2026-12-11T03:41Z,,,,,,,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-14T17:16Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-14T17:20Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4698597,Barion Brown,New Orleans Saints,Out,2026-12-14T16:44Z,Knee,Not Specified,Left,2026-12-20,DOUBTFUL,out,WR
 4429568,Martin Emerson Jr.,New Orleans Saints,Out,2026-12-14T16:44Z,Shin,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,out,CB
 4076951,Nathan Shepherd,New Orleans Saints,Active,2026-12-14T16:44Z,,,,,,,DT
