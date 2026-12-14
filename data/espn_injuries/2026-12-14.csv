@@ -274,13 +274,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4689936,Jake Bates,Detroit Lions,Active,2026-12-08T01:46Z,,,,,,Bates went 2-for-3 on field-goal tries and made both of his extra-point attempts during Sunday's 20-12 win over the Falcons.,PK
 5123663,Isaac TeSlaa,Detroit Lions,Active,2026-12-06T23:25Z,,,,,,TeSlaa caught his only target for a 38-yard touchdown during Sunday's 20-12 win over Atlanta.,WR
 4429035,Tate Ratledge,Detroit Lions,Active,2026-12-06T17:35Z,,,,,,Ratledge (knee) is active for Sunday's game against the Falcons.,G
+4572680,Tucker Kraft,Green Bay Packers,Questionable,2026-12-14T06:08Z,Knee,,Left,2026-12-20,QUESTIONABLE,questionable,TE
 4047365,Josh Jacobs,Green Bay Packers,Active,2026-12-14T05:24Z,,,,,,Jacobs (finger/ankle) rushed 19 times for 76 yards and a touchdown while catching all three of his targets for 15 yards in Sunday's 40-37 loss to the Bills.,RB
 4248528,Christian Watson,Green Bay Packers,Active,2026-12-14T05:04Z,,,,,,Watson caught six of 11 targets for 48 yards and a touchdown in Sunday's 40-37 loss to the Bills.,WR
 4036378,Jordan Love,Green Bay Packers,Active,2026-12-14T05:02Z,,,,,,Love completed 25 of 35 passes for 282 yards and three touchdowns in Sunday's 40-37 loss to the Bills. He added two rushing attempts for no gain and scored a rushing touchdown.,QB
 4701936,Matthew Golden,Green Bay Packers,Active,2026-12-14T05:00Z,,,,,,Golden caught four of six targets for 94 yards and two touchdowns in Sunday's 40-37 loss to the Bills.,WR
 5076652,Brandon Cisse,Green Bay Packers,Questionable,2026-12-14T03:30Z,Ankle,,Left,2026-12-20,QUESTIONABLE,Cisse (ankle) has been ruled out for the rest of Sunday's contest against the Bills.,CB
 4373423,Karl Brooks,Green Bay Packers,Questionable,2026-12-14T03:24Z,Knee,,,2026-12-20,QUESTIONABLE,Brooks (knee) has been ruled out for the remainder of Sunday night's contest against the Bills.,DT
-4572680,Tucker Kraft,Green Bay Packers,Out,2026-12-14T03:20Z,Knee,,Left,2026-12-20,OUT,Kraft (knee) has been ruled out for  the remainder of Sunday's game against the Bills.,TE
 4428037,Jacob Monk,Green Bay Packers,Active,2026-12-14T00:14Z,,,,,,Monk (quadriceps) is active for Sunday night's matchup versus the Bills.,C
 4242390,Aaron Banks,Green Bay Packers,Out,2026-12-14T00:10Z,Elbow,Not Specified,Not Specified,2026-12-20,INACTIVE,Banks (elbow) is inactive for Sunday Night Football against the Bills.,G
 4426411,Sean Rhyan,Green Bay Packers,Active,2026-12-14T00:07Z,,,,,,Rhyan (ankle) is active for Sunday night's contest against Buffalo.,G
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431452,Drake Maye,New England Patriots,Out,2026-12-10T23:51Z,Lower Leg,Fracture,Right,2027-01-03,INACTIVE,inactive,QB
 4565293,Marcus Bryant,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,OT
 4688779,Channing Canada,New England Patriots,Out,2026-12-10T23:51Z,Coach's Decision,Not Specified,Not Specified,2026-12-21,INACTIVE,inactive,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-14T05:01Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-14T06:08Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-12-14T03:45Z,,,,,,Kamara caught his only target for five yards during Sunday's 52-35 loss to the Panthers.,RB
 3929645,Juwan Johnson,New Orleans Saints,Active,2026-12-13T23:25Z,,,,,,Johnson caught six of eight targets for 70 yards in Sunday's 52-35 loss to the Panthers.,TE
 4880281,Jordyn Tyson,New Orleans Saints,Active,2026-12-13T23:20Z,,,,,,Tyson caught three of five targets for 26 yards and a touchdown in Sunday's 52-35 loss to the Panthers.,WR
@@ -703,7 +703,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4576297,AJ Barner,Seattle Seahawks,Active,2026-12-14T03:51Z,,,,,,Barner caught one of two targets for 10 yards during Sunday's 38-10 win over the Giants.,TE
 4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-12-14T02:34Z,,,,,,Wilson turned 10 carries into 72 yards and failed to haul in his lone target during the Seahawks' 38-10 win over the Giants on Sunday.,RB
 3912547,Sam Darnold,Seattle Seahawks,Active,2026-12-14T01:30Z,,,,,,"Darnold completed 14 of 18 passes for 234 yards, five touchdowns and no interceptions during Sunday's 38-10 win versus the Giants.",QB
-4426385,Zach Charbonnet,Seattle Seahawks,Active,2026-12-14T01:00Z,,,,,,Charbonnet racked up 18 carries for 65 yards and secured both of his targets for 24 yards and one touchdown,RB
+4426385,Zach Charbonnet,Seattle Seahawks,Active,2026-12-14T01:00Z,,,,,,Charbonnet racked up 18 carries for 65 yards and secured both of his targets for 24 yards and one touchdown in Sunday's 38-10 victory against the Giants.,RB
 4430878,Jaxon Smith-Njigba,Seattle Seahawks,Active,2026-12-14T00:45Z,,,,,,Smith-Njigba hauled in seven of nine targets for 171 yards and three touchdowns during Sunday's 38-10 win against the Giants.,WR
 4247808,Ty Okada,Seattle Seahawks,Questionable,2026-12-14T00:17Z,Knee,,,2026-12-19,QUESTIONABLE,Okada (knee) has been ruled out for the remainder of Sunday's contest against the Giants.,S
 3929636,Irv Charles,Seattle Seahawks,Questionable,2026-12-13T22:32Z,Concussion,Concussion,Not Specified,2026-12-19,QUESTIONABLE,"Charles (concussion) has been ruled out for the remainder of Sunday's game against the Giants, Corbin K. Smith of EmeraldCitySpectrum.com reports.",WR
