@@ -349,6 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5088571,Bryce Boettcher,Indianapolis Colts,Active,2026-12-02T03:32Z,,,,,,Boettcher recorded 10 tackles (three solo) during the Colts' 34-30 loss to the Giants on Sunday.,LB
 4683151,Deion Burks,Indianapolis Colts,Active,2026-12-01T04:15Z,,,,,,Burks caught his only target for 17 yards during Sunday's 34-30 loss to the Giants.,WR
 4874509,DJ Giddens,Indianapolis Colts,Active,2026-12-01T03:56Z,,,,,,Giddens rushed one time for two yards in Sunday's 34-30 loss to the Giants.,RB
+4360310,Trevor Lawrence,Jacksonville Jaguars,Questionable,2026-12-15T05:06Z,Concussion,,,2026-12-20,QUESTIONABLE,questionable,QB
 3916433,Jakobi Meyers,Jacksonville Jaguars,Active,2026-12-15T04:27Z,,,,,,Meyers brought in nine of 12 targets for 88 yards and a touchdown in the Jaguars' 27-9 win over the Steelers on Monday night.,WR
 4882093,Bhayshul Tuten,Jacksonville Jaguars,Active,2026-12-15T04:21Z,,,,,,Tuten rushed 20 times for 79 yards and a touchdown and failed to bring in his only target in the Jaguars' 27-9 win over the Steelers on Monday night.,RB
 4241985,J.K. Dobbins,Jacksonville Jaguars,Active,2026-12-15T00:10Z,,,,,,Dobbins is active for Monday's Week 14 matchup against Pittsburgh.,RB
@@ -373,7 +374,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3919512,Jessie Bates III,Jacksonville Jaguars,Active,2026-12-10T03:06Z,,,,,,"Bates recorded eight total tackles (seven solo), including 1.0 sacks, and a forced fumble during Sunday's 27-9 loss to the Bears.",S
 3050073,Foyesade Oluokun,Jacksonville Jaguars,Active,2026-12-10T02:52Z,,,,,,Oluokun recorded seven total tackles (five solo) during Sunday's 27-9 loss to the Bears.,LB
 4911851,LeQuint Allen Jr.,Jacksonville Jaguars,Active,2026-12-09T01:44Z,,,,,,Allen didn't touch the ball on 16 offensive snaps in Sunday's 27-9 loss to the Bears.,RB
-4917427,Tanner Koziol,Jacksonville Jaguars,Active,2026-12-08T03:47Z,,,,,,Koziol caught two of his three targets for 18 yards during Jacksonville's loss versus Chicago on Sunday.,TE
 4240472,Noah Gray,Kansas City Chiefs,Active,2026-12-15T02:35Z,,,,,,Gray caught both of his targets for 34 yards during Sunday's 30-20 loss to the Bengals.,TE
 15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-15T01:10Z,,,,,,"Tucker reverted to the Chiefs' practice squad Monday, per the NFL's official transaction log.",PK
 4591008,Omarr Norman-Lott,Kansas City Chiefs,Out,2026-12-14T16:37Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,out,DT
@@ -649,12 +649,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685287,Jihaad Campbell,Philadelphia Eagles,Active,2026-12-12T00:10Z,,,,,,Campbell (knee) does not have an injury designation for Sunday's game against Indianapolis.,LB
 3139368,Marcus Epps,Philadelphia Eagles,Active,2026-12-12T00:01Z,,,,,,Epps (foot) does not have an injury designation for Sunday's game against the Colts.,S
 4567802,Drew Kendall,Philadelphia Eagles,Active,2026-12-11T22:14Z,,,,,,,C
+4038815,Rico Dowdle,Pittsburgh Steelers,Active,2026-12-15T05:27Z,,,,,,Dowdle rushed six times for eight yards and brought in all three targets for seven yards in the Steelers' 27-9 loss to the Jaguars on Monday night.,RB
+3116407,Mason Rudolph,Pittsburgh Steelers,Active,2026-12-15T05:22Z,,,,,,Rudolph completed 19 of 30 passes for 231 yards with no touchdowns and one interception and rushed twice for six yards in the Steelers' 27-9 loss to the Jaguars on Monday night.,QB
 4047650,DK Metcalf,Pittsburgh Steelers,Active,2026-12-15T05:00Z,,,,,,Metcalf brought in three of six targets for 91 yards in the Steelers' 27-9 loss to the Jaguars on Monday night.,WR
 4569987,Jaylen Warren,Pittsburgh Steelers,Active,2026-12-15T04:33Z,,,,,,Warren rushed 13 times for 42 yards and brought in three of five targets for 22 yards in the Steelers' 27-9 loss to the Jaguars on Monday night.,RB
 3932886,Sean Murphy-Bunting,Pittsburgh Steelers,Questionable,2026-12-15T03:48Z,Quadriceps,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Murphy-Bunting (quadriceps) is questionable to return to Monday night's contest against the Jaguars.,CB
 4037457,Travis Homer,Pittsburgh Steelers,Questionable,2026-12-15T02:17Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Homer (ankle) has been ruled out for the remainder of Monday night's game against the Jaguars, Burt Lauten of the Steelers' official site reports.",RB
 4714771,Drew Allar,Pittsburgh Steelers,Out,2026-12-15T00:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,Allar (coach's decision) is inactive but will operate as the Steelers' emergency third quarterback against the Jaguars on Monday.,QB
-4038815,Rico Dowdle,Pittsburgh Steelers,Active,2026-12-14T23:55Z,,,,,,Dowdle (concussion/illness) is listed as active for Monday night's game against the Jaguars.,RB
 4431533,Gabriel Rubio,Pittsburgh Steelers,Out,2026-12-14T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,DE
 4431590,Jack Sawyer,Pittsburgh Steelers,Out,2026-12-14T23:55Z,Knee,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,LB
 5081338,Kaden Wetjen,Pittsburgh Steelers,Out,2026-12-14T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,WR
@@ -673,7 +674,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685261,Germie Bernard,Pittsburgh Steelers,Active,2026-12-07T17:05Z,,,,,,Bernard recorded a seven-yard catch on two targets and carried once for minus-4 yards in Sunday's 13-10 win over the Texans.,WR
 4240759,Esezi Otomewo,Pittsburgh Steelers,Active,2026-12-07T16:44Z,,,,,,,DT
 4361411,Pat Freiermuth,Pittsburgh Steelers,Active,2026-12-07T05:18Z,,,,,,Freiermuth caught four of six targets for 28 yards and a touchdown during Sunday's 13-10 win over Houston.,TE
-3116407,Mason Rudolph,Pittsburgh Steelers,Active,2026-12-07T04:57Z,,,,,,"Rudolph was 20-for-29 passing for 286 yards, one touchdown and one interception and had five carries for two yards during Sunday's 13-10 victory against the Texans.",QB
 4242488,Deommodore Lenoir,San Francisco 49ers,Questionable,2026-12-15T00:31Z,Knee - MCL,Not Specified,Right,2026-12-17,QUESTIONABLE,"Lenoir (knee) was a limited participant in Wednesday's estimated practice, Cam Inman of The San Jose Mercury News reports.",CB
 3916903,Dre Greenlaw,San Francisco 49ers,Questionable,2026-12-15T00:24Z,Neck,Not Specified,Not Specified,2026-12-17,QUESTIONABLE,"Greenlaw (neck) was listed as a limited participant on Monday's estimated practice report, Cam Inman of The San Jose Mercury News reports.",LB
 4241464,Mac Jones,San Francisco 49ers,Questionable,2026-12-14T23:12Z,Ankle,Not Specified,Not Specified,2026-12-17,QUESTIONABLE,"Jones (ankle) was listed as a limited participant on Monday's practice estimate, Cam Inman of The San Jose Mercury News reports.",QB
