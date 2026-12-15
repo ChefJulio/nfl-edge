@@ -49,6 +49,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431005,Xavier Watts,Atlanta Falcons,Active,2026-12-10T03:34Z,,,,,,Watts recorded 10 tackles (seven solo) and a pass defensed during Sunday's 20-12 loss versus the Lions.,S
 3043275,Austin Hooper,Atlanta Falcons,Active,2026-12-10T00:20Z,,,,,,"Hooper (head) was not listed on Wednesday's injury report, Tori McElhaney of the Falcons' official site reports.",TE
 4241474,Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,2026-12-09T18:27Z,Hamstring,Not Specified,Not Specified,2026-12-20,IR,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",RB
+4432260,Matt Hibner,Baltimore Ravens,Active,2026-12-15T04:44Z,,,,,,Hibner notched two catches for 47 yards on three targets Sunday in a Week 14 loss to Tampa Bay.,TE
 4243371,Riley Patterson,Baltimore Ravens,Active,2026-12-15T02:00Z,,,,,,Patterson made his only field-goal attempt and went 3-for-4 on extra-point tries during Sunday's 33-32 loss to the Buccaneers.,PK
 3052743,Trey Hendrickson,Baltimore Ravens,Out,2026-12-15T00:23Z,Elbow,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Hendrickson (elbow) is uncertain to practice Wednesday, Jamison Hensley of ESPN.com reports.",LB
 4601278,Nate Wiggins,Baltimore Ravens,Questionable,2026-12-15T00:17Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,"Wiggins sustained a concussion in the Ravens' 33-32 loss to the Buccaneers on Sunday, Jonas Shaffer of TheBaltimoreBanner.com reports.",CB
@@ -73,7 +74,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916387,Lamar Jackson,Baltimore Ravens,Injured Reserve,2026-12-12T14:57Z,Thumb,Surgery,Right,2026-12-27,IR,"The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports.",QB
 4035245,Nnamdi Madubuike,Baltimore Ravens,Active,2026-12-11T22:21Z,,,,,,Madubuike (hamstring) does not have an injury designation for Sunday's game against the Buccaneers.,DT
 5083656,Bilhal Kone,Baltimore Ravens,Injured Reserve,2026-12-10T01:52Z,Quadriceps,Not Specified,Not Specified,2026-12-20,IR-R,The Ravens designated Kone (quadriceps) to return from injured reserve Wednesday.,CB
-3915189,Roquan Smith,Baltimore Ravens,Active,2026-12-01T18:07Z,,,,,,"Smith recorded nine tackles (one solo), including 0.5 sacks, in Sunday's 26-23 overtime loss to the Texans.",LB
 3917232,Tyler Bass,Buffalo Bills,Active,2026-12-15T02:18Z,,,,,,Bass went 4-for-6 on point-after tries during the Bills' 40-37 win over the Packers on Sunday.,PK
 4635008,Keon Coleman,Buffalo Bills,Active,2026-12-14T17:40Z,,,,,,Coleman caught one pass for 15 yards on four targets in Sunday night's 40-37 win over the Packers.,WR
 4362506,Greg Rousseau,Buffalo Bills,Out,2026-12-14T16:28Z,Knee,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,out,LB
@@ -724,6 +724,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2977187,Cooper Kupp,Seattle Seahawks,Active,2026-12-09T00:04Z,,,,,,Kupp brought in his lone target for 12 yards during the Seahawks' 36-10 win over the Cowboys on Monday.,WR
 3120358,Uchenna Nwosu,Seattle Seahawks,Active,2026-12-06T01:02Z,,,,,,"Nwosu (ankle) does not have an injury designation for Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-12-06T00:59Z,,,,,,"Lawrence (shoulder) does not have an injury designation ahead of Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",LB
+4890373,Bauer Sharp,Tampa Bay Buccaneers,Active,2026-12-15T04:37Z,,,,,,Sharp caught two passes for 28 yards on three targets Sunday in a 33-32 win over the Ravens.,TE
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-15T04:31Z,,,,,,Johnson caught two of four targets for 14 yards in Sunday's 33-32 win over the Ravens. He added one punt return for four yards but lost a fumble on that return.,WR
 3150744,Chase McLaughlin,Tampa Bay Buccaneers,Active,2026-12-15T02:25Z,,,,,,McLaughlin made three of his four PATs and did not attempt any field goals in the Buccaneers' 33-32 win over the Ravens on Sunday.,PK
 3043107,Alex Anzalone,Tampa Bay Buccaneers,Questionable,2026-12-14T20:04Z,Undisclosed,Soreness,Not Specified,2026-12-20,QUESTIONABLE,"Todd Bowles said Monday that Anzalone (undisclosed) is sore, but the team will know more about his injury as the week progresses, Brianna Dix of the Buccaneers' official site reports.",LB
@@ -748,7 +749,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685549,Billy Schrauth,Tampa Bay Buccaneers,Active,2026-12-07T16:47Z,,,,,,,G
 4429511,SirVocea Dennis,Tampa Bay Buccaneers,Active,2026-12-04T01:12Z,,,,,,Dennis (back) logged a full practice Thursday.,LB
 4371733,Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,2026-12-02T21:06Z,Shoulder,Not Specified,Not Specified,2027-01-03,IR,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",RB
-4890373,Bauer Sharp,Tampa Bay Buccaneers,Active,2026-12-02T02:03Z,,,,,,Sharp caught three of four targets for 36 yards Monday in a Week 12 loss to the Panthers.,TE
 4361516,Daniel Bellinger,Tennessee Titans,Active,2026-12-15T02:47Z,,,,,,Bellinger caught one of two passes for three yards during the Titans' 31-24 loss to the Lions on Sunday.,TE
 3124084,Joey Slye,Tennessee Titans,Active,2026-12-15T02:05Z,,,,,,Slye made his lone field-goal attempt and connected on all three of his point-after tries during the Titans' 31-24 loss to the Lions on Sunday.,PK
 4240532,Tony Adams,Tennessee Titans,Questionable,2026-12-14T19:16Z,Hand,Fracture,Not Specified,2026-12-20,QUESTIONABLE,"Adams sustained a broken hand in Sunday's loss to the Lions, Terry McCormick of TitanInsider.com reports.",S
