@@ -349,14 +349,14 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-12-07T19:55Z,Heel,Not Specified,Left,2027-01-03,IR,"Colts head coach Shane Steichen said Monday that Pierce (heel) isn't expected to practice during Week 14, Jake Arthur of Roundtable.io reports.",WR
 5088571,Bryce Boettcher,Indianapolis Colts,Active,2026-12-02T03:32Z,,,,,,Boettcher recorded 10 tackles (three solo) during the Colts' 34-30 loss to the Giants on Sunday.,LB
 4683151,Deion Burks,Indianapolis Colts,Active,2026-12-01T04:15Z,,,,,,Burks caught his only target for 17 yards during Sunday's 34-30 loss to the Giants.,WR
-5085024,CJ Williams,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,,,,INACTIVE,inactive,WR
-4612298,Albert Regis,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,,,,INACTIVE,inactive,DT
-4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,RB
-4836472,Bryan Thomas Jr.,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,,,,INACTIVE,inactive,DE
+4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Out,2026-12-14T23:53Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,Rodriguez (coach's decision) is inactive for Monday's game against the Steelers.,RB
+4882093,Bhayshul Tuten,Jacksonville Jaguars,Active,2026-12-14T23:51Z,,,,,,Tuten (ankle/foot) is listed as active for Monday night's game against the Steelers.,RB
+5085024,CJ Williams,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,WR
+4612298,Albert Regis,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,DT
+4836472,Bryan Thomas Jr.,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,DE
 4432620,Parker Washington,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Shoulder - AC Joint,Sprain,Right,2026-12-20,INACTIVE,inactive,WR
-4360502,Kaevon Merriweather,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,,,,INACTIVE,inactive,S
-4912185,Jalen Huskey,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,,,,INACTIVE,inactive,S
-4882093,Bhayshul Tuten,Jacksonville Jaguars,Active,2026-12-14T23:48Z,,,,,,,RB
+4360502,Kaevon Merriweather,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,S
+4912185,Jalen Huskey,Jacksonville Jaguars,Out,2026-12-14T23:48Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,S
 4244856,Austin Trammell,Jacksonville Jaguars,Active,2026-12-14T21:38Z,,,,,,The Jaguars elevated Trammell from the practice squad ahead of Monday night's game against the Steelers.,WR
 4576129,Jalen McLeod,Jacksonville Jaguars,Active,2026-12-14T20:57Z,,,,,,McLeod (concussion) wasn't listed on Saturday's injury report and has no designation for Monday's game against the Steelers.,LB
 4683347,Caleb Ransaw,Jacksonville Jaguars,Active,2026-12-14T20:55Z,,,,,,Ransaw (concussion) wasn't listed on Saturday's injury report and has no designation for Monday's game against the Steelers.,S
@@ -649,11 +649,15 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4693345,Cole Wisniewski,Philadelphia Eagles,Active,2026-12-11T03:11Z,,,,,,Wisniewski recorded 10 total tackles (three solo) during Sunday's 39-38 loss to Arizona.,S
 4426331,Nolan Smith Jr.,Philadelphia Eagles,Active,2026-12-11T02:59Z,,,,,,"Smith recorded seven total tackles (four solo), including 2.0 sacks, while also forcing and recovering a fumble during Sunday's 39-38 loss to the Cardinals.",LB
 4682618,Cooper DeJean,Philadelphia Eagles,Active,2026-12-11T02:43Z,,,,,,"DeJean recorded 10 total tackles (five solo), including 1.0 sacks, while also forcing a fumble during Sunday's 39-38 loss to the Cardinals.",CB
+4038815,Rico Dowdle,Pittsburgh Steelers,Active,2026-12-14T23:55Z,,,,,,Dowdle (concussion/illness) is listed as active for Monday night's game against the Jaguars.,RB
+4431533,Gabriel Rubio,Pittsburgh Steelers,Out,2026-12-14T23:55Z,Coach's Decision,,,,INACTIVE,inactive,DE
+4431590,Jack Sawyer,Pittsburgh Steelers,Out,2026-12-14T23:55Z,Knee,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,LB
+5081338,Kaden Wetjen,Pittsburgh Steelers,Out,2026-12-14T23:55Z,Coach's Decision,,,,INACTIVE,inactive,WR
+4567979,Brandin Echols,Pittsburgh Steelers,Out,2026-12-14T23:55Z,Quadriceps,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,CB
+5081508,Eli Heidenreich,Pittsburgh Steelers,Out,2026-12-14T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,RB
+4714771,Drew Allar,Pittsburgh Steelers,Out,2026-12-14T23:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-20,INACTIVE,inactive,QB
 4608004,Donte Kent,Pittsburgh Steelers,Out,2026-12-12T20:41Z,Knee - ACL,Surgery,Not Specified,2026-12-20,PUP-R,"Kent (knee) has been ruled out for Monday's contest at Jacksonville, Mike DeFabo of The Athletic reports.",CB
-4431590,Jack Sawyer,Pittsburgh Steelers,Out,2026-12-12T20:36Z,Knee,Not Specified,Not Specified,2026-12-20,OUT,"Sawyer (knee) has been ruled out for Monday's game in Jacksonville, Mike DeFabo of The Athletic reports.",LB
-4567979,Brandin Echols,Pittsburgh Steelers,Out,2026-12-12T20:33Z,Quadriceps,Not Specified,Not Specified,2026-12-20,OUT,"Echols (quadriceps) has been ruled out for Monday's game at Jacksonville, Mike DeFabo of The Athletic reports.",CB
 2975674,Robert Tonyan,Pittsburgh Steelers,Active,2026-12-12T20:30Z,,,,,,"Tonyan (illness) doesn't have a designation for Monday's contest in Jacksonville, Mike DeFabo of The Athletic reports.",TE
-4038815,Rico Dowdle,Pittsburgh Steelers,Questionable,2026-12-12T19:44Z,Illness,Not Specified,Not Specified,2026-12-14,QUESTIONABLE,"Dowdle (concussion/illness) is listed as questionable for Monday's game against the Jaguars, Mike DeFabo of The Athletic reports.",RB
 4368304,Mason McCormick,Pittsburgh Steelers,Injured Reserve,2026-12-12T00:50Z,Ankle,Dislocated,Not Specified,2027-01-03,IR,"McCormick (ankle) is ahead of schedule with his rehab, Nick Farabaugh of PennLive.com reported Friday.",G
 4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-12-11T21:59Z,,,,,,Washington (knee) returned to practice Friday and was a full participant.,TE
 3873935,Jamel Dean,Pittsburgh Steelers,Active,2026-12-10T03:47Z,,,,,,Dean logged six tackles (four solo) and notched one pass defensed for an interception in the Steelers' 13-10 win over the Texans on Sunday.,CB
@@ -664,16 +668,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 17372,Chris Boswell,Pittsburgh Steelers,Active,2026-12-08T01:47Z,,,,,,Boswell made both of his field-goal attempts and his lone extra-point try during the Steelers' 13-10 win over the Texans on Sunday.,PK
 4685261,Germie Bernard,Pittsburgh Steelers,Active,2026-12-07T17:05Z,,,,,,Bernard recorded a seven-yard catch on two targets and carried once for minus-4 yards in Sunday's 13-10 win over the Texans.,WR
 4240759,Esezi Otomewo,Pittsburgh Steelers,Active,2026-12-07T16:44Z,,,,,,,DT
-5081508,Eli Heidenreich,Pittsburgh Steelers,Active,2026-12-07T16:44Z,,,,,,,RB
-5081338,Kaden Wetjen,Pittsburgh Steelers,Active,2026-12-07T16:44Z,,,,,,,WR
 4361411,Pat Freiermuth,Pittsburgh Steelers,Active,2026-12-07T05:18Z,,,,,,Freiermuth caught four of six targets for 28 yards and a touchdown during Sunday's 13-10 win over Houston.,TE
 3116407,Mason Rudolph,Pittsburgh Steelers,Active,2026-12-07T04:57Z,,,,,,"Rudolph was 20-for-29 passing for 286 yards, one touchdown and one interception and had five carries for two yards during Sunday's 13-10 victory against the Texans.",QB
 4047650,DK Metcalf,Pittsburgh Steelers,Active,2026-12-07T04:50Z,,,,,,Metcalf posted four catches (on seven targets) for 59 yards during Sunday's 13-10 win versus the Texans.,WR
 4569987,Jaylen Warren,Pittsburgh Steelers,Active,2026-12-07T04:30Z,,,,,,Warren tallied 18 carries for 63 yards and hauled in all three targets for 24 yards during Sunday's 13-10 win against the Texans.,RB
-4714771,Drew Allar,Pittsburgh Steelers,Active,2026-12-07T00:04Z,,,,,,Allar (coach's decision) is inactive but will serve as the Steelers' emergency third quarterback for Sunday night's matchup versus Houston.,QB
 4035687,Michael Pittman Jr.,Pittsburgh Steelers,Active,2026-12-07T00:02Z,,,,,,"Pittman (foot) is active for Sunday's game versus the Texans, Teresa Varley of the Steelers' official site reports.",WR
 4431258,Gennings Dunker,Pittsburgh Steelers,Active,2026-12-05T20:54Z,,,,,,"The Steelers activated Dunker (knee) from injured reserve Saturday, Teresa Varley of the team's official site reports.",G
-3929846,DeShon Elliott,Pittsburgh Steelers,Injured Reserve,2026-12-03T19:46Z,Knee,Surgery,Not Specified,2027-02-15,IR,The Steelers placed Elliott (knee) on injured reserve Thursday.,S
 4241464,Mac Jones,San Francisco 49ers,Questionable,2026-12-14T23:12Z,Ankle,Not Specified,Not Specified,2026-12-17,QUESTIONABLE,"Jones (ankle) was listed as a limited participant on Monday's practice estimate, Cam Inman of The San Jose Mercury News reports.",QB
 5092959,Dominick Puni,San Francisco 49ers,Questionable,2026-12-14T23:05Z,Knee,,,2026-12-17,QUESTIONABLE,questionable,G
 4565200,Upton Stout,San Francisco 49ers,Questionable,2026-12-14T23:05Z,Shoulder,,,2026-12-17,QUESTIONABLE,questionable,CB
