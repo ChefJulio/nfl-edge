@@ -274,6 +274,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-09T01:32Z,,,,,,Saylors played two offensive snaps and didn't touch the ball in Sunday's 20-12 win over the Falcons.,RB
 4245144,Tay Martin,Detroit Lions,Active,2026-12-08T17:17Z,,,,,,Martin went without a target while playing seven of the Lions' 64 snaps on offense in Sunday's 20-12 win over the Falcons.,WR
 4429035,Tate Ratledge,Detroit Lions,Active,2026-12-06T17:35Z,,,,,,Ratledge (knee) is active for Sunday's game against the Falcons.,G
+3149687,Chris Brooks,Green Bay Packers,Active,2026-12-15T16:29Z,,,,,,Brooks gained nine yards on his lone carry and recorded three receptions for nine yards on three targets during Sunday's 40-37 loss to the Bills.,RB
 4430191,Skyy Moore,Green Bay Packers,Questionable,2026-12-15T12:03Z,Ribs,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4242390,Aaron Banks,Green Bay Packers,Questionable,2026-12-15T12:03Z,Elbow,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,G
 4869461,Trey Smack,Green Bay Packers,Active,2026-12-15T01:54Z,,,,,,Smack went 1-for-2 on field-goal attempts and 4-for-5 on extra-point tries during the Packers' 40-37 loss to the Bills on Sunday.,PK
@@ -298,7 +299,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683059,Collin Oliver,Green Bay Packers,Injured Reserve,2026-12-12T01:37Z,Calf,Not Specified,Not Specified,2026-12-20,IR-R,"Oliver (Achilles/calf, IR) has been ruled out ahead of Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
 4686906,Lukas Van Ness,Green Bay Packers,Active,2026-12-11T23:12Z,,,,,,"Van Ness (biceps/toe) does not have an injury designation for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-11T23:10Z,,,,,,"Parsons (knee) does not carry an injury designation into Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
-4241470,Xavier McKinney,Green Bay Packers,Active,2026-12-10T03:37Z,,,,,,McKinney recorded five total tackles (four solo) and an interception during Sunday's 33-20 win over the Saints.,S
 3043109,Trent Brown,Houston Texans,Questionable,2026-12-15T12:03Z,Finger,Surgery,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
 4429693,Aireontae Ersery,Houston Texans,Questionable,2026-12-15T12:03Z,Groin,Strain,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
 4033812,Jake Hansen,Houston Texans,Questionable,2026-12-15T12:03Z,Back,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
@@ -349,6 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5088571,Bryce Boettcher,Indianapolis Colts,Active,2026-12-02T03:32Z,,,,,,Boettcher recorded 10 tackles (three solo) during the Colts' 34-30 loss to the Giants on Sunday.,LB
 4683151,Deion Burks,Indianapolis Colts,Active,2026-12-01T04:15Z,,,,,,Burks caught his only target for 17 yards during Sunday's 34-30 loss to the Giants.,WR
 4874509,DJ Giddens,Indianapolis Colts,Active,2026-12-01T03:56Z,,,,,,Giddens rushed one time for two yards in Sunday's 34-30 loss to the Giants.,RB
+4576129,Jalen McLeod,Jacksonville Jaguars,Questionable,2026-12-15T16:18Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
 4430539,Brenton Strange,Jacksonville Jaguars,Active,2026-12-15T14:54Z,,,,,,Strange failed to reel in his lone target while playing 43 of the Jaguars' 64 snaps on offense in Monday's 27-9 win over the Steelers.,TE
 4432620,Parker Washington,Jacksonville Jaguars,Questionable,2026-12-15T12:03Z,Shoulder - AC Joint,Sprain,Right,2026-12-20,QUESTIONABLE,questionable,WR
 4836472,Bryan Thomas Jr.,Jacksonville Jaguars,Active,2026-12-15T12:02Z,,,,,,,DE
@@ -363,7 +364,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4882093,Bhayshul Tuten,Jacksonville Jaguars,Active,2026-12-15T04:21Z,,,,,,Tuten rushed 20 times for 79 yards and a touchdown and failed to bring in his only target in the Jaguars' 27-9 win over the Steelers on Monday night.,RB
 4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Active,2026-12-14T23:53Z,,,,,,Rodriguez (coach's decision) is inactive for Monday's game against the Steelers.,RB
 4244856,Austin Trammell,Jacksonville Jaguars,Active,2026-12-14T21:38Z,,,,,,The Jaguars elevated Trammell from the practice squad ahead of Monday night's game against the Steelers.,WR
-4576129,Jalen McLeod,Jacksonville Jaguars,Active,2026-12-14T20:57Z,,,,,,McLeod (concussion) wasn't listed on Saturday's injury report and has no designation for Monday's game against the Steelers.,LB
 4683347,Caleb Ransaw,Jacksonville Jaguars,Active,2026-12-14T20:55Z,,,,,,Ransaw (concussion) wasn't listed on Saturday's injury report and has no designation for Monday's game against the Steelers.,S
 4035791,Cole Van Lanen,Jacksonville Jaguars,Active,2026-12-13T00:44Z,,,,,,"Van Lanen (knee) doesn't have a designation for Monday's game against the Steelers, Michael DiRocco of ESPN.com reports.",OT
 4429168,Antonio Johnson,Jacksonville Jaguars,Active,2026-12-13T00:04Z,,,,,,"Johnson (shoulder) doesn't have a designation for Monday's contest against the Steelers, Michael DiRocco of ESPN.com reports.",S
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241720,Marcus Jones,New England Patriots,Questionable,2026-12-11T04:53Z,Chest,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"Jones (chest) said after Thursday's loss to Minnesota that he feels he could have returned to the contest if there had been more time, Andrew Callahan of the Boston Herald reports.",CB
 4569173,Rhamondre Stevenson,New England Patriots,Active,2026-12-11T04:45Z,,,,,,Stevenson rushed 13 times for 34 yards and secured four of five targets for one yard in the Patriots' 10-9 loss to the Vikings on Thursday.,RB
 3916923,Carlton Davis III,New England Patriots,Active,2026-12-11T03:41Z,,,,,,,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-15T16:01Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-15T16:18Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4429568,Martin Emerson Jr.,New Orleans Saints,Questionable,2026-12-15T12:03Z,Shin,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,CB
 4036131,Noah Fant,New Orleans Saints,Active,2026-12-15T03:56Z,,,,,,Fant didn't garner a target during Sunday's 52-35 loss to the Panthers.,TE
 5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-15T02:14Z,,,,,,Smyth did not attempt a field goal and went 5-for-5 on extra-point tries during Sunday's 52-35 loss to the Panthers.,PK
