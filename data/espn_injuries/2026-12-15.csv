@@ -304,7 +304,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4033812,Jake Hansen,Houston Texans,Questionable,2026-12-15T12:03Z,Back,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
 4429022,Kayshon Boutte,Houston Texans,Questionable,2026-12-15T12:03Z,Hip,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4366031,Tank Dell,Houston Texans,Active,2026-12-15T03:31Z,,,,,,Dell caught all three of his targets for 30 yards during Sunday's 22-19 overtime loss to the Commanders.,WR
-4432699,Blake Fisher,Houston Texans,Questionable,2026-12-15T01:49Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Fisher (hamstring) is still being evaluated following his injury in Sunday's overtime loss to the Commanders, Aaron Wilson of KPRC 2 Houston reports.",OT
+4432699,Blake Fisher,Houston Texans,Questionable,2026-12-15T01:49Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Fisher (hamstring) is still being evaluated following Sunday's overtime loss to the Commanders, Aaron Wilson of KPRC 2 Houston reports.",OT
 4429939,Jawhar Jordan,Houston Texans,Active,2026-12-15T00:54Z,,,,,,"Jordan reverted to the Texans' practice squad Monday, per the NFL's transaction log.",RB
 3045474,Wyatt Teller,Houston Texans,Active,2026-12-14T16:34Z,,,,,,,G
 4362504,Brevin Jordan,Houston Texans,Active,2026-12-14T16:34Z,,,,,,,TE
@@ -349,6 +349,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5088571,Bryce Boettcher,Indianapolis Colts,Active,2026-12-02T03:32Z,,,,,,Boettcher recorded 10 tackles (three solo) during the Colts' 34-30 loss to the Giants on Sunday.,LB
 4683151,Deion Burks,Indianapolis Colts,Active,2026-12-01T04:15Z,,,,,,Burks caught his only target for 17 yards during Sunday's 34-30 loss to the Giants.,WR
 4874509,DJ Giddens,Indianapolis Colts,Active,2026-12-01T03:56Z,,,,,,Giddens rushed one time for two yards in Sunday's 34-30 loss to the Giants.,RB
+4432773,Brian Thomas Jr.,Jacksonville Jaguars,Active,2026-12-15T17:41Z,,,,,,Thomas finished with a 10-yard reception on four targets during Monday's 27-9 win over the Steelers.,WR
+4889929,Quinn Ewers,Jacksonville Jaguars,Active,2026-12-15T17:29Z,,,,,,"Ewers will likely be in line to start Sunday's game at Houston if Trevor Lawrence is unable to clear concussion protocol ahead by the end of the week, Michael DiRocco of ESPN.com reports.",QB
 4576129,Jalen McLeod,Jacksonville Jaguars,Questionable,2026-12-15T16:18Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
 4430539,Brenton Strange,Jacksonville Jaguars,Active,2026-12-15T14:54Z,,,,,,Strange failed to reel in his lone target while playing 43 of the Jaguars' 64 snaps on offense in Monday's 27-9 win over the Steelers.,TE
 4432620,Parker Washington,Jacksonville Jaguars,Questionable,2026-12-15T12:03Z,Shoulder - AC Joint,Sprain,Right,2026-12-20,QUESTIONABLE,questionable,WR
@@ -372,8 +374,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431463,Wyatt Milum,Jacksonville Jaguars,Active,2026-12-10T23:06Z,,,,,,Milum (concussion) was a full participant in Thursday's practice.,G
 4685415,Travis Hunter,Jacksonville Jaguars,Active,2026-12-10T21:50Z,,,,,,"Hunter has set season highs in routes run and offensive snaps during each of Jacksonville's last two games, John Shipley of SI.com reports.",WR
 3134316,Matt Dickerson,Jacksonville Jaguars,Injured Reserve,2026-12-10T16:14Z,Neck,Not Specified,Not Specified,2027-01-11,IR,"Head coach Liam Coen revealed Thursday that Dickerson was placed on injured reserve due to a neck injury, Ray O'Halloran of The Florida Times-Union reports.",DE
-3919512,Jessie Bates III,Jacksonville Jaguars,Active,2026-12-10T03:06Z,,,,,,"Bates recorded eight total tackles (seven solo), including 1.0 sacks, and a forced fumble during Sunday's 27-9 loss to the Bears.",S
-3050073,Foyesade Oluokun,Jacksonville Jaguars,Active,2026-12-10T02:52Z,,,,,,Oluokun recorded seven total tackles (five solo) during Sunday's 27-9 loss to the Bears.,LB
 4591008,Omarr Norman-Lott,Kansas City Chiefs,Questionable,2026-12-15T12:03Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,DT
 4240472,Noah Gray,Kansas City Chiefs,Active,2026-12-15T02:35Z,,,,,,Gray caught both of his targets for 34 yards during Sunday's 30-20 loss to the Bengals.,TE
 15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-15T01:10Z,,,,,,"Tucker reverted to the Chiefs' practice squad Monday, per the NFL's official transaction log.",PK
@@ -624,6 +624,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4035824,Brandon Stephens,New York Jets,Active,2026-12-01T19:07Z,,,,,,Stephens recorded six tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,CB
 3925345,Minkah Fitzpatrick,New York Jets,Active,2026-12-01T19:04Z,,,,,,Fitzpatrick recorded eight tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,S
 4569371,Isaiah Williams,New York Jets,Active,2026-12-01T03:01Z,,,,,,Williams caught one of two targets for five yards and rushed once for a loss of three yards during Sunday's 23-12 win over the Dolphins.,WR
+4360698,Joe Milton III,Philadelphia Eagles,Active,2026-12-15T17:44Z,,,,,,"Head coach Nick Sirianni said Tuesday that Milton remains the Eagles' starting quarterback heading into a Week 15 matchup with the Seahawks,  Dave Zangaro of NBC Sports Philadelphia reports.",QB
 4245185,Riq Woolen,Philadelphia Eagles,Questionable,2026-12-15T12:03Z,Quadriceps,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,questionable,CB
 4428992,Kelee Ringo,Philadelphia Eagles,Questionable,2026-12-15T12:03Z,Hamstring,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,questionable,CB
 4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Questionable,2026-12-15T12:03Z,Concussion,Concussion,Not Specified,2026-12-19,QUESTIONABLE,questionable,LB
@@ -638,7 +639,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 15835,Zach Ertz,Philadelphia Eagles,Active,2026-12-14T16:24Z,,,,,,Ertz caught five of six targets for 30 yards in Sunday's 27-0 loss to the Colts.,TE
 4429013,Tank Bigsby,Philadelphia Eagles,Active,2026-12-14T04:08Z,,,,,,Bigsby rushed twice for five yards during Sunday's 27-0 loss to the Colts.,RB
 4870795,Makai Lemon,Philadelphia Eagles,Active,2026-12-13T22:07Z,,,,,,Lemon caught four of five targets for 47 yards in Sunday's 27-0 loss to the Colts.,WR
-4360698,Joe Milton III,Philadelphia Eagles,Active,2026-12-13T22:01Z,,,,,,Milton completed 10 of 18 targets for 69 yards and an interception in Sunday's 27-0 loss to the Colts. He added 12 yards on two carries.,QB
 4241478,DeVonta Smith,Philadelphia Eagles,Active,2026-12-13T21:52Z,,,,,,Smith failed to catch any of his four targets in Sunday's 27-0 loss to the Colts.,WR
 3929630,Saquon Barkley,Philadelphia Eagles,Active,2026-12-13T21:46Z,,,,,,Barkley carried the ball 10 times for 43 yards and caught his only target for eight yards in Sunday's 27-0 loss to the Colts.,RB
 4685759,Jalen Carter,Philadelphia Eagles,Active,2026-12-13T20:30Z,,,,,,"Carter (neck) has returned to Sunday's game against the Colts, Brooks Kubena of The Athletic reports.",DT
