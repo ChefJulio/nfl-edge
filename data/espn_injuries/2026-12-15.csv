@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427095,DeMario Douglas,New England Patriots,Active,2026-12-11T22:08Z,,,,,,Douglas caught three of four targets for 51 yards in Thursday's game against the Vikings.,WR
 3046439,Hunter Henry,New England Patriots,Active,2026-12-11T05:05Z,,,,,,Henry secured three of six targets for 43 yards in the Patriots' 10-9 loss to the Vikings on Thursday.,TE
 4361432,Romeo Doubs,New England Patriots,Active,2026-12-11T05:01Z,,,,,,Doubs brought in four of seven targets for 54 yards in the Patriots' 10-9 loss to the Vikings on Thursday.,WR
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-15T23:03Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-16T00:01Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4429568,Martin Emerson Jr.,New Orleans Saints,Questionable,2026-12-15T12:03Z,Shin,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,CB
 4036131,Noah Fant,New Orleans Saints,Active,2026-12-15T03:56Z,,,,,,Fant didn't garner a target during Sunday's 52-35 loss to the Panthers.,TE
 5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-15T02:14Z,,,,,,Smyth did not attempt a field goal and went 5-for-5 on extra-point tries during Sunday's 52-35 loss to the Panthers.,PK
@@ -649,6 +649,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4686273,Quinyon Mitchell,Philadelphia Eagles,Active,2026-12-12T00:12Z,,,,,,Mitchell (quadriceps) does not have an injury designation for Sunday's game against the Colts.,CB
 4685287,Jihaad Campbell,Philadelphia Eagles,Active,2026-12-12T00:10Z,,,,,,Campbell (knee) does not have an injury designation for Sunday's game against Indianapolis.,LB
 3139368,Marcus Epps,Philadelphia Eagles,Active,2026-12-12T00:01Z,,,,,,Epps (foot) does not have an injury designation for Sunday's game against the Colts.,S
+4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-12-16T00:12Z,,,,,,Washington caught one of two passes for six yards in a 27-9 loss to the Jaguars on Monday.,TE
+4685261,Germie Bernard,Pittsburgh Steelers,Active,2026-12-16T00:07Z,,,,,,Bernard caught three of four passes for 26 yards during the Steelers' 27-9 loss to the Jaguars on Monday.,WR
 4035687,Michael Pittman Jr.,Pittsburgh Steelers,Active,2026-12-15T15:01Z,,,,,,Pittman hauled in his lone target for a seven-yard reception in Monday's 27-9 loss to the Jaguars.,WR
 4431590,Jack Sawyer,Pittsburgh Steelers,Questionable,2026-12-15T12:03Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
 4567979,Brandin Echols,Pittsburgh Steelers,Questionable,2026-12-15T12:03Z,Quadriceps,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,CB
@@ -666,14 +668,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4608004,Donte Kent,Pittsburgh Steelers,Out,2026-12-12T20:41Z,Knee - ACL,Surgery,Not Specified,2026-12-20,PUP-R,"Kent (knee) has been ruled out for Monday's contest at Jacksonville, Mike DeFabo of The Athletic reports.",CB
 2975674,Robert Tonyan,Pittsburgh Steelers,Active,2026-12-12T20:30Z,,,,,,"Tonyan (illness) doesn't have a designation for Monday's contest in Jacksonville, Mike DeFabo of The Athletic reports.",TE
 4368304,Mason McCormick,Pittsburgh Steelers,Injured Reserve,2026-12-12T00:50Z,Ankle,Dislocated,Not Specified,2027-01-03,IR,"McCormick (ankle) is ahead of schedule with his rehab, Nick Farabaugh of PennLive.com reported Friday.",G
-4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-12-11T21:59Z,,,,,,Washington (knee) returned to practice Friday and was a full participant.,TE
 3873935,Jamel Dean,Pittsburgh Steelers,Active,2026-12-10T03:47Z,,,,,,Dean logged six tackles (four solo) and notched one pass defensed for an interception in the Steelers' 13-10 win over the Texans on Sunday.,CB
 4361652,Payton Wilson,Pittsburgh Steelers,Active,2026-12-10T03:37Z,,,,,,"Wilson posted 12 tackles (five solo), including one tackle for loss, in the Steelers' 13-10 win over the Texans on Sunday.",LB
 4694237,Max Hurleman,Pittsburgh Steelers,Active,2026-12-08T03:15Z,,,,,,"Hurleman caught two of his three targets for 56 yards, returned two punts for 12 yards and returned two kickoffs for 48 yards in the Steelers' 13-10 win over the Texans on Sunday.",WR
 4431492,Roman Wilson,Pittsburgh Steelers,Active,2026-12-08T03:01Z,,,,,,Wilson caught his lone pass for 31 yards during the Steelers' 13-10 win over the Texans on Sunday.,WR
 4428119,Lew Nichols,Pittsburgh Steelers,Active,2026-12-08T03:01Z,,,,,,Nichols rushed twice for three yards in the Steelers' 13-10 win over the Texans on Sunday night.,RB
 17372,Chris Boswell,Pittsburgh Steelers,Active,2026-12-08T01:47Z,,,,,,Boswell made both of his field-goal attempts and his lone extra-point try during the Steelers' 13-10 win over the Texans on Sunday.,PK
-4685261,Germie Bernard,Pittsburgh Steelers,Active,2026-12-07T17:05Z,,,,,,Bernard recorded a seven-yard catch on two targets and carried once for minus-4 yards in Sunday's 13-10 win over the Texans.,WR
 4242488,Deommodore Lenoir,San Francisco 49ers,Questionable,2026-12-15T22:42Z,Knee - MCL,Sprain,Right,2026-12-17,QUESTIONABLE,"Head coach Kyle Shanahan confirmed Tuesday that Lenoir sustained an MCL sprain in Sunday's win over the Rams and has yet to rule him out for Week 15, Nick Wagoner of ESPN.com reports.",CB
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-15T22:07Z,Ankle,Surgery,Left,2026-12-27,IR,"San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, Jennifer Lee Chan of NBC Sports Bay Area reports.",WR
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-15T21:56Z,Shoulder,Not Specified,Not Specified,2026-12-17,QUESTIONABLE,"San Francisco head coach Kyle Shanahan said that Samuel (shoulder) will be listed as a limited participant in Tuesday's practice, Matt Barrows of The Athletic reports.",WR
