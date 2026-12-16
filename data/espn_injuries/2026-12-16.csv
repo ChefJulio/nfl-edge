@@ -300,7 +300,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429023,MarShawn Lloyd,Green Bay Packers,Active,2026-12-14T00:00Z,,,,,,Lloyd (coach's decision) is listed as inactive Sunday versus the Bills.,RB
 4683059,Collin Oliver,Green Bay Packers,Injured Reserve,2026-12-12T01:37Z,Calf,Not Specified,Not Specified,2026-12-20,IR-R,"Oliver (Achilles/calf, IR) has been ruled out ahead of Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",DE
 4362478,Emari Demercado,Houston Texans,Active,2026-12-16T02:56Z,,,,,,Demercado didn't record any stats during Sunday's 22-19 overtime loss to the Commanders.,RB
-4432699,Blake Fisher,Houston Texans,Out,2026-12-16T01:54Z,Hamstring,Strain,Not Specified,2027-01-17,IR,"The Texans placed Fisher (hamstring) on injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports.",OT
+4432699,Blake Fisher,Houston Texans,Injured Reserve,2026-12-16T01:54Z,Hamstring,Strain,Not Specified,2027-01-17,IR,"The Texans placed Fisher (hamstring) on injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports.",OT
 4372030,Christian Barmore,Houston Texans,Active,2026-12-15T21:33Z,,,,,,"The Texans claimed Barmore off waivers from the Patriots on Tuesday, Ian Rapoport of NFL Network reports.",DT
 3043109,Trent Brown,Houston Texans,Questionable,2026-12-15T12:03Z,Finger,Surgery,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
 4429693,Aireontae Ersery,Houston Texans,Questionable,2026-12-15T12:03Z,Groin,Strain,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427095,DeMario Douglas,New England Patriots,Active,2026-12-11T22:08Z,,,,,,Douglas caught three of four targets for 51 yards in Thursday's game against the Vikings.,WR
 3046439,Hunter Henry,New England Patriots,Active,2026-12-11T05:05Z,,,,,,Henry secured three of six targets for 43 yards in the Patriots' 10-9 loss to the Vikings on Thursday.,TE
 4361432,Romeo Doubs,New England Patriots,Active,2026-12-11T05:01Z,,,,,,Doubs brought in four of seven targets for 54 yards in the Patriots' 10-9 loss to the Vikings on Thursday.,WR
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-16T15:44Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-16T16:01Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4429568,Martin Emerson Jr.,New Orleans Saints,Questionable,2026-12-15T12:03Z,Shin,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,CB
 4036131,Noah Fant,New Orleans Saints,Active,2026-12-15T03:56Z,,,,,,Fant didn't garner a target during Sunday's 52-35 loss to the Panthers.,TE
 5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-15T02:14Z,,,,,,Smyth did not attempt a field goal and went 5-for-5 on extra-point tries during Sunday's 52-35 loss to the Panthers.,PK
@@ -725,7 +725,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429211,Anthony Bradford,Seattle Seahawks,Injured Reserve,2026-12-10T01:48Z,Knee,Surgery,Not Specified,2027-02-15,IR,"The Seahawks placed Bradford (knee) on injured reserve Wednesday, John Boyle of the team's official site reports.",G
 4685512,Jadarian Price,Seattle Seahawks,Injured Reserve,2026-12-09T18:22Z,Knee - ACL,Surgery,Not Specified,2027-02-15,IR,"The Seahawks placed Price (knee) on injured reserve Wednesday, John Boyle of the team's official site reports.",RB
 5097554,Kameron Johnson,Tampa Bay Buccaneers,Active,2026-12-16T14:58Z,,,,,,Johnson went without a target while playing two of the Buccaneers' 78 snaps on offense in Sunday's 33-32 win over the Ravens. He also returned three kickoffs for 65 yards.,WR
-4596448,Bucky Irving,Tampa Bay Buccaneers,Questionable,2026-12-16T13:52Z,Ankle,,,2026-12-20,QUESTIONABLE,"Irving ""is not expected to be in the Buccaneers facility Wednesday as he deals with an ankle injury"" sustained in Sunday's victory over the Ravens, Adam Schefter of ESPN reports.",RB
+4596448,Bucky Irving,Tampa Bay Buccaneers,Questionable,2026-12-16T13:52Z,Ankle,Not Specified,Right,2026-12-20,QUESTIONABLE,"Irving ""is not expected to be in the Buccaneers facility Wednesday as he deals with an ankle injury"" sustained in Sunday's victory over the Ravens, Adam Schefter of ESPN reports.",RB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-15T12:03Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,S
 3915777,Justin Skule,Tampa Bay Buccaneers,Questionable,2026-12-15T12:03Z,Calf,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
 3116165,Chris Godwin Jr.,Tampa Bay Buccaneers,Questionable,2026-12-15T12:03Z,Shoulder,Soreness,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
