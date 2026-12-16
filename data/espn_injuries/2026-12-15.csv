@@ -124,6 +124,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567096,John Metchie III,Carolina Panthers,Active,2026-12-09T02:34Z,,,,,,Metchie brought in both of his targets for eight yards during the Panthers' 30-17 loss to the Vikings on Sunday.,WR
 4685350,Trevor Etienne,Carolina Panthers,Active,2026-12-09T02:24Z,,,,,,Etienne returned six kickoffs for 164 yards during the Panthers' 30-17 loss to the Vikings on Sunday.,RB
 4360763,Brycen Tremayne,Carolina Panthers,Active,2026-12-08T16:22Z,,,,,,Tremayne failed to haul in his lone target while playing four of the Panthers' 58 snaps on offense in Sunday's 30-17 loss to the Vikings.,WR
+4869748,Zavion Thomas,Chicago Bears,Active,2026-12-16T02:44Z,,,,,,"Thomas played 25 snaps (17 on offense, eight on special teams) but did not show up in the box score otherwise in the Bears' 29-23 win over the Dolphins on Sunday.",WR
 4243315,Salvon Ahmed,Chicago Bears,Active,2026-12-16T02:36Z,,,,,,Ahmed turned four carries into 15 yards and caught his lone target for five yards during the Bears' 29-23 win over the Dolphins on Sunday.,RB
 4258595,Cole Kmet,Chicago Bears,Injured Reserve,2026-12-16T01:39Z,Knee,Not Specified,Right,2027-02-15,IR,"Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports.",TE
 4240900,Buddy Johnson,Chicago Bears,Active,2026-12-16T01:38Z,,,,,,The Bears signed Johnson off the practice squad to the active roster Tuesday.,LB
@@ -148,7 +149,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4608686,Kyle Monangai,Chicago Bears,Active,2026-12-13T22:27Z,,,,,,Monangai rushed 21 times for 82 yards and a touchdown and brought in one of two targets for 10 yards in the Bears' 29-23 win over the Dolphins on Sunday.,RB
 15168,Case Keenum,Chicago Bears,Active,2026-12-13T17:40Z,,,,,,Keenum (coach's decision) is inactive but will serve as Chicago's emergency third quarterback Sunday versus the Dolphins.,QB
 4434153,Tyson Bagent,Chicago Bears,Active,2026-12-13T16:57Z,,,,,,Bagent is active as the Bears' No. 2 quarterback for Sunday's game against the Dolphins.,QB
-4240459,Josh Blackwell,Chicago Bears,Injured Reserve,2026-12-12T01:22Z,Ankle,Not Specified,Left,2027-01-10,IR,The Bears placed Blackwell (ankle) on injured reserve Friday.,CB
+3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-16T02:45Z,,,,,,Sample didn't garner a target during Sunday's 30-20 win over the Chiefs.,TE
 4384852,Dohnte Meyers,Cincinnati Bengals,Active,2026-12-16T02:36Z,,,,,,Meyers rushed twice for 16 yards and added 80 yards as a kick returner during Sunday's 30-20 win over Kansas City.,WR
 5085189,Jack Endries,Cincinnati Bengals,Active,2026-12-16T02:20Z,,,,,,Endries caught both of his targets for 14 yards during Sunday's 30-20 win over the Chiefs.,TE
 4368003,Andrei Iosivas,Cincinnati Bengals,Active,2026-12-16T02:07Z,,,,,,Iosivas did not garner a target during Sunday's 30-20 win over the Chiefs.,WR
@@ -172,7 +173,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3125082,Dalton Risner,Cincinnati Bengals,Active,2026-12-03T03:03Z,,,,,,"Risner (knee) was a full participant at the Bengals' practice Wednesday, Zac Jackson of The Athletic reports.",G
 4240754,Boye Mafe,Cincinnati Bengals,Active,2026-12-02T15:45Z,,,,,,Mafe registered a pair of sacks among his three tackles in Sunday's 19-9 win over the Saints.,DE
 4247726,Bryan Cook,Cincinnati Bengals,Active,2026-12-02T03:39Z,,,,,,"Cook finished Sunday's 19-9 win over New Orleans with five tackles (three solo) and two defensed passes, including an interception.",S
-3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-01T03:23Z,,,,,,Sample hauled in his lone target for two yards during the Bengals' win over the Saints on Sunday.,TE
 4429000,Myles Hinton,Cincinnati Bengals,Active,2026-11-30T16:12Z,,,,,,,OT
 4613104,Malachi Corley,Cleveland Browns,Active,2026-12-16T02:25Z,,,,,,Corley caught his lone target for five yards during the Browns' 27-13 win over the Falcons on Sunday.,WR
 4685702,Quinshon Judkins,Cleveland Browns,Questionable,2026-12-15T12:03Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,RB
@@ -224,6 +224,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3929850,P.J. Locke,Dallas Cowboys,Active,2026-12-06T02:17Z,,,,,,"Locke (concussion) carries no injury designation into Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",S
 4040982,Quinnen Williams,Dallas Cowboys,Active,2026-12-06T01:41Z,,,,,,"Williams (oblique) has no injury designation for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",DT
 4808759,Camden Brown,Dallas Cowboys,Active,2026-12-05T21:51Z,,,,,,,WR
+4686472,Marvin Mims Jr.,Denver Broncos,Active,2026-12-16T02:38Z,,,,,,Mims wasn't targeted in Sunday's 24-22 win over the Jets. He returned one punt for four yards.,WR
 4431280,Troy Franklin,Denver Broncos,Active,2026-12-16T02:30Z,,,,,,Franklin caught his only target for 37 yards in Sunday's 24-22 win over the Jets.,WR
 4039007,Taylor Rapp,Denver Broncos,Questionable,2026-12-15T12:03Z,Personal,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,S
 3051876,Evan Engram,Denver Broncos,Active,2026-12-15T03:04Z,,,,,,Engram caught one of two targets for 27 yards during Sunday's 24-22 win over the Jets.,TE
@@ -247,7 +248,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432208,Caleb Lohner,Denver Broncos,Injured Reserve,2026-12-10T00:06Z,Foot,Surgery,Not Specified,2027-02-15,IR,"The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports.",TE
 4362748,Tyler Badie,Denver Broncos,Active,2026-12-09T02:18Z,,,,,,Badie turned eight carries into 24 yards and recorded one solo tackle on special teams during the Broncos' 41-10 win over the Dolphins on Sunday.,RB
 3892775,Jarrett Stidham,Denver Broncos,Active,2026-12-08T17:10Z,,,,,,Stidham completed one of two pass attempts for 14 yards and carried twice for minus-2 yards in Sunday's 41-10 win over the Dolphins.,QB
-4686472,Marvin Mims Jr.,Denver Broncos,Active,2026-12-08T03:14Z,,,,,,Mims caught all three of his targets and rushed twice for a loss of 13 yards during Sunday's 41-10 win over the Dolphins.,WR
 4383440,Nate Adkins,Denver Broncos,Active,2026-12-06T21:55Z,,,,,,,TE
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-16T02:25Z,,,,,,Saylors rushed one time for one yard and caught his lone target for four yards in Sunday's 31-24 win over the Titans.,RB
 4035270,Devin Cochran,Detroit Lions,Out,2026-12-15T20:13Z,Undisclosed,Not Specified,Not Specified,2027-02-15,OUT,"Head coach Dan Campbell said Tuesday that Cochran (undisclosed) will likely miss the rest of the season, Justin Rogers of DetroitFootball.net reports.",OT
@@ -599,6 +599,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4371961,Micah McFadden,New York Giants,Active,2026-12-10T02:40Z,,,,,,McFadden recorded nine total tackles (four solo) during Sunday's 33-23 loss to San Francisco.,LB
 4950400,Arvell Reese,New York Giants,Active,2026-12-10T02:32Z,,,,,,Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers.,LB
 4692590,Jalin Hyatt,New York Giants,Active,2026-12-09T16:13Z,,,,,,Hyatt went without a target while playing three of the Giants' 63 snaps on offense in Sunday's 33-23 loss to the 49ers.,WR
+4569371,Isaiah Williams,New York Jets,Active,2026-12-16T02:44Z,,,,,,Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.,WR
 4429636,Blake Freeland,New York Jets,Injured Reserve,2026-12-16T01:31Z,Back,Not Specified,Not Specified,2027-01-17,IR,"The Jets placed Freeland (back) on injured reserve Tuesday, Eric Allen of the team's official site reports.",OL
 4039485,Jack Heflin,New York Jets,Active,2026-12-14T16:45Z,,,,,,,DT
 4241410,Jelani Woods,New York Jets,Active,2026-12-14T16:45Z,,,,,,,TE
@@ -622,7 +623,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4695404,Isaiah Davis,New York Jets,Active,2026-12-02T02:04Z,,,,,,Davis returned his lone kickoff for 93 yards and returned five punts for 53 yards during the Jets' 23-12 win over the Dolphins on Sunday. He also added two tackles on special teams.,RB
 4035824,Brandon Stephens,New York Jets,Active,2026-12-01T19:07Z,,,,,,Stephens recorded six tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,CB
 3925345,Minkah Fitzpatrick,New York Jets,Active,2026-12-01T19:04Z,,,,,,Fitzpatrick recorded eight tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.,S
-4569371,Isaiah Williams,New York Jets,Active,2026-12-01T03:01Z,,,,,,Williams caught one of two targets for five yards and rushed once for a loss of three yards during Sunday's 23-12 win over the Dolphins.,WR
 3125107,Andrew Beck,New York Jets,Active,2026-12-01T02:31Z,,,,,,Beck carried the ball two times for three yards and a touchdown during the Jets' win over the Dolphins on Sunday.,FB
 4240585,A.J. Epenesa,Philadelphia Eagles,Active,2026-12-16T01:45Z,,,,,,Epenesa was re-signed by the Eagles on Tuesday.,DE
 3121023,Dallas Goedert,Philadelphia Eagles,Questionable,2026-12-16T01:10Z,Shoulder,Not Specified,Right,2026-12-19,QUESTIONABLE,Goedert (shoulder) was deemed a limited participant in Tuesday's practice walkthrough.,TE
