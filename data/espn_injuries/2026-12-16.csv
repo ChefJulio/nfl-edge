@@ -109,7 +109,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243256,Devin Lloyd,Carolina Panthers,Out,2026-12-15T15:42Z,Groin,Strain,Not Specified,2026-12-27,OUT,"Lloyd was diagnosed Monday with a Grade 2 adductor strain that is expected to keep the linebacker sidelined for about two weeks, Ian Rapoport of NFL Network reports.",LB
 4036063,Patrick Jones II,Carolina Panthers,Questionable,2026-12-15T12:03Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
 4683243,Mitchell Evans,Carolina Panthers,Active,2026-12-15T04:22Z,,,,,,Evans recorded one catch for nine yards on one target Sunday in a 52-35 win over New Orleans.,TE
-4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-14T20:44Z,Quadriceps,Strain,Not Specified,2026-12-20,IR,"Panthers coach Dave Canales said Monday that Horn (quadriceps) will return to practice this week, Mike Kaye of ESPN.com reports.",CB
+4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-14T20:44Z,Quadriceps,Strain,Not Specified,2026-12-20,IR-R,"Panthers coach Dave Canales said Monday that Horn (quadriceps) will return to practice this week, Mike Kaye of ESPN.com reports.",CB
 4568263,Ryan Fitzgerald,Carolina Panthers,Active,2026-12-14T18:00Z,,,,,,Fitzgerald made his lone field-goal attempt and all seven PATs in Sunday's 52-35 win over the Saints.,PK
 4431077,TeRah Edwards,Carolina Panthers,Active,2026-12-14T16:28Z,,,,,,,DT
 4428993,Haynes King,Carolina Panthers,Active,2026-12-14T16:28Z,,,,,,,QB
@@ -376,7 +376,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683347,Caleb Ransaw,Jacksonville Jaguars,Active,2026-12-14T20:55Z,,,,,,Ransaw (concussion) wasn't listed on Saturday's injury report and has no designation for Monday's game against the Steelers.,S
 3055899,Harrison Butker,Kansas City Chiefs,Active,2026-12-16T23:05Z,,,,,,"Butker, a healthy scratch the past two weeks, is now joined by Justin Tucker on Kansas City's 53-man roster, Sam McDowell of The Kansas City Star reports.",PK
 15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-16T21:39Z,,,,,,"Tucker signed with Kansas City's active roster Wednesday, Mike Garafolo of NFL Network reports.",PK
-5278708,Melvin Smith Jr.,Kansas City Chiefs,Injured Reserve,2026-12-16T21:36Z,Undisclosed,,,2026-12-21,IR,ir,CB
+5278708,Melvin Smith Jr.,Kansas City Chiefs,Injured Reserve,2026-12-16T21:36Z,Hand,,,2026-12-21,IR,ir,CB
 4431196,Jake Briningstool,Kansas City Chiefs,Active,2026-12-16T02:50Z,,,,,,Briningstool didn't garner a target during Sunday's 30-20 loss to Cincinnati.,TE
 4591008,Omarr Norman-Lott,Kansas City Chiefs,Questionable,2026-12-15T12:03Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,DT
 4240472,Noah Gray,Kansas City Chiefs,Active,2026-12-15T02:35Z,,,,,,Gray caught both of his targets for 34 yards during Sunday's 30-20 loss to the Bengals.,TE
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427095,DeMario Douglas,New England Patriots,Active,2026-12-11T22:08Z,,,,,,Douglas caught three of four targets for 51 yards in Thursday's game against the Vikings.,WR
 3046439,Hunter Henry,New England Patriots,Active,2026-12-11T05:05Z,,,,,,Henry secured three of six targets for 43 yards in the Patriots' 10-9 loss to the Vikings on Thursday.,TE
 4361432,Romeo Doubs,New England Patriots,Active,2026-12-11T05:01Z,,,,,,Doubs brought in four of seven targets for 54 yards in the Patriots' 10-9 loss to the Vikings on Thursday.,WR
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-16T23:48Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-17T00:03Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4428350,Quincy Riley,New Orleans Saints,Questionable,2026-12-16T23:10Z,Back,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,CB
 3124890,Kaden Elliss,New Orleans Saints,Questionable,2026-12-16T23:09Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
 4685260,Kelvin Banks Jr.,New Orleans Saints,Questionable,2026-12-16T23:09Z,Toe,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
@@ -702,8 +702,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-12-16T23:48Z,,,,,,,WR
 4432734,Jalen Milroe,Seattle Seahawks,Active,2026-12-16T15:05Z,,,,,,Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over the Giants and threw an incompletion on his lone pass attempt.,QB
 4597703,Tory Horton,Seattle Seahawks,Active,2026-12-16T03:44Z,,,,,,Horton did not garner a target during Sunday's 38-10 win over the Giants.,WR
-4245171,Abraham Lucas,Seattle Seahawks,Questionable,2026-12-16T02:12Z,Ankle,Sprain,Not Specified,2026-12-19,QUESTIONABLE,"Lucas (ankle) was estimated as limited on Monday's practice report, John Boyle of the Seahawks' official site reports.",OT
-3115312,Jarran Reed,Seattle Seahawks,Questionable,2026-12-16T02:11Z,Toe,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,"Reed (toe) was a limited participant in Tuesday's walkthrough practice, John Boyle of the Seahawks' official site reports.",DT
+4245171,Abraham Lucas,Seattle Seahawks,Active,2026-12-16T02:12Z,,,,,,"Lucas (ankle) was estimated as limited on Tuesday's practice report, John Boyle of the Seahawks' official site reports.",OT
+3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-16T02:11Z,,,,,,"Reed (toe) was a limited participant in Tuesday's walkthrough practice, John Boyle of the Seahawks' official site reports.",DT
 16802,DeMarcus Lawrence,Seattle Seahawks,Questionable,2026-12-16T02:06Z,Shoulder,,,2026-12-19,QUESTIONABLE,"Lawrence (shoulder) was estimated as a non-participant on Monday's practice report, John Boyle of the Seahawks' official site reports.",LB
 3929636,Irv Charles,Seattle Seahawks,Questionable,2026-12-16T02:06Z,Concussion,Concussion,Not Specified,2026-12-19,QUESTIONABLE,"Charles (concussion) was estimated as a limited practice participant on Tuesday's injury report, John Boyle of the Seahawks' official site reports.",WR
 3129308,Quenton Nelson,Seattle Seahawks,Questionable,2026-12-16T02:03Z,Knee,,,2026-12-19,QUESTIONABLE,questionable,G
