@@ -49,6 +49,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426502,Drake London,Atlanta Falcons,Active,2026-12-13T21:51Z,,,,,,London caught eight of 12 targets for 126 yards and a touchdown in Sunday's 27-13 loss to the Browns.,WR
 4430807,Bijan Robinson,Atlanta Falcons,Active,2026-12-13T21:48Z,,,,,,Robinson rushed eight times for 31 yards while catching three of four targets for 23 yards and a touchdown in Sunday's 27-13 loss to the Browns.,RB
 3045527,Samson Ebukam,Atlanta Falcons,Active,2026-12-13T18:06Z,,,,,,"Ebukam (hamstring) is active for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",DE
+4601278,Nate Wiggins,Baltimore Ravens,Out,2026-12-18T22:43Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,"Wiggins (concussion) has been ruled out for Sunday's game against the Steelers, Jeff Zrebiec of The Athletic reports.",CB
 3701582,Chuma Edoga,Baltimore Ravens,Active,2026-12-18T20:34Z,,,,,,,OT
 4035245,Nnamdi Madubuike,Baltimore Ravens,Active,2026-12-18T20:33Z,,,,,,,DT
 4429615,Zay Flowers,Baltimore Ravens,Active,2026-12-18T20:30Z,,,,,,Flowers (foot) doesn't have an injury designation for Sunday's game against the Steelers.,WR
@@ -56,7 +57,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4243371,Riley Patterson,Baltimore Ravens,Active,2026-12-18T19:17Z,,,,,,"With Tyler Loop (groin) set to return from injured reserve for Sunday's game against the Steelers, Patterson is not expected to kick for Baltimore in Week 15, Jonas Shaffer of TheBaltimoreBanner.com reports.",PK
 3052743,Trey Hendrickson,Baltimore Ravens,Injured Reserve,2026-12-18T19:10Z,Elbow,Not Specified,Not Specified,2027-02-15,IR,The Ravens placed Hendrickson (elbow) on injured reserve Friday.,LB
 4697745,Tyler Loop,Baltimore Ravens,Injured Reserve,2026-12-18T18:44Z,Groin,Not Specified,Right,2026-12-20,IR-R,"Loop (right groin) is in line to be activated from injured reserve ahead of Sunday's game against the Steelers, Jeff Zrebiec of The Athletic reports.",PK
-4601278,Nate Wiggins,Baltimore Ravens,Out,2026-12-18T18:38Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,out,CB
 4694334,Keyon Martin,Baltimore Ravens,Out,2026-12-18T18:37Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,out,CB
 4683188,Mike Green,Baltimore Ravens,Questionable,2026-12-17T21:51Z,Foot,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Green (foot) did not practice Thursday, Jonas Shaffer of TheBaltimoreBanner.com reports.",LB
 4832793,Olaivavega Ioane,Baltimore Ravens,Active,2026-12-17T01:55Z,,,,,,Ioane (hand) was a full participant at practice Wednesday.,G
@@ -324,11 +324,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432577,C.J. Stroud,Houston Texans,Active,2026-12-14T00:01Z,,,,,,Stroud completed 32 of 50 targets for 254 yards and one touchdown with one interception in Sunday's 22-19 overtime loss to the Commanders. He added 11 rushing yards on two carries.,QB
 4258173,Nico Collins,Houston Texans,Active,2026-12-13T23:56Z,,,,,,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.,WR
 4372716,Nikko Remigio,Houston Texans,Active,2026-12-11T23:19Z,,,,,,Remigio (concussion) does not carry an injury designation into Sunday's game against Washington.,WR
+3843843,Arden Key,Indianapolis Colts,Out,2026-12-18T22:34Z,Ankle,Not Specified,Not Specified,2026-12-26,OUT,Key (ankle) has been ruled out for Sunday's game against Tennessee.,DE
+4722908,Drew Ogletree,Indianapolis Colts,Out,2026-12-18T22:28Z,Knee,Not Specified,Not Specified,2026-12-26,OUT,Ogletree (knee) has been ruled out for Sunday's game against the Titans.,TE
 4362523,Will Mallory,Indianapolis Colts,Out,2026-12-18T22:23Z,Hamstring,Not Specified,Not Specified,2026-12-26,OUT,Mallory (hamstring) has been ruled out for Sunday's game against the Titans.,TE
 4686468,Seth McGowan,Indianapolis Colts,Active,2026-12-18T20:39Z,,,,,,McGowan (hamstring) doesn't have an injury designation for Sunday's game against the Titans.,RB
 4682909,Justin Walley,Indianapolis Colts,Questionable,2026-12-18T20:37Z,Hip,,,2026-12-20,QUESTIONABLE,questionable,CB
-4722908,Drew Ogletree,Indianapolis Colts,Out,2026-12-18T17:50Z,Knee,Not Specified,Not Specified,2026-12-26,OUT,out,TE
-3843843,Arden Key,Indianapolis Colts,Out,2026-12-18T17:50Z,Ankle,Not Specified,Not Specified,2026-12-26,OUT,out,DE
 4061956,Ashton Dulin,Indianapolis Colts,Active,2026-12-17T20:59Z,,,,,,Dulin (toe) was a full participant at Thursday's practice.,WR
 4040774,Harrison Bryant,Indianapolis Colts,Active,2026-12-17T00:19Z,,,,,,Indianapolis signed Bryant to its 53-man roster Wednesday.,TE
 4427250,Sauce Gardner,Indianapolis Colts,Injured Reserve,2026-12-17T00:15Z,Neck,Fracture,Not Specified,2027-02-15,IR,"The Colts placed Gardner (neck) on injured reserve Wednesday, Mike Chappell of Fox 59 News Indianapolis reports.",CB
@@ -399,12 +399,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373280,Joshua Ezeudu,Kansas City Chiefs,Active,2026-12-11T02:09Z,,,,,,Ezeudu (foot) was a full participant at the Chiefs' practice Thursday.,G
 4043041,Jaylon Moore,Kansas City Chiefs,Active,2026-12-11T02:00Z,,,,,,Moore (ankle) was a full participant in Thursday's practice.,OT
 5081927,R Mason Thomas,Kansas City Chiefs,Active,2026-12-10T01:58Z,,,,,,Thomas (ankle) was a full participant in Wednesday's practice.,DE
+4382466,Jalen Nailor,Las Vegas Raiders,Active,2026-12-18T22:25Z,,,,,,"Nailor (knee) doesn't have an injury designation for Sunday's game against Denver, Sam Warren of The Athletic reports.",WR
+4432665,Brock Bowers,Las Vegas Raiders,Active,2026-12-18T22:24Z,,,,,,"Bowers (ankle) doesn't carry an injury designation for Sunday's game against the Broncos, Sam Warren of The Athletic reports.",TE
 4430896,JJ Pegues,Las Vegas Raiders,Questionable,2026-12-18T22:18Z,Elbow,,,2026-12-20,QUESTIONABLE,questionable,DT
 4241961,Connor Heyward,Las Vegas Raiders,Active,2026-12-18T22:17Z,,,,,,,FB
 4362999,Spencer Burford,Las Vegas Raiders,Active,2026-12-18T22:17Z,,,,,,,G
-4382466,Jalen Nailor,Las Vegas Raiders,Active,2026-12-18T22:14Z,,,,,,,WR
 4603186,Jack Bech,Las Vegas Raiders,Questionable,2026-12-18T20:38Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,"Bech (concussion/neck) is listed as questionable for Sunday's game against the Broncos, Levi Edwards of the Raiders' official site reports.",WR
-4432665,Brock Bowers,Las Vegas Raiders,Active,2026-12-18T20:30Z,,,,,,"Coach Klint Kubiak noted Friday that Bowers (ankle) is in line to play more snaps Sunday against the Broncos than he did in his return to action versus the Chargers in Week 14, Ryan McFadden of ESPN.com  reports.",TE
 4431623,Trey Zuhn III,Las Vegas Raiders,Questionable,2026-12-17T22:28Z,Illness,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,C
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Questionable,2026-12-15T12:03Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,CB
 4374187,Deven Thompkins,Las Vegas Raiders,Active,2026-12-15T01:17Z,,,,,,"Thompkins reverted to the Raiders' practice squad on Monday, per the NFL's official transaction log.",WR
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4245273,Christian Elliss,New England Patriots,Active,2026-12-12T02:33Z,,,,,,"Elliss recorded nine tackles (five solo), including one tackle for loss, in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 3129446,Robert Spillane,New England Patriots,Active,2026-12-12T02:31Z,,,,,,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 4686772,Christian Gonzalez,New England Patriots,Active,2026-12-12T02:26Z,,,,,,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T22:18Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T22:31Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-12-18T19:58Z,,,,,,"Kamara (rest/illness) doesn't have a designation for Sunday's contest at Tampa Bay, Greg Auman of Fox Sports reports.",RB
 4241993,Pete Werner,New Orleans Saints,Out,2026-12-18T19:04Z,Hamstring,Not Specified,Not Specified,2026-12-27,OUT,out,LB
 4429568,Martin Emerson Jr.,New Orleans Saints,Out,2026-12-18T19:04Z,Shin,Not Specified,Not Specified,2026-12-27,OUT,out,CB
