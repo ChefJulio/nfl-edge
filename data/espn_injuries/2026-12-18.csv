@@ -174,6 +174,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3125082,Dalton Risner,Cincinnati Bengals,Active,2026-12-03T03:03Z,,,,,,"Risner (knee) was a full participant at the Bengals' practice Wednesday, Zac Jackson of The Athletic reports.",G
 4240754,Boye Mafe,Cincinnati Bengals,Active,2026-12-02T15:45Z,,,,,,Mafe registered a pair of sacks among his three tackles in Sunday's 19-9 win over the Saints.,DE
 4247726,Bryan Cook,Cincinnati Bengals,Active,2026-12-02T03:39Z,,,,,,"Cook finished Sunday's 19-9 win over New Orleans with five tackles (three solo) and two defensed passes, including an interception.",S
+3115485,Elgton Jenkins,Cleveland Browns,Active,2026-12-18T21:28Z,,,,,,,C
+3131498,Tytus Howard,Cleveland Browns,Active,2026-12-18T21:28Z,,,,,,,OT
+3040471,Maliek Collins,Cleveland Browns,Active,2026-12-18T21:28Z,,,,,,,DT
+5083076,Harold Fannin Jr.,Cleveland Browns,Active,2026-12-18T21:27Z,,,,,,,TE
 5081397,Dylan Sampson,Cleveland Browns,Active,2026-12-18T19:04Z,,,,,,"With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giants, Sampson is again in line for an expanded role, Mary Kay Cabot of The Cleveland Plain Dealer reports.",RB
 4601080,Raheim Sanders,Cleveland Browns,Active,2026-12-18T18:58Z,,,,,,"With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giants, Sanders is again expected to handle lead-back duties for Cleveland, Mary Kay Cabot of The Cleveland Plain Dealer reports.",RB
 4685702,Quinshon Judkins,Cleveland Browns,Out,2026-12-18T18:30Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,"Judkins (concussion) has been ruled out for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports.",RB
@@ -181,10 +185,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4600415,Mike Hall Jr.,Cleveland Browns,Out,2026-12-18T01:39Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,Hall (concussion) did not participate at practice Thursday.,DT
 4578085,Jared Verse,Cleveland Browns,Active,2026-12-17T21:57Z,,,,,,,DE
 4427963,Isaiah McGuire,Cleveland Browns,Active,2026-12-17T21:57Z,,,,,,,DE
-5083076,Harold Fannin Jr.,Cleveland Browns,Questionable,2026-12-17T21:16Z,Groin,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Fannin (groin) was a limited participant in Thursday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports.",TE
-3131498,Tytus Howard,Cleveland Browns,Questionable,2026-12-16T18:01Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
-3115485,Elgton Jenkins,Cleveland Browns,Questionable,2026-12-16T18:01Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,C
-3040471,Maliek Collins,Cleveland Browns,Questionable,2026-12-16T18:01Z,Elbow,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,DT
 4613104,Malachi Corley,Cleveland Browns,Active,2026-12-16T02:25Z,,,,,,Corley caught his lone target for five yards during the Browns' 27-13 win over the Falcons on Sunday.,WR
 4241424,Tylan Wallace,Cleveland Browns,Active,2026-12-15T02:42Z,,,,,,Wallace reeled in his only target for five yards during Sunday's 27-13 win over the Falcons.,WR
 4258620,Andre Szmyt,Cleveland Browns,Active,2026-12-14T18:03Z,,,,,,Szmyt made both field-goal attempts and all three PATs in Sunday's 27-13 win over the Falcons.,PK
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3129446,Robert Spillane,New England Patriots,Active,2026-12-12T02:31Z,,,,,,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 4686772,Christian Gonzalez,New England Patriots,Active,2026-12-12T02:26Z,,,,,,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.,CB
 4695193,Efton Chism III,New England Patriots,Active,2026-12-12T01:24Z,,,,,,Chism failed to haul in his lone target and returned one punt for three yards during the Patriots' 10-9 loss to the Vikings on Thursday.,WR
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T21:19Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T21:28Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-12-18T19:58Z,,,,,,"Kamara (rest/illness) doesn't have a designation for Sunday's contest at Tampa Bay, Greg Auman of Fox Sports reports.",RB
 4241993,Pete Werner,New Orleans Saints,Out,2026-12-18T19:04Z,Hamstring,Not Specified,Not Specified,2026-12-27,OUT,out,LB
 4429568,Martin Emerson Jr.,New Orleans Saints,Out,2026-12-18T19:04Z,Shin,Not Specified,Not Specified,2026-12-27,OUT,out,CB
@@ -574,7 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4879276,Bryce Lance,New Orleans Saints,Active,2026-12-13T17:37Z,,,,,,Lance (coach's decision) is inactive for Sunday's game against the Panthers.,WR
 3918310,Carl Granderson,New Orleans Saints,Active,2026-12-13T17:36Z,,,,,,Granderson (hip) is active for Sunday's game against the Panthers.,DE
 4369863,Cedric Tillman,New Orleans Saints,Active,2026-12-11T23:43Z,,,,,,The Saints signed Tillman off the practice squad to the active roster Friday.,WR
-3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-18T21:17Z,Chest,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
+3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-18T21:28Z,Chest,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
 4040655,Darnell Mooney,New York Giants,Out,2026-12-18T21:13Z,Knee,Not Specified,Not Specified,2026-12-28,OUT,Mooney (knee) has been ruled out  for Sunday's game against the Browns.,WR
 4870914,Francis Mauigoa,New York Giants,Out,2026-12-18T21:08Z,Shoulder,Not Specified,Not Specified,2026-12-28,OUT,out,OT
 4426489,Bryan Hudson,New York Giants,Injured Reserve,2026-12-18T01:45Z,Ankle,Surgery,Left,2027-02-15,IR,"The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports.",C
