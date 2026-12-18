@@ -1,7 +1,7 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
-4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-12-18T17:56Z,Ankle,Sprain,Right,2026-12-20,IR-R,"Love (ankle) remains uncertain for Sunday's game against the Jets after Cardinals head coach Mike LaFleur said Friday morning, ""We'll see today,"" Josh Weinfuss of ESPN.com reports.",RB
+4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-12-18T21:30Z,Ankle,Sprain,Right,2026-12-20,IR-R,"Love (ankle) is listed as questionable for Sunday's game against the Jets, according to Darren Urban of the Cardinals&#39; official site.",RB
 5099542,Wydett Williams Jr.,Arizona Cardinals,Questionable,2026-12-18T00:52Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Williams (knee) was a limited participant at practice Thursday, Darren Urban of the Cardinals' official site reports.",S
-4427728,Bam Knight,Arizona Cardinals,Questionable,2026-12-17T22:57Z,Back,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Knight (back) practiced in a limited capacity Thursday, Darren Urban of the Cardinals' official site reports.",RB
+4427728,Bam Knight,Arizona Cardinals,Active,2026-12-17T22:57Z,,,,,,"Knight (back) practiced in a limited capacity Thursday, Darren Urban of the Cardinals' official site reports.",RB
 4430841,Carson Beck,Arizona Cardinals,Questionable,2026-12-16T19:51Z,Back,Spasms,Not Specified,2026-12-20,QUESTIONABLE,"Head coach Mike LaFleur said Wednesday that Beck (back) is slated to serve as the backup to starting quarterback Kedon Slovis in Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports.",QB
 4428512,Kedon Slovis,Arizona Cardinals,Active,2026-12-16T19:16Z,,,,,,Head coach Mike LaFleur said Wednesday that Slovis will start Sunday's game against the Jets. Darren Urban of the Cardinals' official site reports.,QB
 4429071,Cody Simon,Arizona Cardinals,Questionable,2026-12-15T12:03Z,Shoulder,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
@@ -199,7 +199,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4808839,Isaiah Bond,Cleveland Browns,Active,2026-12-13T16:49Z,,,,,,Bond is inactive for Sunday's game against the Falcons.,WR
 3115336,Derek Barnett,Cleveland Browns,Active,2026-12-12T01:25Z,,,,,,"Barnett (hamstring) does not have any injury designation ahead of Sunday's game against the Falcons, Mary Kay Cabot of The Cleveland Plain Dealer reports.",DE
 3110565,Quincy Williams,Cleveland Browns,Active,2026-12-11T22:56Z,,,,,,"Williams (ankle) does not have an injury designation for Sunday's game against Atlanta, Mary Kay Cabot of The Cleveland Plain Dealer reports.",LB
-4242355,Jake Ferguson,Dallas Cowboys,Questionable,2026-12-17T21:47Z,Knee - MCL,Sprain,Left,2026-12-20,QUESTIONABLE,"Ferguson (knee/ankle) was a limited practice participant Thursday, Tommy Yarrish of the Cowboys' official site reports.",TE
+4242355,Jake Ferguson,Dallas Cowboys,Questionable,2026-12-18T21:33Z,Knee - MCL,Sprain,Left,2026-12-20,QUESTIONABLE,"Ferguson (knee/ankle) is listed as questionable for Sunday's game at the Rams, Patrik Walker of the Cowboys' official site reports.",TE
 4367210,Otito Ogbonnia,Dallas Cowboys,Active,2026-12-17T00:55Z,,,,,,"Ogbonnia (ankle) was not listed on the Cowboys' injury report Wednesday, Tommy Yarrish of the team's official site.",DT
 3676833,KaVontae Turpin,Dallas Cowboys,Questionable,2026-12-17T00:49Z,Toe,Not Specified,Left,2026-12-20,QUESTIONABLE,"Turpin (toe) did not participate at the Cowboys' practice Wednesday, Tommy Yarrish of the team's official site reports.",WR
 4241389,CeeDee Lamb,Dallas Cowboys,Active,2026-12-16T22:48Z,,,,,,"Lamb (ankle) wasn't listed on the Cowboys' injury report Wednesday, Tommy Yarrish of the Cowboys' official site reports.",WR
@@ -474,11 +474,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Active,2026-12-11T22:41Z,,,,,,,CB
 3052180,Coleman Shelton,Los Angeles Rams,Active,2026-12-11T02:21Z,,,,,,"Shelton (hamstring) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",C
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-11T01:41Z,,,,,,"Curl (toe) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",S
+4367209,Greg Dulcich,Miami Dolphins,Active,2026-12-18T21:22Z,,,,,,"Dulcich (ankle) doesn't have an injury designation for Sunday's game at Green Bay, David Furones of the South Florida Sun Sentinel reports.",TE
 4880236,Will Kacmarek,Miami Dolphins,Active,2026-12-18T21:19Z,,,,,,,TE
 3932335,Zayne Anderson,Miami Dolphins,Questionable,2026-12-18T21:19Z,Neck,,,2026-12-20,QUESTIONABLE,questionable,S
 4711533,Ollie Gordon II,Miami Dolphins,Questionable,2026-12-18T21:17Z,Ankle,Soreness,Left,2026-12-20,QUESTIONABLE,"Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.",RB
 4431664,Dante Trader Jr.,Miami Dolphins,Doubtful,2026-12-18T21:17Z,Groin,Not Specified,Not Specified,2026-12-20,DOUBTFUL,doubtful,S
-4367209,Greg Dulcich,Miami Dolphins,Active,2026-12-18T21:17Z,,,,,,,TE
 4242512,Malik Willis,Miami Dolphins,Injured Reserve,2026-12-18T21:16Z,Groin,Not Specified,Not Specified,2026-12-20,IR-R,"Willis (groin) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.",QB
 4046528,Josh Uche,Miami Dolphins,Active,2026-12-17T22:21Z,,,,,,"Uche (hand) was a full participant in Thursday's practice, C. Isaiah Smalls II of the Miami Herald reports.",LB
 4869645,Caleb Douglas,Miami Dolphins,Active,2026-12-17T21:52Z,,,,,,"Douglas (quadriceps) was a full participant in Thursday's practice, Barry Jackson of the Miami Herald reports.",WR
@@ -524,16 +524,16 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360569,Jordan Mason,Minnesota Vikings,Active,2026-12-11T04:37Z,,,,,,Mason rushed 12 times for 38 yards and a touchdown and brought in his only target for two yards in the Vikings' 10-9 win over the Patriots on Thursday.,RB
 4262921,Justin Jefferson,Minnesota Vikings,Active,2026-12-11T04:31Z,,,,,,Jefferson brought in seven of 14 targets for 83 yards in the Vikings' 10-9 win over the Patriots on Thursday.,WR
 4690210,Joe Huber,Minnesota Vikings,Active,2026-12-09T00:13Z,,,,,,,G
+4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-18T21:35Z,Chest,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site.",QB
+4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-18T21:33Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site.",RB
+4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-18T21:32Z,Illness,Not Specified,Not Specified,2026-12-21,IR-R,Henderson (illness) was listed as a limited participant on Friday's injury report.,RB
 4427095,DeMario Douglas,New England Patriots,Questionable,2026-12-17T21:41Z,Ankle,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,Douglas (ankle) was limited in Thursday's practice.,WR
-4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-17T21:40Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,The Patriots listed Stevenson as a limited participant in Thursday's practice due to a knee injury.,RB
 3055886,Matt Pryor,New England Patriots,Questionable,2026-12-17T21:40Z,Thumb,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,OT
 4428072,Darius Muasau,New England Patriots,Questionable,2026-12-17T21:40Z,Shoulder,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,LB
 16771,Morgan Moses,New England Patriots,Questionable,2026-12-17T21:39Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,OT
 4039505,Reggie Gilliam,New England Patriots,Questionable,2026-12-17T21:39Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,FB
 4685298,Will Campbell,New England Patriots,Questionable,2026-12-17T21:38Z,Ankle,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,OT
 4240042,Cory Durden,New England Patriots,Questionable,2026-12-17T21:37Z,Illness,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,DT
-4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-17T21:34Z,Chest,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,The Patriots listed DeVito as a limited participant in Thursday's practice due to a chest injury.,QB
-4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-17T21:29Z,Illness,Not Specified,Not Specified,2026-12-21,IR-R,The Patriots listed Henderson (illness) as a limited participant in Thursday's practice.,RB
 4047646,A.J. Brown,New England Patriots,Injured Reserve,2026-12-15T21:18Z,Hamstring,Not Specified,Not Specified,2027-01-16,IR,"Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports.",WR
 3122793,Harold Landry III,New England Patriots,Out,2026-12-15T19:10Z,Knee,Not Specified,Not Specified,2026-12-27,PUP-R,"Patriots head coach Mike Vrabel said Tuesday that Landry won't be designated for return from the PUP list this week while he continues to recover from a knee injury, Doug Kyed of the Boston Herald reports. ""We're continuing to evaluate Harold,"" Vrabel said. ""I know he's working like crazy to come ba",LB
 4921438,Caleb Lomu,New England Patriots,Doubtful,2026-12-15T00:33Z,Knee,Not Specified,Not Specified,2026-12-21,DOUBTFUL,"Lomu (knee) is expected to miss time moving forward, Ian Rapoport of NFL Network reports.",OT
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3129446,Robert Spillane,New England Patriots,Active,2026-12-12T02:31Z,,,,,,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 4686772,Christian Gonzalez,New England Patriots,Active,2026-12-12T02:26Z,,,,,,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.,CB
 4695193,Efton Chism III,New England Patriots,Active,2026-12-12T01:24Z,,,,,,Chism failed to haul in his lone target and returned one punt for three yards during the Patriots' 10-9 loss to the Vikings on Thursday.,WR
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T21:28Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T21:41Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-12-18T19:58Z,,,,,,"Kamara (rest/illness) doesn't have a designation for Sunday's contest at Tampa Bay, Greg Auman of Fox Sports reports.",RB
 4241993,Pete Werner,New Orleans Saints,Out,2026-12-18T19:04Z,Hamstring,Not Specified,Not Specified,2026-12-27,OUT,out,LB
 4429568,Martin Emerson Jr.,New Orleans Saints,Out,2026-12-18T19:04Z,Shin,Not Specified,Not Specified,2026-12-27,OUT,out,CB
@@ -574,7 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4879276,Bryce Lance,New Orleans Saints,Active,2026-12-13T17:37Z,,,,,,Lance (coach's decision) is inactive for Sunday's game against the Panthers.,WR
 3918310,Carl Granderson,New Orleans Saints,Active,2026-12-13T17:36Z,,,,,,Granderson (hip) is active for Sunday's game against the Panthers.,DE
 4369863,Cedric Tillman,New Orleans Saints,Active,2026-12-11T23:43Z,,,,,,The Saints signed Tillman off the practice squad to the active roster Friday.,WR
-3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-18T21:28Z,Chest,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
+3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-18T21:41Z,Chest,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
 4040655,Darnell Mooney,New York Giants,Out,2026-12-18T21:13Z,Knee,Not Specified,Not Specified,2026-12-28,OUT,Mooney (knee) has been ruled out  for Sunday's game against the Browns.,WR
 4870914,Francis Mauigoa,New York Giants,Out,2026-12-18T21:08Z,Shoulder,Not Specified,Not Specified,2026-12-28,OUT,out,OT
 4426489,Bryan Hudson,New York Giants,Injured Reserve,2026-12-18T01:45Z,Ankle,Surgery,Left,2027-02-15,IR,"The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports.",C
