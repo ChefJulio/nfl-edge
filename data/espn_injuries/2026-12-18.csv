@@ -174,6 +174,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3125082,Dalton Risner,Cincinnati Bengals,Active,2026-12-03T03:03Z,,,,,,"Risner (knee) was a full participant at the Bengals' practice Wednesday, Zac Jackson of The Athletic reports.",G
 4240754,Boye Mafe,Cincinnati Bengals,Active,2026-12-02T15:45Z,,,,,,Mafe registered a pair of sacks among his three tackles in Sunday's 19-9 win over the Saints.,DE
 4247726,Bryan Cook,Cincinnati Bengals,Active,2026-12-02T03:39Z,,,,,,"Cook finished Sunday's 19-9 win over New Orleans with five tackles (three solo) and two defensed passes, including an interception.",S
+5081397,Dylan Sampson,Cleveland Browns,Active,2026-12-18T19:04Z,,,,,,"With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giants, Sampson is again in line for an expanded role, Mary Kay Cabot of The Cleveland Plain Dealer reports.",RB
 4601080,Raheim Sanders,Cleveland Browns,Active,2026-12-18T18:58Z,,,,,,"With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giants, Sanders is again expected to handle lead-back duties for Cleveland, Mary Kay Cabot of The Cleveland Plain Dealer reports.",RB
 4685702,Quinshon Judkins,Cleveland Browns,Out,2026-12-18T18:30Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,"Judkins (concussion) has been ruled out for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports.",RB
 4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-18T18:25Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,"Boston (concussion/quadriceps) is listed as questionable for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports.",WR
@@ -194,7 +195,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241463,Jerry Jeudy,Cleveland Browns,Active,2026-12-14T03:48Z,,,,,,Jeudy caught all four of his targets for 18 yards and lost a fumble during the Browns' 27-13 win over the Falcons on Sunday.,WR
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-12-13T23:34Z,,,,,,Sanders completed 30 of 33 passes for 235 yards and a touchdown in Sunday's 27-13 win over the Falcons. He also rushed four times for 23 yards.,QB
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-13T23:33Z,,,,,,Concepcion caught nine of 10 targets for 79 yards in Sunday's 27-13 win over the Falcons. He also had two punt returns for nine yards.,WR
-5081397,Dylan Sampson,Cleveland Browns,Active,2026-12-13T23:31Z,,,,,,Sampson rushed 10 times for 45 yards and caught all six of his targets for 56 yards in Sunday's 27-13 win over the Falcons.,RB
 4431325,Taylen Green,Cleveland Browns,Active,2026-12-13T17:14Z,,,,,,Green (coach's decision) is inactive as the Browns' emergency No. 3 quarterback for Sunday's game against the Falcons.,QB
 4808839,Isaiah Bond,Cleveland Browns,Active,2026-12-13T16:49Z,,,,,,Bond is inactive for Sunday's game against the Falcons.,WR
 3115336,Derek Barnett,Cleveland Browns,Active,2026-12-12T01:25Z,,,,,,"Barnett (hamstring) does not have any injury designation ahead of Sunday's game against the Falcons, Mary Kay Cabot of The Cleveland Plain Dealer reports.",DE
@@ -500,7 +500,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4259804,Willie Gay Jr.,Miami Dolphins,Active,2026-12-12T01:38Z,,,,,,Gay (neck) is not listed on the Dolphins' injury report ahead of Sunday's game against the Bears.,LB
 4360488,JuJu Brents,Miami Dolphins,Active,2026-12-11T22:38Z,,,,,,"Brents (neck/shoulder) does not carry an injury designation into Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports.",CB
 4036133,T.J. Hockenson,Minnesota Vikings,Questionable,2026-12-18T18:34Z,Illness,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Hockenson (illness/chest) was spotted participating in Friday's practice, Kevin Seifert of ESPN.com reports.",TE
-4430656,Myles Price,Minnesota Vikings,Questionable,2026-12-18T00:47Z,Groin,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Price (groin) was a limited participant at practice Thursday.,WR
+4430656,Myles Price,Minnesota Vikings,Questionable,2026-12-18T00:47Z,,,,,,Price (groin) was a limited participant at practice Thursday.,WR
 4044540,Isaiah Rodgers,Minnesota Vikings,Active,2026-12-17T01:30Z,,,,,,Rodgers (thigh) was a full participant at the Vikings' practice Wednesday.,CB
 4361112,Devin Culp,Minnesota Vikings,Active,2026-12-17T00:21Z,,,,,,The Vikings signed Culp off their practice squad Wednesday.,TE
 3917315,Kyler Murray,Minnesota Vikings,Active,2026-12-16T01:29Z,,,,,,Murray was active as Minnesota's backup quarterback but didn't play any snaps during the Vikings' 10-9 win over the Patriots on Thursday night.,QB
@@ -549,13 +549,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3129446,Robert Spillane,New England Patriots,Active,2026-12-12T02:31Z,,,,,,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 4686772,Christian Gonzalez,New England Patriots,Active,2026-12-12T02:26Z,,,,,,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.,CB
 4695193,Efton Chism III,New England Patriots,Active,2026-12-12T01:24Z,,,,,,Chism failed to haul in his lone target and returned one punt for three yards during the Patriots' 10-9 loss to the Vikings on Thursday.,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T19:18Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4241993,Pete Werner,New Orleans Saints,Out,2026-12-18T19:04Z,Hamstring,Not Specified,Not Specified,2026-12-27,OUT,out,LB
 4429568,Martin Emerson Jr.,New Orleans Saints,Out,2026-12-18T19:04Z,Shin,Not Specified,Not Specified,2026-12-27,OUT,out,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T19:04Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
-5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-18T19:04Z,,,,,,,PK
 4428350,Quincy Riley,New Orleans Saints,Active,2026-12-18T19:04Z,,,,,,,CB
 4685260,Kelvin Banks Jr.,New Orleans Saints,Active,2026-12-18T01:56Z,,,,,,Banks (toe) was a limited participant at practice Thursday.,OT
 3124890,Kaden Elliss,New Orleans Saints,Questionable,2026-12-18T00:42Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Elliss (hamstring) did not participate at practice Thursday.,LB
+5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-18T00:38Z,,,,,,Smyth (hip) was a limited participant at practice Thursday.,PK
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-12-17T22:20Z,,,,,,Kamara didn't practice Thursday due to an illness.,RB
 4698597,Barion Brown,New Orleans Saints,Out,2026-12-17T00:58Z,Knee,Not Specified,Left,2026-12-27,OUT,Brown (knee) did not participate at the Saints' practice Wednesday.,WR
 4361194,Isaiah Stalbird,New Orleans Saints,Questionable,2026-12-16T23:08Z,Illness,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
