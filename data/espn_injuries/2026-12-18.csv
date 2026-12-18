@@ -1,7 +1,7 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
+4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-12-18T17:56Z,Ankle,Sprain,Right,2026-12-20,IR-R,"Love (ankle) remains uncertain for Sunday's game against the Jets after Cardinals head coach Mike LaFleur said Friday morning, ""We'll see today,"" Josh Weinfuss of ESPN.com reports.",RB
 5099542,Wydett Williams Jr.,Arizona Cardinals,Questionable,2026-12-18T00:52Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Williams (knee) was a limited participant at practice Thursday, Darren Urban of the Cardinals' official site reports.",S
 4427728,Bam Knight,Arizona Cardinals,Questionable,2026-12-17T22:57Z,Back,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Knight (back) practiced in a limited capacity Thursday, Darren Urban of the Cardinals' official site reports.",RB
-4870808,Jeremiyah Love,Arizona Cardinals,Injured Reserve,2026-12-17T22:54Z,Ankle,Sprain,Right,2026-12-20,IR-R,"Love (ankle) was a limited practice participant Thursday, Darren Urban of the Cardinals' official site reports.",RB
 4430841,Carson Beck,Arizona Cardinals,Questionable,2026-12-16T19:51Z,Back,Spasms,Not Specified,2026-12-20,QUESTIONABLE,"Head coach Mike LaFleur said Wednesday that Beck (back) is slated to serve as the backup to starting quarterback Kedon Slovis in Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports.",QB
 4428512,Kedon Slovis,Arizona Cardinals,Active,2026-12-16T19:16Z,,,,,,Head coach Mike LaFleur said Wednesday that Slovis will start Sunday's game against the Jets. Darren Urban of the Cardinals' official site reports.,QB
 4429071,Cody Simon,Arizona Cardinals,Questionable,2026-12-15T12:03Z,Shoulder,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
@@ -33,7 +33,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567111,DeMarcco Hellams,Atlanta Falcons,Questionable,2026-12-17T20:18Z,Foot,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,S
 4426412,Zach Harrison,Atlanta Falcons,Questionable,2026-12-17T20:17Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,DE
 4360386,Sydney Brown,Atlanta Falcons,Questionable,2026-12-17T20:17Z,Calf,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,S
-4360248,Kyle Pitts Sr.,Atlanta Falcons,Questionable,2026-12-17T20:08Z,Foot,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Atlanta listed Pitts (foot) as a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",TE
+4360248,Kyle Pitts Sr.,Atlanta Falcons,Questionable,2026-12-17T20:08Z,,,,,,"Atlanta listed Pitts (foot) as a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",TE
 4685590,Cameron Williams,Atlanta Falcons,Active,2026-12-17T01:49Z,,,,,,"Williams (illness) was not listed on the Falcons' official injury report Wednesday, Will McFadden of the team's official site reports.",OT
 4429014,Gervon Dexter Sr.,Atlanta Falcons,Questionable,2026-12-16T21:00Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,DT
 4427090,Brandon Dorlus,Atlanta Falcons,Questionable,2026-12-16T21:00Z,Illness,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,DT
@@ -101,10 +101,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4037235,Greg Dortch,Buffalo Bills,Active,2026-12-08T16:07Z,,,,,,Dortch carried once for seven yards while playing four of the Bills' 61 snaps on offense in Sunday's 26-24 loss to the Patriots. He also returned two kickoffs for 54 yards and one punt for four yards.,WR
 4036063,Patrick Jones II,Carolina Panthers,Out,2026-12-18T17:35Z,Ankle,Not Specified,Not Specified,2026-12-27,OUT,out,LB
 4034948,Feleipe Franks,Carolina Panthers,Out,2026-12-18T17:35Z,Wrist,Not Specified,Not Specified,2026-12-27,OUT,out,TE
-4035495,Derrick Brown,Carolina Panthers,Active,2026-12-18T17:35Z,,,,,,,DT
 2576925,Darren Waller,Carolina Panthers,Doubtful,2026-12-17T21:20Z,Knee,Soreness,Not Specified,2026-12-20,DOUBTFUL,"Waller (knee) said Thursday that he's unlikely to play in Sunday's game against the Bengals, Joe Person of The Athletic reports.",TE
 4362647,Damien Lewis,Carolina Panthers,Questionable,2026-12-17T20:25Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Lewis (ankle) remained a non-participant at Thursday's practice after sitting out Wednesday's practice, Mike Kaye of ESPN.com reports.",G
 4427132,Ikem Ekwonu,Carolina Panthers,Out,2026-12-17T20:22Z,Knee,Surgery,Right,2026-12-20,PUP-R,"Ekwonu (knee) remained a limited participant at Thursday's practice, Mike Kaye of ESPN.com reports.",OT
+4035495,Derrick Brown,Carolina Panthers,Active,2026-12-17T20:14Z,,,,,,"Brown (calf) remained limited in Thursday's practice, Mike Kaye of ESPN.com reports.",DT
 4430034,Xavier Legette,Carolina Panthers,Injured Reserve,2026-12-17T17:28Z,Knee,Not Specified,Not Specified,2027-01-16,IR,"Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports.",WR
 4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-17T01:30Z,Quadriceps,Strain,Not Specified,2026-12-20,IR-R,"The Panthers designated Horn (quadriceps) to return from injured reserve Wednesday, Darin Gantt of the Panthers' official site reports.",CB
 4360763,Brycen Tremayne,Carolina Panthers,Active,2026-12-16T03:35Z,,,,,,Tremayne failed to catch his lone target in Sunday's 52-35 win over the Saints.,WR
@@ -149,8 +149,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431299,Rome Odunze,Chicago Bears,Active,2026-12-14T01:23Z,,,,,,Odunze brought in four of six targets for 63 yards in the Bears' 29-23 win over the Dolphins on Sunday.,WR
 4685278,Luther Burden III,Chicago Bears,Active,2026-12-13T23:30Z,,,,,,Burden brought in two of five targets for 61 yards and a touchdown in the Bears' 29-23 win over the Dolphins on Sunday.,WR
 15168,Case Keenum,Chicago Bears,Active,2026-12-13T17:40Z,,,,,,Keenum (coach's decision) is inactive but will serve as Chicago's emergency third quarterback Sunday versus the Dolphins.,QB
-3915511,Joe Burrow,Cincinnati Bengals,Active,2026-12-18T17:23Z,,,,,,,QB
-3116389,Samaje Perine,Cincinnati Bengals,Questionable,2026-12-17T21:18Z,Hip,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Perine (hip) was listed as a limited participant at practice Thursday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",RB
+3116389,Samaje Perine,Cincinnati Bengals,Questionable,2026-12-18T17:44Z,Hip,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Perine (hip) is slated to be listed as questionable for Sunday's game against the Panthers, Geoff Hobson of the Bengals' official site reports.",RB
+3915511,Joe Burrow,Cincinnati Bengals,Active,2026-12-18T17:31Z,,,,,,"Bengals coach Zac Taylor noted Friday that Burrow (ribs) is good to go for Sunday's game against the Panthers, Jay Morrison of Sports Illustrated reports.",QB
 3051746,Oren Burks,Cincinnati Bengals,Injured Reserve,2026-12-17T00:17Z,Groin,Not Specified,Not Specified,2026-12-20,IR-R,The Bengals designated Burks (groin) to return from injured reserve Wednesday.,LB
 3116748,B.J. Hill,Cincinnati Bengals,Questionable,2026-12-16T20:54Z,Illness,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,DT
 3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-16T02:45Z,,,,,,Sample didn't garner a target during Sunday's 30-20 win over the Chiefs.,TE
@@ -249,8 +249,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432208,Caleb Lohner,Denver Broncos,Injured Reserve,2026-12-10T00:06Z,Foot,Surgery,Not Specified,2027-02-15,IR,"The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports.",TE
 4362748,Tyler Badie,Denver Broncos,Active,2026-12-09T02:18Z,,,,,,Badie turned eight carries into 24 yards and recorded one solo tackle on special teams during the Broncos' 41-10 win over the Dolphins on Sunday.,RB
 3892775,Jarrett Stidham,Denver Broncos,Active,2026-12-08T17:10Z,,,,,,Stidham completed one of two pass attempts for 14 yards and carried twice for minus-2 yards in Sunday's 41-10 win over the Dolphins.,QB
+4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2026-12-18T17:40Z,Ankle,Sprain,Not Specified,2026-12-20,QUESTIONABLE,"Lions coach Dan Campbell said Friday that Gibbs (ankle) should be good to go for Sunday's game against the Vikings, Dave Birkett of the Detroit Free Press reports.",RB
 4912274,Sione Vaki,Detroit Lions,Questionable,2026-12-17T21:28Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,Vaki (concussion) didn't participate in Thursday's practice.,RB
-4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2026-12-17T21:28Z,Ankle,Sprain,Not Specified,2026-12-20,QUESTIONABLE,"Gibbs (ankle) practiced on a limited basis Thursday, Tim Twentyman of the Lions' official site reports.",RB
 4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-17T21:27Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Pacheco (ankle) was a limited participant at Thursday's practice, Justin Rogers of the Detroit Football Network reports.",RB
 4569323,Thomas Harper,Detroit Lions,Injured Reserve,2026-12-17T02:10Z,Ankle,Not Specified,Not Specified,2026-12-20,IR-R,"The Lions designated Harper (ankle) to return from injured reserve Wednesday, Benjamin Raven of mlive.com reports.",S
 5209589,Giovanni Manu,Detroit Lions,Out,2026-12-17T02:06Z,Knee,Surgery,Not Specified,2026-12-20,NFI-R,"The Lions designated Manu (knee) for return to practice from the reserve/non-football injury list Wednesday, Aaron Wilson of KPRC 2 Houston reports.",OT
@@ -274,10 +274,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373825,Penei Sewell,Detroit Lions,Injured Reserve,2026-12-12T23:12Z,Knee - MCL,Sprain,Right,2027-01-10,IR,The Lions placed Sewell (knee) on injured reserve Saturday.,OT
 14979,Bobby Wagner,Detroit Lions,Active,2026-12-11T18:53Z,,,,,,"Lions head coach Dan Campbell said Friday that Wagner will make his team debut Sunday against the Titans, Richard Silva of The Detroit News reports.",LB
 4035434,Devin White,Detroit Lions,Active,2026-12-10T03:39Z,,,,,,"White recorded seven tackles (five solo), including 1.0 sacks, and an interception in Sunday's 20-12 win over the Falcons.",LB
+4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-18T17:51Z,Finger,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Jacobs returned to practice Friday after missing Thursday's session due to an illness, Rob Demovsky of ESPN.com reports.",RB
 4373423,Karl Brooks,Green Bay Packers,Out,2026-12-18T16:50Z,Knee,Not Specified,Not Specified,2026-12-25,OUT,out,DT
 4430191,Skyy Moore,Green Bay Packers,Questionable,2026-12-18T00:33Z,Ribs,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Moore (ribs) was a limited participant at practice Thursday.,WR
 4248528,Christian Watson,Green Bay Packers,Active,2026-12-17T21:34Z,,,,,,"Watson isn't listed on Thursday's injury report, Rob Demovsky of ESPN.com reports.",WR
-4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-17T18:03Z,Finger,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Jacobs (finger/quadricep) isn't practicing Thursday due to an illness, Weston Hodkiewicz of the Packers' official site reports.",RB
 4572680,Tucker Kraft,Green Bay Packers,Injured Reserve,2026-12-17T16:58Z,Knee - MCL,Surgery,Left,2027-02-15,IR,"Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports.",TE
 4429136,Warren Brinson,Green Bay Packers,Injured Reserve,2026-12-17T02:00Z,Groin,Not Specified,Not Specified,2026-12-20,IR-R,"The Packers designated Brinson (groin) for return to practice from injured reserve Wednesday, Rob Demovsky of ESPN.com reports.",DT
 4686906,Lukas Van Ness,Green Bay Packers,Questionable,2026-12-17T01:17Z,Toe,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Van Ness (biceps/toe) was a listed as a non-participant at the Packers' walkthrough practice Wednesday.,DE
@@ -324,13 +324,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4258173,Nico Collins,Houston Texans,Active,2026-12-13T23:56Z,,,,,,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.,WR
 4242227,Ed Ingram,Houston Texans,Questionable,2026-12-13T20:45Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Ingram suffered an ankle injury during Sunday's game at Washington.,G
 4372716,Nikko Remigio,Houston Texans,Active,2026-12-11T23:19Z,,,,,,Remigio (concussion) does not carry an injury designation into Sunday's game against Washington.,WR
+4722908,Drew Ogletree,Indianapolis Colts,Out,2026-12-18T17:50Z,Knee,Not Specified,Not Specified,2026-12-26,OUT,out,TE
+3843843,Arden Key,Indianapolis Colts,Out,2026-12-18T17:50Z,Ankle,Not Specified,Not Specified,2026-12-26,OUT,out,DE
+4362523,Will Mallory,Indianapolis Colts,Out,2026-12-18T17:50Z,Hamstring,Not Specified,Not Specified,2026-12-26,OUT,out,TE
 4686468,Seth McGowan,Indianapolis Colts,Active,2026-12-17T21:01Z,,,,,,McGowan (hamstring) logged a full practice Thursday.,RB
 4061956,Ashton Dulin,Indianapolis Colts,Active,2026-12-17T20:59Z,,,,,,Dulin (toe) was a full participant at Thursday's practice.,WR
 4040774,Harrison Bryant,Indianapolis Colts,Active,2026-12-17T00:19Z,,,,,,Indianapolis signed Bryant to its 53-man roster Wednesday.,TE
 4427250,Sauce Gardner,Indianapolis Colts,Injured Reserve,2026-12-17T00:15Z,Neck,Fracture,Not Specified,2027-02-15,IR,"The Colts placed Gardner (neck) on injured reserve Wednesday, Mike Chappell of Fox 59 News Indianapolis reports.",CB
-3843843,Arden Key,Indianapolis Colts,Questionable,2026-12-16T21:51Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Key (ankle) did not practice Wednesday.,DE
-4722908,Drew Ogletree,Indianapolis Colts,Questionable,2026-12-16T21:16Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Ogletree (knee) did not practice Wednesday.,TE
-4362523,Will Mallory,Indianapolis Colts,Questionable,2026-12-16T21:09Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Mallory (hamstring) did not practice Wednesday.,TE
 4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-12-16T17:00Z,Heel,Not Specified,Left,2027-01-03,IR,"Colts head coach Shane Steichen said Wednesday that Pierce (heel) is not in line to practice this week, Kevin Bowen of 107.5 The Fan Indianapolis reports.",WR
 4683151,Deion Burks,Indianapolis Colts,Active,2026-12-16T02:59Z,,,,,,Burks caught his lone target for 13 yards in Sunday's 27-0 win over the Eagles.,WR
 4874509,DJ Giddens,Indianapolis Colts,Active,2026-12-16T02:56Z,,,,,,Giddens rushed three times for three yards and caught one pass for five yards on one target in Sunday's 27-0 win over the Eagles.,RB
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3129446,Robert Spillane,New England Patriots,Active,2026-12-12T02:31Z,,,,,,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 4686772,Christian Gonzalez,New England Patriots,Active,2026-12-12T02:26Z,,,,,,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.,CB
 4695193,Efton Chism III,New England Patriots,Active,2026-12-12T01:24Z,,,,,,Chism failed to haul in his lone target and returned one punt for three yards during the Patriots' 10-9 loss to the Vikings on Thursday.,WR
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T17:23Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-18T18:01Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4685260,Kelvin Banks Jr.,New Orleans Saints,Questionable,2026-12-18T01:56Z,Toe,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Banks (toe) was a limited participant at practice Thursday.,OT
 3124890,Kaden Elliss,New Orleans Saints,Questionable,2026-12-18T00:42Z,Hamstring,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Elliss (hamstring) did not participate at practice Thursday.,LB
 5208518,Charlie Smyth,New Orleans Saints,Questionable,2026-12-18T00:38Z,Hip,Not Specified,Right,2026-12-20,QUESTIONABLE,Smyth (hip) was a limited participant at practice Thursday.,PK
@@ -574,7 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4879276,Bryce Lance,New Orleans Saints,Active,2026-12-13T17:37Z,,,,,,Lance (coach's decision) is inactive for Sunday's game against the Panthers.,WR
 3918310,Carl Granderson,New Orleans Saints,Active,2026-12-13T17:36Z,,,,,,Granderson (hip) is active for Sunday's game against the Panthers.,DE
 4369863,Cedric Tillman,New Orleans Saints,Active,2026-12-11T23:43Z,,,,,,The Saints signed Tillman off the practice squad to the active roster Friday.,WR
-3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-18T17:30Z,Chest,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
+3115303,Jermaine Eluemunor,New York Giants,Questionable,2026-12-18T18:15Z,Chest,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
 4426489,Bryan Hudson,New York Giants,Injured Reserve,2026-12-18T01:45Z,Ankle,Surgery,Left,2027-02-15,IR,"The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports.",C
 4373809,Jevon Holland,New York Giants,Questionable,2026-12-17T21:38Z,Shoulder - AC Joint,Sprain,Right,2026-12-20,QUESTIONABLE,"Holland (shoulder) remained limited in practice Thursday, Dan Salomone of the Giants' official site reports.",S
 4040655,Darnell Mooney,New York Giants,Questionable,2026-12-17T21:19Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Mooney (knee) remained sidelined for Thursday's practice, Dan Salomone of the Giants' official site reports.",WR
