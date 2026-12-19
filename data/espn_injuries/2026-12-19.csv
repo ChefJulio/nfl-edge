@@ -74,8 +74,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4876132,Josh Cuevas,Baltimore Ravens,Active,2026-12-14T01:13Z,,,,,,Cuevas brought in all four of his targets for 25 yards and two touchdowns during the Ravens' 33-32 loss to the Buccaneers on Sunday.,TE
 3043078,Derrick Henry,Baltimore Ravens,Active,2026-12-13T22:45Z,,,,,,Henry rushed 15 times for 26 yards and a touchdown and failed to bring in his only target in the Ravens' 33-32 loss to the Buccaneers on Sunday.,RB
 3858276,Jaylinn Hawkins,Baltimore Ravens,Active,2026-12-13T18:42Z,,,,,,"Hawkins (head) has returned to Sunday's game against the Buccaneers, Jonas Shaffer of TheBaltimoreBanner.com reports.",S
+4362506,Greg Rousseau,Buffalo Bills,Questionable,2026-12-19T16:09Z,Knee,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,"Rousseau (knee) is not expected to play in Saturday night's game against the Bears, NFL reporter Jordan Schultz reports.",LB
 4688552,Keleki Latu,Buffalo Bills,Out,2026-12-17T18:27Z,Thumb,Not Specified,Not Specified,2026-12-25,OUT,"Latu (thumb) has been ruled out for Saturday's game against the Bears, Maddy Glab of the Bills' official site reports.",TE
-4362506,Greg Rousseau,Buffalo Bills,Questionable,2026-12-17T18:25Z,Knee,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,"Rousseau (knee) is questionable for Saturday's game against the Bears, Maddy Glab of the Bills' official site reports.",LB
 4429501,Ray Davis,Buffalo Bills,Active,2026-12-16T02:55Z,,,,,,Davis turned his lone carry into six yards and returned four kickoffs for 141 yards during the Bills' 40-37 win over the Packers on Sunday.,RB
 4427348,Te'Cory Couch,Buffalo Bills,Active,2026-12-15T20:38Z,,,,,,The Bills signed Couch to the active roster Tuesday.,CB
 4242433,Joshua Palmer,Buffalo Bills,Injured Reserve,2026-12-15T20:18Z,Hamstring,Not Specified,Right,2026-12-25,IR,"Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports.",WR
@@ -324,7 +324,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432577,C.J. Stroud,Houston Texans,Active,2026-12-14T00:01Z,,,,,,Stroud completed 32 of 50 targets for 254 yards and one touchdown with one interception in Sunday's 22-19 overtime loss to the Commanders. He added 11 rushing yards on two carries.,QB
 4258173,Nico Collins,Houston Texans,Active,2026-12-13T23:56Z,,,,,,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.,WR
 4372716,Nikko Remigio,Houston Texans,Active,2026-12-11T23:19Z,,,,,,Remigio (concussion) does not carry an injury designation into Sunday's game against Washington.,WR
-4682909,Justin Walley,Indianapolis Colts,Questionable,2026-12-19T00:48Z,Hip,,,2026-12-20,QUESTIONABLE,Walley (hip) is listed as questionable for Sunday's game against Tennessee.,CB
+4240896,Micheal Clemons,Indianapolis Colts,Active,2026-12-19T17:07Z,,,,,,,DE
+4682909,Justin Walley,Indianapolis Colts,Active,2026-12-19T17:07Z,,,,,,,CB
 4695991,Johnathan Edwards,Indianapolis Colts,Questionable,2026-12-18T23:43Z,Illness,,,2026-12-20,QUESTIONABLE,questionable,CB
 3843843,Arden Key,Indianapolis Colts,Out,2026-12-18T22:34Z,Ankle,Not Specified,Not Specified,2026-12-26,OUT,Key (ankle) has been ruled out for Sunday's game against Tennessee.,DE
 4722908,Drew Ogletree,Indianapolis Colts,Out,2026-12-18T22:28Z,Knee,Not Specified,Not Specified,2026-12-26,OUT,Ogletree (knee) has been ruled out for Sunday's game against the Titans.,TE
@@ -347,7 +348,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429084,Anthony Richardson Sr.,Indianapolis Colts,Active,2026-12-13T21:33Z,,,,,,Richardson completed 19 of 31 passes for 210 yards and three touchdowns in Sunday's 27-0 win over the Eagles. He added 61 rushing yards on nine carries.,QB
 4242335,Jonathan Taylor,Indianapolis Colts,Active,2026-12-13T21:26Z,,,,,,Taylor carried the ball 31 times for 107 yards and caught all four of his targets for 28 yards and a touchdown in Sunday's 27-0 win over the Eagles.,RB
 4039034,Shane Buechele,Indianapolis Colts,Active,2026-12-13T17:43Z,,,,,,Buechele (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles.,QB
-4240896,Micheal Clemons,Indianapolis Colts,Injured Reserve,2026-12-13T00:22Z,Toe,Not Specified,Not Specified,2026-12-20,IR-R,The Colts have downgraded Clemons (toe) to out ahead of Sunday's game in Philadelphia.,DE
 4892240,Jalen Travis,Indianapolis Colts,Active,2026-12-10T02:04Z,,,,,,Travis (knee) was a full participant in Wednesday's practice.,OT
 4432620,Parker Washington,Jacksonville Jaguars,Active,2026-12-18T21:14Z,,,,,,Washington (shoulder) was a full participant on Friday's injury report and doesn't have an injury designation for Sunday's game against the Texans.,WR
 3916433,Jakobi Meyers,Jacksonville Jaguars,Active,2026-12-18T21:02Z,,,,,,"With Trevor Lawrence (concussion) ruled out this week, Meyers and Parker Washington will catch passes from backup quarterback Quinn Ewers against the Texans.",WR
@@ -524,10 +524,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360569,Jordan Mason,Minnesota Vikings,Active,2026-12-11T04:37Z,,,,,,Mason rushed 12 times for 38 yards and a touchdown and brought in his only target for two yards in the Vikings' 10-9 win over the Patriots on Thursday.,RB
 4262921,Justin Jefferson,Minnesota Vikings,Active,2026-12-11T04:31Z,,,,,,Jefferson brought in seven of 14 targets for 83 yards in the Vikings' 10-9 win over the Patriots on Thursday.,WR
 4690210,Joe Huber,Minnesota Vikings,Active,2026-12-09T00:13Z,,,,,,,G
+4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-19T16:59Z,Chest,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports.",QB
 4241720,Marcus Jones,New England Patriots,Active,2026-12-19T01:16Z,,,,,,Jones (chest) was not listed on the Patriots' injury report Friday.,CB
 4427095,DeMario Douglas,New England Patriots,Questionable,2026-12-18T21:41Z,Ankle,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,Douglas (ankle) remained limited in Friday's practice.,WR
 4240042,Cory Durden,New England Patriots,Active,2026-12-18T21:41Z,,,,,,,DT
-4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-18T21:35Z,Chest,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site.",QB
 4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-18T21:33Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site.",RB
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-18T21:32Z,Illness,Not Specified,Not Specified,2026-12-21,IR-R,Henderson (illness) was listed as a limited participant on Friday's injury report.,RB
 3055886,Matt Pryor,New England Patriots,Questionable,2026-12-17T21:40Z,Thumb,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,OT
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4245273,Christian Elliss,New England Patriots,Active,2026-12-12T02:33Z,,,,,,"Elliss recorded nine tackles (five solo), including one tackle for loss, in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 3129446,Robert Spillane,New England Patriots,Active,2026-12-12T02:31Z,,,,,,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 4686772,Christian Gonzalez,New England Patriots,Active,2026-12-12T02:26Z,,,,,,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-19T16:01Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-19T17:09Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4685260,Kelvin Banks Jr.,New Orleans Saints,Active,2026-12-19T02:12Z,,,,,,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.,OT
 4429568,Martin Emerson Jr.,New Orleans Saints,Out,2026-12-19T00:31Z,Shin,Not Specified,Not Specified,2026-12-27,OUT,Emerson (shin) is officially listed as out for Sunday's game at Tampa Bay.,CB
 4241993,Pete Werner,New Orleans Saints,Out,2026-12-19T00:27Z,Hamstring,Not Specified,Not Specified,2026-12-27,OUT,Werner (hamstring) is officially listed as out for Sunday's game at Tampa Bay.,LB
