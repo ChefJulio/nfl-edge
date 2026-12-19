@@ -249,11 +249,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432208,Caleb Lohner,Denver Broncos,Injured Reserve,2026-12-10T00:06Z,Foot,Surgery,Not Specified,2027-02-15,IR,"The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports.",TE
 4362748,Tyler Badie,Denver Broncos,Active,2026-12-09T02:18Z,,,,,,Badie turned eight carries into 24 yards and recorded one solo tackle on special teams during the Broncos' 41-10 win over the Dolphins on Sunday.,RB
 3892775,Jarrett Stidham,Denver Broncos,Active,2026-12-08T17:10Z,,,,,,Stidham completed one of two pass attempts for 14 yards and carried twice for minus-2 yards in Sunday's 41-10 win over the Dolphins.,QB
+2580216,DeAndre Carter,Detroit Lions,Out,2026-12-19T23:16Z,Abdomen,Not Specified,Not Specified,2026-12-28,OUT,Carter (abdomen) has been downgraded to out for Sunday's Week 15 clash versus the Vikings.,WR
 5209589,Giovanni Manu,Detroit Lions,Out,2026-12-19T02:42Z,Knee,Surgery,Not Specified,2026-12-28,NFI-R,"Manu (knee) is officially listed as out for Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports.",OT
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Questionable,2026-12-19T02:39Z,Shoulder,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Rakestraw (shoulder) is officially listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",CB
 4361861,Tyler Lacy,Detroit Lions,Out,2026-12-19T02:33Z,Shoulder,Not Specified,Not Specified,2026-12-28,OUT,"Lacy (shoulder) is officially listed as out for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",DT
 4569323,Thomas Harper,Detroit Lions,Injured Reserve,2026-12-19T00:53Z,Ankle,Not Specified,Not Specified,2026-12-28,IR-R,"Harper (ankle) has been ruled out for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",S
-2580216,DeAndre Carter,Detroit Lions,Out,2026-12-19T00:50Z,Abdomen,Not Specified,Not Specified,2026-12-28,OUT,"Carter (abdomen) is listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",WR
 4432545,Jabari Small,Detroit Lions,Active,2026-12-18T22:39Z,,,,,,"The Lions are expected to elevate Small from the practice squad to the active roster ahead of Sunday's game against the Vikings due to the absences of both Isiah Pacheco (ankle) and Sione Vaki (concussion), Jeremy Reisman of PrideofDetroit.com reports.",RB
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-18T21:09Z,,,,,,"With Sione Vaki (concussion) and Isiah Pacheco (ankle) ruled out for Sunday night's game against the Vikings, Saylors is projected to handle RB2 duties behind Jahmyr Gibbs, Jeremy Reisman of Pride of Detroit reports.",RB
 4912274,Sione Vaki,Detroit Lions,Out,2026-12-18T20:54Z,Concussion,Concussion,Not Specified,2026-12-28,OUT,"Vaki (concussion) and Isiah Pacheco (ankle) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports.",RB
@@ -624,6 +624,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4905597,Anez Cooper,New York Jets,Injured Reserve,2026-12-13T00:41Z,Shoulder,Not Specified,Not Specified,2026-12-27,IR-R,The Jets didn't activate Cooper (shoulder) from injured reserve Saturday.,G
 4685248,David Bailey,New York Jets,Active,2026-12-10T00:47Z,,,,,,Bailey (knee) was not listed on the Jets' injury report Wednesday.,LB
 4002046,David Onyemata,New York Jets,Active,2026-12-08T19:26Z,,,,,,"The Jets activated Onyemata (abdomen) off injured reserve Tuesday, Amanda Vogt of the Jets' official site reports.",DT
+3929630,Saquon Barkley,Philadelphia Eagles,Out,2026-12-19T23:35Z,Shoulder,Stinger,Not Specified,2026-12-24,OUT,Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks.,RB
 4426331,Nolan Smith Jr.,Philadelphia Eagles,Questionable,2026-12-19T22:47Z,Elbow,Not Specified,Not Specified,2026-12-19,QUESTIONABLE,Smith (elbow) is questionable to return to Saturday's matchup against Seattle.,LB
 4567802,Drew Kendall,Philadelphia Eagles,Active,2026-12-19T20:43Z,,,,,,Kendall (knee/heel) is active for Saturday's game against the Seahawks.,C
 2971027,Jonathan Jones,Philadelphia Eagles,Active,2026-12-19T20:39Z,,,,,,Jones (ankle) is active for Saturday's game against Seattle.,CB
@@ -648,7 +649,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360698,Joe Milton III,Philadelphia Eagles,Active,2026-12-15T17:44Z,,,,,,"Head coach Nick Sirianni said Tuesday that Milton remains the Eagles' starting quarterback heading into a Week 15 matchup with the Seahawks,  Dave Zangaro of NBC Sports Philadelphia reports.",QB
 4431574,Eli Stowers,Philadelphia Eagles,Active,2026-12-15T04:00Z,,,,,,Stowers failed to bring either of his two targets in the Eagles' 27-0 loss to the Colts on Sunday.,TE
 4431545,Will Shipley,Philadelphia Eagles,Active,2026-12-15T03:30Z,,,,,,Shipley returned two kicks for 40 yards and logged one tackle in the Eagles' 27-0 loss to the Colts on Sunday.,RB
-3050478,Jake Elliott,Philadelphia Eagles,Active,2026-12-15T02:21Z,,,,,,Elliott did not attempt a kick during Sunday's 27-0 loss to the Colts.,PK
 3123052,Michael Badgley,Pittsburgh Steelers,Active,2026-12-19T20:51Z,,,,,,"The Steelers elevated Badgley from the practice squad to the active roster Saturday, Teresa Varley of the team's official site reports.",PK
 4431590,Jack Sawyer,Pittsburgh Steelers,Out,2026-12-19T02:17Z,Knee,Not Specified,Not Specified,2026-12-27,OUT,"Sawyer (knee) is officially listed as out for Sunday's game versus Baltimore, Brooke Pryor of ESPN.com reports.",LB
 4608004,Donte Kent,Pittsburgh Steelers,Out,2026-12-19T02:17Z,Knee - ACL,Surgery,Not Specified,2026-12-27,PUP-R,"Kent (knee) has been ruled out for Sunday's game against the Ravens, Brooke Pryor of ESPN.com reports.",CB
@@ -699,6 +699,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 16731,Brandin Cooks,San Francisco 49ers,Out,2026-12-17T23:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,"Cooks (coach's decision) is listed as inactive Thursday at the Chargers, Brooke Evans of the 49ers' official site reports.",WR
 4430431,Kurtis Rourke,San Francisco 49ers,Out,2026-12-17T23:49Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,QB
 4039029,Khalid Kareem,San Francisco 49ers,Out,2026-12-17T23:49Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,DE
+4372020,Josh Jobe,Seattle Seahawks,Questionable,2026-12-19T23:33Z,Knee,,,2026-12-25,QUESTIONABLE,"Jobe is dealing with a knee issue and is questionable to return to Saturday's Week 15 game against Philadelphia, John Boyle of the Seahawks' official site reports.",CB
 3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-19T20:47Z,,,,,,Reed (toe) is active for Saturday's game against Philadelphia.,DT
 3059989,Nick Mullens,Seattle Seahawks,Out,2026-12-19T20:45Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Eagles on Saturday.,QB
 4567222,Nehemiah Pritchett,Seattle Seahawks,Out,2026-12-19T20:38Z,Hamstring,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,CB
@@ -723,8 +724,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3929851,Michael Dickson,Seattle Seahawks,Active,2026-12-13T20:03Z,,,,,,,P
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-12-12T00:27Z,,,,,,"Jones (knee) does not have an injury designation for Sunday's game against the Giants, John Boyle of the Seahawks' official site reports.",LB
 4364623,Patrick O'Connell,Seattle Seahawks,Active,2026-12-10T23:53Z,,,,,,,LB
-4429211,Anthony Bradford,Seattle Seahawks,Injured Reserve,2026-12-10T01:48Z,Knee,Surgery,Not Specified,2027-02-15,IR,"The Seahawks placed Bradford (knee) on injured reserve Wednesday, John Boyle of the team's official site reports.",G
-4596448,Bucky Irving,Tampa Bay Buccaneers,Out,2026-12-19T22:39Z,Ankle,Not Specified,Right,2026-12-27,OUT,"Irving (ankle/personal) has returned to the Buccaneers' facility, Jay Glazer of Fox Sports reports.",RB
+4596448,Bucky Irving,Tampa Bay Buccaneers,Out,2026-12-19T23:14Z,Ankle,Not Specified,Right,2026-12-27,OUT,"Mike Garafolo of NFL Network reported Saturday that there has been ""positive communication"" between Irving (ankle/personal) and the Buccaneers ""over the last day or so.""",RB
 3915777,Justin Skule,Tampa Bay Buccaneers,Out,2026-12-19T02:09Z,Calf,Not Specified,Not Specified,2026-12-27,OUT,Skule (calf) is officially listed as out for Sunday's game versus New Orleans.,OT
 3043107,Alex Anzalone,Tampa Bay Buccaneers,Questionable,2026-12-19T00:21Z,Ankle,Soreness,Not Specified,2026-12-20,QUESTIONABLE,Anzalone (ankle) is questionable for Sunday's game against the Saints.,LB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Out,2026-12-19T00:18Z,Ankle,Not Specified,Not Specified,2026-12-27,OUT,Winfield (ankle) has been ruled out for Sunday's game against New Orleans.,S
