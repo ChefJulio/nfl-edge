@@ -325,11 +325,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4258173,Nico Collins,Houston Texans,Active,2026-12-13T23:56Z,,,,,,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.,WR
 4372716,Nikko Remigio,Houston Texans,Active,2026-12-11T23:19Z,,,,,,Remigio (concussion) does not carry an injury designation into Sunday's game against Washington.,WR
 4240896,Micheal Clemons,Indianapolis Colts,Active,2026-12-19T17:07Z,,,,,,,DE
-4682909,Justin Walley,Indianapolis Colts,Active,2026-12-19T17:07Z,,,,,,,CB
+4571557,Spencer Shrader,Indianapolis Colts,Active,2026-12-19T17:05Z,,,,,,"The Colts signed Shrader to a contract extension Saturday, JJ Stankevitz of the team's official site reports.",PK
+4682909,Justin Walley,Indianapolis Colts,Active,2026-12-19T00:48Z,,,,,,Walley (hip) is listed as questionable for Sunday's game against Tennessee.,CB
 4695991,Johnathan Edwards,Indianapolis Colts,Questionable,2026-12-18T23:43Z,Illness,,,2026-12-20,QUESTIONABLE,questionable,CB
 3843843,Arden Key,Indianapolis Colts,Out,2026-12-18T22:34Z,Ankle,Not Specified,Not Specified,2026-12-26,OUT,Key (ankle) has been ruled out for Sunday's game against Tennessee.,DE
 4722908,Drew Ogletree,Indianapolis Colts,Out,2026-12-18T22:28Z,Knee,Not Specified,Not Specified,2026-12-26,OUT,Ogletree (knee) has been ruled out for Sunday's game against the Titans.,TE
-4362523,Will Mallory,Indianapolis Colts,Out,2026-12-18T22:23Z,Hamstring,Not Specified,Not Specified,2026-12-26,OUT,Mallory (hamstring) has been ruled out for Sunday's game against the Titans.,TE
+4362523,Will Mallory,Indianapolis Colts,Injured Reserve,2026-12-18T22:23Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,Mallory (hamstring) has been ruled out for Sunday's game against the Titans.,TE
 4686468,Seth McGowan,Indianapolis Colts,Active,2026-12-18T20:39Z,,,,,,McGowan (hamstring) doesn't have an injury designation for Sunday's game against the Titans.,RB
 4061956,Ashton Dulin,Indianapolis Colts,Active,2026-12-17T20:59Z,,,,,,Dulin (toe) was a full participant at Thursday's practice.,WR
 4040774,Harrison Bryant,Indianapolis Colts,Active,2026-12-17T00:19Z,,,,,,Indianapolis signed Bryant to its 53-man roster Wednesday.,TE
@@ -337,7 +338,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-12-16T17:00Z,Heel,Not Specified,Left,2027-01-03,IR,"Colts head coach Shane Steichen said Wednesday that Pierce (heel) is not in line to practice this week, Kevin Bowen of 107.5 The Fan Indianapolis reports.",WR
 4683151,Deion Burks,Indianapolis Colts,Active,2026-12-16T02:59Z,,,,,,Burks caught his lone target for 13 yards in Sunday's 27-0 win over the Eagles.,WR
 4874509,DJ Giddens,Indianapolis Colts,Active,2026-12-16T02:56Z,,,,,,Giddens rushed three times for three yards and caught one pass for five yards on one target in Sunday's 27-0 win over the Eagles.,RB
-4571557,Spencer Shrader,Indianapolis Colts,Active,2026-12-15T01:51Z,,,,,,Shrader went 2-for-4 on field-goal tries and made all three of his PATs during Sunday's 27-0 win over the Eagles.,PK
 5153072,Kapena Gushiken,Indianapolis Colts,Active,2026-12-14T16:36Z,,,,,,,CB
 4570577,Wanya Morris,Indianapolis Colts,Active,2026-12-14T16:36Z,,,,,,,OT
 4696488,Easton Kilty,Indianapolis Colts,Active,2026-12-14T16:36Z,,,,,,,G
@@ -349,6 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242335,Jonathan Taylor,Indianapolis Colts,Active,2026-12-13T21:26Z,,,,,,Taylor carried the ball 31 times for 107 yards and caught all four of his targets for 28 yards and a touchdown in Sunday's 27-0 win over the Eagles.,RB
 4039034,Shane Buechele,Indianapolis Colts,Active,2026-12-13T17:43Z,,,,,,Buechele (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles.,QB
 4892240,Jalen Travis,Indianapolis Colts,Active,2026-12-10T02:04Z,,,,,,Travis (knee) was a full participant in Wednesday's practice.,OT
+4360310,Trevor Lawrence,Jacksonville Jaguars,Out,2026-12-19T17:17Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,"The Jaguars are ""hopeful"" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the Cowboys on Sunday, Dec. 27, Jeremy Fowler of ESPN.com reports.",QB
 4432620,Parker Washington,Jacksonville Jaguars,Active,2026-12-18T21:14Z,,,,,,Washington (shoulder) was a full participant on Friday's injury report and doesn't have an injury designation for Sunday's game against the Texans.,WR
 3916433,Jakobi Meyers,Jacksonville Jaguars,Active,2026-12-18T21:02Z,,,,,,"With Trevor Lawrence (concussion) ruled out this week, Meyers and Parker Washington will catch passes from backup quarterback Quinn Ewers against the Texans.",WR
 4882093,Bhayshul Tuten,Jacksonville Jaguars,Active,2026-12-18T21:01Z,,,,,,Tuten (ankle/foot) doesn't carry an injury designation ahead of Sunday's game against the Texans.,RB
@@ -357,7 +358,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429168,Antonio Johnson,Jacksonville Jaguars,Active,2026-12-18T20:50Z,,,,,,,S
 4576129,Jalen McLeod,Jacksonville Jaguars,Out,2026-12-18T20:49Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,out,LB
 4889929,Quinn Ewers,Jacksonville Jaguars,Active,2026-12-18T15:59Z,,,,,,"Ewers will start Sunday's game against the Texans, Michael DiRocco of ESPN.com reports.",QB
-4360310,Trevor Lawrence,Jacksonville Jaguars,Out,2026-12-18T15:42Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,"According to head coach Liam Coen, Lawrence (concussion) will be ruled out for Sunday's game against the Texans, Ryan O'Halloran of The Florida Times-Union reports.",QB
 4432773,Brian Thomas Jr.,Jacksonville Jaguars,Active,2026-12-17T20:48Z,,,,,,"Thomas' role in the offense could shrink further with Parker Washington (shoulder) due to return, John Shipley of SI.com reports.",WR
 4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Active,2026-12-17T20:41Z,,,,,,John Shipley of SI.com believes Rodriguez will continue to occupy a diminished role over the final few weeks of the regular season.,RB
 4917427,Tanner Koziol,Jacksonville Jaguars,Active,2026-12-16T04:00Z,,,,,,Koziol didn't record any stats during Monday night's 27-9 win over Pittsburgh.,TE
@@ -474,6 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Active,2026-12-11T22:41Z,,,,,,,CB
 3052180,Coleman Shelton,Los Angeles Rams,Active,2026-12-11T02:21Z,,,,,,"Shelton (hamstring) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",C
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-11T01:41Z,,,,,,"Curl (toe) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",S
+4242512,Malik Willis,Miami Dolphins,Injured Reserve,2026-12-19T18:05Z,Groin,Not Specified,Not Specified,2026-12-20,IR-R,"Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports.",QB
 4880236,Will Kacmarek,Miami Dolphins,Active,2026-12-19T01:10Z,,,,,,"Kacmarek (ankle) does not have an injury designation for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports.",TE
 4431664,Dante Trader Jr.,Miami Dolphins,Doubtful,2026-12-19T01:08Z,Groin,Not Specified,Not Specified,2026-12-20,DOUBTFUL,"Trade (groin) is listed as doubtful for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports.",S
 4869645,Caleb Douglas,Miami Dolphins,Active,2026-12-19T00:05Z,,,,,,Douglas (quadriceps) does not have an injury designation for Sunday's game against the Packers.,WR
@@ -481,7 +482,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4367209,Greg Dulcich,Miami Dolphins,Active,2026-12-18T21:22Z,,,,,,"Dulcich (ankle) doesn't have an injury designation for Sunday's game at Green Bay, David Furones of the South Florida Sun Sentinel reports.",TE
 3932335,Zayne Anderson,Miami Dolphins,Questionable,2026-12-18T21:19Z,Neck,,,2026-12-20,QUESTIONABLE,questionable,S
 4711533,Ollie Gordon II,Miami Dolphins,Questionable,2026-12-18T21:17Z,Ankle,Soreness,Left,2026-12-20,QUESTIONABLE,"Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.",RB
-4242512,Malik Willis,Miami Dolphins,Injured Reserve,2026-12-18T21:16Z,Groin,Not Specified,Not Specified,2026-12-20,IR-R,"Willis (groin) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.",QB
 4046528,Josh Uche,Miami Dolphins,Active,2026-12-17T22:21Z,,,,,,"Uche (hand) was a full participant in Thursday's practice, C. Isaiah Smalls II of the Miami Herald reports.",LB
 4431586,Chop Robinson,Miami Dolphins,Active,2026-12-17T21:44Z,,,,,,,LB
 4567225,Jaylin Simpson,Miami Dolphins,Active,2026-12-17T18:57Z,,,,,,Simpson (illness) is not on the injury report headed into Sunday's game against the Packers.,S
