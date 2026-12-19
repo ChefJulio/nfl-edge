@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4240619,Zachary Carter,Arizona Cardinals,Active,2026-12-03T02:43Z,,,,,,"The Cardinals activated Carter (knee) from injured reserve Wednesday, Tyler Drake of ArizonaSports.com reports.",DT
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-02T02:58Z,,,,,,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.,S
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-01T21:22Z,,,,,,The Cardinals signed Williams on Tuesday.,WR
+4241474,Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,2026-12-19T19:29Z,Hamstring,Not Specified,Not Specified,2026-12-20,IR-R,"The Commanders are expected to activate Robinson (hamstring) from injured reserve, which will make him available to play Sunday against the Commanders, Ian Rapoport of NFL Network reports.",RB
 4431194,Billy Bowman Jr.,Atlanta Falcons,Out,2026-12-19T01:53Z,Hamstring,Not Specified,Not Specified,2026-12-27,OUT,"Bowman (hamstring) is officially listed as out for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports.",CB
 4376288,LaCale London,Atlanta Falcons,Questionable,2026-12-18T23:00Z,Hip,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"London (hip) is questionable for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports.",DE
 4567111,DeMarcco Hellams,Atlanta Falcons,Questionable,2026-12-18T22:55Z,Foot,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Hellams (foot) is questionable for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports.",S
@@ -35,7 +36,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360386,Sydney Brown,Atlanta Falcons,Active,2026-12-18T18:52Z,,,,,,,S
 4427090,Brandon Dorlus,Atlanta Falcons,Active,2026-12-18T18:50Z,,,,,,,DT
 4429014,Gervon Dexter Sr.,Atlanta Falcons,Active,2026-12-18T18:50Z,,,,,,,DT
-4241474,Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,2026-12-18T18:34Z,Hamstring,Not Specified,Not Specified,2026-12-20,IR-R,"Robinson (hamstring) is listed as questionable for Sunday's game in Washington, but he remains on injured reserve for the time being, Marc Raimondi of ESPN.com reports.",RB
 4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-12-18T18:27Z,,,,,,"Pitts (foot) doesn't have a designation for Sunday's game at Washington, Marc Raimondi of ESPN.com reports.",TE
 3128303,Josh Woods,Atlanta Falcons,Questionable,2026-12-17T20:18Z,Back,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,LB
 4685590,Cameron Williams,Atlanta Falcons,Active,2026-12-17T01:49Z,,,,,,"Williams (illness) was not listed on the Falcons' official injury report Wednesday, Will McFadden of the team's official site reports.",OT
@@ -254,7 +254,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Questionable,2026-12-19T02:39Z,Shoulder,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Rakestraw (shoulder) is officially listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",CB
 4361861,Tyler Lacy,Detroit Lions,Out,2026-12-19T02:33Z,Shoulder,Not Specified,Not Specified,2026-12-28,OUT,"Lacy (shoulder) is officially listed as out for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",DT
 4569323,Thomas Harper,Detroit Lions,Injured Reserve,2026-12-19T00:53Z,Ankle,Not Specified,Not Specified,2026-12-28,IR-R,"Harper (ankle) has been ruled out for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",S
-2580216,DeAndre Carter,Detroit Lions,Questionable,2026-12-19T00:50Z,Abdomen,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Carter (abdomen) is listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",WR
+2580216,DeAndre Carter,Detroit Lions,Out,2026-12-19T00:50Z,Abdomen,Not Specified,Not Specified,2026-12-28,OUT,"Carter (abdomen) is listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",WR
 4432545,Jabari Small,Detroit Lions,Active,2026-12-18T22:39Z,,,,,,"The Lions are expected to elevate Small from the practice squad to the active roster ahead of Sunday's game against the Vikings due to the absences of both Isiah Pacheco (ankle) and Sione Vaki (concussion), Jeremy Reisman of PrideofDetroit.com reports.",RB
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-18T21:09Z,,,,,,"With Sione Vaki (concussion) and Isiah Pacheco (ankle) ruled out for Sunday night's game against the Vikings, Saylors is projected to handle RB2 duties behind Jahmyr Gibbs, Jeremy Reisman of Pride of Detroit reports.",RB
 4912274,Sione Vaki,Detroit Lions,Out,2026-12-18T20:54Z,Concussion,Concussion,Not Specified,2026-12-28,OUT,"Vaki (concussion) and Isiah Pacheco (ankle) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports.",RB
@@ -524,12 +524,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360569,Jordan Mason,Minnesota Vikings,Active,2026-12-11T04:37Z,,,,,,Mason rushed 12 times for 38 yards and a touchdown and brought in his only target for two yards in the Vikings' 10-9 win over the Patriots on Thursday.,RB
 4262921,Justin Jefferson,Minnesota Vikings,Active,2026-12-11T04:31Z,,,,,,Jefferson brought in seven of 14 targets for 83 yards in the Vikings' 10-9 win over the Patriots on Thursday.,WR
 4690210,Joe Huber,Minnesota Vikings,Active,2026-12-09T00:13Z,,,,,,,G
+4569173,Rhamondre Stevenson,New England Patriots,Active,2026-12-19T20:06Z,,,,,,"Stevenson (knee) was a full participant in Saturday's practice and does not have an injury designation for Monday's game against Kansas City, Matt McMullen of the Chiefs&#39; official site reports.",RB
 4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-19T18:15Z,Chest,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports.",QB
 4921438,Caleb Lomu,New England Patriots,Out,2026-12-19T18:13Z,Knee,Not Specified,Not Specified,2026-12-27,OUT,out,OT
 4241720,Marcus Jones,New England Patriots,Active,2026-12-19T01:16Z,,,,,,Jones (chest) was not listed on the Patriots' injury report Friday.,CB
 4427095,DeMario Douglas,New England Patriots,Questionable,2026-12-18T21:41Z,Ankle,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,Douglas (ankle) remained limited in Friday's practice.,WR
 4240042,Cory Durden,New England Patriots,Active,2026-12-18T21:41Z,,,,,,,DT
-4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-18T21:33Z,Knee,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site.",RB
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-18T21:32Z,Illness,Not Specified,Not Specified,2026-12-21,IR-R,Henderson (illness) was listed as a limited participant on Friday's injury report.,RB
 3055886,Matt Pryor,New England Patriots,Questionable,2026-12-17T21:40Z,Thumb,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,OT
 4428072,Darius Muasau,New England Patriots,Questionable,2026-12-17T21:40Z,Shoulder,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,questionable,LB
@@ -599,10 +599,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4689114,Jaxson Dart,New York Giants,Injured Reserve,2026-12-11T22:03Z,Knee - Meniscus,Surgery,Left,2027-02-15,IR,"Giants head coach John Harbaugh said Friday that it would ""be a stretch"" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.",QB
 4371961,Micah McFadden,New York Giants,Active,2026-12-10T02:40Z,,,,,,McFadden recorded nine total tackles (four solo) during Sunday's 33-23 loss to San Francisco.,LB
 4950400,Arvell Reese,New York Giants,Active,2026-12-10T02:32Z,,,,,,Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers.,LB
+4373656,Max Mitchell,New York Jets,Questionable,2026-12-19T19:49Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,OT
 4692555,Tyler Baron,New York Jets,Out,2026-12-19T02:26Z,Knee,Not Specified,Not Specified,2026-12-27,PUP-R,Baron (knee) has been ruled out for Sunday's game against the Cardinals.,DE
 3117255,Harrison Phillips,New York Jets,Active,2026-12-18T20:40Z,,,,,,,DT
 4597500,Adonai Mitchell,New York Jets,Active,2026-12-17T22:33Z,,,,,,Mitchell (hip) was a full participant in Thursday's practice.,WR
-4373656,Max Mitchell,New York Jets,Injured Reserve,2026-12-17T01:39Z,Concussion,Concussion,Not Specified,2026-12-20,IR-R,The Jets designated Mitchell (concussion) to return from injured reserve Wednesday.,OT
 4682509,Malik McClain,New York Jets,Active,2026-12-16T14:55Z,,,,,,McClain played all 29 of his snaps on special teams in Sunday's 24-22 loss to the Broncos.,WR
 4695404,Isaiah Davis,New York Jets,Active,2026-12-16T02:47Z,,,,,,Davis didn't play any offensive snaps in Sunday's 24-22 loss to the Broncos.,RB
 4569371,Isaiah Williams,New York Jets,Active,2026-12-16T02:44Z,,,,,,Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.,WR
