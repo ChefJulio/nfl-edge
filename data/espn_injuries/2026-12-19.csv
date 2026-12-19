@@ -174,6 +174,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3125082,Dalton Risner,Cincinnati Bengals,Active,2026-12-03T03:03Z,,,,,,"Risner (knee) was a full participant at the Bengals' practice Wednesday, Zac Jackson of The Athletic reports.",G
 4240754,Boye Mafe,Cincinnati Bengals,Active,2026-12-02T15:45Z,,,,,,Mafe registered a pair of sacks among his three tackles in Sunday's 19-9 win over the Saints.,DE
 4247726,Bryan Cook,Cincinnati Bengals,Active,2026-12-02T03:39Z,,,,,,"Cook finished Sunday's 19-9 win over New Orleans with five tackles (three solo) and two defensed passes, including an interception.",S
+4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-19T19:07Z,Quadriceps,,Not Specified,2026-12-20,QUESTIONABLE,Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants.,WR
 4600415,Mike Hall Jr.,Cleveland Browns,Out,2026-12-19T01:59Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,"Hall (concussion) is out for Sunday's game against the Giants, Zac Jackson of The Athletic reports.",DT
 5083076,Harold Fannin Jr.,Cleveland Browns,Active,2026-12-18T21:36Z,,,,,,"Fannin (groin) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports.",TE
 3115485,Elgton Jenkins,Cleveland Browns,Active,2026-12-18T21:28Z,,,,,,,C
@@ -181,7 +182,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3040471,Maliek Collins,Cleveland Browns,Active,2026-12-18T21:28Z,,,,,,,DT
 5081397,Dylan Sampson,Cleveland Browns,Active,2026-12-18T19:04Z,,,,,,"With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giants, Sampson is again in line for an expanded role, Mary Kay Cabot of The Cleveland Plain Dealer reports.",RB
 4601080,Raheim Sanders,Cleveland Browns,Active,2026-12-18T18:58Z,,,,,,"With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giants, Sanders is again expected to handle lead-back duties for Cleveland, Mary Kay Cabot of The Cleveland Plain Dealer reports.",RB
-4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-18T18:25Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,"Boston (concussion/quadriceps) is listed as questionable for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports.",WR
 4685702,Quinshon Judkins,Cleveland Browns,Out,2026-12-18T17:14Z,Concussion,Concussion,Not Specified,2026-12-27,OUT,"Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports.",RB
 4578085,Jared Verse,Cleveland Browns,Active,2026-12-17T21:57Z,,,,,,,DE
 4427963,Isaiah McGuire,Cleveland Browns,Active,2026-12-17T21:57Z,,,,,,,DE
@@ -374,10 +374,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4879194,Josh Cameron,Jacksonville Jaguars,Active,2026-12-15T05:36Z,,,,,,Cameron brought in five of six targets for 49 yards in the Jaguars' 27-9 win over the Steelers on Monday night.,WR
 4241985,J.K. Dobbins,Jacksonville Jaguars,Active,2026-12-15T05:18Z,,,,,,Dobbins rushed nine times for 47 yards and a touchdown in the Jaguars' 27-9 win over the Steelers on Monday night.,RB
 4683347,Caleb Ransaw,Jacksonville Jaguars,Active,2026-12-14T20:55Z,,,,,,Ransaw (concussion) wasn't listed on Saturday's injury report and has no designation for Monday's game against the Steelers.,S
+3139477,Patrick Mahomes,Kansas City Chiefs,Active,2026-12-19T19:16Z,,,,,,"Head coach Andy Reid said Saturday that Mahomes (knee/hamstring) ""will be able to do everything"" against the Patriots on Monday, Sam McDowell of The Kansas City Star reports.",QB
+4431561,Bryson Eason,Kansas City Chiefs,Questionable,2026-12-19T19:12Z,Illness,,,2026-12-21,QUESTIONABLE,questionable,DT
 4043041,Jaylon Moore,Kansas City Chiefs,Questionable,2026-12-18T23:57Z,Ankle,,,2026-12-21,QUESTIONABLE,questionable,OT
 4685489,Jaydn Ott,Kansas City Chiefs,Questionable,2026-12-18T23:08Z,Illness,,,2026-12-21,QUESTIONABLE,"Ott (illness) did not participate in Friday's practice, Matt Derrick of ChiefsDigest.com reports.",RB
 4602389,Jeffrey Bassa,Kansas City Chiefs,Questionable,2026-12-17T22:07Z,Ankle,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,Bassa (ankle) was limited in practice Thursday.,LB
-3139477,Patrick Mahomes,Kansas City Chiefs,Active,2026-12-17T21:35Z,,,,,,Mahomes (knee/hamstring) was listed as a full participant in Thursday's practice.,QB
 5278708,Melvin Smith Jr.,Kansas City Chiefs,Injured Reserve,2026-12-17T01:53Z,Hand,Not Specified,Not Specified,2027-01-16,IR,"The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports.",CB
 3055899,Harrison Butker,Kansas City Chiefs,Active,2026-12-16T23:05Z,,,,,,"Butker, a healthy scratch the past two weeks, is now joined by Justin Tucker on Kansas City's 53-man roster, Sam McDowell of The Kansas City Star reports.",PK
 15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-16T21:39Z,,,,,,"Tucker signed with Kansas City's active roster Wednesday, Mike Garafolo of NFL Network reports.",PK
@@ -386,7 +387,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4240472,Noah Gray,Kansas City Chiefs,Active,2026-12-15T02:35Z,,,,,,Gray caught both of his targets for 34 yards during Sunday's 30-20 loss to the Bengals.,TE
 4361340,Tyreke Smith,Kansas City Chiefs,Active,2026-12-14T16:37Z,,,,,,,DE
 4602984,Diego Pounds,Kansas City Chiefs,Active,2026-12-14T16:37Z,,,,,,,OT
-4431561,Bryson Eason,Kansas City Chiefs,Active,2026-12-14T16:37Z,,,,,,,DT
 4832955,Emmett Johnson,Kansas City Chiefs,Active,2026-12-14T03:54Z,,,,,,Johnson turned his lone carry into four yards and returned seven kickoffs for 188 yards during the Chiefs' 30-20 loss to the Bengals on Sunday.,RB
 4683062,Xavier Worthy,Kansas City Chiefs,Active,2026-12-14T03:03Z,,,,,,Worthy failed to catch either of his targets during Sunday's 30-20 loss to the Bengals.,WR
 4912218,Cyrus Allen,Kansas City Chiefs,Active,2026-12-14T02:05Z,,,,,,Allen caught one of three passes for a 38-yard touchdown during the Chiefs' 30-20 loss to the Bengals on Sunday.,WR
@@ -474,12 +474,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Active,2026-12-11T22:41Z,,,,,,,CB
 3052180,Coleman Shelton,Los Angeles Rams,Active,2026-12-11T02:21Z,,,,,,"Shelton (hamstring) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",C
 4242154,Kam Curl,Los Angeles Rams,Active,2026-12-11T01:41Z,,,,,,"Curl (toe) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",S
+4433971,Kyle McCord,Miami Dolphins,Active,2026-12-19T18:40Z,,,,,,"McCord will be the Dolphins' QB2 against the Packers on Sunday after Malik Willis (groin) was activated from injured reserve Saturday, Jeremy Fowler of ESPN.com reports.",QB
 4248425,Carlos Washington Jr.,Miami Dolphins,Active,2026-12-19T18:24Z,,,,,,The Dolphins signed Washington off the practice squad to the active roster Saturday.,RB
-4242512,Malik Willis,Miami Dolphins,Active,2026-12-19T18:20Z,,,,,,The Dolphins activated Willis (groin) from injured reserve Saturday.,QB
+4242512,Malik Willis,Miami Dolphins,Active,2026-12-19T18:05Z,,,,,,"Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports.",QB
 4880236,Will Kacmarek,Miami Dolphins,Active,2026-12-19T01:10Z,,,,,,"Kacmarek (ankle) does not have an injury designation for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports.",TE
 4431664,Dante Trader Jr.,Miami Dolphins,Doubtful,2026-12-19T01:08Z,Groin,Not Specified,Not Specified,2026-12-20,DOUBTFUL,"Trade (groin) is listed as doubtful for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports.",S
 4869645,Caleb Douglas,Miami Dolphins,Active,2026-12-19T00:05Z,,,,,,Douglas (quadriceps) does not have an injury designation for Sunday's game against the Packers.,WR
-4433971,Kyle McCord,Miami Dolphins,Active,2026-12-18T23:32Z,,,,,,"Dolphins head coach Jeff Hafley said Friday that Malik Willis (groin) would start at quarterback over McCord in Sunday's game against the Packers if the former is activated from injured reserve, Cameron Wolfe of NFL Network reports.",QB
 4367209,Greg Dulcich,Miami Dolphins,Active,2026-12-18T21:22Z,,,,,,"Dulcich (ankle) doesn't have an injury designation for Sunday's game at Green Bay, David Furones of the South Florida Sun Sentinel reports.",TE
 3932335,Zayne Anderson,Miami Dolphins,Questionable,2026-12-18T21:19Z,Neck,,,2026-12-20,QUESTIONABLE,questionable,S
 4711533,Ollie Gordon II,Miami Dolphins,Questionable,2026-12-18T21:17Z,Ankle,Soreness,Left,2026-12-20,QUESTIONABLE,"Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.",RB
@@ -549,7 +549,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4245273,Christian Elliss,New England Patriots,Active,2026-12-12T02:33Z,,,,,,"Elliss recorded nine tackles (five solo), including one tackle for loss, in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 3129446,Robert Spillane,New England Patriots,Active,2026-12-12T02:31Z,,,,,,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 4686772,Christian Gonzalez,New England Patriots,Active,2026-12-12T02:26Z,,,,,,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.,CB
-4426990,Jalen Moreno-Cropper,New Orleans Saints,Questionable,2026-12-19T18:21Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Active,2026-12-19T19:25Z,,,,,,,WR
 4685260,Kelvin Banks Jr.,New Orleans Saints,Active,2026-12-19T02:12Z,,,,,,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.,OT
 4429568,Martin Emerson Jr.,New Orleans Saints,Out,2026-12-19T00:31Z,Shin,Not Specified,Not Specified,2026-12-27,OUT,Emerson (shin) is officially listed as out for Sunday's game at Tampa Bay.,CB
 4241993,Pete Werner,New Orleans Saints,Out,2026-12-19T00:27Z,Hamstring,Not Specified,Not Specified,2026-12-27,OUT,Werner (hamstring) is officially listed as out for Sunday's game at Tampa Bay.,LB
