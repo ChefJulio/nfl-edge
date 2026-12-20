@@ -149,7 +149,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4258595,Cole Kmet,Chicago Bears,Injured Reserve,2026-12-16T01:39Z,Knee,Not Specified,Right,2027-02-15,IR,"Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports.",TE
 4240900,Buddy Johnson,Chicago Bears,Active,2026-12-16T01:38Z,,,,,,The Bears signed Johnson off the practice squad to the active roster Tuesday.,LB
 3948283,Stephen Carlson,Chicago Bears,Injured Reserve,2026-12-15T22:31Z,Knee - ACL,Surgery,Not Specified,2027-02-15,IR,"The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports.",TE
-4362238,Chase Brown,Cincinnati Bengals,Questionable,2026-12-20T21:05Z,Ankle,Not Specified,Left,2026-12-26,QUESTIONABLE,Brown is questionable to return to Sunday's game against the Panthers after sustaining a left ankle injury.,RB
+4362238,Chase Brown,Cincinnati Bengals,Questionable,2026-12-20T21:05Z,Ankle,Not Specified,Left,2026-12-26,QUESTIONABLE,Brown is questionable to return to Sunday's game against the Panthers after exiting in the fourth quarter due to a left ankle injury.,RB
 4567098,Jordan Battle,Cincinnati Bengals,Questionable,2026-12-20T21:03Z,Neck,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,Battle (neck) is questionable to return to Sunday's game against the Panthers.,S
 4570546,Swayze Bozeman,Cincinnati Bengals,Questionable,2026-12-20T20:43Z,Neck,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,Bozeman (neck) has been ruled out for the remainder of Sunday's game against the Panthers.,LB
 3116389,Samaje Perine,Cincinnati Bengals,Active,2026-12-20T16:42Z,,,,,,Perine (hip) is listed as active for Sunday's game against the Panthers.,RB
@@ -224,7 +224,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685120,T.J. Bass,Dallas Cowboys,Injured Reserve,2026-12-08T01:09Z,Knee,Surgery,Left,2027-01-16,IR,The Cowboys placed Bass (knee) on injured reserve Monday.,G
 4870960,LT Overton,Dallas Cowboys,Injured Reserve,2026-12-08T01:06Z,Shoulder,Not Specified,Not Specified,2027-01-10,IR,The Cowboys placed Overton (shoulder) on injured reserve Monday.,DT
 4685263,Tyler Booker,Dallas Cowboys,Active,2026-12-08T00:06Z,,,,,,"Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",G
-3052885,Mike McGlinchey,Denver Broncos,Questionable,2026-12-20T22:06Z,Ankle,,,2026-12-20,QUESTIONABLE,questionable,OT
+3052885,Mike McGlinchey,Denver Broncos,Questionable,2026-12-20T22:08Z,Ankle,,,2026-12-20,QUESTIONABLE,"McGlinchey (ankle) is questionable to return to Sunday's contest against the Raiders, Parker Gabriel of The Denver Post reports.",OT
 4039057,Lil'Jordan Humphrey,Denver Broncos,Out,2026-12-20T20:09Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,Humphrey (coach's decision) is inactive for Sunday's game against the Raiders.,WR
 4241820,Sam Ehlinger,Denver Broncos,Out,2026-12-20T20:06Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,Ehlinger (coach's decision) is inactive but will serve as the Broncos' emergency third quarterback against the Raiders on Sunday.,QB
 4039007,Taylor Rapp,Denver Broncos,Out,2026-12-20T19:58Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,S
@@ -274,9 +274,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4036507,Joe Bachie,Detroit Lions,Injured Reserve,2026-12-13T00:31Z,Knee,Not Specified,Not Specified,2027-01-10,IR,The Lions placed Bachie (knee) on injured reserve Saturday.,LB
 4373825,Penei Sewell,Detroit Lions,Injured Reserve,2026-12-12T23:12Z,Knee - MCL,Sprain,Right,2027-01-10,IR,The Lions placed Sewell (knee) on injured reserve Saturday.,OT
 14979,Bobby Wagner,Detroit Lions,Active,2026-12-11T18:53Z,,,,,,"Lions head coach Dan Campbell said Friday that Wagner will make his team debut Sunday against the Titans, Richard Silva of The Detroit News reports.",LB
+4036378,Jordan Love,Green Bay Packers,Active,2026-12-20T22:13Z,,,,,,Love completed 21 of 31 passes for 215 yards and two touchdowns in Sunday's 28-7 win over the Dolphins. He also rushed six times for 47 yards and a touchdown.,QB
 4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-20T21:53Z,Illness,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,Jacobs (illness) rushed 22 times for 82 yards and a touchdown while catching one of two targets for 23 yards in Sunday's 28-7 win over the Dolphins.,RB
 4248528,Christian Watson,Green Bay Packers,Active,2026-12-20T21:28Z,,,,,,Watson caught six of 11 targets for 56 yards and a touchdown in Sunday's 28-7 win over the Dolphins.,WR
-4036378,Jordan Love,Green Bay Packers,Active,2026-12-20T19:09Z,,,,,,"Love has returned to Sunday's game against the Dolphins, Matt Schneidman of The Athletic reports.",QB
 4429023,MarShawn Lloyd,Green Bay Packers,Out,2026-12-20T17:30Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,"Lloyd (coach's decision) is inactive Sunday versus the Dolphins, Mike Spofford of the Packers' official site reports.",RB
 4242390,Aaron Banks,Green Bay Packers,Out,2026-12-20T17:28Z,Elbow,Not Specified,Not Specified,2026-12-25,INACTIVE,"Banks (elbow/shoulder) is inactive for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports.",G
 4683308,Tanner Arkin,Green Bay Packers,Out,2026-12-20T17:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,"Arkin (coach's decision) is inactive for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports.",TE
