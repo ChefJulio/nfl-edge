@@ -49,6 +49,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-12-18T18:27Z,,,,,,"Pitts (foot) doesn't have a designation for Sunday's game at Washington, Marc Raimondi of ESPN.com reports.",TE
 4361409,Jahan Dotson,Atlanta Falcons,Active,2026-12-15T02:53Z,,,,,,Dotson caught one of his four targets for seven yards in Sunday's 27-13 loss to the Browns.,WR
 4372066,Jake Moody,Atlanta Falcons,Active,2026-12-15T02:25Z,,,,,,Moody missed his lone field-goal attempt and went 1-for-2 on extra-point tries during the Falcons' 27-13 loss to the Browns on Sunday.,PK
+3126356,Marlon Humphrey,Baltimore Ravens,Questionable,2026-12-20T20:11Z,Concussion,,,2026-12-20,QUESTIONABLE,questionable,CB
 4876132,Josh Cuevas,Baltimore Ravens,Active,2026-12-20T18:34Z,,,,,,"Cuevas (concussion) has returned to Sunday's game versus the Steelers, Jamison Hensley of ESPN.com reports.",TE
 4683188,Mike Green,Baltimore Ravens,Active,2026-12-20T16:44Z,,,,,,Green (foot) is active for Sunday's game against the Steelers.,LB
 4685526,Adam Randall,Baltimore Ravens,Out,2026-12-20T16:40Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Randall (coach's decision) is inactive for Sunday's game against the Steelers.,RB
@@ -73,7 +74,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432260,Matt Hibner,Baltimore Ravens,Active,2026-12-15T04:44Z,,,,,,Hibner notched two catches for 47 yards on three targets Sunday in a Week 14 loss to Tampa Bay.,TE
 4702918,Chandler Rivers,Baltimore Ravens,Active,2026-12-14T16:27Z,,,,,,,CB
 3116365,Mark Andrews,Baltimore Ravens,Active,2026-12-14T03:17Z,,,,,,Andrews caught both of his targets for 19 yards during Sunday's 33-32 loss to the Buccaneers.,TE
-4038441,Justice Hill,Baltimore Ravens,Active,2026-12-14T02:31Z,,,,,,Hill rushed four times for 84 yards and brought in all three targets for 15 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.,RB
 3930086,Dawson Knox,Buffalo Bills,Active,2026-12-20T16:23Z,,,,,,Knox failed to haul in his lone target during the Bills' 34-28 win over the Bears on Saturday.,TE
 3915411,Ty Johnson,Buffalo Bills,Active,2026-12-20T16:19Z,,,,,,Johnson brought in both of his targets for 24 yards during the Bills' 34-28 win over the Bears on Saturday.,RB
 3917232,Tyler Bass,Buffalo Bills,Active,2026-12-20T16:14Z,,,,,,Bass made both of his field-goal attempts and converted two of his three PATs in the Bills' 34-28 win over the Bears on Saturday.,PK
@@ -174,7 +174,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431519,Barrett Carter,Cincinnati Bengals,Active,2026-12-10T02:43Z,,,,,,"Carter logged seven tackles (two solo), including a tackle for loss, in the Bengals' 27-10 loss to the Browns on Sunday.",LB
 4429299,Tahj Brooks,Cincinnati Bengals,Active,2026-12-09T01:57Z,,,,,,Brooks finished with 18 yards from five carries in Sunday's 27-10 loss to Cleveland.,RB
 3125082,Dalton Risner,Cincinnati Bengals,Active,2026-12-03T03:03Z,,,,,,"Risner (knee) was a full participant at the Bengals' practice Wednesday, Zac Jackson of The Athletic reports.",G
-3131498,Tytus Howard,Cleveland Browns,Questionable,2026-12-20T19:25Z,Knee,,Right,2026-12-20,QUESTIONABLE,Howard (knee) is questionable to return to Sunday's Week 15 contest against the Giants.,OT
+4379397,Tyson Campbell,Cleveland Browns,Questionable,2026-12-20T20:09Z,Ankle,,,2026-12-20,QUESTIONABLE,questionable,CB
+3131498,Tytus Howard,Cleveland Browns,Questionable,2026-12-20T19:25Z,Knee,Not Specified,Right,2026-12-27,QUESTIONABLE,Howard (knee) is questionable to return to Sunday's Week 15 contest against the Giants.,OT
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-20T19:24Z,,,,,,"Concepcion (knee) returned to Sunday's game against the Giants following a trip to the medical tent, Zac Jackson of The Athletic reports.",WR
 4431325,Taylen Green,Cleveland Browns,Out,2026-12-20T17:22Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Green (coach's decision) is inactive but will operate as the Browns' emergency third quarterback against the Giants on Sunday.,QB
 4808839,Isaiah Bond,Cleveland Browns,Out,2026-12-20T16:53Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Bond (coach's decision) is inactive for Sunday's game against the Giants.,WR
@@ -198,7 +199,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4712579,Dillon Bell,Cleveland Browns,Active,2026-12-14T16:30Z,,,,,,,WR
 4241463,Jerry Jeudy,Cleveland Browns,Active,2026-12-14T03:48Z,,,,,,Jeudy caught all four of his targets for 18 yards and lost a fumble during the Browns' 27-13 win over the Falcons on Sunday.,WR
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-12-13T23:34Z,,,,,,Sanders completed 30 of 33 passes for 235 yards and a touchdown in Sunday's 27-13 win over the Falcons. He also rushed four times for 23 yards.,QB
-3115336,Derek Barnett,Cleveland Browns,Active,2026-12-12T01:25Z,,,,,,"Barnett (hamstring) does not have any injury designation ahead of Sunday's game against the Falcons, Mary Kay Cabot of The Cleveland Plain Dealer reports.",DE
 4362066,Elijah Klein,Dallas Cowboys,Out,2026-12-20T19:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,G
 4808759,Camden Brown,Dallas Cowboys,Out,2026-12-20T19:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,WR
 4595352,Alijah Clark,Dallas Cowboys,Out,2026-12-20T19:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,S
@@ -225,7 +225,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870960,LT Overton,Dallas Cowboys,Injured Reserve,2026-12-08T01:06Z,Shoulder,Not Specified,Not Specified,2027-01-10,IR,The Cowboys placed Overton (shoulder) on injured reserve Monday.,DT
 4685263,Tyler Booker,Dallas Cowboys,Active,2026-12-08T00:06Z,,,,,,"Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",G
 4241820,Sam Ehlinger,Denver Broncos,Out,2026-12-20T20:06Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,Ehlinger (coach's decision) is inactive but will serve as the Broncos' emergency third quarterback against the Raiders on Sunday.,QB
-4039007,Taylor Rapp,Denver Broncos,Out,2026-12-20T19:58Z,Coach's Decision,,,,INACTIVE,inactive,S
+4039007,Taylor Rapp,Denver Broncos,Out,2026-12-20T19:58Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,S
 4868598,Kage Casey,Denver Broncos,Out,2026-12-20T19:58Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,OT
 4040608,Jonathon Cooper,Denver Broncos,Out,2026-12-20T19:58Z,Ankle,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,LB
 5159802,Dallen Bentley,Denver Broncos,Out,2026-12-20T19:58Z,Coach's Decision,Abrasion,Not Specified,2026-12-25,INACTIVE,inactive,TE
@@ -349,7 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5153072,Kapena Gushiken,Indianapolis Colts,Active,2026-12-14T16:36Z,,,,,,,CB
 4429684,Anthony Gould,Indianapolis Colts,Active,2026-12-14T02:07Z,,,,,,Gould caught three of five targets for 24 yards and a touchdown while also adding 68 yards as a punt returner and a 27-yard kick return during Sunday's 27-0 win over the Eagles.,WR
 4050373,Quez Watkins,Indianapolis Colts,Active,2026-12-14T01:48Z,,,,,,Watkins caught one of two targets for a 41-yard touchdown during Sunday's 27-0 win over the Eagles.,WR
-4360964,Daniel Faalele,Jacksonville Jaguars,Questionable,2026-12-20T20:01Z,Ankle,,,2026-12-20,QUESTIONABLE,questionable,G
+4360964,Daniel Faalele,Jacksonville Jaguars,Questionable,2026-12-20T20:01Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,G
 4911851,LeQuint Allen Jr.,Jacksonville Jaguars,Questionable,2026-12-20T19:07Z,Shoulder,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Allen (shoulder) is questionable to return to Sunday's game against the Texans.,RB
 5085024,CJ Williams,Jacksonville Jaguars,Out,2026-12-20T17:25Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Williams (coach's decision) is inactive for Sunday's game against Houston.,WR
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Out,2026-12-20T17:24Z,Foot,Not Specified,Not Specified,2026-12-27,INACTIVE,Merriweather (foot) is inactive for Sunday's game against the Texas.,S
@@ -401,10 +401,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5081927,R Mason Thomas,Kansas City Chiefs,Active,2026-12-10T01:58Z,,,,,,Thomas (ankle) was a full participant in Wednesday's practice.,DE
 4603186,Jack Bech,Las Vegas Raiders,Out,2026-12-20T20:03Z,Concussion,Concussion,Not Specified,2026-12-27,INACTIVE,Bech (concussion/neck) is inactive for Sunday's game against the Broncos.,WR
 4043169,Jeremy Chinn,Las Vegas Raiders,Active,2026-12-20T20:03Z,,,,,,"Chinn (back/illness) is active for Sunday's game against the Broncos, Ryan McFadden of ESPN.com reports.",S
-4432775,Dont'e Thornton Jr.,Las Vegas Raiders,Out,2026-12-20T19:58Z,Coach's Decision,,,,INACTIVE,inactive,WR
+4432775,Dont'e Thornton Jr.,Las Vegas Raiders,Out,2026-12-20T19:58Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,WR
 5155825,Carter Runyon,Las Vegas Raiders,Out,2026-12-20T19:58Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,TE
 4430896,JJ Pegues,Las Vegas Raiders,Out,2026-12-20T19:58Z,Elbow,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,DT
-4682488,Dalton Johnson,Las Vegas Raiders,Out,2026-12-20T19:58Z,Coach's Decision,,,,INACTIVE,inactive,S
+4682488,Dalton Johnson,Las Vegas Raiders,Out,2026-12-20T19:58Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,S
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Out,2026-12-20T19:58Z,Hamstring,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,CB
 4431623,Trey Zuhn III,Las Vegas Raiders,Active,2026-12-20T19:58Z,,,,,,,C
 4374187,Deven Thompkins,Las Vegas Raiders,Active,2026-12-20T00:40Z,,,,,,"The Raiders elevated Thompkins from the practice squad to the active roster Saturday, Sam Warren of The Athletic reports.",WR
@@ -451,10 +451,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4876658,Travis Burke,Los Angeles Chargers,Active,2026-12-17T23:50Z,,,,,,,OT
 4428550,Omar Speights,Los Angeles Rams,Out,2026-12-20T20:04Z,Knee - MCL,Sprain,Not Specified,2026-12-25,INACTIVE,inactive,LB
 4572371,Josh Wallace,Los Angeles Rams,Out,2026-12-20T20:04Z,Hamstring,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,CB
-4431342,Brennan Presley,Los Angeles Rams,Out,2026-12-20T20:04Z,Coach's Decision,,,,INACTIVE,inactive,WR
-5082391,Maximus Pulley,Los Angeles Rams,Out,2026-12-20T20:04Z,Coach's Decision,,,,INACTIVE,inactive,S
-4685522,Ty Simpson,Los Angeles Rams,Out,2026-12-20T20:04Z,Coach's Decision,,,,INACTIVE,inactive,QB
-4240123,Larrell Murchison,Los Angeles Rams,Out,2026-12-20T20:04Z,Coach's Decision,,,,INACTIVE,inactive,DE
+4431342,Brennan Presley,Los Angeles Rams,Out,2026-12-20T20:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,WR
+5082391,Maximus Pulley,Los Angeles Rams,Out,2026-12-20T20:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,S
+4685522,Ty Simpson,Los Angeles Rams,Out,2026-12-20T20:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,QB
+4240123,Larrell Murchison,Los Angeles Rams,Out,2026-12-20T20:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,DE
 4362294,Desjuan Johnson,Los Angeles Rams,Out,2026-12-20T20:04Z,Coach's Decision,,,,INACTIVE,inactive,DE
 3122132,Myles Garrett,Los Angeles Rams,Active,2026-12-20T20:04Z,,,,,,,DE
 4426405,Trent McDuffie,Los Angeles Rams,Active,2026-12-18T23:57Z,,,,,,"McDuffie (ankle) does not carry an injury designation into Sunday's game against the Cowboys, Sarah Barshop of ESPN.com reports.",CB
