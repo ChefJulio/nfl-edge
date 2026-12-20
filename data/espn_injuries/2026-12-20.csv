@@ -1,5 +1,5 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
-4428512,Kedon Slovis,Arizona Cardinals,Questionable,2026-12-20T23:04Z,Abdomen,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"Slovis suffered an abdominal injury during Sunday's game against the Jets, Bo Brack of GoPHNX.com reports.",QB
+4428512,Kedon Slovis,Arizona Cardinals,Out,2026-12-20T23:04Z,Abdomen,Not Specified,Not Specified,2026-12-27,OUT,"Slovis suffered an abdominal injury during Sunday's game against the Jets, Bo Brack of GoPHNX.com reports.",QB
 4709718,Jayden Williams,Arizona Cardinals,Questionable,2026-12-20T22:56Z,Knee,,,2026-12-27,QUESTIONABLE,Williams (knee) has been ruled out for the remainder of Sunday's game against the Jets.,OT
 3886633,Hjalte Froholdt,Arizona Cardinals,Questionable,2026-12-20T21:55Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Froholdt (knee) has been ruled out for the remainder of Sunday's game against the Jets.,C
 5099542,Wydett Williams Jr.,Arizona Cardinals,Out,2026-12-20T20:04Z,Knee,Not Specified,Not Specified,2026-12-27,INACTIVE,"Williams (knee) is inactive for Sunday's matchup versus the Jets, Darren Urban of the Cardinals' official site reports.",S
@@ -24,6 +24,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426844,Elijah Higgins,Arizona Cardinals,Active,2026-12-08T04:23Z,,,,,,Higgins didn't receive a target or a touch in Sunday's 39-38 victory over Philadelphia.,TE
 4363538,Chad Ryland,Arizona Cardinals,Active,2026-12-08T01:21Z,,,,,,Ryland made all four field-goal attempts and all three extra-point tries in Sunday's 39-38 win over Philadelphia.,PK
 4360739,Simi Fehoko,Arizona Cardinals,Active,2026-12-07T17:21Z,,,,,,Fehoko played 53 of the Cardinals' 70 offensive snaps and hauled in his lone target for a six-yard reception in Sunday's 39-38 win over the Eagles.,WR
+4870612,Zachariah Branch,Atlanta Falcons,Active,2026-12-20T23:13Z,,,,,,Branch caught three of four targets for 81 yards and a touchdown in Sunday's 22-21 win over the Commanders.,WR
+4361409,Jahan Dotson,Atlanta Falcons,Active,2026-12-20T23:04Z,,,,,,Dotson caught four of seven targets for 80 yards and a touchdown in Sunday's 22-21 win over the Commanders.,WR
 4241474,Brian Robinson Jr.,Atlanta Falcons,Active,2026-12-20T23:00Z,,,,,,Robinson carried the ball 11 times for 36 yards and caught two of three targets for 12 yards in Sunday's 22-21 win over the Commanders.,RB
 14012,Andy Dalton,Atlanta Falcons,Active,2026-12-20T22:56Z,,,,,,Dalton completed 24 of 37 passes for 309 yards and three touchdowns with one interception in Sunday's 22-21 win over the Commanders. He also threw a two-point conversion.,QB
 4430807,Bijan Robinson,Atlanta Falcons,Questionable,2026-12-20T21:51Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Following Sunday's 22-21 win over the Commanders, coach Kevin Stefanski noted that Robinson felt that he could have gone back into the game after sustaining some ""knee-to-knee"" contact that caused his exit,  per Will McFadden of the Falcons&#39; official site.",RB
@@ -42,13 +44,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3917792,Daniel Jones,Atlanta Falcons,Active,2026-12-19T22:12Z,,,,,,Jones was elevated from the Falcons' practice squad to their active roster Saturday.,QB
 4240596,C.J. Henderson,Atlanta Falcons,Active,2026-12-18T22:51Z,,,,,,"Henderson (knee) does not have an injury designation for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports.",CB
 4595343,Kendal Daniels,Atlanta Falcons,Active,2026-12-18T22:48Z,,,,,,"Daniels (Achilles) does not have an injury designation for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports.",LB
-4870612,Zachariah Branch,Atlanta Falcons,Active,2026-12-18T19:20Z,,,,,,Branch (hamstring) doesn't have an injury designation for Sunday's game against the Commanders.,WR
 4361510,Cameron Thomas,Atlanta Falcons,Active,2026-12-18T18:54Z,,,,,,,DE
 4426412,Zach Harrison,Atlanta Falcons,Active,2026-12-18T18:53Z,,,,,,,DE
 4360386,Sydney Brown,Atlanta Falcons,Active,2026-12-18T18:52Z,,,,,,,S
 4427090,Brandon Dorlus,Atlanta Falcons,Active,2026-12-18T18:50Z,,,,,,,DT
 4429014,Gervon Dexter Sr.,Atlanta Falcons,Active,2026-12-18T18:50Z,,,,,,,DT
-4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-12-18T18:27Z,,,,,,"Pitts (foot) doesn't have a designation for Sunday's game at Washington, Marc Raimondi of ESPN.com reports.",TE
 3043078,Derrick Henry,Baltimore Ravens,Active,2026-12-20T22:45Z,,,,,,Henry rushed 10 times for 40 yards and a touchdown while catching three of four targets for four yards in Sunday's 13-13 tie against the Steelers.,RB
 4038441,Justice Hill,Baltimore Ravens,Active,2026-12-20T22:04Z,,,,,,Hill was checked for a concussion during Sunday's 13-13 tie at Pittsburgh but was able to return. He finished Week 15 with seven carries for 31 yards and six catches (on seven targets) for 39 yards.,RB
 3126356,Marlon Humphrey,Baltimore Ravens,Active,2026-12-20T20:25Z,,,,,,,CB
@@ -174,6 +174,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427729,Demetrius Knight Jr.,Cincinnati Bengals,Active,2026-12-11T01:12Z,,,,,,Knight (knee) was a full participant at the Bengals' practice Thursday.,LB
 4431519,Barrett Carter,Cincinnati Bengals,Active,2026-12-10T02:43Z,,,,,,"Carter logged seven tackles (two solo), including a tackle for loss, in the Bengals' 27-10 loss to the Browns on Sunday.",LB
 4429299,Tahj Brooks,Cincinnati Bengals,Active,2026-12-09T01:57Z,,,,,,Brooks finished with 18 yards from five carries in Sunday's 27-10 loss to Cleveland.,RB
+5083076,Harold Fannin Jr.,Cleveland Browns,Active,2026-12-20T23:21Z,,,,,,Fannin brought in all seven targets for 113 yards in the Browns' 21-13 loss to the Giants on Sunday.,TE
 3131498,Tytus Howard,Cleveland Browns,Questionable,2026-12-20T20:44Z,Knee,Not Specified,Right,2026-12-27,QUESTIONABLE,Howard (knee) has been ruled out for the remainder of Sunday's Week 15 matchup against the Giants.,OT
 4379397,Tyson Campbell,Cleveland Browns,Questionable,2026-12-20T20:35Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Campbell (ankle) has been ruled out for the remainder of Sunday's game against the Giants.,CB
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-20T19:24Z,,,,,,"Concepcion (knee) returned to Sunday's game against the Giants following a trip to the medical tent, Zac Jackson of The Athletic reports.",WR
@@ -186,7 +187,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4816090,Parker Brailsford,Cleveland Browns,Out,2026-12-20T16:36Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,C
 4832800,Denzel Boston,Cleveland Browns,Active,2026-12-20T16:34Z,,,,,,"Boston (quadriceps) is active for Sunday's game against the Giants, Kelsey Russo of the Browns' official site reports.",WR
 4372071,Hassan Haskins,Cleveland Browns,Active,2026-12-19T22:56Z,,,,,,Haskins was elevated from the Browns' practice squad to their active roster Saturday.,RB
-5083076,Harold Fannin Jr.,Cleveland Browns,Active,2026-12-18T21:36Z,,,,,,"Fannin (groin) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports.",TE
 3115485,Elgton Jenkins,Cleveland Browns,Active,2026-12-18T21:28Z,,,,,,,C
 3040471,Maliek Collins,Cleveland Browns,Active,2026-12-18T21:28Z,,,,,,,DT
 5081397,Dylan Sampson,Cleveland Browns,Active,2026-12-18T19:04Z,,,,,,"With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giants, Sampson is again in line for an expanded role, Mary Kay Cabot of The Cleveland Plain Dealer reports.",RB
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426339,Spencer Rattler,New Orleans Saints,Active,2026-12-13T22:22Z,,,,,,Rattler completed 24 of 35 passes for 327 yards and two touchdowns with two interceptions in Sunday's 52-35 loss to Carolina. He added 18 yards and two TDs on four carries.,QB
 4361370,Chris Olave,New Orleans Saints,Active,2026-12-13T22:14Z,,,,,,Olave caught seven of 11 targets for 146 yards and a touchdown in Sunday's 52-35 loss to the Panthers.,WR
 3918310,Carl Granderson,New Orleans Saints,Active,2026-12-13T17:36Z,,,,,,Granderson (hip) is active for Sunday's game against the Panthers.,DE
+4696981,Cam Skattebo,New York Giants,Active,2026-12-20T23:13Z,,,,,,Skattebo rushed 18 times for 117 yards and a touchdown and brought in his only target for five yards in the Giants' 21-13 win over the Browns on Sunday.,RB
 4373809,Jevon Holland,New York Giants,Active,2026-12-20T20:30Z,,,,,,"Holland (shoulder) has returned to Sunday's game against the Browns, Charlotte Carroll of The Athletic reports.",S
 4428328,Deonte Banks,New York Giants,Questionable,2026-12-20T19:17Z,Concussion,Concussion,Not Specified,2026-12-28,QUESTIONABLE,"Banks (concussion) has been ruled out for the remainder of Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",CB
 13976,Von Miller,New York Giants,Out,2026-12-20T17:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-28,INACTIVE,"Miller (coach's decision) is inactive for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",LB
@@ -595,7 +596,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360516,Tyrone Tracy Jr.,New York Giants,Active,2026-12-14T03:06Z,,,,,,Tracy had four carries for five yards and one catch (on one target) for seven yards during Sunday's 38-10 defeat in Seattle.,RB
 4433970,J.J. McCarthy,New York Giants,Active,2026-12-14T02:09Z,,,,,,"McCarthy was 17-for-30 passing for 166 yards, one touchdown and one interception and turned two carries into 35 yards during Sunday's 38-10 defeat in Seattle.",QB
 4361050,Isaiah Likely,New York Giants,Active,2026-12-14T01:59Z,,,,,,Likely secured seven of 12 targets for 66 yards and one touchdown during Sunday's 38-10 defeat at Seattle.,TE
-4696981,Cam Skattebo,New York Giants,Active,2026-12-14T01:47Z,,,,,,Skattebo rushed 11 times for 45 yards and added one catch (on one target) for seven yards during Sunday's 38-10 loss in Seattle.,RB
 4595348,Malik Nabers,New York Giants,Active,2026-12-14T01:37Z,,,,,,Nabers tallied seven catches (on nine targets) for 66 yards during Sunday's 38-10 loss at Seattle.,WR
 4036132,Chauncey Golston,New York Giants,Injured Reserve,2026-12-13T20:00Z,Neck,Not Specified,Not Specified,2027-02-15,IR,"Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.",DE
 4921249,Colton Hood,New York Giants,Active,2026-12-12T04:35Z,,,,,,"Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports.",CB
