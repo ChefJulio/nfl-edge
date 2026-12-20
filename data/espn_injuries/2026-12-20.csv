@@ -24,7 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5151948,Joey Aguilar,Arizona Cardinals,Active,2026-12-06T19:48Z,,,,,,"Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles on Sunday, Darren Urban of the Cardinals' official site reports.",QB
 11394,Josh Johnson,Arizona Cardinals,Active,2026-12-03T16:05Z,,,,,,"Cardinals head coach Mike LaFleur said Monday that Kedon Slovis rather than Johnson will start Sunday versus the Eagles if Carson Beck (back) is unable to play, Josh Weinfuss of ESPN.com reports.",QB
 4240619,Zachary Carter,Arizona Cardinals,Active,2026-12-03T02:43Z,,,,,,"The Cardinals activated Carter (knee) from injured reserve Wednesday, Tyler Drake of ArizonaSports.com reports.",DT
-4035886,Khalil Herbert,Atlanta Falcons,Active,2026-12-20T03:04Z,,,,,,"Herbert will be the Falcons' third-string running back against the Commanders on Sunday after Brian Robinson (hamstring) was activated from injured reserve Saturday, Will McFadden of the Falcons' official site reports.",RB
+4035886,Khalil Herbert,Atlanta Falcons,Active,2026-12-20T03:04Z,,,,,,"Herbert will be the Falcons' third-string running back against the Commanders on Sunday after Brian Robinson (hamstring) was activated from injured reserve Saturday, per Will McFadden of the Falcons' official site.",RB
 3917792,Daniel Jones,Atlanta Falcons,Active,2026-12-19T22:12Z,,,,,,Jones was elevated from the Falcons' practice squad to their active roster Saturday.,QB
 4241474,Brian Robinson Jr.,Atlanta Falcons,Active,2026-12-19T21:26Z,,,,,,"The Falcons activated Robinson (hamstring) from injured reserve Saturday and removed his questionable designation for Sunday's game at Washington, Will McFadden of the team's official site reports.",RB
 4431194,Billy Bowman Jr.,Atlanta Falcons,Out,2026-12-19T01:53Z,Hamstring,Not Specified,Not Specified,2026-12-27,OUT,"Bowman (hamstring) is officially listed as out for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports.",CB
@@ -74,6 +74,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2578570,Jacoby Brissett,Baltimore Ravens,Active,2026-12-14T02:02Z,,,,,,Brissett completed 19 of 28 passes for 303 yards with three touchdowns and one interception while adding two rushes for minus-6 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.,QB
 4870847,Ja'Kobi Lane,Baltimore Ravens,Active,2026-12-14T01:26Z,,,,,,Lane caught three of four targets for 80 yards during the Ravens' 33-32 loss to the Buccaneers on Sunday.,WR
 4876132,Josh Cuevas,Baltimore Ravens,Active,2026-12-14T01:13Z,,,,,,Cuevas brought in all four of his targets for 25 yards and two touchdowns during the Ravens' 33-32 loss to the Buccaneers on Sunday.,TE
+3915416,DJ Moore,Buffalo Bills,Active,2026-12-20T05:37Z,,,,,,Moore secured six of eight targets for 113 yards and two touchdowns in the Bills' 34-28 win over the Bears on Saturday.,WR
+4379399,James Cook III,Buffalo Bills,Active,2026-12-20T05:26Z,,,,,,Cook rushed 20 times for 115 yards in the Bills' 34-28 win over the Bears on Saturday.,RB
 3918298,Josh Allen,Buffalo Bills,Active,2026-12-20T05:14Z,,,,,,Allen completed 17 of 28 passes for 296 yards with four touchdowns and one interception while adding seven rushes for 47 yards in the Bills' 34-28 win over the Bears on Saturday. He added a two-point conversion run.,QB
 4432715,Landon Jackson,Buffalo Bills,Questionable,2026-12-20T02:03Z,Concussion,,,2026-12-25,QUESTIONABLE,Jackson (concussion) has been ruled out for the rest of Saturday's game against Chicago.,DE
 4362506,Greg Rousseau,Buffalo Bills,Out,2026-12-20T00:02Z,Knee,Not Specified,Not Specified,2026-12-25,INACTIVE,Rousseau (knee) is inactive for Saturday's game against Chicago.,LB
@@ -93,8 +95,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4635008,Keon Coleman,Buffalo Bills,Active,2026-12-14T17:40Z,,,,,,Coleman caught one pass for 15 yards on four targets in Sunday night's 40-37 win over the Packers.,WR
 4385690,Dalton Kincaid,Buffalo Bills,Active,2026-12-14T05:27Z,,,,,,Kincaid caught four of five targets for 38 yards in Sunday's 40-37 win over the Packers.,TE
 4373678,Khalil Shakir,Buffalo Bills,Active,2026-12-14T05:25Z,,,,,,Shakir caught all nine of his targets for 68 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-5 yards.,WR
-3915416,DJ Moore,Buffalo Bills,Active,2026-12-14T05:22Z,,,,,,Moore caught seven of eight targets for 98 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-8 yards and lost a fumble.,WR
-4379399,James Cook III,Buffalo Bills,Active,2026-12-14T05:00Z,,,,,,Cook rushed 14 times for 96 yards and a touchdown while catching all three of his targets for 21 yards and a touchdown in Sunday's 40-37 win over the Packers.,RB
 4033748,Connor McGovern,Buffalo Bills,Active,2026-12-14T03:32Z,,,,,,"McGovern (ribs) returned to Sunday's game against the Packers, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",C
 4039303,Ed Oliver,Buffalo Bills,Active,2026-12-10T04:05Z,,,,,,"Oliver recorded six tackles (three solo), including 1.5 sacks, in Sunday's loss to the Patriots.",DT
 4259166,Terrel Bernard,Buffalo Bills,Active,2026-12-10T00:56Z,,,,,,Bernard (hip) was not listed on Wednesday's injury report.,LB
@@ -124,8 +124,14 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241416,Chuba Hubbard,Carolina Panthers,Active,2026-12-13T23:36Z,,,,,,Hubbard carried the ball 31 times for 174 yards and three touchdowns in Sunday's 52-35 win over New Orleans. He also caught both his targets for 21 yards.,RB
 4685720,Bryce Young,Carolina Panthers,Active,2026-12-13T23:31Z,,,,,,Young completed 23 of 30 passes for 312 yards and four touchdowns in Sunday's 52-35 win over the Saints.,QB
 4431588,Ja'Tavion Sanders,Carolina Panthers,Active,2026-12-13T17:32Z,,,,,,"Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports.",TE
-4954445,Dillon Thieneman,Chicago Bears,Questionable,2026-12-20T04:39Z,Concussion,,,2026-12-25,QUESTIONABLE,questionable,S
+4608686,Kyle Monangai,Chicago Bears,Active,2026-12-20T05:49Z,,,,,,Monangai rushed nine times for 42 yards and a touchdown and brought in his only target for 17 yards in the Bears' 34-28 loss to the Bills on Saturday.,RB
+4431299,Rome Odunze,Chicago Bears,Active,2026-12-20T05:44Z,,,,,,Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday.,WR
+4685278,Luther Burden III,Chicago Bears,Active,2026-12-20T05:41Z,,,,,,Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday.,WR
+4259545,D'Andre Swift,Chicago Bears,Active,2026-12-20T05:31Z,,,,,,Swift rushed nine times for 25 yards and a touchdown and brought in all four targets for 40 yards in the Bears' 34-28 loss to the Bills on Saturday.,RB
+4432595,Ozzy Trapilo,Chicago Bears,Injured Reserve,2026-12-20T05:24Z,Foot,Not Specified,Not Specified,2027-02-15,IR,"Trapilo is done for the 2026 campaign, including the playoffs, due to his foot injury, Courtney Cronin of ESPN.com reports.",OT
+4431611,Caleb Williams,Chicago Bears,Active,2026-12-20T05:22Z,,,,,,Williams completed 26 of 36 passes for 391 yards with one touchdown and no interceptions and added five rushes for 48 yards and another score in the Bears' 34-28 loss to the Bills on Saturday.,QB
 4242402,Elijah Hicks,Chicago Bears,Questionable,2026-12-20T03:16Z,Toe,,,2026-12-25,QUESTIONABLE,Hicks (toe) is questionable to return to Sunday's game against the Bills.,S
+4954445,Dillon Thieneman,Chicago Bears,Questionable,2026-12-20T03:07Z,Concussion,,,2026-12-25,QUESTIONABLE,Thieneman (concussion) has been ruled out for the rest of Saturday's game against the Bills.,S
 4361093,Kyler Gordon,Chicago Bears,Out,2026-12-20T01:25Z,Hamstring,,,2026-12-25,OUT,Gordon has been ruled out for Saturday's game against the Bills due to a hamstring injury.,CB
 4243315,Salvon Ahmed,Chicago Bears,Out,2026-12-20T00:12Z,Coach's Decision,Not Specified,Not Specified,2026-12-25,INACTIVE,Ahmed (coach's decision) is inactive for Saturday night's battle against Buffalo.,RB
 4683553,Austin Booker,Chicago Bears,Out,2026-12-20T00:10Z,Oblique,Not Specified,Not Specified,2026-12-25,INACTIVE,Booker (oblique) is inactive for Saturday's game against the Bills.,DE
@@ -135,10 +141,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916577,Cam Lewis,Chicago Bears,Out,2026-12-19T23:52Z,Ankle,Sprain,Not Specified,2026-12-25,INACTIVE,inactive,CB
 4723086,Colston Loveland,Chicago Bears,Out,2026-12-19T23:52Z,Knee - MCL,Sprain,Left,2026-12-25,INACTIVE,inactive,TE
 4429067,Clark Phillips III,Chicago Bears,Out,2026-12-19T23:52Z,Knee,Not Specified,Not Specified,2026-12-25,INACTIVE,inactive,CB
-4432595,Ozzy Trapilo,Chicago Bears,Injured Reserve,2026-12-19T21:52Z,Foot,Not Specified,Not Specified,2027-01-16,IR,The Bears placed Trapilo (foot) on injured reserve Saturday.,OT
 4239094,Coby Bryant,Chicago Bears,Injured Reserve,2026-12-19T21:47Z,Knee,Surgery,Left,2026-12-25,IR-R,Bryant (knee) was not activated from injured reserve and has been ruled out for Saturday's game against Buffalo.,S
-4608686,Kyle Monangai,Chicago Bears,Active,2026-12-17T20:29Z,,,,,,"Monangai is expected to move back into the No. 2 role out of the Bears backfield during Saturday's game in Buffalo with D'Andre Swift (knee) having been cleared to play in Week 15, Patrick Finley of the Chicago Sun-Times reports.",RB
-4259545,D'Andre Swift,Chicago Bears,Active,2026-12-17T19:36Z,,,,,,Swift (knee) doesn't have a designation for Saturday's game at Buffalo.,RB
 4869748,Zavion Thomas,Chicago Bears,Active,2026-12-16T02:44Z,,,,,,"Thomas played 25 snaps (17 on offense, eight on special teams) but did not show up in the box score otherwise in the Bears' 29-23 win over the Dolphins on Sunday.",WR
 4258595,Cole Kmet,Chicago Bears,Injured Reserve,2026-12-16T01:39Z,Knee,Not Specified,Right,2027-02-15,IR,"Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports.",TE
 4240900,Buddy Johnson,Chicago Bears,Active,2026-12-16T01:38Z,,,,,,The Bears signed Johnson off the practice squad to the active roster Tuesday.,LB
@@ -146,9 +149,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4036261,Devin Bush,Chicago Bears,Injured Reserve,2026-12-15T22:18Z,Knee - ACL,Surgery,Right,2027-02-15,IR,"The Bears placed Bush (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports.",LB
 4379769,Qadir Ismail,Chicago Bears,Active,2026-12-15T00:11Z,,,,,,Ismail was signed to the Bears' active roster Monday.,TE
 4360319,Jordan McFadden,Chicago Bears,Active,2026-12-14T16:29Z,,,,,,,G
-4911952,Keyshaun Elliott,Chicago Bears,Active,2026-12-14T16:29Z,,,,,,,LB
-4685504,Sam Roush,Chicago Bears,Active,2026-12-14T16:19Z,,,,,,Roush caught his lone target for 28 yards in Sunday's 29-23 win over the Dolphins.,TE
-17427,Cairo Santos,Chicago Bears,Active,2026-12-14T05:20Z,,,,,,Santos made all three of his field-goal attempts and went 2-for-3 on extra-point tries during Sunday's 29-23 win over the Dolphins.,PK
 3051746,Oren Burks,Cincinnati Bengals,Injured Reserve,2026-12-20T01:48Z,Groin,Not Specified,Not Specified,2026-12-26,IR-R,Burks (groin) was not activated from injured reserve and has been ruled out for Sunday's game against the Panthers.,LB
 3116389,Samaje Perine,Cincinnati Bengals,Questionable,2026-12-19T22:20Z,Hip,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,"The Bengals didn't elevate a running back from their practice squad to their active roster ahead of Sunday's clash against Carolina, which could bode well for Perine's (hip) chances of playing, per Ben Baby of ESPN.com.",RB
 3116748,B.J. Hill,Cincinnati Bengals,Active,2026-12-18T19:40Z,,,,,,,DT
