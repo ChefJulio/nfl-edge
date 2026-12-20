@@ -49,6 +49,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4372066,Jake Moody,Atlanta Falcons,Active,2026-12-15T02:25Z,,,,,,Moody missed his lone field-goal attempt and went 1-for-2 on extra-point tries during the Falcons' 27-13 loss to the Browns on Sunday.,PK
 4427479,Jamal Hill,Atlanta Falcons,Active,2026-12-14T16:26Z,,,,,,,LB
 14012,Andy Dalton,Atlanta Falcons,Active,2026-12-13T23:53Z,,,,,,Dalton completed 23 of 41 passes for 250 yards and two touchdowns in Sunday's 27-13 loss to the Browns.,QB
+4876132,Josh Cuevas,Baltimore Ravens,Active,2026-12-20T18:34Z,,,,,,"Cuevas (concussion) has returned to Sunday's game versus the Steelers, Jamison Hensley of ESPN.com reports.",TE
 4683188,Mike Green,Baltimore Ravens,Active,2026-12-20T16:44Z,,,,,,Green (foot) is active for Sunday's game against the Steelers.,LB
 4685526,Adam Randall,Baltimore Ravens,Out,2026-12-20T16:40Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Randall (coach's decision) is inactive for Sunday's game against the Steelers.,RB
 4697745,Tyler Loop,Baltimore Ravens,Active,2026-12-20T16:33Z,,,,,,Loop (groin) is active for Sunday's game against the Steelers.,PK
@@ -73,7 +74,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4702918,Chandler Rivers,Baltimore Ravens,Active,2026-12-14T16:27Z,,,,,,,CB
 3116365,Mark Andrews,Baltimore Ravens,Active,2026-12-14T03:17Z,,,,,,Andrews caught both of his targets for 19 yards during Sunday's 33-32 loss to the Buccaneers.,TE
 4038441,Justice Hill,Baltimore Ravens,Active,2026-12-14T02:31Z,,,,,,Hill rushed four times for 84 yards and brought in all three targets for 15 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.,RB
-2578570,Jacoby Brissett,Baltimore Ravens,Active,2026-12-14T02:02Z,,,,,,Brissett completed 19 of 28 passes for 303 yards with three touchdowns and one interception while adding two rushes for minus-6 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.,QB
 3930086,Dawson Knox,Buffalo Bills,Active,2026-12-20T16:23Z,,,,,,Knox failed to haul in his lone target during the Bills' 34-28 win over the Bears on Saturday.,TE
 3915411,Ty Johnson,Buffalo Bills,Active,2026-12-20T16:19Z,,,,,,Johnson brought in both of his targets for 24 yards during the Bills' 34-28 win over the Bears on Saturday.,RB
 3917232,Tyler Bass,Buffalo Bills,Active,2026-12-20T16:14Z,,,,,,Bass made both of his field-goal attempts and converted two of his three PATs in the Bills' 34-28 win over the Bears on Saturday.,PK
@@ -299,6 +299,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431346,Mark Redman,Green Bay Packers,Active,2026-12-14T16:43Z,,,,,,Redman hauled in his lone target for a 12-yard reception while playing 23 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills.,TE
 3054212,Jonnu Smith,Green Bay Packers,Active,2026-12-14T16:36Z,,,,,,Smith failed to reel in his lone target while playing 37 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills.,TE
 4258206,Benjamin St-Juste,Green Bay Packers,Active,2026-12-14T16:32Z,,,,,,,CB
+4244300,Dominique Robinson,Houston Texans,Questionable,2026-12-20T18:44Z,Knee,Not Specified,Left,2026-12-24,QUESTIONABLE,"Robinson (knee) was carted off with a knee injury in Sunday's game versus the Jaguars, Jonathan M. Alexander of the Houston Chronicle reports.",DE
 4360189,Logan Hall,Houston Texans,Out,2026-12-20T17:44Z,Knee,Not Specified,Not Specified,2026-12-24,INACTIVE,Hall (knee) is listed as inactive for Sunday's game versus Jacksonville.,DE
 3043109,Trent Brown,Houston Texans,Active,2026-12-20T17:42Z,,,,,,Brown (finger) is active for Sunday's game against the Jaguars.,OT
 4429693,Aireontae Ersery,Houston Texans,Active,2026-12-20T17:39Z,,,,,,Ersery (groin) is active for Sunday's game against the Jaguars.,OT
@@ -323,7 +324,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429059,Woody Marks,Houston Texans,Active,2026-12-14T00:16Z,,,,,,Marks carried the ball 13 times for 40 yards and caught three of five targets for 15 yards in Sunday's 22-19 overtime loss to the Commanders.,RB
 4432577,C.J. Stroud,Houston Texans,Active,2026-12-14T00:01Z,,,,,,Stroud completed 32 of 50 targets for 254 yards and one touchdown with one interception in Sunday's 22-19 overtime loss to the Commanders. He added 11 rushing yards on two carries.,QB
 4258173,Nico Collins,Houston Texans,Active,2026-12-13T23:56Z,,,,,,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.,WR
-4372716,Nikko Remigio,Houston Texans,Active,2026-12-11T23:19Z,,,,,,Remigio (concussion) does not carry an injury designation into Sunday's game against Washington.,WR
+4682909,Justin Walley,Indianapolis Colts,Questionable,2026-12-20T18:43Z,Concussion,,,2026-12-20,QUESTIONABLE,questionable,CB
 4039034,Shane Buechele,Indianapolis Colts,Out,2026-12-20T17:06Z,Coach's Decision,Not Specified,Not Specified,2026-12-26,INACTIVE,Buechele (coach's decision) is inactive but will serve as the Colts' emergency third quarterback against the Titans on Sunday.,QB
 4692033,Tim Smith,Indianapolis Colts,Out,2026-12-20T16:43Z,Coach's Decision,Not Specified,Not Specified,2026-12-26,INACTIVE,inactive,DT
 4570577,Wanya Morris,Indianapolis Colts,Out,2026-12-20T16:43Z,Coach's Decision,Not Specified,Not Specified,2026-12-26,INACTIVE,inactive,OT
@@ -335,7 +336,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4240896,Micheal Clemons,Indianapolis Colts,Active,2026-12-20T01:16Z,,,,,,"The Colts activated Clemons (toe) from injured reserve Saturday, and he no longer as an injury designation for Sunday's game against the Titans.",DE
 4036275,Sean McKeon,Indianapolis Colts,Active,2026-12-19T22:42Z,,,,,,The Colts elevated McKeon from their practice squad to their active roster Saturday.,TE
 4362523,Will Mallory,Indianapolis Colts,Injured Reserve,2026-12-19T22:35Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,Mallory (hamstring) was placed on IR on Saturday.,TE
-4682909,Justin Walley,Indianapolis Colts,Active,2026-12-19T22:26Z,,,,,,Walley (hip) is no longer questionable to suit up Sunday versus Tennessee.,CB
 4571557,Spencer Shrader,Indianapolis Colts,Active,2026-12-19T17:05Z,,,,,,"The Colts signed Shrader to a contract extension Saturday, JJ Stankevitz of the team's official site reports.",PK
 4686468,Seth McGowan,Indianapolis Colts,Active,2026-12-18T20:39Z,,,,,,McGowan (hamstring) doesn't have an injury designation for Sunday's game against the Titans.,RB
 4061956,Ashton Dulin,Indianapolis Colts,Active,2026-12-17T20:59Z,,,,,,Dulin (toe) was a full participant at Thursday's practice.,WR
@@ -531,7 +531,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3055886,Matt Pryor,New England Patriots,Active,2026-12-19T20:19Z,,,,,,,OT
 16771,Morgan Moses,New England Patriots,Active,2026-12-19T20:19Z,,,,,,,OT
 4685298,Will Campbell,New England Patriots,Active,2026-12-19T20:18Z,,,,,,,OT
-4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-19T20:16Z,Illness,Not Specified,Not Specified,2026-12-21,IR-R,"Henderson (illness) is listed as questionable for Monday's game against the Chiefs, Matt McMullen of the Chiefs' official site reports.",RB
+4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-19T20:16Z,Illness,Not Specified,Not Specified,2026-12-27,IR-R,"Henderson (illness) is listed as questionable for Monday's game against the Chiefs, Matt McMullen of the Chiefs' official site reports.",RB
 4569173,Rhamondre Stevenson,New England Patriots,Active,2026-12-19T20:06Z,,,,,,"Stevenson (knee) was a full participant in Saturday's practice and does not have an injury designation for Monday's game against Kansas City, Matt McMullen of the Chiefs&#39; official site reports.",RB
 4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-19T18:15Z,Chest,Not Specified,Not Specified,2026-12-21,QUESTIONABLE,"DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports.",QB
 4241720,Marcus Jones,New England Patriots,Active,2026-12-19T01:16Z,,,,,,Jones (chest) was not listed on the Patriots' injury report Friday.,CB
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426339,Spencer Rattler,New Orleans Saints,Active,2026-12-13T22:22Z,,,,,,Rattler completed 24 of 35 passes for 327 yards and two touchdowns with two interceptions in Sunday's 52-35 loss to Carolina. He added 18 yards and two TDs on four carries.,QB
 4361370,Chris Olave,New Orleans Saints,Active,2026-12-13T22:14Z,,,,,,Olave caught seven of 11 targets for 146 yards and a touchdown in Sunday's 52-35 loss to the Panthers.,WR
 3918310,Carl Granderson,New Orleans Saints,Active,2026-12-13T17:36Z,,,,,,Granderson (hip) is active for Sunday's game against the Panthers.,DE
+4428328,Deonte Banks,New York Giants,Questionable,2026-12-20T18:47Z,Concussion,,,2026-12-20,QUESTIONABLE,questionable,CB
 13976,Von Miller,New York Giants,Out,2026-12-20T17:04Z,Coach's Decision,Not Specified,Not Specified,2026-12-28,INACTIVE,"Miller (coach's decision) is inactive for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",LB
 4429148,Theo Johnson,New York Giants,Active,2026-12-20T16:52Z,,,,,,"Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",TE
 5082424,Dominic Zvada,New York Giants,Out,2026-12-20T16:48Z,Coach's Decision,Not Specified,Not Specified,2026-12-28,INACTIVE,"Zvada (coach's decision) is inactive for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",PK
@@ -598,7 +599,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4595348,Malik Nabers,New York Giants,Active,2026-12-14T01:37Z,,,,,,Nabers tallied seven catches (on nine targets) for 66 yards during Sunday's 38-10 loss at Seattle.,WR
 4036132,Chauncey Golston,New York Giants,Injured Reserve,2026-12-13T20:00Z,Neck,Not Specified,Not Specified,2027-02-15,IR,"Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.",DE
 4921249,Colton Hood,New York Giants,Active,2026-12-12T04:35Z,,,,,,"Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports.",CB
-4725996,Abdul Carter,New York Giants,Active,2026-12-12T00:22Z,,,,,,Carter (neck) does not have an injury designation for Sunday's game against the Seahawks.,LB
 4373656,Max Mitchell,New York Jets,Questionable,2026-12-20T01:34Z,Concussion,Concussion,Not Specified,2026-12-20,QUESTIONABLE,The Jets activated Mitchell (concussion) from injured reserve Saturday.,OT
 4045299,Marcelino McCrary-Ball,New York Jets,Questionable,2026-12-20T01:32Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,The Jets activated McCrary-Ball (ankle) from injured reserve Saturday.,LB
 4692555,Tyler Baron,New York Jets,Out,2026-12-19T02:26Z,Knee,Not Specified,Not Specified,2026-12-27,PUP-R,Baron (knee) has been ruled out for Sunday's game against the Cardinals.,DE
@@ -624,11 +624,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4692024,Malachi Moore,New York Jets,Active,2026-12-13T16:58Z,,,,,,Moore (knee) is active for Sunday's game against the Broncos.,S
 4905597,Anez Cooper,New York Jets,Injured Reserve,2026-12-13T00:41Z,Shoulder,Not Specified,Not Specified,2026-12-27,IR-R,The Jets didn't activate Cooper (shoulder) from injured reserve Saturday.,G
 4685248,David Bailey,New York Jets,Active,2026-12-10T00:47Z,,,,,,Bailey (knee) was not listed on the Jets' injury report Wednesday.,LB
+4685201,Tanner McKee,Philadelphia Eagles,Active,2026-12-20T18:14Z,,,,,,"McKee is likely to start Thursday against the Texans with Joe Milton (ankle) not expected to be available, Mike Garafolo of NFL Network reports.",QB
+3050478,Jake Elliott,Philadelphia Eagles,Active,2026-12-20T18:05Z,,,,,,Elliott made his sole field-goal attempt and converted two PATs in the Eagles' 25-17 loss to the Seahawks on Sunday.,PK
 4431574,Eli Stowers,Philadelphia Eagles,Active,2026-12-20T17:56Z,,,,,,Stowers caught four of five passes for 38 yards during the Eagles' 25-17 loss to the Seahawks on Saturday.,TE
-4360698,Joe Milton III,Philadelphia Eagles,Questionable,2026-12-20T17:53Z,Ankle,Not Specified,Left,2026-12-24,QUESTIONABLE,"Milton (ankle) is scheduled to undergo further medical evaluations Sunday and isn't expected to be available to play Week 16 versus the Texans, Mike Garafolo of NFL Network reports.",QB
+4360698,Joe Milton III,Philadelphia Eagles,Questionable,2026-12-20T17:53Z,Ankle,Not Specified,Left,2026-12-24,QUESTIONABLE,"Milton (ankle) is scheduled to undergo further medical evaluations Sunday and isn't expected to be available to play in Week 16 versus the Texans, Mike Garafolo of NFL Network reports.",QB
 4870795,Makai Lemon,Philadelphia Eagles,Active,2026-12-20T02:48Z,,,,,,Lemon secured four of five targets for 64 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.,WR
 4429013,Tank Bigsby,Philadelphia Eagles,Active,2026-12-20T02:45Z,,,,,,"Bigsby rushed four times for 13 yards, failed to bring in his only target and returned two kickoffs for 37 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.",RB
-4685201,Tanner McKee,Philadelphia Eagles,Active,2026-12-20T02:41Z,,,,,,McKee took over for an injured Joe Milton (ankle) with 1:14 remaining in the Eagles' 25-17 loss to the Seahawks on Saturday and completed two of six passes for 19 yards with no touchdowns and one interception and rushed twice for 20 yards. He also fumbled once but recovered.,QB
 4241478,DeVonta Smith,Philadelphia Eagles,Active,2026-12-20T02:24Z,,,,,,Smith secured four of seven targets for 99 yards and a touchdown in the Eagles' 25-17 loss to the Seahawks on Saturday.,WR
 3929630,Saquon Barkley,Philadelphia Eagles,Questionable,2026-12-20T00:59Z,Shoulder,Stinger,Not Specified,2026-12-24,QUESTIONABLE,questionable,RB
 4431545,Will Shipley,Philadelphia Eagles,Questionable,2026-12-20T00:48Z,Oblique,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,Shipley (oblique) is questionable to return to Saturday's game against the Seahawks.,RB
@@ -648,7 +649,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685759,Jalen Carter,Philadelphia Eagles,Active,2026-12-17T21:31Z,,,,,,"Carter (neck) doesn't have an injury designation for Saturday's ga,e against the Seahawks.",DT
 4685287,Jihaad Campbell,Philadelphia Eagles,Active,2026-12-17T21:28Z,,,,,,Campbell (knee) doesn't have an injury designation for Saturday's game against the Seahawks.,LB
 4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Active,2026-12-17T21:26Z,,,,,,Trotter (concussion) doesn't have an injury designation for Saturday's game against the Seahawks.,LB
-4240456,Michael Carter II,Philadelphia Eagles,Active,2026-12-17T02:03Z,,,,,,Carter (ribs) was a full participant at the Eagles' practice Wednesday.,CB
 5081508,Eli Heidenreich,Pittsburgh Steelers,Out,2026-12-20T16:59Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Heidenreich (coach's decision) is inactive for Sunday's game against Baltimore.,RB
 5081338,Kaden Wetjen,Pittsburgh Steelers,Out,2026-12-20T16:57Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Wetjen (coach's decision) is inactive for Sunday's game against the Ravens.,WR
 4714771,Drew Allar,Pittsburgh Steelers,Out,2026-12-20T16:55Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Allar (coach's decision) is inactive but will operate as the Steelers' emergency third quarterback against the Ravens on Sunday.,QB
@@ -749,6 +749,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870998,Josiah Trotter,Tampa Bay Buccaneers,Active,2026-12-10T02:37Z,,,,,,Trotter recorded nine tackles (five solo) including 0.5 sacks during Sunday's 20-12 win versus the Chargers.,LB
 4566165,JJ Roberts,Tampa Bay Buccaneers,Active,2026-12-07T16:47Z,,,,,,,S
 4685549,Billy Schrauth,Tampa Bay Buccaneers,Active,2026-12-07T16:47Z,,,,,,,G
+4871023,Carnell Tate,Tennessee Titans,Questionable,2026-12-20T18:34Z,Ankle,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,questionable,WR
 4710661,Chandler Zavala,Tennessee Titans,Out,2026-12-20T17:41Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Zavala (coach's decision) is a healthy inactive for Sunday's game against the Colts.,G
 4431437,JC Latham,Tennessee Titans,Active,2026-12-20T17:34Z,,,,,,Latham (shoulder) is active for Sunday's game against the Colts.,OT
 4429100,Peter Skoronski,Tennessee Titans,Active,2026-12-20T17:32Z,,,,,,Skoronski (hamstring) is active for Sunday's game against the Colts.,G
@@ -773,7 +774,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3124084,Joey Slye,Tennessee Titans,Active,2026-12-15T02:05Z,,,,,,Slye made his lone field-goal attempt and connected on all three of his point-after tries during the Titans' 31-24 loss to the Lions on Sunday.,PK
 4431353,Xavier Restrepo,Tennessee Titans,Active,2026-12-14T16:14Z,,,,,,Restrepo caught four of five targets for 19 yards in Sunday's 31-24 loss to the Lions.,WR
 4883647,Elic Ayomanor,Tennessee Titans,Active,2026-12-14T16:11Z,,,,,,Ayomanor caught all four targets for 38 yards in Sunday's 31-24 loss to the Lions.,WR
-4686728,Gunnar Helm,Tennessee Titans,Active,2026-12-14T01:57Z,,,,,,Helm caught eight of 10 targets for 63 yards during Sunday's 31-24 loss to the Lions.,TE
 4262199,Sam Cosmi,Washington Commanders,Active,2026-12-20T17:36Z,,,,,,Cosmi (ankle) is active for Sunday's game versus the Falcons.,G
 4432722,Athan Kaliakmanis,Washington Commanders,Out,2026-12-20T17:08Z,Coach's Decision,Not Specified,Not Specified,2026-12-26,INACTIVE,Kaliakmanis (coach's decision) is inactive but will operate as the Commanders' emergency third quarterback against the Falcons on Sunday.,QB
 4605488,Tanoa Togiai,Washington Commanders,Out,2026-12-20T16:40Z,Coach's Decision,Not Specified,Not Specified,2026-12-26,INACTIVE,inactive,G
