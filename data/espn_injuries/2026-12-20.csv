@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426844,Elijah Higgins,Arizona Cardinals,Active,2026-12-08T04:23Z,,,,,,Higgins didn't receive a target or a touch in Sunday's 39-38 victory over Philadelphia.,TE
 4363538,Chad Ryland,Arizona Cardinals,Active,2026-12-08T01:21Z,,,,,,Ryland made all four field-goal attempts and all three extra-point tries in Sunday's 39-38 win over Philadelphia.,PK
 4360739,Simi Fehoko,Arizona Cardinals,Active,2026-12-07T17:21Z,,,,,,Fehoko played 53 of the Cardinals' 70 offensive snaps and hauled in his lone target for a six-yard reception in Sunday's 39-38 win over the Eagles.,WR
+4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-12-20T23:22Z,,,,,,Pitts caught six of eight targets for 57 yards and a touchdown in Sunday's 22-21 win over the Commanders.,TE
 4870612,Zachariah Branch,Atlanta Falcons,Active,2026-12-20T23:13Z,,,,,,Branch caught three of four targets for 81 yards and a touchdown in Sunday's 22-21 win over the Commanders.,WR
 4361409,Jahan Dotson,Atlanta Falcons,Active,2026-12-20T23:04Z,,,,,,Dotson caught four of seven targets for 80 yards and a touchdown in Sunday's 22-21 win over the Commanders.,WR
 4241474,Brian Robinson Jr.,Atlanta Falcons,Active,2026-12-20T23:00Z,,,,,,Robinson carried the ball 11 times for 36 yards and caught two of three targets for 12 yards in Sunday's 22-21 win over the Commanders.,RB
@@ -48,7 +49,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426412,Zach Harrison,Atlanta Falcons,Active,2026-12-18T18:53Z,,,,,,,DE
 4360386,Sydney Brown,Atlanta Falcons,Active,2026-12-18T18:52Z,,,,,,,S
 4427090,Brandon Dorlus,Atlanta Falcons,Active,2026-12-18T18:50Z,,,,,,,DT
-4429014,Gervon Dexter Sr.,Atlanta Falcons,Active,2026-12-18T18:50Z,,,,,,,DT
 3043078,Derrick Henry,Baltimore Ravens,Active,2026-12-20T22:45Z,,,,,,Henry rushed 10 times for 40 yards and a touchdown while catching three of four targets for four yards in Sunday's 13-13 tie against the Steelers.,RB
 4038441,Justice Hill,Baltimore Ravens,Active,2026-12-20T22:04Z,,,,,,Hill was checked for a concussion during Sunday's 13-13 tie at Pittsburgh but was able to return. He finished Week 15 with seven carries for 31 yards and six catches (on seven targets) for 39 yards.,RB
 3126356,Marlon Humphrey,Baltimore Ravens,Active,2026-12-20T20:25Z,,,,,,,CB
@@ -624,10 +624,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427366,Breece Hall,New York Jets,Active,2026-12-13T22:28Z,,,,,,Hall rushed 11 times for 41 yards while catching three of seven targets for 15 yards in Sunday's 24-22 loss to the Broncos.,RB
 4361331,Jamien Sherwood,New York Jets,Active,2026-12-13T17:01Z,,,,,,Sherwood (toe) is active for Sunday's game against the Broncos.,LB
 4692024,Malachi Moore,New York Jets,Active,2026-12-13T16:58Z,,,,,,Moore (knee) is active for Sunday's game against the Broncos.,S
+4360698,Joe Milton III,Philadelphia Eagles,Doubtful,2026-12-20T23:19Z,Ankle,Sprain,Left,2026-12-24,DOUBTFUL,"Milton sustained a left high-ankle sprain during Saturday's loss to the Seahawks, putting the rest of his 2026 season in peril, Adam Schefter of ESPN reports.",QB
 4685201,Tanner McKee,Philadelphia Eagles,Active,2026-12-20T18:14Z,,,,,,"McKee is likely to start Thursday against the Texans with Joe Milton (ankle) not expected to be available, Mike Garafolo of NFL Network reports.",QB
 3050478,Jake Elliott,Philadelphia Eagles,Active,2026-12-20T18:05Z,,,,,,Elliott made his sole field-goal attempt and converted two PATs in the Eagles' 25-17 loss to the Seahawks on Sunday.,PK
 4431574,Eli Stowers,Philadelphia Eagles,Active,2026-12-20T17:56Z,,,,,,Stowers caught four of five passes for 38 yards during the Eagles' 25-17 loss to the Seahawks on Saturday.,TE
-4360698,Joe Milton III,Philadelphia Eagles,Questionable,2026-12-20T17:53Z,Ankle,Not Specified,Left,2026-12-24,QUESTIONABLE,"Milton (ankle) is scheduled to undergo further medical evaluations Sunday and isn't expected to be available to play in Week 16 versus the Texans, Mike Garafolo of NFL Network reports.",QB
 4870795,Makai Lemon,Philadelphia Eagles,Active,2026-12-20T02:48Z,,,,,,Lemon secured four of five targets for 64 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.,WR
 4429013,Tank Bigsby,Philadelphia Eagles,Active,2026-12-20T02:45Z,,,,,,"Bigsby rushed four times for 13 yards, failed to bring in his only target and returned two kickoffs for 37 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.",RB
 4241478,DeVonta Smith,Philadelphia Eagles,Active,2026-12-20T02:24Z,,,,,,Smith secured four of seven targets for 99 yards and a touchdown in the Eagles' 25-17 loss to the Seahawks on Saturday.,WR
