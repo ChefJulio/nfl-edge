@@ -599,6 +599,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361050,Isaiah Likely,New York Giants,Active,2026-12-14T01:59Z,,,,,,Likely secured seven of 12 targets for 66 yards and one touchdown during Sunday's 38-10 defeat at Seattle.,TE
 4036132,Chauncey Golston,New York Giants,Injured Reserve,2026-12-13T20:00Z,Neck,Not Specified,Not Specified,2027-02-15,IR,"Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.",DE
 4921249,Colton Hood,New York Giants,Active,2026-12-12T04:35Z,,,,,,"Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports.",CB
+4685247,Braelon Allen,New York Jets,Active,2026-12-21T01:01Z,,,,,,Allen rushed 24 times for 86 yards and a touchdown while catching all three of his targets for 10 yards in Sunday's 35-14 win over the Cardinals. He also ran in the two-point conversion.,RB
 4243375,Dylan Parham,New York Jets,Questionable,2026-12-20T21:51Z,Knee,Not Specified,Not Specified,2026-12-20,QUESTIONABLE,Parham (knee) is questionable to return to Sunday's game against the Cardinals.,G
 3134353,Tim Patrick,New York Jets,Out,2026-12-20T20:17Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Patrick (coach's decision) is inactive for Sunday's game against the Cardinals.,WR
 4045299,Marcelino McCrary-Ball,New York Jets,Active,2026-12-20T19:50Z,,,,,,McCrary-Ball (ankle) is active for Sunday's game against the Cardinals.,LB
@@ -619,7 +620,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4723820,Omar Cooper Jr.,New York Jets,Active,2026-12-14T03:04Z,,,,,,Cooper brought in three of five targets for 19 yards during the Jets' 24-22 loss to the Broncos on Sunday.,WR
 4808766,Mason Taylor,New York Jets,Active,2026-12-14T02:17Z,,,,,,Taylor caught four of five targets for 54 yards during Sunday's 24-22 loss to the Broncos.,TE
 15864,Geno Smith,New York Jets,Active,2026-12-14T00:15Z,,,,,,Smith completed 20 of 39 passes for 171 yards and a touchdown in Sunday's 24-22 loss to the Broncos. He also rushed three times for 26 yards.,QB
-4685247,Braelon Allen,New York Jets,Active,2026-12-14T00:13Z,,,,,,Allen rushed 16 times for 62 yards and caught one of three targets for 11 yards in Sunday's 24-22 loss to the Broncos.,RB
 4569618,Garrett Wilson,New York Jets,Active,2026-12-13T22:28Z,,,,,,Wilson caught five of eight targets for 46 yards in Sunday's 24-22 loss to the Broncos.,WR
 4427366,Breece Hall,New York Jets,Active,2026-12-13T22:28Z,,,,,,Hall rushed 11 times for 41 yards while catching three of seven targets for 15 yards in Sunday's 24-22 loss to the Broncos.,RB
 4361331,Jamien Sherwood,New York Jets,Active,2026-12-13T17:01Z,,,,,,Sherwood (toe) is active for Sunday's game against the Broncos.,LB
@@ -749,6 +749,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870998,Josiah Trotter,Tampa Bay Buccaneers,Active,2026-12-10T02:37Z,,,,,,Trotter recorded nine tackles (five solo) including 0.5 sacks during Sunday's 20-12 win versus the Chargers.,LB
 4566165,JJ Roberts,Tampa Bay Buccaneers,Active,2026-12-07T16:47Z,,,,,,,S
 4685549,Billy Schrauth,Tampa Bay Buccaneers,Active,2026-12-07T16:47Z,,,,,,,G
+4686728,Gunnar Helm,Tennessee Titans,Active,2026-12-21T01:10Z,,,,,,Helm caught four of seven targets for 56 yards and a touchdown in Sunday's 20-14 win over the Colts.,TE
+4883647,Elic Ayomanor,Tennessee Titans,Active,2026-12-21T01:06Z,,,,,,Ayomanor caught all six of his targets for 70 yards and a touchdown in Sunday's 20-14 win over the Colts.,WR
+4688380,Cam Ward,Tennessee Titans,Active,2026-12-21T01:02Z,,,,,,Ward completed 25 of 37 passes for 249 yards and two touchdowns in Sunday's 20-14 win over the Colts. He added eight rushing yards on four carries.,QB
 3916148,Tony Pollard,Tennessee Titans,Active,2026-12-21T00:56Z,,,,,,Pollard carried the ball 25 times for 143 yards and caught two of four targets for 15 yards in Sunday's 20-14 win over the Colts.,RB
 4871023,Carnell Tate,Tennessee Titans,Questionable,2026-12-20T21:38Z,Ankle,Sprain,Not Specified,2026-12-27,QUESTIONABLE,"Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low ankle sprain, and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports.",WR
 3120464,John Franklin-Myers,Tennessee Titans,Questionable,2026-12-20T20:35Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,Franklin-Myers (concussion) has been ruled out for the remainder of Sunday's clash against the Colts.,DE
@@ -771,9 +774,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3925357,Calvin Ridley,Tennessee Titans,Active,2026-12-16T02:22Z,,,,,,Ridley failed to catch his lone target in Sunday's 31-24 loss to the Lions.,WR
 4685555,Nicholas Singleton,Tennessee Titans,Active,2026-12-16T02:18Z,,,,,,Singleton caught his lone target for five yards in Sunday's 31-24 loss to the Lions.,RB
 4361516,Daniel Bellinger,Tennessee Titans,Active,2026-12-15T02:47Z,,,,,,Bellinger caught one of two passes for three yards during the Titans' 31-24 loss to the Lions on Sunday.,TE
-3124084,Joey Slye,Tennessee Titans,Active,2026-12-15T02:05Z,,,,,,Slye made his lone field-goal attempt and connected on all three of his point-after tries during the Titans' 31-24 loss to the Lions on Sunday.,PK
-4431353,Xavier Restrepo,Tennessee Titans,Active,2026-12-14T16:14Z,,,,,,Restrepo caught four of five targets for 19 yards in Sunday's 31-24 loss to the Lions.,WR
-4883647,Elic Ayomanor,Tennessee Titans,Active,2026-12-14T16:11Z,,,,,,Ayomanor caught all four targets for 38 yards in Sunday's 31-24 loss to the Lions.,WR
 5081432,Antonio Williams,Washington Commanders,Active,2026-12-20T23:54Z,,,,,,Williams caught four of five targets for 46 yards and a touchdown in Sunday's 22-21 loss to the Falcons.,WR
 2976212,Stefon Diggs,Washington Commanders,Active,2026-12-20T23:51Z,,,,,,Diggs caught five of six targets for 74 yards in Sunday's 22-21 loss to the Falcons.,WR
 4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-12-20T23:32Z,,,,,,Croskey-Merritt carried the ball 12 times for 34 yards in Sunday's 22-21 loss to the Falcons.,RB
