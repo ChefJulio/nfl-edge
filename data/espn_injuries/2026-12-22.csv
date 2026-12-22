@@ -124,9 +124,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360763,Brycen Tremayne,Carolina Panthers,Active,2026-12-16T03:35Z,,,,,,Tremayne failed to catch his lone target in Sunday's 52-35 win over the Saints.,WR
 4685350,Trevor Etienne,Carolina Panthers,Active,2026-12-16T03:28Z,,,,,,Etienne didn't log any offensive snaps in Sunday's 52-35 win over the Saints.,RB
 4431588,Ja'Tavion Sanders,Carolina Panthers,Active,2026-12-13T17:32Z,,,,,,"Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports.",TE
+4723086,Colston Loveland,Chicago Bears,Questionable,2026-12-22T15:23Z,Knee - MCL,Sprain,Left,2026-12-25,QUESTIONABLE,"Loveland (knee) is getting closer to a return and has a chance to play Friday against the Packers, Cameron Wolfe of NFL Network reports.",TE
 4429067,Clark Phillips III,Chicago Bears,Questionable,2026-12-22T12:23Z,Knee,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,CB
 3916577,Cam Lewis,Chicago Bears,Doubtful,2026-12-22T12:23Z,Ankle,Sprain,Not Specified,2026-12-25,DOUBTFUL,doubtful,CB
-4723086,Colston Loveland,Chicago Bears,Doubtful,2026-12-22T12:23Z,Knee - MCL,Sprain,Left,2026-12-25,DOUBTFUL,doubtful,TE
 4683553,Austin Booker,Chicago Bears,Questionable,2026-12-22T12:23Z,Oblique,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,DE
 4361093,Kyler Gordon,Chicago Bears,Doubtful,2026-12-21T19:09Z,Hamstring,Strain,Not Specified,2026-12-25,DOUBTFUL,"Gordon (hamstring) is expected to miss Friday's game versus the Packers and is considered week-to-week, Ian Rapoport of NFL Network reports.",CB
 4243315,Salvon Ahmed,Chicago Bears,Active,2026-12-21T17:10Z,,,,,,,RB
@@ -249,6 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4066109,Eyioma Uwazurike,Denver Broncos,Active,2026-12-13T17:40Z,,,,,,"Uwazurike (shoulder) is active for Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",DE
 4432208,Caleb Lohner,Denver Broncos,Injured Reserve,2026-12-10T00:06Z,Foot,Surgery,Not Specified,2027-02-15,IR,"The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports.",TE
 4362748,Tyler Badie,Denver Broncos,Active,2026-12-09T02:18Z,,,,,,Badie turned eight carries into 24 yards and recorded one solo tackle on special teams during the Broncos' 41-10 win over the Dolphins on Sunday.,RB
+4374302,Amon-Ra St. Brown,Detroit Lions,Questionable,2026-12-22T15:17Z,Ribs,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,"Head coach Dan Campbell said Tuesday that the Lions received ""good news just on the scan overall"" regarding St. Brown's rib injury, but the wideout's availability for next Monday's game against the Giants is uncertain, Dave Birkett of the Detroit Free Press reports. ""If he can play, he's going to pl",WR
 4912274,Sione Vaki,Detroit Lions,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-28,QUESTIONABLE,questionable,RB
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Questionable,2026-12-22T12:23Z,Shoulder,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,questionable,CB
 4361861,Tyler Lacy,Detroit Lions,Questionable,2026-12-22T12:23Z,Shoulder,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,questionable,DT
@@ -259,7 +260,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4689936,Jake Bates,Detroit Lions,Active,2026-12-22T02:24Z,,,,,,Bates went 2-for-2 on field-goal attempts and made all three of his PATs during Sunday night's 27-24 win over the Vikings.,PK
 3045463,Chuck Clark,Detroit Lions,Active,2026-12-22T01:30Z,,,,,,"The NFL lifted Clark's one-game suspension Monday, Aaron Wilson of KPRC 2 Houston reports.",S
 5081450,Blake Miller,Detroit Lions,Out,2026-12-22T01:03Z,Knee,Not Specified,Left,2027-01-16,OUT,"Coach Dan Campbell said Monday that the Lions are giving themselves a chance to see if Miller (knee) can return before missing four more games, which is why they haven't placed him on injured reserve yet, Colton Pouncy of The Athletic reports.",OT
-4374302,Amon-Ra St. Brown,Detroit Lions,Questionable,2026-12-21T23:12Z,Ribs,Not Specified,Right,2026-12-28,QUESTIONABLE,"St. Brown received good news regarding tests on his injured  ribs, according to Ian Rapoport of NFL Network, who indicates ""there's even a chance"" that the star wideout is able to play next Monday against the Giants.",WR
 4035270,Devin Cochran,Detroit Lions,Out,2026-12-21T17:15Z,Knee - Meniscus,Surgery,Not Specified,2027-02-15,OUT,out,OT
 4430027,Sam LaPorta,Detroit Lions,Active,2026-12-21T04:45Z,,,,,,LaPorta caught five of eight targets for 13 yards in Sunday's 27-24 win over the Vikings.,TE
 3046779,Jared Goff,Detroit Lions,Active,2026-12-21T04:44Z,,,,,,"Goff completed 19 of 26 passes for 167 yards, no touchdowns and no interceptions in Sunday's 27-24 win over the Vikings. He also rushed once for minus-1 yard.",QB
@@ -780,6 +780,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360635,Chig Okonkwo,Washington Commanders,Active,2026-12-22T00:54Z,,,,,,Okonkwo caught one of two passes for nine yards during the Commanders' 22-21 loss to the Falcons on Sunday.,TE
 4360378,Quan Martin,Washington Commanders,Doubtful,2026-12-22T00:30Z,Groin,Not Specified,Not Specified,2026-12-26,DOUBTFUL,"Martin (groin) is unlikely to play in Week 16 versus the Vikings, John Keim of ESPN.com reports.",S
 5081335,Drew Stevens,Washington Commanders,Injured Reserve,2026-12-21T22:03Z,Hamstring,Strain,Not Specified,2027-01-23,IR,The Commanders placed Stevens (hamstring) on injured reserve Monday.,PK
+4243371,Riley Patterson,Washington Commanders,Active,2026-12-21T22:01Z,,,,,,The Commanders claimed Patterson off waivers Monday.,PK
 4567156,Treylon Burks,Washington Commanders,Doubtful,2026-12-21T20:31Z,Quadriceps,Not Specified,Not Specified,2026-12-26,DOUBTFUL,"Commanders head coach Dan Quinn said Monday that Burks is nursing a quadriceps injury and will face an ""uphill battle"" to play Week 16 versus the Vikings, John Keim of ESPN.com reports.",WR
 5153070,Esa Pole,Washington Commanders,Active,2026-12-21T17:46Z,,,,,,,OT
 4605488,Tanoa Togiai,Washington Commanders,Active,2026-12-21T17:46Z,,,,,,,G
@@ -798,4 +799,3 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242205,K'Lavon Chaisson,Washington Commanders,Active,2026-12-18T21:50Z,,,,,,,LB
 2576736,Lucas Patrick,Washington Commanders,Active,2026-12-18T21:50Z,,,,,,,G
 4568617,Jordan Magee,Washington Commanders,Active,2026-12-18T21:50Z,,,,,,,LB
-4361088,Colson Yankoff,Washington Commanders,Active,2026-12-18T21:50Z,,,,,,,TE
