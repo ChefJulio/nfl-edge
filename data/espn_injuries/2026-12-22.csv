@@ -74,9 +74,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4876132,Josh Cuevas,Baltimore Ravens,Active,2026-12-20T18:34Z,,,,,,"Cuevas (concussion) has returned to Sunday's game versus the Steelers, Jamison Hensley of ESPN.com reports.",TE
 4683188,Mike Green,Baltimore Ravens,Active,2026-12-20T16:44Z,,,,,,Green (foot) is active for Sunday's game against the Steelers.,LB
 4426372,Adisa Isaac,Baltimore Ravens,Active,2026-12-20T15:56Z,,,,,,"The Ravens signed Isaac (hamstring) from the practice squad to the active roster Saturday, Ryan Mink of the team's official site reports.",LB
+4362506,Greg Rousseau,Buffalo Bills,Questionable,2026-12-22T12:23Z,Knee,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,LB
+4688552,Keleki Latu,Buffalo Bills,Questionable,2026-12-22T12:23Z,Thumb,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,TE
 4429501,Ray Davis,Buffalo Bills,Active,2026-12-22T02:00Z,,,,,,Davis turned his lone carry into minus-3 yards and returned his lone kickoff for 29 yards during the Bills' 34-28 win over the Bears on Saturday.,RB
-4362506,Greg Rousseau,Buffalo Bills,Out,2026-12-21T17:04Z,Knee,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,out,LB
-4688552,Keleki Latu,Buffalo Bills,Out,2026-12-21T17:04Z,Thumb,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,out,TE
 4684527,T.J. Sanders,Buffalo Bills,Active,2026-12-21T17:04Z,,,,,,,DT
 4683153,Skyler Bell,Buffalo Bills,Active,2026-12-21T17:04Z,,,,,,,WR
 4869533,Jude Bowry,Buffalo Bills,Active,2026-12-21T17:04Z,,,,,,,OT
@@ -299,18 +299,19 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4819231,Kaleb Johnson,Green Bay Packers,Active,2026-12-16T03:00Z,,,,,,Johnson played two snaps on offense and did not show up in the box score otherwise during the Packers' 40-37 loss to the Bills on Sunday.,RB
 4869461,Trey Smack,Green Bay Packers,Active,2026-12-15T01:54Z,,,,,,Smack went 1-for-2 on field-goal attempts and 4-for-5 on extra-point tries during the Packers' 40-37 loss to the Bills on Sunday.,PK
 4360086,Josh Whyle,Green Bay Packers,Injured Reserve,2026-12-14T21:52Z,Concussion,Concussion,Not Specified,2027-02-15,IR,"Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports.",TE
+4360189,Logan Hall,Houston Texans,Questionable,2026-12-22T12:23Z,Knee,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,DE
+4242227,Ed Ingram,Houston Texans,Questionable,2026-12-22T12:23Z,Ankle,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,G
+4695705,Marlin Klein,Houston Texans,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-24,QUESTIONABLE,questionable,TE
 2971573,Ka'imi Fairbairn,Houston Texans,Active,2026-12-22T02:37Z,,,,,,Fairbairn made his sole field goal attempt and only PAT in the Texans' 16-10 loss to the Jaguars on Sunday.,PK
 4686422,Xavier Hutchinson,Houston Texans,Questionable,2026-12-22T01:11Z,Hip,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,Hutchinson (hip) was listed as a limited participant on Monday's estimated practice report.,WR
 4033812,Jake Hansen,Houston Texans,Active,2026-12-22T01:08Z,,,,,,Hansen (back) was listed as a full participant at the Texans' walkthrough practice Monday.,LB
 4366031,Tank Dell,Houston Texans,Questionable,2026-12-22T01:05Z,Abdomen,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,Dell (abdomen) was estimated as a limited practice participant on Monday's report.,WR
-4695705,Marlin Klein,Houston Texans,Out,2026-12-22T01:04Z,Concussion,Concussion,Not Specified,2026-12-24,QUESTIONABLE,Klein (concussion) was considered to be a limited participant at the Texans' walkthrough practice Monday.,TE
 4244300,Dominique Robinson,Houston Texans,Injured Reserve,2026-12-22T00:59Z,Knee,Not Specified,Left,2027-01-23,IR,Robinson (knee) was placed on injured reserve by the Texans on Monday.,DE
 4426434,Derek Stingley Jr.,Houston Texans,Questionable,2026-12-22T00:55Z,Knee,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,CB
 16734,Jadeveon Clowney,Houston Texans,Questionable,2026-12-22T00:54Z,Ankle,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,DE
 4685724,Will Anderson Jr.,Houston Texans,Questionable,2026-12-22T00:53Z,Foot,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,DE
 4243956,Reed Blankenship,Houston Texans,Questionable,2026-12-22T00:53Z,Elbow,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,S
 4361366,Tommy Togiai,Houston Texans,Questionable,2026-12-22T00:52Z,Hip,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,DT
-4242227,Ed Ingram,Houston Texans,Out,2026-12-21T17:17Z,Ankle,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,out,G
 4429022,Kayshon Boutte,Houston Texans,Active,2026-12-21T17:17Z,,,,,,,WR
 3045474,Wyatt Teller,Houston Texans,Active,2026-12-21T17:17Z,,,,,,,G
 3117256,Dalton Schultz,Houston Texans,Active,2026-12-21T05:42Z,,,,,,Schultz caught five of eight targets for 36 yards during Sunday's 16-10 loss to the Jaguars.,TE
@@ -319,7 +320,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432577,C.J. Stroud,Houston Texans,Active,2026-12-21T02:04Z,,,,,,Stroud completed 27 of 45 passes for 235 yards and one touchdown with two interceptions in Sunday's 16-10 loss to the Jaguars. He added 15 yards on three carries and lost a fumble.,QB
 4258173,Nico Collins,Houston Texans,Active,2026-12-21T01:57Z,,,,,,Collins caught five of seven targets for 37 yards in Sunday's 16-10 loss to the Jaguars.,WR
 4426350,Henry To'oTo'o,Houston Texans,Questionable,2026-12-20T20:49Z,Shoulder,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,To'oTo'o (shoulder) is questionable to return to Sunday's matchup against the Jaguars.,LB
-4360189,Logan Hall,Houston Texans,Out,2026-12-20T17:44Z,Knee,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,Hall (knee) is listed as inactive for Sunday's game versus Jacksonville.,DE
 3043109,Trent Brown,Houston Texans,Active,2026-12-20T17:42Z,,,,,,Brown (finger) is active for Sunday's game against the Jaguars.,OT
 4429693,Aireontae Ersery,Houston Texans,Active,2026-12-20T17:39Z,,,,,,Ersery (groin) is active for Sunday's game against the Jaguars.,OT
 4372030,Christian Barmore,Houston Texans,Active,2026-12-20T17:22Z,,,,,,Barmore (knee) is active for Sunday's game against the Jaguars.,DT
@@ -374,20 +374,20 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4334300,Dennis Gardeck,Jacksonville Jaguars,Active,2026-12-18T20:50Z,,,,,,,LB
 4429168,Antonio Johnson,Jacksonville Jaguars,Active,2026-12-18T20:50Z,,,,,,,S
 4917427,Tanner Koziol,Jacksonville Jaguars,Active,2026-12-16T04:00Z,,,,,,Koziol didn't record any stats during Monday night's 27-9 win over Pittsburgh.,TE
+4043041,Jaylon Moore,Kansas City Chiefs,Questionable,2026-12-22T12:23Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,OT
+4591008,Omarr Norman-Lott,Kansas City Chiefs,Questionable,2026-12-22T12:23Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,DT
+4431561,Bryson Eason,Kansas City Chiefs,Questionable,2026-12-22T12:23Z,Illness,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,DT
+4602984,Diego Pounds,Kansas City Chiefs,Active,2026-12-22T12:23Z,,,,,,,OT
+3055899,Harrison Butker,Kansas City Chiefs,Active,2026-12-22T12:23Z,,,,,,,PK
+4567747,Garrett Nussmeier,Kansas City Chiefs,Active,2026-12-22T12:23Z,,,,,,,QB
 4428331,Rashee Rice,Kansas City Chiefs,Active,2026-12-22T05:22Z,,,,,,Rice secured two of four targets for seven yards in the Chiefs' 23-20 loss to the Patriots on Monday night.,WR
 3139477,Patrick Mahomes,Kansas City Chiefs,Active,2026-12-22T05:16Z,,,,,,Mahomes completed 13 of 27 passes for 109 yards with no touchdowns or interceptions and rushed three times for 21 yards in the Chiefs' 23-20 loss to the Patriots on Monday night.,QB
 4688813,Josh Downs,Kansas City Chiefs,Active,2026-12-22T05:11Z,,,,,,Downs caught one of two targets for six yards during Monday's 23-20 loss to the Patriots.,WR
 15847,Travis Kelce,Kansas City Chiefs,Active,2026-12-22T05:03Z,,,,,,Kelce secured five of eight targets for 62 yards in the Chiefs' 23-20 loss to the Patriots on Monday night.,TE
 4567048,Kenneth Walker III,Kansas City Chiefs,Active,2026-12-22T04:51Z,,,,,,Walker rushed 25 times for 113 yards and two touchdowns and brought in one of three targets for five yards in the Chiefs' 23-20 loss to the Patriots on Monday night.,RB
 4612387,Felix Anudike-Uzomah,Kansas City Chiefs,Doubtful,2026-12-22T04:44Z,Elbow,Dislocated,Not Specified,2026-12-27,DOUBTFUL,"Head coach Andy Reid said after Monday's 23-20 loss to the Patriots that Anudike-Uzomah dislocated his elbow during the contest, Sam McDowell of The Kansas City Star reports.",DE
-4431561,Bryson Eason,Kansas City Chiefs,Out,2026-12-22T00:23Z,Illness,Not Specified,Not Specified,2026-12-27,INACTIVE,Eason (illness) is inactive for Monday night's contest against the Patriots.,DT
-4591008,Omarr Norman-Lott,Kansas City Chiefs,Out,2026-12-22T00:22Z,Knee,Not Specified,Not Specified,2026-12-27,INACTIVE,Norman-Lott (knee) is inactive for Monday night's game against the Patriots.,DT
 4602389,Jeffrey Bassa,Kansas City Chiefs,Active,2026-12-22T00:19Z,,,,,,Bassa (ankle) is active for Monday's game against the Patriots on Monday.,LB
-4043041,Jaylon Moore,Kansas City Chiefs,Out,2026-12-22T00:16Z,Ankle,Not Specified,Not Specified,2026-12-27,INACTIVE,Moore (ankle) is inactive for Monday's game versus the Patriots.,OT
-4567747,Garrett Nussmeier,Kansas City Chiefs,Out,2026-12-22T00:12Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback for Monday's game versus the Patriots.,QB
-3055899,Harrison Butker,Kansas City Chiefs,Out,2026-12-22T00:11Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,Butker (coach's decision) is inactive for Monday night's contest against the Patriots.,PK
 4040432,L'Jarius Sneed,Kansas City Chiefs,Active,2026-12-22T00:09Z,,,,,,"Sneed (knee, IR) was removed from injured reserve and is active for Monday night's game against the Patriots.",CB
-4602984,Diego Pounds,Kansas City Chiefs,Out,2026-12-21T23:56Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,OT
 4685489,Jaydn Ott,Kansas City Chiefs,Active,2026-12-19T23:45Z,,,,,,"Ott (illness) doesn't have a designation for Monday's Week 15 matchup against New England, Matt McMullen of the Chiefs' official site reports.",RB
 5278708,Melvin Smith Jr.,Kansas City Chiefs,Injured Reserve,2026-12-17T01:53Z,Hand,Not Specified,Not Specified,2027-01-16,IR,"The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports.",CB
 15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-16T21:39Z,,,,,,"Tucker signed with Kansas City's active roster Wednesday, Mike Garafolo of NFL Network reports.",PK
@@ -574,10 +574,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428350,Quincy Riley,New Orleans Saints,Active,2026-12-18T19:04Z,,,,,,,CB
 4257580,Christian Braswell,New Orleans Saints,Active,2026-12-14T16:44Z,,,,,,,CB
 3918310,Carl Granderson,New Orleans Saints,Active,2026-12-13T17:36Z,,,,,,Granderson (hip) is active for Sunday's game against the Panthers.,DE
+4870914,Francis Mauigoa,New York Giants,Questionable,2026-12-22T12:23Z,Shoulder,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,questionable,OT
+4040655,Darnell Mooney,New York Giants,Questionable,2026-12-22T12:23Z,Knee,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,questionable,WR
 4682648,Malachi Fields,New York Giants,Active,2026-12-22T02:50Z,,,,,,Fields caught one of two targets for five yards during Sunday's 21-13 win versus the Browns.,WR
 3929936,Jon Runyan,New York Giants,Questionable,2026-12-22T00:57Z,Ankle,Not Specified,Left,2026-12-28,QUESTIONABLE,"Runyan (ankle) underwent testing Monday and is considered day-to-day, Jordan Raanan of ESPN.com reports.",G
-4870914,Francis Mauigoa,New York Giants,Out,2026-12-21T17:38Z,Shoulder,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,out,OT
-4040655,Darnell Mooney,New York Giants,Out,2026-12-21T17:38Z,Knee,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,out,WR
 13976,Von Miller,New York Giants,Active,2026-12-21T17:38Z,,,,,,,LB
 4334405,Tavierre Thomas,New York Giants,Active,2026-12-21T17:38Z,,,,,,,S
 5082353,J.C. Davis,New York Giants,Active,2026-12-21T17:38Z,,,,,,,OT
@@ -724,15 +724,15 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4245171,Abraham Lucas,Seattle Seahawks,Active,2026-12-17T02:03Z,,,,,,"Lucas (ankle) was a full participant in Wednesday's practice, John Boyle of the Seahawks' official site reports.",OT
 4432734,Jalen Milroe,Seattle Seahawks,Active,2026-12-16T15:05Z,,,,,,Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over the Giants and threw an incompletion on his lone pass attempt.,QB
 4597703,Tory Horton,Seattle Seahawks,Active,2026-12-16T03:44Z,,,,,,Horton did not garner a target during Sunday's 38-10 win over the Giants.,WR
+4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-22T12:23Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,S
+3915777,Justin Skule,Tampa Bay Buccaneers,Questionable,2026-12-22T12:23Z,Calf,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,OT
+4596448,Bucky Irving,Tampa Bay Buccaneers,Questionable,2026-12-22T12:23Z,Personal,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,RB
 3150744,Chase McLaughlin,Tampa Bay Buccaneers,Active,2026-12-22T02:33Z,,,,,,McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 32-20 loss to the Saints.,PK
 4430834,Jalen McMillan,Tampa Bay Buccaneers,Active,2026-12-22T00:46Z,,,,,,McMillan caught two of seven targets for 25 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.,WR
 5220680,Ted Hurst III,Tampa Bay Buccaneers,Active,2026-12-22T00:40Z,,,,,,Hurst caught three of six targets for 29 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.,WR
 4243331,Cade Otton,Tampa Bay Buccaneers,Active,2026-12-22T00:33Z,,,,,,Otton brought in both of his targets for 32 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.,TE
 4240589,Tristan Wirfs,Tampa Bay Buccaneers,Questionable,2026-12-21T20:33Z,Knee,Soreness,Not Specified,2026-12-27,QUESTIONABLE,"Head coach Todd Bowles said Monday that Wirfs (knee) is ""sore"" and will be evaluated more in the practice week to determine his availability in Week 16, Greg Auman of Fox Sports reports.",OT
 5097554,Kameron Johnson,Tampa Bay Buccaneers,Out,2026-12-21T20:19Z,Ankle,Fracture,Left,2027-02-15,OUT,"Head coach Todd Bowles said Monday that Johnson will miss the rest of the season with a fractured ankle, Scott Smith of the Buccaneers' official site reports.",WR
-4596448,Bucky Irving,Tampa Bay Buccaneers,Out,2026-12-21T17:53Z,Personal,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Buccaneers head coach Todd Bowles said Monday that Irving (ankle/personal) is ""doing better"" but didn't speculate on the running back's availability for the rest of the season, Scott Smith of the team's official site reports.",RB
-4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Out,2026-12-21T17:44Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,out,S
-3915777,Justin Skule,Tampa Bay Buccaneers,Out,2026-12-21T17:44Z,Calf,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,out,OT
 4690795,Elijah Roberts,Tampa Bay Buccaneers,Active,2026-12-21T17:44Z,,,,,,,DE
 3120590,Easton Stick,Tampa Bay Buccaneers,Active,2026-12-21T17:44Z,,,,,,,QB
 4870998,Josiah Trotter,Tampa Bay Buccaneers,Active,2026-12-21T14:58Z,,,,,,Trotter registered 14 tackles (two for loss) in Sunday's 32-20 loss to the Saints.,LB
