@@ -349,8 +349,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4061956,Ashton Dulin,Indianapolis Colts,Active,2026-12-17T20:59Z,,,,,,Dulin (toe) was a full participant at Thursday's practice.,WR
 4040774,Harrison Bryant,Indianapolis Colts,Active,2026-12-17T00:19Z,,,,,,Indianapolis signed Bryant to its 53-man roster Wednesday.,TE
 4427250,Sauce Gardner,Indianapolis Colts,Injured Reserve,2026-12-17T00:15Z,Neck,Fracture,Not Specified,2027-02-15,IR,"The Colts placed Gardner (neck) on injured reserve Wednesday, Mike Chappell of Fox 59 News Indianapolis reports.",CB
+4360310,Trevor Lawrence,Jacksonville Jaguars,Questionable,2026-12-22T22:27Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,"The Jaguars ""believe and are excited about"" Lawrence (concussion) being back on the field for practice this week and are optimistic that he'll be available to play Sunday at Dallas, Ian Rapoport of NFL Network reports.",QB
 4035791,Cole Van Lanen,Jacksonville Jaguars,Injured Reserve,2026-12-22T21:17Z,Ankle,Surgery,Right,2027-01-16,IR,The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday.,OT
-4360310,Trevor Lawrence,Jacksonville Jaguars,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,QB
 4576129,Jalen McLeod,Jacksonville Jaguars,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,LB
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Questionable,2026-12-22T12:23Z,Foot,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,S
 4686361,Cam Little,Jacksonville Jaguars,Active,2026-12-22T02:26Z,,,,,,Little made all three of his field-goal attempts and his sole PAT in the Jaguars' 16-10 win over the Texans on Sunday.,PK
@@ -580,7 +580,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4682648,Malachi Fields,New York Giants,Active,2026-12-22T02:50Z,,,,,,Fields caught one of two targets for five yards during Sunday's 21-13 win versus the Browns.,WR
 3929936,Jon Runyan,New York Giants,Questionable,2026-12-22T00:57Z,Ankle,Not Specified,Left,2026-12-28,QUESTIONABLE,"Runyan (ankle) underwent testing Monday and is considered day-to-day, Jordan Raanan of ESPN.com reports.",G
 13976,Von Miller,New York Giants,Active,2026-12-21T17:38Z,,,,,,,LB
-4334405,Tavierre Thomas,New York Giants,Active,2026-12-21T17:38Z,,,,,,,S
 5082353,J.C. Davis,New York Giants,Active,2026-12-21T17:38Z,,,,,,,OT
 5082424,Dominic Zvada,New York Giants,Active,2026-12-21T17:38Z,,,,,,,PK
 4361050,Isaiah Likely,New York Giants,Active,2026-12-21T04:23Z,,,,,,Likely caught two of five targets for 20 yards during Sunday's 21-13 win over Cleveland.,TE
@@ -599,6 +598,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4040761,Devin Singletary,New York Giants,Active,2026-12-14T17:21Z,,,,,,Singletary rushed four times for 13 yards in Sunday's 38-10 loss to the Seahawks.,RB
 3049339,Aaron Stinnie,New York Giants,Active,2026-12-14T16:44Z,,,,,,,G
 5144942,CJ Okoye,New York Giants,Active,2026-12-14T16:44Z,,,,,,,DT
+4036132,Chauncey Golston,New York Giants,Injured Reserve,2026-12-13T20:00Z,Neck,Not Specified,Not Specified,2027-02-15,IR,"Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.",DE
 3124679,Jason Sanders,New York Jets,Active,2026-12-22T03:05Z,,,,,,Sanders made both of his field-goal attempts and all three PATs in the Jets' 35-14 win over the Cardinals on Sunday.,PK
 4597500,Adonai Mitchell,New York Jets,Active,2026-12-22T02:18Z,,,,,,Mitchell caught both of his passes for 49 yards during the Jets' 35-14 win over the Cardinals on Sunday.,WR
 4039485,Jack Heflin,New York Jets,Active,2026-12-21T17:38Z,,,,,,,DT
@@ -774,6 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4917635,Joshua Williams,Tennessee Titans,Active,2026-12-18T20:13Z,,,,,,,CB
 3117258,Solomon Thomas,Tennessee Titans,Active,2026-12-17T20:54Z,,,,,,,DT
 4573318,Dorian Mausi,Tennessee Titans,Active,2026-12-17T01:48Z,,,,,,"Mausi (illness) was a full participant in Wednesday's practice, Jim Wyatt of the Titans' official site reports.",LB
+2976212,Stefon Diggs,Washington Commanders,Questionable,2026-12-22T22:40Z,Knee,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,Diggs was listed as a non-participant in Tuesday's walkthrough due to knee and foot injuries.,WR
 5081432,Antonio Williams,Washington Commanders,Active,2026-12-22T20:29Z,,,,,,"Commanders head coach Dan Quinn said Tuesday that he's hoping to increase Williams' snaps in Saturday's game at Minnesota, John Keim of ESPN.com reports.",WR
 4567156,Treylon Burks,Washington Commanders,Doubtful,2026-12-22T20:20Z,Quadriceps,Not Specified,Not Specified,2026-12-26,DOUBTFUL,"Commanders head coach Dan Quinn said that Burks (quadriceps) won't practice Tuesday, John Keim of ESPN.com reports.",WR
 3929865,Charles Omenihu,Washington Commanders,Questionable,2026-12-22T12:23Z,Calf,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,questionable,DE
@@ -789,13 +790,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432722,Athan Kaliakmanis,Washington Commanders,Active,2026-12-21T17:46Z,,,,,,,QB
 5151317,Robert Henry Jr.,Washington Commanders,Active,2026-12-21T17:46Z,,,,,,,RB
 5081807,Sonny Styles,Washington Commanders,Active,2026-12-21T14:53Z,,,,,,Styles registered a career-high 20 tackles (eight solo) -- including two for loss -- and recovered a fumble that he returned 58 yards for a touchdown during Sunday's 22-21 loss to the Falcons.,LB
-2976212,Stefon Diggs,Washington Commanders,Active,2026-12-20T23:51Z,,,,,,Diggs caught five of six targets for 74 yards in Sunday's 22-21 loss to the Falcons.,WR
 4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-12-20T23:32Z,,,,,,Croskey-Merritt carried the ball 12 times for 34 yards in Sunday's 22-21 loss to the Falcons.,RB
 4426348,Jayden Daniels,Washington Commanders,Active,2026-12-20T23:28Z,,,,,,Daniels completed 15 of 22 passes for 192 yards and two touchdowns with two interceptions in Sunday's 22-21 loss to the Falcons. He added 21 yards on six carries.,QB
 4262199,Sam Cosmi,Washington Commanders,Active,2026-12-20T17:36Z,,,,,,Cosmi (ankle) is active for Sunday's game versus the Falcons.,G
 4683111,Jaden Bradley,Washington Commanders,Active,2026-12-20T00:38Z,,,,,,The Commanders signed Bradley off the practice squad to the active roster Saturday.,WR
 4361577,Dyami Brown,Washington Commanders,Injured Reserve,2026-12-19T21:58Z,Knee,Sprain,Right,2027-01-16,IR,The Commanders placed Brown (knee) on injured reserve Saturday.,WR
 4239694,Amik Robertson,Washington Commanders,Active,2026-12-19T01:20Z,,,,,,Robertson (ankle) does not have an injury designation for Sunday's game against the Falcons.,CB
-4242205,K'Lavon Chaisson,Washington Commanders,Active,2026-12-18T21:50Z,,,,,,,LB
+4242205,K'Lavon Chaisson,Washington Commanders,Active,2026-12-18T21:50Z,Knee,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,,LB
 2576736,Lucas Patrick,Washington Commanders,Active,2026-12-18T21:50Z,,,,,,,G
-4568617,Jordan Magee,Washington Commanders,Active,2026-12-18T21:50Z,,,,,,,LB
+4568617,Jordan Magee,Washington Commanders,Active,2026-12-18T21:50Z,Ankle,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,,LB
