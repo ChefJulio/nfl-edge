@@ -199,6 +199,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4613104,Malachi Corley,Cleveland Browns,Active,2026-12-16T02:25Z,,,,,,Corley caught his lone target for five yards during the Browns' 27-13 win over the Falcons on Sunday.,WR
 4241424,Tylan Wallace,Cleveland Browns,Active,2026-12-15T02:42Z,,,,,,Wallace reeled in his only target for five yards during Sunday's 27-13 win over the Falcons.,WR
 4712579,Dillon Bell,Cleveland Browns,Active,2026-12-14T16:30Z,,,,,,,WR
+4360967,Brevyn Spann-Ford,Dallas Cowboys,Active,2026-12-22T04:38Z,,,,,,Spann-Ford hauled in one of two targets for 25 yards during Sunday's 30-23 loss at the Rams.,TE
 3953687,Brandon Aubrey,Dallas Cowboys,Active,2026-12-22T03:59Z,,,,,,Aubrey made his sole field-goal attempt but missed one of his three PATs in the Cowboys' 30-23 loss to the Rams on Sunday.,PK
 5095865,Shavon Revel Jr.,Dallas Cowboys,Questionable,2026-12-22T01:18Z,Finger,Fracture,Not Specified,2026-12-27,QUESTIONABLE,"Coach Brian Schottenheimer said Monday that Revel is tending to a broken finger that may require surgery, Todd Archer of ESPN.com reports.",CB
 5083754,Ryan Flournoy,Dallas Cowboys,Active,2026-12-22T01:16Z,,,,,,Flournoy caught five of six targets for 32 yards during Sunday's 30-23 loss to the Rams.,WR
@@ -217,7 +218,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4367210,Otito Ogbonnia,Dallas Cowboys,Active,2026-12-17T00:55Z,,,,,,"Ogbonnia (ankle) was not listed on the Cowboys' injury report Wednesday, Tommy Yarrish of the team's official site.",DT
 4383396,Hunter Luepke,Dallas Cowboys,Active,2026-12-09T02:52Z,,,,,,Luepke rushed one time for four yards in Monday night's 36-10 loss to the Seahawks.,FB
 4372096,Luke Schoonmaker,Dallas Cowboys,Active,2026-12-09T02:48Z,,,,,,Schoonmaker caught one pass for 19 yards on one target in Monday night's 36-10 loss to the Seahawks.,TE
-4360967,Brevyn Spann-Ford,Dallas Cowboys,Active,2026-12-09T00:07Z,,,,,,Spann-Ford caught two passes for 25 yards on three targets in Monday night's 36-10 loss to the Seahawks.,TE
 4426875,Sam Howell,Dallas Cowboys,Active,2026-12-08T17:03Z,,,,,,Howell completed two of three pass attempts for 20 yards while playing eight snaps on offense in Monday's 36-10 loss to the Seahawks.,QB
 4685266,Jaishawn Barham,Dallas Cowboys,Active,2026-12-08T12:16Z,,,,,,,LB
 4702577,Devin Moore,Dallas Cowboys,Active,2026-12-08T12:16Z,,,,,,,CB
@@ -374,7 +374,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4334300,Dennis Gardeck,Jacksonville Jaguars,Active,2026-12-18T20:50Z,,,,,,,LB
 4429168,Antonio Johnson,Jacksonville Jaguars,Active,2026-12-18T20:50Z,,,,,,,S
 4917427,Tanner Koziol,Jacksonville Jaguars,Active,2026-12-16T04:00Z,,,,,,Koziol didn't record any stats during Monday night's 27-9 win over Pittsburgh.,TE
-4612387,Felix Anudike-Uzomah,Kansas City Chiefs,Questionable,2026-12-22T04:15Z,Elbow,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Anudike-Uzomah won't return to Monday's game against the Patriots due to an elbow injury.,DE
+4612387,Felix Anudike-Uzomah,Kansas City Chiefs,Doubtful,2026-12-22T04:15Z,Elbow,Dislocated,Not Specified,2026-12-27,DOUBTFUL,Anudike-Uzomah won't return to Monday's game against the Patriots due to an elbow injury.,DE
 4431561,Bryson Eason,Kansas City Chiefs,Out,2026-12-22T00:23Z,Illness,Not Specified,Not Specified,2026-12-27,INACTIVE,Eason (illness) is inactive for Monday night's contest against the Patriots.,DT
 4591008,Omarr Norman-Lott,Kansas City Chiefs,Out,2026-12-22T00:22Z,Knee,Not Specified,Not Specified,2026-12-27,INACTIVE,Norman-Lott (knee) is inactive for Monday night's game against the Patriots.,DT
 4602389,Jeffrey Bassa,Kansas City Chiefs,Active,2026-12-22T00:19Z,,,,,,Bassa (ankle) is active for Monday's game against the Patriots on Monday.,LB
