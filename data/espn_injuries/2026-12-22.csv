@@ -274,11 +274,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 14979,Bobby Wagner,Detroit Lions,Active,2026-12-11T18:53Z,,,,,,"Lions head coach Dan Campbell said Friday that Wagner will make his team debut Sunday against the Titans, Richard Silva of The Detroit News reports.",LB
 4035434,Devin White,Detroit Lions,Active,2026-12-10T03:39Z,,,,,,"White recorded seven tackles (five solo), including 1.0 sacks, and an interception in Sunday's 20-12 win over the Falcons.",LB
 4245144,Tay Martin,Detroit Lions,Active,2026-12-08T17:17Z,,,,,,Martin went without a target while playing seven of the Lions' 64 snaps on offense in Sunday's 20-12 win over the Falcons.,WR
+4686906,Lukas Van Ness,Green Bay Packers,Questionable,2026-12-22T22:11Z,Toe,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,DE
+4427356,Kamal Hadden,Green Bay Packers,Questionable,2026-12-22T22:10Z,Hamstring,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,CB
+4242390,Aaron Banks,Green Bay Packers,Active,2026-12-22T22:09Z,,,,,,,G
 4047365,Josh Jacobs,Green Bay Packers,Questionable,2026-12-22T21:45Z,Illness,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,"The Packers listed Jacobs (illness/finger) as a limited participant in Tuesday's walkthrough practice, Matt Schneidman of The Athletic reports.",RB
 4248528,Christian Watson,Green Bay Packers,Questionable,2026-12-22T21:39Z,Quadriceps,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,"The Packers listed Watson as a limited participant in Tuesday's walkthrough practice due to a quadriceps injury, Matt Schneidman of The Athletic reports.",WR
 4869461,Trey Smack,Green Bay Packers,Active,2026-12-22T20:49Z,,,,,,Smack went 4-for-4 on extra point tries in the Packers' 28-7 win over the Dolphins.,PK
 5076652,Brandon Cisse,Green Bay Packers,Doubtful,2026-12-22T12:23Z,Ankle,Sprain,Left,2026-12-25,DOUBTFUL,doubtful,CB
-4242390,Aaron Banks,Green Bay Packers,Questionable,2026-12-22T12:23Z,Elbow,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,G
 3054212,Jonnu Smith,Green Bay Packers,Active,2026-12-22T02:56Z,,,,,,Smith caught both of two targets for 13 yards during Sunday's 28-7 win versus the Dolphins.,TE
 4360887,Donovan Jennings,Green Bay Packers,Active,2026-12-21T17:16Z,,,,,,,G
 4683308,Tanner Arkin,Green Bay Packers,Active,2026-12-21T17:16Z,,,,,,,TE
@@ -289,12 +291,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4036378,Jordan Love,Green Bay Packers,Active,2026-12-20T22:13Z,,,,,,Love completed 21 of 31 passes for 215 yards and two touchdowns in Sunday's 28-7 win over the Dolphins. He also rushed six times for 47 yards and a touchdown.,QB
 4429023,MarShawn Lloyd,Green Bay Packers,Active,2026-12-20T17:30Z,,,,,,"Lloyd (coach's decision) is inactive Sunday versus the Dolphins, Mike Spofford of the Packers' official site reports.",RB
 4430191,Skyy Moore,Green Bay Packers,Active,2026-12-20T17:01Z,,,,,,"Moore (ribs) is active for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports.",WR
-4427356,Kamal Hadden,Green Bay Packers,Active,2026-12-20T16:39Z,,,,,,,CB
 4373423,Karl Brooks,Green Bay Packers,Injured Reserve,2026-12-20T00:50Z,Knee,Not Specified,Not Specified,2027-01-16,IR,The Packers placed Brooks (knee) on injured reserve Saturday.,DT
 4429466,Drake Dabney,Green Bay Packers,Active,2026-12-20T00:46Z,,,,,,The Packers elevated Dabney from the practice squad to the active roster Saturday.,TE
 4683059,Collin Oliver,Green Bay Packers,Injured Reserve,2026-12-19T02:48Z,Calf,Not Specified,Not Specified,2026-12-25,IR-R,"Oliver (calf) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports.",DE
 4429136,Warren Brinson,Green Bay Packers,Injured Reserve,2026-12-19T02:45Z,Groin,Not Specified,Not Specified,2026-12-25,IR-R,"Brinson (groin) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports.",DT
-4686906,Lukas Van Ness,Green Bay Packers,Active,2026-12-19T01:38Z,,,,,,Van Ness (biceps/toe) does not have an injury designation for Sunday's game against the Dolphins.,DE
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-19T01:32Z,,,,,,Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.,DE
 4572680,Tucker Kraft,Green Bay Packers,Injured Reserve,2026-12-17T16:58Z,Knee - MCL,Surgery,Left,2027-02-15,IR,"Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports.",TE
 4819231,Kaleb Johnson,Green Bay Packers,Active,2026-12-16T03:00Z,,,,,,Johnson played two snaps on offense and did not show up in the box score otherwise during the Packers' 40-37 loss to the Bills on Sunday.,RB
@@ -449,6 +449,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3843769,Donte Jackson,Los Angeles Chargers,Questionable,2026-12-18T02:19Z,Hamstring,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Jackson (hamstring) is questionable to return to Thursday's game versus the 49ers, Noah Furtado of The Athletic reports.",CB
 4429018,RJ Mickens,Los Angeles Chargers,Questionable,2026-12-18T02:15Z,Shin,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Mickens (fibula) is questionable to return to Thursday's contest versus the 49ers.,S
 3691739,Derwin James Jr.,Los Angeles Chargers,Active,2026-12-18T00:11Z,,,,,,James (hamstring) is active for Thursday's game versus the 49ers.,S
+4038843,Keir Thomas II,Los Angeles Rams,Active,2026-12-22T22:21Z,,,,,,,LB
 4572371,Josh Wallace,Los Angeles Rams,Questionable,2026-12-22T12:23Z,Hamstring,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,CB
 4428550,Omar Speights,Los Angeles Rams,Doubtful,2026-12-22T12:23Z,Knee - MCL,Sprain,Not Specified,2026-12-25,DOUBTFUL,doubtful,LB
 4833029,Max Klare,Los Angeles Rams,Active,2026-12-22T04:56Z,,,,,,Klare gathered in both targets for 25 yards during Sunday's 30-23 win versus the Cowboys.,TE
@@ -473,7 +474,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4605951,CJ Daniels,Los Angeles Rams,Active,2026-12-16T03:51Z,,,,,,Daniels caught one of three targets for 20 yards in Sunday's 27-12 loss to the 49ers.,WR
 4426515,Puka Nacua,Los Angeles Rams,Injured Reserve,2026-12-14T22:39Z,Knee - MCL,Surgery,Right,2027-02-15,IR,"Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports.",WR
 4575003,Keagen Trost,Los Angeles Rams,Active,2026-12-14T16:40Z,,,,,,,OT
-4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Active,2026-12-11T22:41Z,,,,,,,CB
 3051909,Daniel Carlson,Miami Dolphins,Active,2026-12-22T21:26Z,,,,,,Carlson went 1-for-1 on PAT attempts and did not line up for any field goals in the Dolphins' 28-7 loss to the Packers.,PK
 4431664,Dante Trader Jr.,Miami Dolphins,Questionable,2026-12-22T12:23Z,Groin,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,S
 4711533,Ollie Gordon II,Miami Dolphins,Questionable,2026-12-22T12:23Z,Ankle,Soreness,Left,2026-12-27,QUESTIONABLE,questionable,RB
