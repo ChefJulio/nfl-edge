@@ -374,6 +374,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4334300,Dennis Gardeck,Jacksonville Jaguars,Active,2026-12-18T20:50Z,,,,,,,LB
 4429168,Antonio Johnson,Jacksonville Jaguars,Active,2026-12-18T20:50Z,,,,,,,S
 4917427,Tanner Koziol,Jacksonville Jaguars,Active,2026-12-16T04:00Z,,,,,,Koziol didn't record any stats during Monday night's 27-9 win over Pittsburgh.,TE
+4428331,Rashee Rice,Kansas City Chiefs,Active,2026-12-22T05:22Z,,,,,,Rice secured two of four targets for seven yards in the Chiefs' 23-20 loss to the Patriots on Monday night.,WR
 3139477,Patrick Mahomes,Kansas City Chiefs,Active,2026-12-22T05:16Z,,,,,,Mahomes completed 13 of 27 passes for 109 yards with no touchdowns or interceptions and rushed three times for 21 yards in the Chiefs' 23-20 loss to the Patriots on Monday night.,QB
 4688813,Josh Downs,Kansas City Chiefs,Active,2026-12-22T05:11Z,,,,,,Downs caught one of two targets for six yards during Monday's 23-20 loss to the Patriots.,WR
 15847,Travis Kelce,Kansas City Chiefs,Active,2026-12-22T05:03Z,,,,,,Kelce secured five of eight targets for 62 yards in the Chiefs' 23-20 loss to the Patriots on Monday night.,TE
@@ -396,7 +397,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4832955,Emmett Johnson,Kansas City Chiefs,Active,2026-12-14T03:54Z,,,,,,Johnson turned his lone carry into four yards and returned seven kickoffs for 188 yards during the Chiefs' 30-20 loss to the Bengals on Sunday.,RB
 4683062,Xavier Worthy,Kansas City Chiefs,Active,2026-12-14T03:03Z,,,,,,Worthy failed to catch either of his targets during Sunday's 30-20 loss to the Bengals.,WR
 4912218,Cyrus Allen,Kansas City Chiefs,Active,2026-12-14T02:05Z,,,,,,Allen caught one of three passes for a 38-yard touchdown during the Chiefs' 30-20 loss to the Bengals on Sunday.,WR
-4428331,Rashee Rice,Kansas City Chiefs,Active,2026-12-13T23:35Z,,,,,,Rice secured three of four targets for 25 yards in the Chiefs' 30-20 loss to the Bengals on Sunday.,WR
 4566190,Kahlil Benson,Kansas City Chiefs,Active,2026-12-13T17:52Z,,,,,,Benson (coach's decision) is inactive for Sunday's game against the Bengals.,OT
 4373280,Joshua Ezeudu,Kansas City Chiefs,Active,2026-12-11T02:09Z,,,,,,Ezeudu (foot) was a full participant at the Chiefs' practice Thursday.,G
 4249087,Matt Gay,Las Vegas Raiders,Active,2026-12-22T02:00Z,,,,,,Gay made all three of his field-goal attempts and his three PATs in the Raiders' 31-30 loss to the Broncos on Sunday.,PK
@@ -524,6 +524,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360277,Jalen Redmond,Minnesota Vikings,Active,2026-12-12T01:50Z,,,,,,"Redmond registered six tackles (four solo), including 0.5 sacks, and one pass defense during Minnesota's 10-9 win over New England on Thursday.",DT
 4430280,Ivan Pace Jr.,Minnesota Vikings,Active,2026-12-12T01:48Z,,,,,,Pace logged eight tackles (four solo) during the Vikings' 10-9 win over the Patriots on Thursday.,LB
 3728281,Blake Cashman,Minnesota Vikings,Active,2026-12-12T01:44Z,,,,,,"Cashman recorded eight tackles (four solo), including 1.0 sacks, and two pass defenses during the Vikings' 10-9 win over the Patriots on Thursday.",LB
+2991662,Mack Hollins,New England Patriots,Active,2026-12-22T05:38Z,,,,,,Hollins made five catches (on seven targets) for 33 yards and added one rush for minus-1 yard during Monday's 23-20 victory in Kansas City.,WR
+4240391,Tommy DeVito,New England Patriots,Active,2026-12-22T05:31Z,,,,,,DeVito completed 23 of 36 passes for 255 yards with two touchdowns and no interceptions while rushing twice for two yards in the Patriots' 23-20 win over the Chiefs on Monday night. He also lost a fumble.,QB
+3046439,Hunter Henry,New England Patriots,Active,2026-12-22T05:29Z,,,,,,Henry notched a touchdown among his five catches (on seven targets) for 40 yards during Monday's 23-20 victory at Kansas City.,TE
 4831959,Eli Raridon,New England Patriots,Active,2026-12-22T05:20Z,,,,,,Raridon tallied three catches (on seven targets) for 75 yards and one touchdown during Monday's 23-20 win in Kansas City.,TE
 4569173,Rhamondre Stevenson,New England Patriots,Active,2026-12-22T04:59Z,,,,,,Stevenson rushed 23 times for 81 yards and brought in four of seven targets for 43 yards in the Patriots' 23-20 win over the Chiefs on Monday night.,RB
 4039505,Reggie Gilliam,New England Patriots,Questionable,2026-12-22T03:45Z,Wrist,,,2026-12-21,QUESTIONABLE,"Gilliam (wrist) is questionable to return to Monday night's contest against the Chiefs, Mark Daniels of MassLive.com reports.",FB
@@ -531,7 +534,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4921438,Caleb Lomu,New England Patriots,Injured Reserve,2026-12-22T00:15Z,Knee,Not Specified,Not Specified,2027-01-16,IR,The Patriots placed Lomu (knee) on injured reserve Monday.,OT
 4613202,Kyle Williams,New England Patriots,Active,2026-12-22T00:06Z,,,,,,"Williams is active for Monday's game at Kansas City, Mark Daniels of MassLive.com reports.",WR
 4427095,DeMario Douglas,New England Patriots,Active,2026-12-21T23:53Z,,,,,,Douglas (ankle/hip) is listed as active for Monday night 's game against the Chiefs.,WR
-4240391,Tommy DeVito,New England Patriots,Active,2026-12-21T23:50Z,,,,,,DeVito (chest/ribs) is listed active for Monday night 's game against the Chiefs.,QB
 4606666,Karon Prunty,New England Patriots,Out,2026-12-21T23:48Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,CB
 4431452,Drake Maye,New England Patriots,Out,2026-12-21T23:48Z,Lower Leg,Fracture,Right,2027-01-03,INACTIVE,inactive,QB
 4688779,Channing Canada,New England Patriots,Out,2026-12-21T23:48Z,Coach's Decision,Not Specified,Not Specified,2026-12-27,INACTIVE,inactive,CB
@@ -547,8 +549,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3122793,Harold Landry III,New England Patriots,Out,2026-12-15T19:10Z,Knee,Not Specified,Not Specified,2026-12-27,PUP-R,"Patriots head coach Mike Vrabel said Tuesday that Landry won't be designated for return from the PUP list this week while he continues to recover from a knee injury, Doug Kyed of the Boston Herald reports. ""We're continuing to evaluate Harold,"" Vrabel said. ""I know he's working like crazy to come ba",LB
 4567171,Eric Gregory,New England Patriots,Active,2026-12-14T16:43Z,,,,,,,DT
 4565293,Marcus Bryant,New England Patriots,Active,2026-12-14T16:43Z,,,,,,,OT
-2574056,Kevin Byard,New England Patriots,Active,2026-12-12T02:38Z,,,,,,"Byard logged eight tackles (four solo), one pass defensed and one fumble recovery in the Patriots' 10-9 loss to the Vikings on Thursday.",S
-4245273,Christian Elliss,New England Patriots,Active,2026-12-12T02:33Z,,,,,,"Elliss recorded nine tackles (five solo), including one tackle for loss, in the Patriots' 10-9 loss to the Vikings on Thursday.",LB
 5208518,Charlie Smyth,New Orleans Saints,Active,2026-12-22T03:50Z,,,,,,Smyth made two of his four field-goal attempts and both his PATs in the Saints' 32-20 win over the Buccaneers on Sunday.,PK
 4036131,Noah Fant,New Orleans Saints,Active,2026-12-22T02:14Z,,,,,,Fant caught both of two targets for seven yards during Sunday's 32-20 win at Tampa Bay.,TE
 3054850,Alvin Kamara,New Orleans Saints,Active,2026-12-22T02:06Z,,,,,,Kamara took four carries for six yards and caught one of two targets for three yards during Sunday's 32-20 win at Tampa Bay.,RB
