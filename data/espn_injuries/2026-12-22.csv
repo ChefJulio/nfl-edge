@@ -49,12 +49,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426412,Zach Harrison,Atlanta Falcons,Active,2026-12-18T18:53Z,,,,,,,DE
 4360386,Sydney Brown,Atlanta Falcons,Active,2026-12-18T18:52Z,,,,,,,S
 4427090,Brandon Dorlus,Atlanta Falcons,Active,2026-12-18T18:50Z,,,,,,,DT
+4360939,Rashod Bateman,Baltimore Ravens,Out,2026-12-22T16:20Z,Personal,Not Specified,Not Specified,2027-02-15,RESERVE-CEL,"The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports.",WR
 4601278,Nate Wiggins,Baltimore Ravens,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,CB
 4694334,Keyon Martin,Baltimore Ravens,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,CB
 4432260,Matt Hibner,Baltimore Ravens,Active,2026-12-22T03:09Z,,,,,,Hibner caught one of two targets for eight yards during Sunday's 13-13 tie at Pittsburgh.,TE
 4697745,Tyler Loop,Baltimore Ravens,Active,2026-12-22T02:52Z,,,,,,Loop made both of his field-goal attempts and a PAT in the Ravens' 13-13 overtime tie with the Steelers on Sunday.,PK
 4430876,Roger Rosengarten,Baltimore Ravens,Questionable,2026-12-22T01:04Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,"Rosengarten sustained a concussion during Sunday's game against the Steelers, Ryan Mink of the Ravens' official site reports.",OT
-4360939,Rashod Bateman,Baltimore Ravens,Active,2026-12-21T23:18Z,,,,,,"Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports.",WR
 3052743,Trey Hendrickson,Baltimore Ravens,Injured Reserve,2026-12-21T19:35Z,Elbow,Not Specified,Not Specified,2027-02-15,IR,"Head coach Jesse Minter said Monday that the Ravens are still deciding if Hendrickson (elbow) will need surgery, Brian Wacker of The Baltimore Sun reports.",LB
 4696882,Devontez Walker,Baltimore Ravens,Injured Reserve,2026-12-21T19:22Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"Head coach Jesse Minter said Monday that Walker (knee) faces a three-to-four-week recovery, but he's hopeful the wide receiver won't need surgery, Jeff Zrebiec of The Athletic reports.",WR
 4429582,Joe Fagnano,Baltimore Ravens,Active,2026-12-21T17:15Z,,,,,,"Ravens head coach Jesse Minter was non-committal Monday when asked if Fagnano would get the chance to start any of the team's final three games of the season, Jamison Hensley of ESPN.com reports. ""We'll see how it shakes out over the next three weeks.""",QB
@@ -249,11 +249,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4066109,Eyioma Uwazurike,Denver Broncos,Active,2026-12-13T17:40Z,,,,,,"Uwazurike (shoulder) is active for Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",DE
 4432208,Caleb Lohner,Denver Broncos,Injured Reserve,2026-12-10T00:06Z,Foot,Surgery,Not Specified,2027-02-15,IR,"The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports.",TE
 4362748,Tyler Badie,Denver Broncos,Active,2026-12-09T02:18Z,,,,,,Badie turned eight carries into 24 yards and recorded one solo tackle on special teams during the Broncos' 41-10 win over the Dolphins on Sunday.,RB
+4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-22T15:59Z,Ankle,Sprain,Not Specified,2026-12-28,QUESTIONABLE,"Head coach Dan Campbell said Tuesday that Pacheco (ankle) is uncertain to be available for the Lions' Week 16 game versus the Giants, Dave Birkett of the Detroit Free Press reports. ""He was a little bit better [Monday],"" Campbell said of Pacheco. ""I don't know if he's going to make it in time.""",RB
 4912274,Sione Vaki,Detroit Lions,Active,2026-12-22T15:50Z,,,,,,"Lions head coach Dan Campbell said Tuesday that Vaki has cleared concussion protocol, Dave Birkett of the Detroit Free Press reports.",RB
 4374302,Amon-Ra St. Brown,Detroit Lions,Questionable,2026-12-22T15:17Z,Ribs,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,"Head coach Dan Campbell said Tuesday that the Lions received ""good news just on the scan overall"" regarding St. Brown's rib injury, but the wideout's availability for next Monday's game against the Giants is uncertain, Dave Birkett of the Detroit Free Press reports. ""If he can play, he's going to pl",WR
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Questionable,2026-12-22T12:23Z,Shoulder,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,questionable,CB
 4361861,Tyler Lacy,Detroit Lions,Questionable,2026-12-22T12:23Z,Shoulder,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,questionable,DT
-4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-22T12:23Z,Ankle,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,questionable,RB
 2580216,DeAndre Carter,Detroit Lions,Questionable,2026-12-22T12:23Z,Abdomen,Not Specified,Not Specified,2026-12-28,QUESTIONABLE,questionable,WR
 5123663,Isaac TeSlaa,Detroit Lions,Active,2026-12-22T02:56Z,,,,,,TeSlaa caught one of two passes for eight yards during Detroit's 27-24 win over Minnesota on Sunday.,WR
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-22T02:54Z,,,,,,Saylors turned two carries into three yards during the Lions' 27-24 win over the Vikings on Sunday.,RB
@@ -328,8 +328,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3843843,Arden Key,Indianapolis Colts,Questionable,2026-12-22T12:23Z,Ankle,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,questionable,DE
 3051889,Laquon Treadwell,Indianapolis Colts,Active,2026-12-22T03:03Z,,,,,,Treadwell caught one of five targets for 12 yards during Sunday's 20-14 loss at Tennessee.,WR
 4429684,Anthony Gould,Indianapolis Colts,Active,2026-12-22T03:00Z,,,,,,Gould caught two of six targets for 26 yards and recorded a four-yard carry during the Colts' 20-14 loss to the Titans on Sunday. He also returned two punts for eight yards and two kickoffs for 45 yards.,WR
-4058825,Grover Stewart,Indianapolis Colts,Doubtful,2026-12-22T00:39Z,Calf,Not Specified,Not Specified,2026-12-26,DOUBTFUL,"Stewart (calf) will miss some time after sustaining an injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday.",DT
-4870598,CJ Allen,Indianapolis Colts,Doubtful,2026-12-22T00:31Z,Hamstring,Not Specified,Right,2026-12-26,DOUBTFUL,"Allen (hamstring) will miss some time after sustaining an injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday.",LB
+4058825,Grover Stewart,Indianapolis Colts,Injured Reserve,2026-12-22T00:39Z,Calf,Not Specified,Not Specified,2027-02-15,IR,"Stewart (calf) will miss some time after sustaining an injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday.",DT
+4870598,CJ Allen,Indianapolis Colts,Injured Reserve,2026-12-22T00:31Z,Hamstring,Not Specified,Right,2027-02-15,IR,"Allen (hamstring) will miss some time after sustaining an injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday.",LB
 4685970,Kenneth Harris,Indianapolis Colts,Active,2026-12-21T17:18Z,,,,,,,CB
 4692033,Tim Smith,Indianapolis Colts,Active,2026-12-21T17:18Z,,,,,,,DT
 4570577,Wanya Morris,Indianapolis Colts,Active,2026-12-21T17:18Z,,,,,,,OT
