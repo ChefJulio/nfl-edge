@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 11394,Josh Johnson,Arizona Cardinals,Active,2026-12-20T19:54Z,,,,,,"Johnson (coach's decision) is inactive and serving as Arizona's emergency third quarterback Sunday versus the Jets, Darren Urban of the Cardinals' official site reports.",QB
 4367199,Jon Gaines II,Arizona Cardinals,Active,2026-12-19T03:01Z,,,,,,"Gaines (ankle) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",G
 4361272,Eku Leota,Arizona Cardinals,Active,2026-12-19T02:56Z,,,,,,"Leota (ribs) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",LB
+14012,Andy Dalton,Atlanta Falcons,Active,2026-12-22T16:43Z,,,,,,"Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16, Adam Schefter of ESPN reports.",QB
 4431194,Billy Bowman Jr.,Atlanta Falcons,Questionable,2026-12-22T12:23Z,Hamstring,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,CB
 4369886,Chris Blair,Atlanta Falcons,Active,2026-12-22T03:19Z,,,,,,Blair caught two of four targets for 13 yards during Sunday's 22-21 win at Washington.,WR
 4426502,Drake London,Atlanta Falcons,Questionable,2026-12-21T18:29Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,"Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports.",WR
@@ -37,7 +38,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870612,Zachariah Branch,Atlanta Falcons,Active,2026-12-20T23:13Z,,,,,,Branch caught three of four targets for 81 yards and a touchdown in Sunday's 22-21 win over the Commanders.,WR
 4361409,Jahan Dotson,Atlanta Falcons,Active,2026-12-20T23:04Z,,,,,,Dotson caught four of seven targets for 80 yards and a touchdown in Sunday's 22-21 win over the Commanders.,WR
 4241474,Brian Robinson Jr.,Atlanta Falcons,Active,2026-12-20T23:00Z,,,,,,Robinson carried the ball 11 times for 36 yards and caught two of three targets for 12 yards in Sunday's 22-21 win over the Commanders.,RB
-14012,Andy Dalton,Atlanta Falcons,Active,2026-12-20T22:56Z,,,,,,Dalton completed 24 of 37 passes for 309 yards and three touchdowns with one interception in Sunday's 22-21 win over the Commanders. He also threw a two-point conversion.,QB
 3050916,Mike Ford Jr.,Atlanta Falcons,Active,2026-12-20T19:40Z,,,,,,"Ford (back) has been ruled out for the remainder of Sunday's game against the Commanders, Will McFadden of the Falcons' official site reports.",CB
 4376288,LaCale London,Atlanta Falcons,Active,2026-12-20T17:18Z,,,,,,"London (hip) is active for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports.",DE
 4567111,DeMarcco Hellams,Atlanta Falcons,Active,2026-12-20T17:16Z,,,,,,"Hellams (foot) is active for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports.",S
@@ -105,7 +105,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683243,Mitchell Evans,Carolina Panthers,Active,2026-12-22T03:31Z,,,,,,Evans caught all of his three targets for 19 yards during Sunday's 45-20 win versus the Bengals.,TE
 4568263,Ryan Fitzgerald,Carolina Panthers,Active,2026-12-22T02:57Z,,,,,,Fitzgerald made his only field-goal attempt and went 6-for-6 on extra-point tries during Sunday's 45-20 win over the Bengals.,PK
 4427132,Ikem Ekwonu,Carolina Panthers,Out,2026-12-22T01:42Z,Knee,Surgery,Right,2026-12-27,PUP-R,"Ekwonu (knee) looks like he's ready to re-integrate with the Panthers' roster ahead of Sunday's game against the Steelers, Mike Kaye of ESPN.com reports.",OT
-4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-21T20:48Z,Quadriceps,Strain,Not Specified,2026-12-27,IR-R,"Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return, Mike Kaye of ESPN.com reports.",CB
+4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-21T20:48Z,Quadriceps,Strain,Not Specified,2026-12-27,IR-R,"Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return in Week 16, Mike Kaye of ESPN.com reports.",CB
 4431077,TeRah Edwards,Carolina Panthers,Active,2026-12-21T17:05Z,,,,,,,DT
 4874515,Sam Hecht,Carolina Panthers,Active,2026-12-21T17:05Z,,,,,,,C
 4240703,Kenny Pickett,Carolina Panthers,Active,2026-12-21T15:37Z,,,,,,"Pickett took the field for the Panthers' final eight offensive snaps of Sunday's 45-20 win over the Bengals, completing his lone pass attempt for 17 yards while losing two yards on two kneeldowns.",QB
@@ -324,6 +324,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429693,Aireontae Ersery,Houston Texans,Active,2026-12-20T17:39Z,,,,,,Ersery (groin) is active for Sunday's game against the Jaguars.,OT
 4372030,Christian Barmore,Houston Texans,Active,2026-12-20T17:22Z,,,,,,Barmore (knee) is active for Sunday's game against the Jaguars.,DT
 4429939,Jawhar Jordan,Houston Texans,Active,2026-12-20T02:14Z,,,,,,The Texans elevated Jordan from the practice squad to the active roster Saturday.,RB
+4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-12-22T16:45Z,Heel,Not Specified,Left,2027-01-03,IR,"Colts head coach Shane Steichen said Tuesday that Pierce (heel) is ""progressing well"" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports.",WR
 4722908,Drew Ogletree,Indianapolis Colts,Questionable,2026-12-22T12:23Z,Knee,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,questionable,TE
 3843843,Arden Key,Indianapolis Colts,Questionable,2026-12-22T12:23Z,Ankle,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,questionable,DE
 3051889,Laquon Treadwell,Indianapolis Colts,Active,2026-12-22T03:03Z,,,,,,Treadwell caught one of five targets for 12 yards during Sunday's 20-14 loss at Tennessee.,WR
@@ -348,7 +349,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4061956,Ashton Dulin,Indianapolis Colts,Active,2026-12-17T20:59Z,,,,,,Dulin (toe) was a full participant at Thursday's practice.,WR
 4040774,Harrison Bryant,Indianapolis Colts,Active,2026-12-17T00:19Z,,,,,,Indianapolis signed Bryant to its 53-man roster Wednesday.,TE
 4427250,Sauce Gardner,Indianapolis Colts,Injured Reserve,2026-12-17T00:15Z,Neck,Fracture,Not Specified,2027-02-15,IR,"The Colts placed Gardner (neck) on injured reserve Wednesday, Mike Chappell of Fox 59 News Indianapolis reports.",CB
-4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-12-16T17:00Z,Heel,Not Specified,Left,2027-01-03,IR,"Colts head coach Shane Steichen said Wednesday that Pierce (heel) is not in line to practice this week, Kevin Bowen of 107.5 The Fan Indianapolis reports.",WR
 4360310,Trevor Lawrence,Jacksonville Jaguars,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,QB
 4576129,Jalen McLeod,Jacksonville Jaguars,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,LB
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Questionable,2026-12-22T12:23Z,Foot,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,S
@@ -731,7 +731,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430834,Jalen McMillan,Tampa Bay Buccaneers,Active,2026-12-22T00:46Z,,,,,,McMillan caught two of seven targets for 25 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.,WR
 5220680,Ted Hurst III,Tampa Bay Buccaneers,Active,2026-12-22T00:40Z,,,,,,Hurst caught three of six targets for 29 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.,WR
 4243331,Cade Otton,Tampa Bay Buccaneers,Active,2026-12-22T00:33Z,,,,,,Otton brought in both of his targets for 32 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.,TE
-4240589,Tristan Wirfs,Tampa Bay Buccaneers,Questionable,2026-12-21T20:33Z,Knee,Soreness,Not Specified,2026-12-27,QUESTIONABLE,"Head coach Todd Bowles said Monday that Wirfs (knee) is ""sore"" and will be evaluated more in the practice week to determine his availability in Week 16, Greg Auman of Fox Sports reports.",OT
+4240589,Tristan Wirfs,Tampa Bay Buccaneers,Questionable,2026-12-21T20:33Z,Knee,Soreness,Not Specified,2026-12-27,QUESTIONABLE,"Head coach Todd Bowles said Monday that Wirfs (knee) is ""sore"" and will be evaluated further during the practice week to determine his availability in Week 16, Greg Auman of Fox Sports reports.",OT
 5097554,Kameron Johnson,Tampa Bay Buccaneers,Out,2026-12-21T20:19Z,Ankle,Fracture,Left,2027-02-15,OUT,"Head coach Todd Bowles said Monday that Johnson will miss the rest of the season with a fractured ankle, Scott Smith of the Buccaneers' official site reports.",WR
 4690795,Elijah Roberts,Tampa Bay Buccaneers,Active,2026-12-21T17:44Z,,,,,,,DE
 3120590,Easton Stick,Tampa Bay Buccaneers,Active,2026-12-21T17:44Z,,,,,,,QB
