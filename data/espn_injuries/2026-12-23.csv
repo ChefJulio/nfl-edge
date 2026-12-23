@@ -204,7 +204,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242355,Jake Ferguson,Dallas Cowboys,Questionable,2026-12-22T12:23Z,Knee - MCL,Sprain,Left,2026-12-27,QUESTIONABLE,questionable,TE
 4360967,Brevyn Spann-Ford,Dallas Cowboys,Active,2026-12-22T04:38Z,,,,,,Spann-Ford hauled in one of two targets for 25 yards during Sunday's 30-23 loss at the Rams.,TE
 3953687,Brandon Aubrey,Dallas Cowboys,Active,2026-12-22T03:59Z,,,,,,Aubrey made his sole field-goal attempt but missed one of his three PATs in the Cowboys' 30-23 loss to the Rams on Sunday.,PK
-5095865,Shavon Revel Jr.,Dallas Cowboys,Questionable,2026-12-22T01:18Z,Finger,Fracture,Not Specified,2026-12-27,QUESTIONABLE,"Coach Brian Schottenheimer said Monday that Revel is tending to a broken finger that may require surgery, Todd Archer of ESPN.com reports.",CB
+5095865,Shavon Revel Jr.,Dallas Cowboys,Questionable,2026-12-22T01:18Z,Finger,Surgery,Not Specified,2026-12-27,QUESTIONABLE,"Coach Brian Schottenheimer said Monday that Revel is tending to a broken finger that may require surgery, Todd Archer of ESPN.com reports.",CB
 5083754,Ryan Flournoy,Dallas Cowboys,Active,2026-12-22T01:16Z,,,,,,Flournoy caught five of six targets for 32 yards during Sunday's 30-23 loss to the Rams.,WR
 4808759,Camden Brown,Dallas Cowboys,Active,2026-12-21T17:12Z,,,,,,,WR
 4429249,Justin Barron,Dallas Cowboys,Active,2026-12-21T17:12Z,,,,,,,LB
@@ -307,7 +307,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 16734,Jadeveon Clowney,Houston Texans,Active,2026-12-23T00:12Z,,,,,,,DE
 4685724,Will Anderson Jr.,Houston Texans,Active,2026-12-23T00:11Z,,,,,,,DE
 4243956,Reed Blankenship,Houston Texans,Active,2026-12-23T00:11Z,,,,,,,S
-4429939,Jawhar Jordan,Houston Texans,Active,2026-12-23T00:09Z,,,,,,"Jordan reverted to the Texans' practice squad Monday, per the NFL's transaction log.",RB
+4429939,Jawhar Jordan,Houston Texans,Active,2026-12-23T00:09Z,,,,,,Jordan reverted to the Texans' practice squad Monday.,RB
 4374066,Dylan Horton,Houston Texans,Injured Reserve,2026-12-22T20:26Z,Achilles,Surgery,Not Specified,2027-02-15,IR,"Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports.",DE
 4242227,Ed Ingram,Houston Texans,Doubtful,2026-12-22T20:05Z,Ankle,Not Specified,Not Specified,2026-12-24,DOUBTFUL,doubtful,G
 4360189,Logan Hall,Houston Texans,Questionable,2026-12-22T12:23Z,Knee,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,DE
@@ -451,8 +451,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429018,RJ Mickens,Los Angeles Chargers,Questionable,2026-12-18T02:15Z,Shin,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Mickens (fibula) is questionable to return to Thursday's contest versus the 49ers.,S
 4386544,Xavier Smith,Los Angeles Rams,Active,2026-12-23T02:58Z,,,,,,"Smith caught his lone target for three yards, recorded a five-yard rushing touchdown, returned two kicks for 61 yards and returned one punt for 10 yards during the Rams' 30-23 win over the Cowboys on Sunday.",WR
 4605951,CJ Daniels,Los Angeles Rams,Active,2026-12-23T02:52Z,,,,,,Daniels brought in his lone target for 12 yards during the Rams' 30-23 win over the Cowboys on Sunday.,WR
-4875196,Byron Young,Los Angeles Rams,Questionable,2026-12-23T01:26Z,Thigh,,,2026-12-25,QUESTIONABLE,"Young (thigh) was estimated as a non-participant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports.",LB
-3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-23T01:20Z,Knee,,,2026-12-25,QUESTIONABLE,"Garrett (knee) was estimated as a non-participant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports.",DE
+4875196,Byron Young,Los Angeles Rams,Questionable,2026-12-23T01:26Z,Thigh,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,"Young (thigh) was estimated as a non-participant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports.",LB
+3122132,Myles Garrett,Los Angeles Rams,Questionable,2026-12-23T01:20Z,Knee,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,"Garrett (knee) was estimated as a non-participant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports.",DE
 16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-22T23:21Z,Hamstring,Surgery,Left,2026-12-25,IR-R,Adams (hamstring) was designated to return from IR on Tuesday.,WR
 4572371,Josh Wallace,Los Angeles Rams,Questionable,2026-12-22T12:23Z,Hamstring,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,CB
 4428550,Omar Speights,Los Angeles Rams,Doubtful,2026-12-22T12:23Z,Knee - MCL,Sprain,Not Specified,2026-12-25,DOUBTFUL,doubtful,LB
@@ -624,6 +624,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4682509,Malik McClain,New York Jets,Active,2026-12-16T14:55Z,,,,,,McClain played all 29 of his snaps on special teams in Sunday's 24-22 loss to the Broncos.,WR
 4569371,Isaiah Williams,New York Jets,Active,2026-12-16T02:44Z,,,,,,Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.,WR
 4429636,Blake Freeland,New York Jets,Injured Reserve,2026-12-16T01:31Z,Back,Not Specified,Not Specified,2027-01-17,IR,"The Jets placed Freeland (back) on injured reserve Tuesday, Eric Allen of the team's official site reports.",OT
+4879250,Cole Payton,Philadelphia Eagles,Active,2026-12-23T15:18Z,,,,,,"Payton is expected to serve as the Eagles' No. 2 quarterback in Thursday's game against the Texans, Dave Zangaro of NBC Sports Philadelphia reports.",QB
+4567123,Byron Young,Philadelphia Eagles,Out,2026-12-23T14:41Z,Pectoral,Not Specified,Not Specified,2027-02-15,OUT,out,DT
 15835,Zach Ertz,Philadelphia Eagles,Active,2026-12-23T01:57Z,,,,,,Ertz caught two passes for 12 yards on two targets in Saturday's 25-17 loss to the Seahawks.,TE
 4372414,Elijah Moore,Philadelphia Eagles,Active,2026-12-23T01:53Z,,,,,,Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks.,WR
 4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Active,2026-12-23T00:57Z,,,,,,Trotter (knee) upgraded to full practice participation Tuesday.,LB
@@ -639,16 +641,15 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428992,Kelee Ringo,Philadelphia Eagles,Questionable,2026-12-22T12:23Z,Hamstring,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,CB
 4685287,Jihaad Campbell,Philadelphia Eagles,Questionable,2026-12-22T00:54Z,Hip,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,Campbell (hip) was estimated as a limited participant on the Eagles' official injury report Monday.,LB
 4567802,Drew Kendall,Philadelphia Eagles,Questionable,2026-12-22T00:27Z,Knee,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,C
-4567123,Byron Young,Philadelphia Eagles,Questionable,2026-12-22T00:26Z,Pectoral,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,DT
 2971027,Jonathan Jones,Philadelphia Eagles,Questionable,2026-12-22T00:26Z,Ankle,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,CB
 4685759,Jalen Carter,Philadelphia Eagles,Questionable,2026-12-22T00:25Z,Neck,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,DT
 4035624,Landon Dickerson,Philadelphia Eagles,Questionable,2026-12-22T00:25Z,Ankle,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,questionable,G
 4696203,Ajani Cornelius,Philadelphia Eagles,Active,2026-12-21T17:40Z,,,,,,,OT
-4879250,Cole Payton,Philadelphia Eagles,Active,2026-12-21T17:40Z,,,,,,,QB
 3050478,Jake Elliott,Philadelphia Eagles,Active,2026-12-20T18:05Z,,,,,,Elliott made his sole field-goal attempt and converted two PATs in the Eagles' 25-17 loss to the Seahawks on Sunday.,PK
 4870795,Makai Lemon,Philadelphia Eagles,Active,2026-12-20T02:48Z,,,,,,Lemon secured four of five targets for 64 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.,WR
 4429013,Tank Bigsby,Philadelphia Eagles,Active,2026-12-20T02:45Z,,,,,,"Bigsby rushed four times for 13 yards, failed to bring in his only target and returned two kickoffs for 37 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.",RB
 4426331,Nolan Smith Jr.,Philadelphia Eagles,Questionable,2026-12-19T22:47Z,Elbow,Not Specified,Not Specified,2026-12-24,QUESTIONABLE,Smith (elbow) is questionable to return to Saturday's matchup against Seattle.,LB
+4429955,Will Howard,Pittsburgh Steelers,Active,2026-12-23T15:56Z,,,,,,"The Steelers are expecting Howard to start at quarterback for their next three games in place of the injured Mason Rudolph (hamstring), Ian Rapoport of NFL Network reports.",QB
 4694237,Max Hurleman,Pittsburgh Steelers,Active,2026-12-23T02:25Z,,,,,,Hurleman caught one pass for 11 yards on two targets in Sunday's 13-13 tie with the Ravens.,WR
 4431492,Roman Wilson,Pittsburgh Steelers,Active,2026-12-23T02:22Z,,,,,,Wilson failed to catch either of his two targets in Sunday's 13-13 tie with the Ravens.,WR
 4431590,Jack Sawyer,Pittsburgh Steelers,Questionable,2026-12-22T12:23Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,LB
@@ -657,8 +658,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-12-22T02:21Z,,,,,,Washington caught one of two targets for 10 yards during Sunday's 13-13 tie versus the Ravens.,TE
 4426694,Keeanu Benton,Pittsburgh Steelers,Questionable,2026-12-22T00:33Z,Lower Leg,Not Specified,Right,2026-12-27,QUESTIONABLE,"Benton was seen with a walking boot on his right leg and holding crutches after Sunday's tie versus the Ravens, Brendan Howe of SteelersNow.com reports.",DT
 4714771,Drew Allar,Pittsburgh Steelers,Active,2026-12-22T00:03Z,,,,,,"With Mason Rudolph expected to miss the rest of the regular season due to a Grade 3 hamstring tear, Allar is poised to be the Steelers' backup quarterback behind Will Howard for Week 16 against the Panthers on Sunday, Tom Pelissero of Netflix reports.",QB
-4429955,Will Howard,Pittsburgh Steelers,Active,2026-12-21T20:17Z,,,,,,"Howard is slated to start this coming Sunday's game against the Panthers, Tom Pelissero of Netflix reports.",QB
-3116407,Mason Rudolph,Pittsburgh Steelers,Out,2026-12-21T20:14Z,Hamstring,Strain,Right,2027-01-10,OUT,"Steelers head coach Mike McCarthy said Monday that Rudolph will miss multiple weeks after sustaining a right hamstring injury in Sunday's 13-13 tie with the Ravens, Brian Batko of the team's official site reports.",QB
+3116407,Mason Rudolph,Pittsburgh Steelers,Out,2026-12-21T20:14Z,Hamstring,Strain,Right,2027-01-16,OUT,"Steelers head coach Mike McCarthy said Monday that Rudolph will miss multiple weeks after sustaining a right hamstring injury in Sunday's 13-13 tie with the Ravens, Brian Batko of the team's official site reports.",QB
 4240759,Esezi Otomewo,Pittsburgh Steelers,Active,2026-12-21T17:41Z,,,,,,,DT
 5081508,Eli Heidenreich,Pittsburgh Steelers,Active,2026-12-21T17:41Z,,,,,,,RB
 5081338,Kaden Wetjen,Pittsburgh Steelers,Active,2026-12-21T17:41Z,,,,,,,WR
@@ -692,7 +692,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431466,Jordan Watkins,San Francisco 49ers,Active,2026-12-19T00:52Z,,,,,,Watkins did not catch his only target and rushed once for 14 yards Thursday in a 31-21 win over the Chargers. He returned one punt for minus-6 yards.,WR
 3043116,Demarcus Robinson,San Francisco 49ers,Active,2026-12-19T00:41Z,,,,,,Robinson didn't catch his only target against the Chargers in Thursday's 31-21 victory.,WR
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-18T21:57Z,Shoulder,Not Specified,Right,2026-12-27,QUESTIONABLE,"Samuel (shoulder) and Mike Evans (Achilles) aren't expected to require long-term absences after making early exits from Thursday's 31-21 win over the Chargers, Nick Wagoner of ESPN reports.",WR
-16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-18T20:21Z,Achilles,Not Specified,Left,2026-12-27,QUESTIONABLE,"Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers ""doesn't seem as bad"" as his previous right Achilles issue, Matt Barrows of The Athletic reports.",WR
+16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-18T20:21Z,Achilles,Tendinitis,Not Specified,2026-12-27,QUESTIONABLE,"Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers ""doesn't seem as bad"" as his previous right Achilles issue, Matt Barrows of The Athletic reports.",WR
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-18T20:18Z,Ankle,Surgery,Left,2026-12-27,IR,"Stribling (ankle) could have his practice window opened next week, David Lombardi of SFStandard.com reports.",WR
 4696044,Kaelon Black,San Francisco 49ers,Active,2026-12-18T05:26Z,,,,,,Black rushed nine times for 31 yards and a touchdown and failed to bring in his only target in the 49ers' 31-21 win over the Chargers on Thursday.,RB
 15818,Keenan Allen,San Francisco 49ers,Active,2026-12-18T05:09Z,,,,,,Allen brought in two of three targets for 13 yards in the 49ers' 31-21 win over the Chargers on Thursday.,WR
@@ -705,7 +705,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 16802,DeMarcus Lawrence,Seattle Seahawks,Active,2026-12-23T01:17Z,,,,,,"Lawrence (shoulder) was listed as a full participant in Tuesday's practice estimate, John Boyle of the Seahawks' official site reports.",LB
 4247808,Ty Okada,Seattle Seahawks,Active,2026-12-23T01:11Z,,,,,,"Okada (knee) was estimated as a full practice participant Tuesday, John Boyle of the Seahawks' official site reports.",S
 4426385,Zach Charbonnet,Seattle Seahawks,Questionable,2026-12-23T01:05Z,Concussion,Concussion,Not Specified,2026-12-25,QUESTIONABLE,"Charbonnet (concussion) was listed as a non-participant for Tuesday's practice walkthrough, John Boyle of the Seahawks&#39; official site reports.",RB
-3129308,Quenton Nelson,Seattle Seahawks,Questionable,2026-12-23T01:04Z,Knee,,,2026-12-25,QUESTIONABLE,questionable,G
+3129308,Quenton Nelson,Seattle Seahawks,Questionable,2026-12-23T01:04Z,Knee,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,G
 4684543,Julian Neal,Seattle Seahawks,Injured Reserve,2026-12-22T01:15Z,Hamstring,Not Specified,Not Specified,2026-12-25,IR-R,"The Seahawks designated Neal (hamstring) to return from injured reserve Monday, John Boyle of the team's official site reports.",CB
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-12-22T00:25Z,Knee - MCL,Sprain,Not Specified,2027-01-03,IR,"Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports.",RB
 4609203,Deven Eastern,Seattle Seahawks,Active,2026-12-21T17:43Z,,,,,,,DT
