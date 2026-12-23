@@ -124,7 +124,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4035495,Derrick Brown,Carolina Panthers,Active,2026-12-18T22:17Z,,,,,,Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.,DT
 4430034,Xavier Legette,Carolina Panthers,Injured Reserve,2026-12-17T17:28Z,Knee,Not Specified,Not Specified,2027-01-16,IR,"Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports.",WR
 4431588,Ja'Tavion Sanders,Carolina Panthers,Active,2026-12-13T17:32Z,,,,,,"Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports.",TE
-4723086,Colston Loveland,Chicago Bears,Questionable,2026-12-23T17:07Z,Knee - MCL,Sprain,Left,2026-12-25,QUESTIONABLE,"Bears head coach Ben Johnson said that Loveland (knee) ""looked normal"" in the tight end's return to practice Tuesday, Patrick Finley of the Chicago Sun-Times reports.",TE
+4723086,Colston Loveland,Chicago Bears,Active,2026-12-23T19:35Z,,,,,,The Bears listed Loveland (knee) as a full participant in Wednesday's practice.,TE
 4869748,Zavion Thomas,Chicago Bears,Active,2026-12-23T02:20Z,,,,,,Thomas finished with one catch (one target) for six yards in Saturday's 34-28 loss to Buffalo.,WR
 5160110,Jahdae Walker,Chicago Bears,Active,2026-12-23T02:13Z,,,,,,Walker finished with one reception (one target) for 39 yards in Saturday's 34-28 loss to the Bills.,WR
 5150662,Hayden Large,Chicago Bears,Active,2026-12-23T02:03Z,,,,,,Large finished with one catch (one target) for 16 yards in Saturday's 34-28 loss to Buffalo.,TE
@@ -199,12 +199,14 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4578085,Jared Verse,Cleveland Browns,Active,2026-12-17T21:57Z,,,,,,,DE
 4427963,Isaiah McGuire,Cleveland Browns,Active,2026-12-17T21:57Z,,,,,,,DE
 4712579,Dillon Bell,Cleveland Browns,Active,2026-12-14T16:30Z,,,,,,,WR
+5095865,Shavon Revel Jr.,Dallas Cowboys,Questionable,2026-12-23T19:26Z,Finger,Surgery,Not Specified,2026-12-27,QUESTIONABLE,"Cowboys head coach Brian Schottenheimer said Wednesday that Revel underwent surgery on a fractured finger Tuesday and has a chance to play in Week 16 versus the Jaguars, Todd Archer of ESPN.com reports.",CB
+4248911,DaRon Bland,Dallas Cowboys,Injured Reserve,2026-12-23T19:23Z,Ankle,Sprain,Not Specified,2027-02-15,IR,"Bland (ankle) will remain out for the Cowboys' final three games of the season after Dallas used its eighth and final designation for return from injured reserve on running back Tyler Goodson (knee) on Wednesday, Nick Harris of the Fort Worth Star-Telegram reports.",CB
+4429676,Tyler Goodson,Dallas Cowboys,Injured Reserve,2026-12-23T19:19Z,Knee - ACL + MCL,Sprain,Not Specified,2026-12-27,IR-R,"Dallas opened Goodson's (knee) 21-day practice window Wednesday, Tommy Yarrish of the Cowboys' official site reports.",RB
 4242355,Jake Ferguson,Dallas Cowboys,Injured Reserve,2026-12-23T18:10Z,Knee - MCL,Surgery,Left,2027-02-15,IR,"The Cowboys placed Ferguson (knee) on injured reserve Wednesday, Tommy Yarrish of the team's official site reports.",TE
 4372096,Luke Schoonmaker,Dallas Cowboys,Active,2026-12-23T02:50Z,,,,,,Schoonmaker wasn't targeted during Dallas' loss to the Rams on Sunday.,TE
 3676833,KaVontae Turpin,Dallas Cowboys,Active,2026-12-23T02:46Z,,,,,,Turpin took one carry for two yards during Sunday's 30-23 loss against the Rams. He also returned five kickoffs for 124 yards.,WR
 4360967,Brevyn Spann-Ford,Dallas Cowboys,Active,2026-12-22T04:38Z,,,,,,Spann-Ford hauled in one of two targets for 25 yards during Sunday's 30-23 loss at the Rams.,TE
 3953687,Brandon Aubrey,Dallas Cowboys,Active,2026-12-22T03:59Z,,,,,,Aubrey made his sole field-goal attempt but missed one of his three PATs in the Cowboys' 30-23 loss to the Rams on Sunday.,PK
-5095865,Shavon Revel Jr.,Dallas Cowboys,Questionable,2026-12-22T01:18Z,Finger,Surgery,Not Specified,2026-12-27,QUESTIONABLE,"Coach Brian Schottenheimer said Monday that Revel is tending to a broken finger that may require surgery, Todd Archer of ESPN.com reports.",CB
 5083754,Ryan Flournoy,Dallas Cowboys,Active,2026-12-22T01:16Z,,,,,,Flournoy caught five of six targets for 32 yards during Sunday's 30-23 loss to the Rams.,WR
 4808759,Camden Brown,Dallas Cowboys,Active,2026-12-21T17:12Z,,,,,,,WR
 4429249,Justin Barron,Dallas Cowboys,Active,2026-12-21T17:12Z,,,,,,,LB
@@ -222,8 +224,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685266,Jaishawn Barham,Dallas Cowboys,Active,2026-12-08T12:16Z,,,,,,,LB
 4702577,Devin Moore,Dallas Cowboys,Active,2026-12-08T12:16Z,,,,,,,CB
 4685120,T.J. Bass,Dallas Cowboys,Injured Reserve,2026-12-08T01:09Z,Knee,Surgery,Left,2027-02-15,IR,The Cowboys placed Bass (knee) on injured reserve Monday.,G
-4870960,LT Overton,Dallas Cowboys,Injured Reserve,2026-12-08T01:06Z,Shoulder,Not Specified,Not Specified,2027-02-15,IR,The Cowboys placed Overton (shoulder) on injured reserve Monday.,DT
-4685263,Tyler Booker,Dallas Cowboys,Active,2026-12-08T00:06Z,,,,,,"Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",G
 4686472,Marvin Mims Jr.,Denver Broncos,Active,2026-12-23T02:44Z,,,,,,Mims returned three punts for 21 yards and returned three kicks for 73 yards but wasn't targeted during Denver's win over the Raiders on Sunday.,WR
 3052885,Mike McGlinchey,Denver Broncos,Questionable,2026-12-23T01:28Z,Ankle,Sprain,Not Specified,2026-12-25,QUESTIONABLE,"McGlinchey sustained a high ankle sprain during the Broncos' 31-30 win over the Raiders on Sunday, Tom Pelissero of Netflix reports.",OT
 4428503,JL Skinner,Denver Broncos,Questionable,2026-12-22T23:06Z,Illness,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,questionable,S
@@ -693,7 +693,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3043116,Demarcus Robinson,San Francisco 49ers,Active,2026-12-19T00:41Z,,,,,,Robinson didn't catch his only target against the Chargers in Thursday's 31-21 victory.,WR
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-18T21:57Z,Shoulder,Not Specified,Right,2026-12-27,QUESTIONABLE,"Samuel (shoulder) and Mike Evans (Achilles) aren't expected to require long-term absences after making early exits from Thursday's 31-21 win over the Chargers, Nick Wagoner of ESPN reports.",WR
 16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-18T20:21Z,Achilles,Tendinitis,Not Specified,2026-12-27,QUESTIONABLE,"Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers ""doesn't seem as bad"" as his previous right Achilles issue, Matt Barrows of The Athletic reports.",WR
-4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-18T20:18Z,Ankle,Surgery,Left,2026-12-27,IR,"Stribling (ankle) could have his practice window opened next week, David Lombardi of SFStandard.com reports.",WR
+4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-18T20:18Z,Ankle,Surgery,Left,2027-01-03,IR,"Stribling (ankle) could have his practice window opened next week, David Lombardi of SFStandard.com reports.",WR
 4696044,Kaelon Black,San Francisco 49ers,Active,2026-12-18T05:26Z,,,,,,Black rushed nine times for 31 yards and a touchdown and failed to bring in his only target in the 49ers' 31-21 win over the Chargers on Thursday.,RB
 15818,Keenan Allen,San Francisco 49ers,Active,2026-12-18T05:09Z,,,,,,Allen brought in two of three targets for 13 yards in the 49ers' 31-21 win over the Chargers on Thursday.,WR
 3040151,George Kittle,San Francisco 49ers,Active,2026-12-18T05:00Z,,,,,,Kittle brought in four of six targets for 38 yards and a touchdown in the 49ers' 31-21 win over the Chargers on Thursday.,TE
