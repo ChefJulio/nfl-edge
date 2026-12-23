@@ -24,13 +24,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 11394,Josh Johnson,Arizona Cardinals,Active,2026-12-20T19:54Z,,,,,,"Johnson (coach's decision) is inactive and serving as Arizona's emergency third quarterback Sunday versus the Jets, Darren Urban of the Cardinals' official site reports.",QB
 4367199,Jon Gaines II,Arizona Cardinals,Active,2026-12-19T03:01Z,,,,,,"Gaines (ankle) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",G
 4361272,Eku Leota,Arizona Cardinals,Active,2026-12-19T02:56Z,,,,,,"Leota (ribs) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",LB
+4426502,Drake London,Atlanta Falcons,Questionable,2026-12-23T18:04Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,"London (concussion) was present and in full uniform for the start of Wednesday's practice, Daniel Flick of The Atlanta Journal-Constitution reports.",WR
+4430807,Bijan Robinson,Atlanta Falcons,Questionable,2026-12-23T17:59Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Robinson (knee) wasn't present for Wednesday's practice, Daniel Flick of The Atlanta Journal-Constitution reports.",RB
 4035886,Khalil Herbert,Atlanta Falcons,Active,2026-12-23T02:24Z,,,,,,Herbert brought in both of his targets for 19 yards and returned one kick for 25 yards during the Falcons' 22-21 win over the Commanders on Sunday.,RB
 4372066,Jake Moody,Atlanta Falcons,Active,2026-12-23T01:07Z,,,,,,Moody made both of his extra-point attempts during Atlanta's 22-21 win over Washington on Sunday.,PK
 14012,Andy Dalton,Atlanta Falcons,Active,2026-12-22T16:43Z,,,,,,"Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16, Adam Schefter of ESPN reports.",QB
 4431194,Billy Bowman Jr.,Atlanta Falcons,Questionable,2026-12-22T12:23Z,Hamstring,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,CB
 4369886,Chris Blair,Atlanta Falcons,Active,2026-12-22T03:19Z,,,,,,Blair caught two of four targets for 13 yards during Sunday's 22-21 win at Washington.,WR
-4426502,Drake London,Atlanta Falcons,Questionable,2026-12-21T18:29Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,"Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports.",WR
-4430807,Bijan Robinson,Atlanta Falcons,Questionable,2026-12-21T18:22Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Head coach Kevin Stefanski said Monday that ""there is nothing structurally wrong, nothing torn"" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered ""day-to-day,"" Tori McElhaney of the Falcons' official site reports.",RB
 4575860,Robert Longerbeam,Atlanta Falcons,Active,2026-12-21T17:03Z,,,,,,,CB
 4685477,Jam Miller,Atlanta Falcons,Active,2026-12-21T17:03Z,,,,,,,RB
 5344782,Jack Strand,Atlanta Falcons,Active,2026-12-21T17:03Z,,,,,,,QB
@@ -199,7 +199,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4578085,Jared Verse,Cleveland Browns,Active,2026-12-17T21:57Z,,,,,,,DE
 4427963,Isaiah McGuire,Cleveland Browns,Active,2026-12-17T21:57Z,,,,,,,DE
 4712579,Dillon Bell,Cleveland Browns,Active,2026-12-14T16:30Z,,,,,,,WR
-4242355,Jake Ferguson,Dallas Cowboys,Injured Reserve,2026-12-23T16:59Z,Knee - MCL,Surgery,Left,2027-02-15,IR,"Ferguson (ankle) underwent cleanup surgery Wednesday to address a partially torn MCL and PCL in his left knee and will miss the rest of the season, Todd Archer of ESPN.com reports.",TE
+4242355,Jake Ferguson,Dallas Cowboys,Injured Reserve,2026-12-23T18:10Z,Knee - MCL,Surgery,Left,2027-02-15,IR,"The Cowboys placed Ferguson (knee) on injured reserve Wednesday, Tommy Yarrish of the team's official site reports.",TE
 4372096,Luke Schoonmaker,Dallas Cowboys,Active,2026-12-23T02:50Z,,,,,,Schoonmaker wasn't targeted during Dallas' loss to the Rams on Sunday.,TE
 3676833,KaVontae Turpin,Dallas Cowboys,Active,2026-12-23T02:46Z,,,,,,Turpin took one carry for two yards during Sunday's 30-23 loss against the Rams. He also returned five kickoffs for 124 yards.,WR
 4360967,Brevyn Spann-Ford,Dallas Cowboys,Active,2026-12-22T04:38Z,,,,,,Spann-Ford hauled in one of two targets for 25 yards during Sunday's 30-23 loss at the Rams.,TE
@@ -374,6 +374,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4334300,Dennis Gardeck,Jacksonville Jaguars,Active,2026-12-18T20:50Z,,,,,,,LB
 4429168,Antonio Johnson,Jacksonville Jaguars,Active,2026-12-18T20:50Z,,,,,,,S
 4917427,Tanner Koziol,Jacksonville Jaguars,Active,2026-12-16T04:00Z,,,,,,Koziol didn't record any stats during Monday night's 27-9 win over Pittsburgh.,TE
+4241385,Creed Humphrey,Kansas City Chiefs,Questionable,2026-12-23T18:03Z,Undisclosed,,,2026-12-27,QUESTIONABLE,questionable,C
 15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-23T01:18Z,,,,,,Tucker made two of three field-goal attempts and both PATs in Monday night's 23-20 loss to the Patriots.,PK
 4912218,Cyrus Allen,Kansas City Chiefs,Active,2026-12-23T00:31Z,,,,,,Allen caught one pass for nine yards on two targets in Monday night's 23-20 loss to the Patriots.,WR
 4240472,Noah Gray,Kansas City Chiefs,Active,2026-12-23T00:26Z,,,,,,Gray caught two passes for 10 yards on three targets in Monday night's 23-20 loss to the Patriots.,TE
@@ -398,7 +399,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431196,Jake Briningstool,Kansas City Chiefs,Active,2026-12-16T02:50Z,,,,,,Briningstool didn't garner a target during Sunday's 30-20 loss to Cincinnati.,TE
 4361340,Tyreke Smith,Kansas City Chiefs,Active,2026-12-14T16:37Z,,,,,,,DE
 4566190,Kahlil Benson,Kansas City Chiefs,Active,2026-12-13T17:52Z,,,,,,Benson (coach's decision) is inactive for Sunday's game against the Bengals.,OT
-4373280,Joshua Ezeudu,Kansas City Chiefs,Active,2026-12-11T02:09Z,,,,,,Ezeudu (foot) was a full participant at the Chiefs' practice Thursday.,G
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Questionable,2026-12-22T12:23Z,Hamstring,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,CB
 4430896,JJ Pegues,Las Vegas Raiders,Questionable,2026-12-22T12:23Z,Elbow,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,DT
 4603186,Jack Bech,Las Vegas Raiders,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,WR
