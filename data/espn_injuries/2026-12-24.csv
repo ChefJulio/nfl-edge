@@ -349,7 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242335,Jonathan Taylor,Indianapolis Colts,Active,2026-12-21T00:00Z,,,,,,Taylor carried the ball 11 times for 16 yards and caught all five of his targets for 30 yards in Sunday's 20-14 loss to Tennessee.,RB
 4695991,Johnathan Edwards,Indianapolis Colts,Active,2026-12-20T16:43Z,,,,,,,CB
 4362523,Will Mallory,Indianapolis Colts,Injured Reserve,2026-12-19T22:35Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,Mallory (hamstring) was placed on IR on Saturday.,TE
-4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Active,2026-12-24T21:10Z,,,,,,,RB
+4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Active,2026-12-24T21:17Z,,,,,,Rodriguez (neck) was a full participant in Thursday's practice.,RB
 4360310,Trevor Lawrence,Jacksonville Jaguars,Active,2026-12-24T19:52Z,,,,,,The Jaguars announced Thursday that Lawrence has cleared concussion protocol and will start Sunday's contest at Dallas.,QB
 4685415,Travis Hunter,Jacksonville Jaguars,Questionable,2026-12-24T17:35Z,Thumb,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Hunter (thumb) did not participate during the media-viewing portion of practice Thursday, Juston Lewis of The Florida Times-Union reports.",WR
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Active,2026-12-24T01:41Z,,,,,,Merriweather (foot) wasn't listed on Jacksonville's injury report Wednesday.,S
@@ -524,12 +524,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361112,Devin Culp,Minnesota Vikings,Active,2026-12-17T00:21Z,,,,,,The Vikings signed Culp off their practice squad Wednesday.,TE
 3917315,Kyler Murray,Minnesota Vikings,Active,2026-12-16T01:29Z,,,,,,Murray was active as Minnesota's backup quarterback but didn't play any snaps during the Vikings' 10-9 win over the Patriots on Thursday night.,QB
 4708049,Gavin Bartholomew,Minnesota Vikings,Injured Reserve,2026-12-15T22:51Z,Knee - MCL,Sprain,Not Specified,2027-01-16,IR,"The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports.",TE
-4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-24T19:01Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Stevenson (knee) was absent from Thursday's practice, Evan Lazar of Patriots.com reports.",RB
+4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-24T21:23Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Stevenson (knee) was listed as a limited practice participant Thursday.,RB
+4427095,DeMario Douglas,New England Patriots,Active,2026-12-24T21:21Z,,,,,,Douglas (ankle/hip) was a full participant in Thursday's practice.,WR
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-24T18:55Z,Illness,Not Specified,Not Specified,2026-12-27,IR-R,"Henderson (illness, IR) isn't present at practice Thursday, Evan Lazar of the Patriots' official site reports.",RB
 4361100,Jack Westover,New England Patriots,Active,2026-12-24T15:41Z,,,,,,The Patriots signed Westover to their 53-man roster Wednesday.,TE
 4431431,Corey Kiner,New England Patriots,Active,2026-12-24T00:06Z,,,,,,Kiner didn't appear on Wednesday's injury report.,RB
 4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-23T21:49Z,Chest,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice.,QB
-4427095,DeMario Douglas,New England Patriots,Active,2026-12-23T21:42Z,,,,,,The Patriots listed Douglas (ankle/hip) as a limited participant in Wednesday's walkthrough practice.,WR
 16771,Morgan Moses,New England Patriots,Questionable,2026-12-23T21:22Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,OT
 4039505,Reggie Gilliam,New England Patriots,Doubtful,2026-12-23T20:28Z,Wrist,Not Specified,Not Specified,2026-12-27,DOUBTFUL,"Patriots head coach Mike Vrabel said that Gilliam (wrist) is expected to play Sunday versus the Jets after not practicing Wednesday, Mike Reiss of ESPN.com reports.",FB
 4372026,Cameron Latu,New England Patriots,Active,2026-12-23T16:19Z,,,,,,Latu didn't record any statistics in Monday's 23-20 win over the Chiefs while logging two snaps on offense and 21 on special teams.,TE
@@ -674,13 +674,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4608004,Donte Kent,Pittsburgh Steelers,Out,2026-12-19T02:17Z,Knee - ACL,Surgery,Not Specified,2026-12-27,PUP-R,"Kent (knee) has been ruled out for Sunday's game against the Ravens, Brooke Pryor of ESPN.com reports.",CB
 4429775,Zach Frazier,Pittsburgh Steelers,Active,2026-12-18T20:08Z,,,,,,,C
 4567979,Brandin Echols,Pittsburgh Steelers,Active,2026-12-17T21:01Z,,,,,,"Echols (quadriceps) was a full participant in Thursday's practice, Brooke Pryor of ESPN.com reports.",CB
+16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-24T21:19Z,Achilles,Tendinitis,Not Specified,2026-12-27,QUESTIONABLE,"Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports.",WR
 5092959,Dominick Puni,San Francisco 49ers,Questionable,2026-12-24T02:27Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,G
 4565200,Upton Stout,San Francisco 49ers,Questionable,2026-12-24T02:27Z,Shoulder,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,CB
 3057524,Siran Neal,San Francisco 49ers,Questionable,2026-12-24T02:26Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,S
 4372561,Isaac Guerendo,San Francisco 49ers,Out,2026-12-24T00:31Z,Pectoral,Surgery,Not Specified,2026-12-27,PUP-R,Guerendo (pectoral) was designated to return from the reserve/PUP list Wednesday.,RB
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-23T19:57Z,Ankle,Surgery,Left,2027-01-03,IR,"Head coach Kyle Shanahan said Stribling (ankle) won't practice Wednesday due to soreness, and the 49ers will push back a decision whether to open his 21-day practice window to next week, Cam Inman of The San Jose Mercury News reports.",WR
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-23T19:44Z,Shoulder,Not Specified,Right,2026-12-27,QUESTIONABLE,"Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports.",WR
-16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-23T19:35Z,Achilles,Tendinitis,Not Specified,2026-12-27,QUESTIONABLE,"Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports.",WR
 4242488,Deommodore Lenoir,San Francisco 49ers,Questionable,2026-12-22T12:23Z,Knee - MCL,Sprain,Right,2026-12-27,QUESTIONABLE,questionable,CB
 4691556,Enrique Cruz Jr.,San Francisco 49ers,Active,2026-12-21T17:42Z,,,,,,,OT
 16731,Brandin Cooks,San Francisco 49ers,Active,2026-12-21T17:42Z,,,,,,,WR
