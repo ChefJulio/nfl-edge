@@ -74,10 +74,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2969961,Rayshawn Jenkins,Baltimore Ravens,Active,2026-12-21T17:03Z,,,,,,,S
 5088338,Elijah Sarratt,Baltimore Ravens,Active,2026-12-21T15:55Z,,,,,,Sarratt went without a target while playing 12 of the Ravens' 57 snaps on offense in Sunday's 13-13 tie with the Steelers.,WR
 3116365,Mark Andrews,Baltimore Ravens,Active,2026-12-21T05:24Z,,,,,,Andrews caught three of four targets for 23 yards during Sunday's 13-13 tie with the Steelers.,TE
+4688552,Keleki Latu,Buffalo Bills,Out,2026-12-24T21:44Z,Thumb,Not Specified,Not Specified,2027-01-03,OUT,out,TE
+4432715,Landon Jackson,Buffalo Bills,Out,2026-12-24T21:44Z,Concussion,Concussion,Not Specified,2027-01-03,OUT,out,DE
 3127294,Greg Gaines,Buffalo Bills,Injured Reserve,2026-12-24T21:43Z,Ankle,Not Specified,Not Specified,2027-01-23,IR,ir,DT
 4362506,Greg Rousseau,Buffalo Bills,Questionable,2026-12-23T05:15Z,Knee,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,"Rousseau (knee) was deemed limited in Tuesday's practice walkthrough and said he's optimistic about returning to action Friday against the Broncos, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",LB
 4685347,Zane Durant,Buffalo Bills,Injured Reserve,2026-12-23T01:26Z,Neck,Not Specified,Not Specified,2026-12-25,IR-R,The Bills designated Durant (neck) for return from injured reserve Tuesday.,DT
-4688552,Keleki Latu,Buffalo Bills,Questionable,2026-12-23T00:50Z,Thumb,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,Latu (thumb) did not participate in Tuesday's walkthrough practice.,TE
 4429501,Ray Davis,Buffalo Bills,Active,2026-12-22T02:00Z,,,,,,Davis turned his lone carry into minus-3 yards and returned his lone kickoff for 29 yards during the Bills' 34-28 win over the Bears on Saturday.,RB
 4684527,T.J. Sanders,Buffalo Bills,Active,2026-12-21T17:04Z,,,,,,,DT
 4683153,Skyler Bell,Buffalo Bills,Active,2026-12-21T17:04Z,,,,,,,WR
@@ -92,7 +93,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3915416,DJ Moore,Buffalo Bills,Active,2026-12-20T05:37Z,,,,,,Moore secured six of eight targets for 113 yards and two touchdowns in the Bills' 34-28 win over the Bears on Saturday.,WR
 4379399,James Cook III,Buffalo Bills,Active,2026-12-20T05:26Z,,,,,,Cook rushed 20 times for 115 yards in the Bills' 34-28 win over the Bears on Saturday.,RB
 3918298,Josh Allen,Buffalo Bills,Active,2026-12-20T05:14Z,,,,,,Allen completed 17 of 28 passes for 296 yards with four touchdowns and one interception while adding seven rushes for 47 yards in the Bills' 34-28 win over the Bears on Saturday. He added a two-point conversion run.,QB
-4432715,Landon Jackson,Buffalo Bills,Questionable,2026-12-20T02:03Z,Concussion,Concussion,Not Specified,2026-12-25,QUESTIONABLE,Jackson (concussion) has been ruled out for the rest of Saturday's game against Chicago.,DE
 4427348,Te'Cory Couch,Buffalo Bills,Active,2026-12-15T20:38Z,,,,,,The Bills signed Couch to the active roster Tuesday.,CB
 4242433,Joshua Palmer,Buffalo Bills,Injured Reserve,2026-12-15T20:18Z,Hamstring,Not Specified,Right,2027-01-03,IR,"Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports.",WR
 4401823,Dee Alford,Buffalo Bills,Injured Reserve,2026-12-15T19:25Z,Forearm,Surgery,Right,2027-02-15,IR,The Bills placed Alford (forearm) on injured reserve Tuesday.,CB
@@ -399,6 +399,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431196,Jake Briningstool,Kansas City Chiefs,Active,2026-12-16T02:50Z,,,,,,Briningstool didn't garner a target during Sunday's 30-20 loss to Cincinnati.,TE
 4361340,Tyreke Smith,Kansas City Chiefs,Active,2026-12-14T16:37Z,,,,,,,DE
 4566190,Kahlil Benson,Kansas City Chiefs,Active,2026-12-13T17:52Z,,,,,,Benson (coach's decision) is inactive for Sunday's game against the Bengals.,OT
+2972342,Adam Butler,Las Vegas Raiders,Questionable,2026-12-24T21:53Z,Illness,,,2026-12-27,QUESTIONABLE,questionable,DT
 4612077,Bryce Cabeldue,Las Vegas Raiders,Active,2026-12-24T01:28Z,,,,,,Cabeldue (undisclosed) was not listed on the Raiders' injury report Wednesday.,G
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Active,2026-12-24T01:24Z,,,,,,Luter (hamstring) was a full participant in Las Vegas' practice Wednesday.,CB
 4430896,JJ Pegues,Las Vegas Raiders,Active,2026-12-24T01:12Z,,,,,,Pegues (elbow) was a full participant in Wednesday's practice.,DT
@@ -407,7 +408,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3045172,Folorunso Fatukasi,Las Vegas Raiders,Questionable,2026-12-23T23:24Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,DT
 4429086,Michael Mayer,Las Vegas Raiders,Questionable,2026-12-23T23:00Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Mayer didn't practice Wednesday due to a knee injury.,TE
 4603186,Jack Bech,Las Vegas Raiders,Active,2026-12-23T22:38Z,,,,,,"Bech is listed on the Raiders' Week 16 injury report with a neck issue but was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",WR
-4432665,Brock Bowers,Las Vegas Raiders,Questionable,2026-12-23T22:34Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports.",TE
+4432665,Brock Bowers,Las Vegas Raiders,Active,2026-12-23T22:34Z,,,,,,"Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports.",TE
 4260394,Aidan O'Connell,Las Vegas Raiders,Active,2026-12-23T20:04Z,,,,,,"O'Connell and the Raiders agreed Wednesday on a three-year, $20 million extension, Ian Rapoport and Mike Garafolo of NFL Network report.",QB
 4249087,Matt Gay,Las Vegas Raiders,Active,2026-12-22T02:00Z,,,,,,Gay made all three of his field-goal attempts and all three PATs in the Raiders' 31-30 loss to the Broncos on Sunday.,PK
 4382466,Jalen Nailor,Las Vegas Raiders,Active,2026-12-22T01:49Z,,,,,,Nailor did not draw any targets during Sunday's 31-30 loss versus the Broncos.,WR
@@ -423,7 +424,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362999,Spencer Burford,Las Vegas Raiders,Active,2026-12-19T02:53Z,,,,,,"Burford (concussion) does not have an injury designation for Sunday's game against the Broncos, Sam Warren of The Athletic reports.",G
 4241961,Connor Heyward,Las Vegas Raiders,Active,2026-12-18T22:17Z,,,,,,,FB
 4360749,Thomas Booker IV,Las Vegas Raiders,Active,2026-12-14T16:38Z,,,,,,,DT
-5157289,Jermod McCoy,Las Vegas Raiders,Active,2026-12-11T01:42Z,,,,,,McCoy (knee) was a full participant at practice Thursday.,CB
 3123076,David Njoku,Los Angeles Chargers,Active,2026-12-24T21:31Z,,,,,,Njoku (foot) was a full participant in Thursday's practice.,TE
 5084965,Isaiah World,Los Angeles Chargers,Out,2026-12-24T01:02Z,Knee - ACL,Surgery,Left,2026-12-27,NFI-R,World (knee) was a limited participant in the Chargers' practice Wednesday.,OT
 3843769,Donte Jackson,Los Angeles Chargers,Active,2026-12-24T00:45Z,,,,,,Jackson (hamstring) wasn't listed on the Chargers' injury report Wednesday.,CB
@@ -499,12 +499,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4433971,Kyle McCord,Miami Dolphins,Active,2026-12-19T18:40Z,,,,,,"McCord will be the Dolphins' QB2 against the Packers on Sunday after Malik Willis (groin) was activated from injured reserve Saturday, Jeremy Fowler of ESPN.com reports.",QB
 4880236,Will Kacmarek,Miami Dolphins,Active,2026-12-19T01:10Z,,,,,,"Kacmarek (ankle) does not have an injury designation for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports.",TE
 4046528,Josh Uche,Miami Dolphins,Active,2026-12-17T22:21Z,,,,,,"Uche (hand) was a full participant in Thursday's practice, C. Isaiah Smalls II of the Miami Herald reports.",LB
+3921690,Josh Oliver,Minnesota Vikings,Injured Reserve,2026-12-24T21:46Z,Biceps,Surgery,Not Specified,2027-01-03,IR-R,"Oliver (biceps) has been ruled out for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports.",TE
 16772,Kyle Van Noy,Minnesota Vikings,Out,2026-12-24T21:35Z,Hamstring,Not Specified,Not Specified,2027-01-03,OUT,out,LB
 4431520,Chaz Chambliss,Minnesota Vikings,Active,2026-12-24T21:35Z,,,,,,,LB
 3042519,Aaron Jones Sr.,Minnesota Vikings,Active,2026-12-24T20:57Z,,,,,,Jones (knee) doesn't have a designation for Saturday's game against the Commanders.,RB
 2573079,Carson Wentz,Minnesota Vikings,Active,2026-12-24T00:28Z,,,,,,Wentz (back) was a full participant in Wednesday's practice.,QB
 4036133,T.J. Hockenson,Minnesota Vikings,Active,2026-12-23T22:22Z,,,,,,Hockenson (chest) practiced fully Wednesday.,TE
-3921690,Josh Oliver,Minnesota Vikings,Injured Reserve,2026-12-23T21:15Z,Biceps,Surgery,Not Specified,2027-01-03,IR-R,"The Vikings designated Oliver (biceps) to return from injured reserve Wednesday, Ben Goessling of The Minnesota Star Tribune reports.",TE
 4433959,Ben Yurosek,Minnesota Vikings,Active,2026-12-23T02:58Z,,,,,,Yurosek hauled in his only target for 20 yards during Minnesota's loss to the Lions on Sunday.,TE
 4241983,Cody White,Minnesota Vikings,Active,2026-12-23T02:57Z,,,,,,White caught both of two targets for 16 yards during Sunday's 27-24 loss versus Detroit.,WR
 4565185,Tai Felton,Minnesota Vikings,Active,2026-12-23T02:52Z,,,,,,Felton caught his only target for six yards during Sunday's 27-24 loss versus Detroit.,WR
@@ -720,7 +720,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-12-20T02:34Z,,,,,,Wilson rushed nine times for 49 yards and brought in three of four targets for 37 yards in the Seahawks' 25-17 win over the Eagles on Saturday. He also committed a fumble that remained with Seattle.,RB
 3912547,Sam Darnold,Seattle Seahawks,Active,2026-12-20T02:30Z,,,,,,Darnold completed 21 of 28 passes for 221 yards with two touchdowns and no interceptions and rushed once for minus-1 yard in the Seahawks' 25-17 win over the Eagles on Saturday.,QB
 4430878,Jaxon Smith-Njigba,Seattle Seahawks,Active,2026-12-20T02:20Z,,,,,,Smith-Njigba brought in five of eight targets for 65 yards and a touchdown in the Seahawks' 25-17 win over the Eagles on Saturday.,WR
-4372020,Josh Jobe,Seattle Seahawks,Questionable,2026-12-19T23:38Z,Knee - MCL,Sprain,Not Specified,2026-12-25,QUESTIONABLE,"Jobe (knee) has been ruled out for the rest of Saturday's tilt against the Eagles, John Boyle of the Seahawks' official site reports.",CB
+4372020,Josh Jobe,Seattle Seahawks,Questionable,2026-12-19T23:38Z,Knee - MCL,Sprain,Not Specified,2027-01-03,OUT,"Jobe (knee) has been ruled out for the rest of Saturday's tilt against the Eagles, John Boyle of the Seahawks' official site reports.",CB
 3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-19T20:47Z,,,,,,Reed (toe) is active for Saturday's game against Philadelphia.,DT
 4245171,Abraham Lucas,Seattle Seahawks,Active,2026-12-17T02:03Z,,,,,,"Lucas (ankle) was a full participant in Wednesday's practice, John Boyle of the Seahawks' official site reports.",OT
 4432734,Jalen Milroe,Seattle Seahawks,Active,2026-12-16T15:05Z,,,,,,Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over the Giants and threw an incompletion on his lone pass attempt.,QB
