@@ -301,13 +301,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431346,Mark Redman,Green Bay Packers,Active,2026-12-14T16:43Z,,,,,,Redman hauled in his lone target for a 12-yard reception while playing 23 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills.,TE
 4429022,Kayshon Boutte,Houston Texans,Active,2026-12-24T23:54Z,,,,,,Boutte is active for Thursday's game against Philadelphia.,WR
 4366031,Tank Dell,Houston Texans,Out,2026-12-24T23:52Z,Abdomen,Not Specified,Not Specified,2027-01-04,INACTIVE,Dell (abdomen) is inactive for Thursday night's game against the Eagles.,WR
-3045474,Wyatt Teller,Houston Texans,Out,2026-12-24T23:50Z,Coach's Decision,,,,INACTIVE,inactive,G
-4362910,Jaden Crumedy,Houston Texans,Out,2026-12-24T23:50Z,Coach's Decision,,,,INACTIVE,inactive,DT
+3045474,Wyatt Teller,Houston Texans,Out,2026-12-24T23:50Z,Coach's Decision,Not Specified,Not Specified,2027-01-04,INACTIVE,inactive,G
+4362910,Jaden Crumedy,Houston Texans,Out,2026-12-24T23:50Z,Coach's Decision,Not Specified,Not Specified,2027-01-04,INACTIVE,inactive,DT
 5094042,Josh Pitsenberger,Houston Texans,Active,2026-12-24T20:25Z,,,,,,The Texans elevated Pitsenberger from the practice squad to the active roster ahead of Thursday's game against the Eagles.,RB
 4360189,Logan Hall,Houston Texans,Active,2026-12-24T01:06Z,,,,,,Hall (knee) does not have any injury designation ahead of Thursday night's game against the Eagles.,DE
 4242227,Ed Ingram,Houston Texans,Out,2026-12-24T01:03Z,Ankle,Not Specified,Not Specified,2027-01-04,INACTIVE,Ingram (ankle) is officially listed as out for Thursday's game at Philadelphia.,G
 4361366,Tommy Togiai,Houston Texans,Out,2026-12-24T00:21Z,Hip,Not Specified,Not Specified,2027-01-04,INACTIVE,Togiai (hip) has been ruled out ahead of Thursday night's game against the Eagles.,DT
-4426350,Henry To'oTo'o,Houston Texans,Out,2026-12-24T00:14Z,Hand,Not Specified,Not Specified,2027-01-04,OUT,To'oTo'o (hand/shoulder) has been ruled out ahead of Thursday night's game against the Eagles.,LB
+4426350,Henry To'oTo'o,Houston Texans,Out,2026-12-24T00:14Z,Hand,Not Specified,Not Specified,2027-01-04,INACTIVE,To'oTo'o (hand/shoulder) has been ruled out ahead of Thursday night's game against the Eagles.,LB
 4695705,Marlin Klein,Houston Texans,Out,2026-12-24T00:11Z,Concussion,Concussion,Not Specified,2027-01-04,INACTIVE,Klein (concussion) is officially listed as out for Thursday's game at Philadelphia.,TE
 4362478,Emari Demercado,Houston Texans,Active,2026-12-23T01:52Z,,,,,,Demercado played three snaps on special teams and didn't show up in the box score otherwise during the Texans' 16-10 loss to the Jaguars on Sunday.,RB
 4686422,Xavier Hutchinson,Houston Texans,Active,2026-12-23T00:39Z,,,,,,Hutchinson (hip) was a full participant at practice Tuesday.,WR
@@ -359,7 +359,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4889929,Quinn Ewers,Jacksonville Jaguars,Questionable,2026-12-23T21:29Z,Hip,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,The Jaguars listed Ewers as a limited participant in Wednesday's practice due to a hip injury.,QB
 4429168,Antonio Johnson,Jacksonville Jaguars,Questionable,2026-12-23T21:18Z,Shoulder,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,S
 2576336,Ameer Abdullah,Jacksonville Jaguars,Active,2026-12-23T01:57Z,,,,,,Abdullah played eight snaps on special teams but did not show up in the box score otherwise during the Jaguars' 16-10 win over the Texans on Sunday.,RB
-4035791,Cole Van Lanen,Jacksonville Jaguars,Injured Reserve,2026-12-22T21:17Z,Ankle,Surgery,Right,2027-01-16,IR,The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday.,OT
+4035791,Cole Van Lanen,Jacksonville Jaguars,Injured Reserve,2026-12-22T21:17Z,Ankle,Surgery,Right,2027-01-23,IR,The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday.,OT
 4576129,Jalen McLeod,Jacksonville Jaguars,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,LB
 4686361,Cam Little,Jacksonville Jaguars,Active,2026-12-22T02:26Z,,,,,,Little made all three of his field-goal attempts and his sole PAT in the Jaguars' 16-10 win over the Texans on Sunday.,PK
 4241985,J.K. Dobbins,Jacksonville Jaguars,Active,2026-12-22T01:35Z,,,,,,Dobbins rushed 14 times for 53 yards and caught his only target for three yards during Sunday's 16-10 win over the Texans.,RB
@@ -524,8 +524,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361112,Devin Culp,Minnesota Vikings,Active,2026-12-17T00:21Z,,,,,,The Vikings signed Culp off their practice squad Wednesday.,TE
 3917315,Kyler Murray,Minnesota Vikings,Active,2026-12-16T01:29Z,,,,,,Murray was active as Minnesota's backup quarterback but didn't play any snaps during the Vikings' 10-9 win over the Patriots on Thursday night.,QB
 4708049,Gavin Bartholomew,Minnesota Vikings,Injured Reserve,2026-12-15T22:51Z,Knee - MCL,Sprain,Not Specified,2027-01-16,IR,"The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports.",TE
+4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-24T21:23Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Stevenson (knee) was listed as a limited practice participant Thursday.,RB
 4427095,DeMario Douglas,New England Patriots,Active,2026-12-24T21:21Z,,,,,,Douglas (ankle/hip) was a full participant in Thursday's practice.,WR
-4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-24T19:01Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Stevenson (knee) was absent from Thursday's practice, Evan Lazar of Patriots.com reports.",RB
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-24T18:55Z,Illness,Not Specified,Not Specified,2026-12-27,IR-R,"Henderson (illness, IR) isn't present at practice Thursday, Evan Lazar of the Patriots' official site reports.",RB
 4361100,Jack Westover,New England Patriots,Active,2026-12-24T15:41Z,,,,,,The Patriots signed Westover to their 53-man roster Wednesday.,TE
 4431431,Corey Kiner,New England Patriots,Active,2026-12-24T00:06Z,,,,,,Kiner didn't appear on Wednesday's injury report.,RB
@@ -599,6 +599,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429148,Theo Johnson,New York Giants,Active,2026-12-20T16:52Z,,,,,,"Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",TE
 4427278,Xavier Gipson,New York Giants,Active,2026-12-19T01:27Z,,,,,,Gipson (knee) does not have an injury designation for Sunday's game against the Browns.,WR
 3115303,Jermaine Eluemunor,New York Giants,Active,2026-12-18T21:54Z,,,,,,,OT
+4430185,Caullin Lacy,New York Jets,Active,2026-12-25T00:21Z,,,,,,,WR
 3117255,Harrison Phillips,New York Jets,Active,2026-12-24T21:47Z,,,,,,,DT
 4243375,Dylan Parham,New York Jets,Questionable,2026-12-24T16:23Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Parham (knee) will be limited in practice Thursday, per head coach Aaron Glenn, Zack Rosenblatt of The Athletic reports.",G
 4361372,Jeremy Ruckert,New York Jets,Questionable,2026-12-24T16:11Z,Elbow,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Jets head coach Aaron Glenn said that Ruckert (elbow) will be a limited participant in practice for the second straight day Thursday, Zack Rosenblatt of The Athletic reports.",TE
@@ -623,15 +624,16 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373656,Max Mitchell,New York Jets,Active,2026-12-20T19:47Z,,,,,,"Mitchell (concussion) is active for Sunday's game against the Cardinals,",OT
 4692555,Tyler Baron,New York Jets,Out,2026-12-19T02:26Z,Knee,Not Specified,Not Specified,2026-12-27,PUP-R,Baron (knee) has been ruled out for Sunday's game against the Cardinals.,DE
 4682509,Malik McClain,New York Jets,Active,2026-12-16T14:55Z,,,,,,McClain played all 29 of his snaps on special teams in Sunday's 24-22 loss to the Broncos.,WR
-4569371,Isaiah Williams,New York Jets,Active,2026-12-16T02:44Z,,,,,,Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.,WR
+4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Questionable,2026-12-25T02:09Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Trotter won't return to Thursday's contest against the Texans due to a knee injury.,LB
+4362116,Moro Ojomo,Philadelphia Eagles,Active,2026-12-25T01:47Z,,,,,,"Ojomo (groin) returned to Thursday's game versus the Texans, Dave Zangaro of NBC Sports Philadelphia reports.",DT
+4428992,Kelee Ringo,Philadelphia Eagles,Active,2026-12-24T23:53Z,,,,,,Ringo (hamstring) is active for Thursday's game against the Texans.,CB
+2971027,Jonathan Jones,Philadelphia Eagles,Out,2026-12-24T23:51Z,Ankle,Not Specified,Not Specified,2027-01-03,INACTIVE,Jones (ankle) is inactive for Thursday's game against Houston.,CB
+4685759,Jalen Carter,Philadelphia Eagles,Active,2026-12-24T23:50Z,,,,,,Carter (neck) is active for Thursday's game against the Texans.,DT
 4245185,Riq Woolen,Philadelphia Eagles,Out,2026-12-24T23:48Z,Quadriceps,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,CB
 4431545,Will Shipley,Philadelphia Eagles,Out,2026-12-24T23:48Z,Oblique,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,RB
-2971027,Jonathan Jones,Philadelphia Eagles,Out,2026-12-24T23:48Z,Ankle,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,CB
 4241374,Grant Calcaterra,Philadelphia Eagles,Out,2026-12-24T23:48Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,TE
 4715355,Darius Cooper,Philadelphia Eagles,Out,2026-12-24T23:48Z,Knee,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,WR
 4696203,Ajani Cornelius,Philadelphia Eagles,Out,2026-12-24T23:48Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,OT
-4685759,Jalen Carter,Philadelphia Eagles,Active,2026-12-24T23:48Z,,,,,,,DT
-4428992,Kelee Ringo,Philadelphia Eagles,Active,2026-12-24T23:48Z,,,,,,,CB
 4362186,Erik Ezukanma,Philadelphia Eagles,Active,2026-12-24T21:13Z,,,,,,The Eagles elevated Ezukanma from the practice squad to the active roster ahead of Thursday's game against the Texans.,WR
 4714365,Carson Steele,Philadelphia Eagles,Active,2026-12-24T21:10Z,,,,,,The Eagles elevated Steele from the practice squad to the active roster ahead of Thursday's game against the Texans.,RB
 4685201,Tanner McKee,Philadelphia Eagles,Active,2026-12-24T00:23Z,,,,,,"Joe Milton will miss the rest of the season due to a high ankle sprain, and McKee is expected to start at quarterback for the Eagles for the rest of the year, Ian Rapoport of NFL Network reports.",QB
@@ -647,8 +649,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3929630,Saquon Barkley,Philadelphia Eagles,Injured Reserve,2026-12-23T21:08Z,Neck,Stinger,Not Specified,2027-02-15,IR,The Eagles placed Barkley (neck) on injured reserve Wednesday.,RB
 4879250,Cole Payton,Philadelphia Eagles,Active,2026-12-23T15:18Z,,,,,,"Payton is expected to serve as the Eagles' No. 2 quarterback in Thursday's game against the Texans, Dave Zangaro of NBC Sports Philadelphia reports.",QB
 15835,Zach Ertz,Philadelphia Eagles,Active,2026-12-23T01:57Z,,,,,,Ertz caught two passes for 12 yards on two targets in Saturday's 25-17 loss to the Seahawks.,TE
-4372414,Elijah Moore,Philadelphia Eagles,Active,2026-12-23T01:53Z,,,,,,Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks.,WR
-4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Active,2026-12-23T00:57Z,,,,,,Trotter (knee) upgraded to full practice participation Tuesday.,LB
 4431590,Jack Sawyer,Pittsburgh Steelers,Active,2026-12-24T20:59Z,,,,,,"Sawyer (knee) was a full participant in Thursday's practice, Mike DeFabo of The Athletic reports.",LB
 4361411,Pat Freiermuth,Pittsburgh Steelers,Questionable,2026-12-24T20:47Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Freiermuth (knee/hamstring) did not participate in Thursday's practice, Brooke Pryor of ESPN.com reports.",TE
 17372,Chris Boswell,Pittsburgh Steelers,Active,2026-12-24T20:42Z,,,,,,"Boswell (back) was a full participant in Thursday's practice, Mike DeFabo of The Athletic reports.",PK
