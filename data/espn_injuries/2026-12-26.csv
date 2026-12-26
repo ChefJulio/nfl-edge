@@ -449,6 +449,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685382,Omarion Hampton,Los Angeles Chargers,Active,2026-12-18T04:55Z,,,,,,Hampton rushed 12 times for 44 yards and brought in four of five targets for 22 yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also lost a fumble.,RB
 4038941,Justin Herbert,Los Angeles Chargers,Active,2026-12-18T04:50Z,,,,,,Herbert completed 29 of 45 passes for 291 yards with two touchdowns and no interceptions and rushed three times for eight yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also threw a two-point conversion pass.,QB
 4429018,RJ Mickens,Los Angeles Chargers,Questionable,2026-12-18T02:15Z,Shin,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Mickens (fibula) is questionable to return to Thursday's contest versus the 49ers.,S
+4833029,Max Klare,Los Angeles Rams,Active,2026-12-26T17:34Z,,,,,,Klare failed to haul in his lone target during the Rams' 20-13 loss to the Seahawks on Friday.,TE
 4386544,Xavier Smith,Los Angeles Rams,Active,2026-12-26T17:14Z,,,,,,Smith brought in his lone target for five yards during the Rams' 20-13 loss to the Seahawks on Friday.,WR
 4605951,CJ Daniels,Los Angeles Rams,Active,2026-12-26T17:11Z,,,,,,Daniels caught his lone pass for three yards during the Rams' 20-13 loss to the Seahawks on Friday.,WR
 4360797,Tutu Atwell,Los Angeles Rams,Active,2026-12-26T17:07Z,,,,,,Atwell brought in his lone target for 15 yards during the Rams' 20-13 loss to the Seahawks on Friday.,WR
@@ -469,7 +470,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362294,Desjuan Johnson,Los Angeles Rams,Out,2026-12-25T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,DE
 4572371,Josh Wallace,Los Angeles Rams,Active,2026-12-24T00:36Z,,,,,,Wallace (hamstring) was a full participant in Wednesday's practice.,CB
 4875196,Byron Young,Los Angeles Rams,Active,2026-12-24T00:33Z,,,,,,Young (thigh) was a full participant in Wednesday's practice.,LB
-4833029,Max Klare,Los Angeles Rams,Active,2026-12-22T04:56Z,,,,,,Klare gathered in both targets for 25 yards during Sunday's 30-23 win versus the Cowboys.,TE
 16339,Brandon McManus,Los Angeles Rams,Active,2026-12-22T04:04Z,,,,,,McManus made his sole field-goal attempt but missed one of his four PATs in the Rams' 30-23 win over the Cowboys.,PK
 4426405,Trent McDuffie,Los Angeles Rams,Active,2026-12-18T23:57Z,,,,,,"McDuffie (ankle) does not carry an injury designation into Sunday's game against the Cowboys, Sarah Barshop of ESPN.com reports.",CB
 4426512,Warren McClendon Jr.,Los Angeles Rams,Injured Reserve,2026-12-17T01:58Z,Triceps,Ruptured,Not Specified,2027-02-15,IR,The Rams placed McClendon (triceps) on injured reserve Wednesday.,OT
@@ -649,11 +649,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4715355,Darius Cooper,Philadelphia Eagles,Out,2026-12-24T23:48Z,Knee,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,WR
 4696203,Ajani Cornelius,Philadelphia Eagles,Out,2026-12-24T23:48Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,OT
 4426331,Nolan Smith Jr.,Philadelphia Eagles,Active,2026-12-23T22:58Z,,,,,,"Smith (elbow) was a limited participant in practice Wednesday, though he does not carry an injury designation for Thursday's game against Houston.",LB
+17372,Chris Boswell,Pittsburgh Steelers,Active,2026-12-26T17:25Z,,,,,,"Boswell (back) no longer has an injury designation for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports.",PK
 4361411,Pat Freiermuth,Pittsburgh Steelers,Out,2026-12-26T17:21Z,Knee,Not Specified,Not Specified,2027-01-03,OUT,"Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports.",TE
 3932886,Sean Murphy-Bunting,Pittsburgh Steelers,Out,2026-12-26T04:39Z,Quadriceps,Not Specified,Not Specified,2027-01-03,OUT,Murphy-Bunting (quadriceps) has been ruled out for Sunday's game against the Panthers.,CB
 4608004,Donte Kent,Pittsburgh Steelers,Out,2026-12-26T04:36Z,Knee - ACL,Surgery,Not Specified,2027-01-03,PUP-R,Kent (knee) has been ruled out from facing the Panthers on Sunday.,CB
 4368304,Mason McCormick,Pittsburgh Steelers,Injured Reserve,2026-12-26T04:33Z,Ankle,Dislocated,Not Specified,2027-01-03,IR-R,McCormick (ankle) has been ruled out for Sunday's clash against Carolina.,G
-17372,Chris Boswell,Pittsburgh Steelers,Questionable,2026-12-25T22:13Z,Back,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Boswell (back) is listed as questionable for Sunday's game against the Panthers, Teresa Varley of the Steelers' official site reports.",PK
 4431590,Jack Sawyer,Pittsburgh Steelers,Active,2026-12-24T20:59Z,,,,,,"Sawyer (knee) was a full participant in Thursday's practice, Mike DeFabo of The Athletic reports.",LB
 4714771,Drew Allar,Pittsburgh Steelers,Active,2026-12-24T16:30Z,,,,,,"Steelers head coach Mike McCarthy said Wednesday that Allar will back up Will Howard moving forward despite the organization's recent signing of Cooper Rush to the practice squad, Nick Farabaugh of PennLive.com reports.",QB
 2974348,Dean Lowry,Pittsburgh Steelers,Active,2026-12-24T00:54Z,,,,,,"Pittsburgh signed Lowry from its practice squad to its 53-man roster Wednesday, Teresa Varley of the Steelers' official site reports.",DE
