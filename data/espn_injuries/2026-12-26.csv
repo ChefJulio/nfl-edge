@@ -449,6 +449,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685382,Omarion Hampton,Los Angeles Chargers,Active,2026-12-18T04:55Z,,,,,,Hampton rushed 12 times for 44 yards and brought in four of five targets for 22 yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also lost a fumble.,RB
 4038941,Justin Herbert,Los Angeles Chargers,Active,2026-12-18T04:50Z,,,,,,Herbert completed 29 of 45 passes for 291 yards with two touchdowns and no interceptions and rushed three times for eight yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also threw a two-point conversion pass.,QB
 4429018,RJ Mickens,Los Angeles Chargers,Questionable,2026-12-18T02:15Z,Shin,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Mickens (fibula) is questionable to return to Thursday's contest versus the 49ers.,S
+4710855,Konata Mumpfield,Los Angeles Rams,Active,2026-12-26T06:19Z,,,,,,Mumpfield brought in six of 12 targets for 73 yards in the Rams' 20-13 loss to the Seahawks on Friday.,WR
+12483,Matthew Stafford,Los Angeles Rams,Active,2026-12-26T06:15Z,,,,,,Stafford completed 24 of 41 passes for 191 yards with no touchdowns and two interceptions and rushed once for no gain in the Rams' 20-13 loss to the Seahawks on Friday.,QB
+4430737,Kyren Williams,Los Angeles Rams,Active,2026-12-26T05:46Z,,,,,,Williams rushed four times for 14 yards and brought in six of nine targets for 32 yards in the Rams' 20-13 loss to the Seahawks on Friday.,RB
 4429096,Blake Corum,Los Angeles Rams,Active,2026-12-26T05:20Z,,,,,,Corum rushed 13 times for 56 yards and a touchdown and brought in three of four targets for nine yards in the Rams' 20-13 loss to the Seahawks on Friday.,RB
 4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Questionable,2026-12-26T02:00Z,Elbow,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Forbes (elbow) is questionable to return to Friday's game against the Seahawks.,CB
 3122132,Myles Garrett,Los Angeles Rams,Active,2026-12-25T23:59Z,,,,,,"Garrett (knee) is listed as active Friday at Seattle, Nate Atkins of The Athletic reports.",DE
@@ -459,7 +462,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4240123,Larrell Murchison,Los Angeles Rams,Out,2026-12-25T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,DE
 4362294,Desjuan Johnson,Los Angeles Rams,Out,2026-12-25T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,DE
 4242557,Colby Parkinson,Los Angeles Rams,Active,2026-12-24T15:13Z,,,,,,"Parkinson could again be one of QB Matthew Stafford's top targets Friday versus the Seahawks, as Davante Adams (hamstring) isn't ready to make his return from IR, Nate Atkins of The Athletic reports.",TE
-4710855,Konata Mumpfield,Los Angeles Rams,Active,2026-12-24T15:07Z,,,,,,"Mumpfield is set to continue working as the Rams' top wide receiver Friday against Seattle, as Davante Adams (hamstring) has been ruled out for the contest, Nate Atkins of The Athletic reports.",WR
 4572371,Josh Wallace,Los Angeles Rams,Active,2026-12-24T00:36Z,,,,,,Wallace (hamstring) was a full participant in Wednesday's practice.,CB
 4875196,Byron Young,Los Angeles Rams,Active,2026-12-24T00:33Z,,,,,,Young (thigh) was a full participant in Wednesday's practice.,LB
 16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-23T22:36Z,Hamstring,Surgery,Left,2027-01-03,IR-R,"Adams (hamstring) has been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports.",WR
@@ -469,8 +471,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2573401,Tyler Higbee,Los Angeles Rams,Active,2026-12-22T04:49Z,,,,,,Higbee secured his only target for four yards during Sunday's 30-23 win against the Cowboys.,TE
 16339,Brandon McManus,Los Angeles Rams,Active,2026-12-22T04:04Z,,,,,,McManus made his sole field-goal attempt but missed one of his four PATs in the Rams' 30-23 win over the Cowboys.,PK
 4360797,Tutu Atwell,Los Angeles Rams,Active,2026-12-22T01:26Z,,,,,,Atwell failed to catch his only target during Sunday's 30-23 win over the Cowboys.,WR
-4430737,Kyren Williams,Los Angeles Rams,Active,2026-12-21T03:49Z,,,,,,Williams carried the ball six times for 34 yards and caught three of four targets for 15 yards and a touchdown in Sunday's 30-23 win over the Cowboys.,RB
-12483,Matthew Stafford,Los Angeles Rams,Active,2026-12-21T03:45Z,,,,,,Stafford completed 24 of 28 passes for 180 yards and two touchdowns in Sunday's 30-23 win over the Cowboys.,QB
 4426405,Trent McDuffie,Los Angeles Rams,Active,2026-12-18T23:57Z,,,,,,"McDuffie (ankle) does not carry an injury designation into Sunday's game against the Cowboys, Sarah Barshop of ESPN.com reports.",CB
 4426512,Warren McClendon Jr.,Los Angeles Rams,Injured Reserve,2026-12-17T01:58Z,Triceps,Ruptured,Not Specified,2027-02-15,IR,The Rams placed McClendon (triceps) on injured reserve Wednesday.,OT
 4426515,Puka Nacua,Los Angeles Rams,Injured Reserve,2026-12-14T22:39Z,Knee - MCL,Surgery,Right,2027-02-15,IR,"Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports.",WR
@@ -699,6 +699,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685397,Jordan James,San Francisco 49ers,Active,2026-12-19T02:04Z,,,,,,James logged five carries for 20 yards and returned two kickoffs for 54 yards during the 49ers' 31-21 win over the Chargers on Thursday.,RB
 16002,Kyle Juszczyk,San Francisco 49ers,Active,2026-12-19T01:54Z,,,,,,Juszczyk brought in both of his passes for six yards and a touchdown during the 49ers' 31-21 win over the Chargers on Sunday.,FB
 4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-12-19T01:50Z,,,,,,Pineiro went 1-for-3 on field-goal attempts and made all four of his extra-point tries during the 49ers' 31-21 win over the Chargers on Thursday.,PK
+4576297,AJ Barner,Seattle Seahawks,Active,2026-12-26T06:25Z,,,,,,Barner brought in all three targets for 12 yards and recorded a one-yard rushing touchdown on his only carry in the Seahawks' 20-13 win over the Rams on Friday.,TE
+3912547,Sam Darnold,Seattle Seahawks,Active,2026-12-26T06:10Z,,,,,,Darnold completed 19 of 23 passes for 173 yards with one touchdown and no interceptions and rushed twice for three yards in the Seahawks' 20-13 win over the Rams on Friday.,QB
+4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-12-26T05:40Z,,,,,,Wilson rushed 24 times for 113 yards and brought in both targets for six yards in the Seahawks' 20-13 win over the Rams on Friday.,RB
 4430878,Jaxon Smith-Njigba,Seattle Seahawks,Active,2026-12-26T05:12Z,,,,,,Smith-Njigba brought in nine of 11 targets for 121 yards and rushed once for one yard in the Seahawks' 20-13 win over the Rams on Friday.,WR
 3929636,Irv Charles,Seattle Seahawks,Out,2026-12-26T00:00Z,Ribs,Not Specified,Not Specified,2027-01-03,INACTIVE,Charles (ribs) is inactive for Friday's game against the Rams.,WR
 3059989,Nick Mullens,Seattle Seahawks,Out,2026-12-25T23:56Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Rams on Friday.,QB
@@ -709,7 +712,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4609203,Deven Eastern,Seattle Seahawks,Out,2026-12-25T23:55Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,DT
 3116385,Joe Mixon,Seattle Seahawks,Active,2026-12-25T21:52Z,,,,,,The Seahawks elevated Mixon from the practice squad to the active roster ahead of Friday's game against the Rams.,RB
 4684543,Julian Neal,Seattle Seahawks,Injured Reserve,2026-12-24T22:54Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR-R,"Neal (hamstring) has been ruled out for Friday's game against the Rams, John Boyle of the Seahawks' official site reports.",CB
-4887558,Emanuel Wilson,Seattle Seahawks,Active,2026-12-24T21:55Z,,,,,,"Wilson is expected to operate as the Seahawks' RB1 against the Rams on Friday due to the absence of Zach Charbonnet (concussion), Bob Condotta of The Seattle Times reports.",RB
 3129308,Quenton Nelson,Seattle Seahawks,Active,2026-12-24T21:54Z,,,,,,,G
 4597703,Tory Horton,Seattle Seahawks,Active,2026-12-23T01:51Z,,,,,,Horton caught one pass for nine yards on one target in Saturday's 25-17 win over the Eagles.,WR
 4567222,Nehemiah Pritchett,Seattle Seahawks,Active,2026-12-23T01:35Z,,,,,,"Pritchett (hamstring) was estimated as a full participant on the Seahawks' injury report Tuesday, John Boyle of the Seahawks' official site reports.",CB
@@ -718,10 +720,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4247808,Ty Okada,Seattle Seahawks,Active,2026-12-23T01:11Z,,,,,,"Okada (knee) was estimated as a full practice participant Tuesday, John Boyle of the Seahawks' official site reports.",S
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-12-22T00:25Z,Knee - MCL,Sprain,Not Specified,2027-01-03,IR,"Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports.",RB
 4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-12-20T17:53Z,,,,,,Shaheed turned his lone carry into 18 yards and returned two kickoffs for 53 yards during the Seahawks' 25-17 win over the Eagles on Saturday.,WR
-4576297,AJ Barner,Seattle Seahawks,Active,2026-12-20T17:50Z,,,,,,Barner totaled three catches on as many targets for 48 yards and logged a two-yard carry during the Seahawks' 25-17 win over the Eagles on Saturday.,TE
 2473037,Jason Myers,Seattle Seahawks,Active,2026-12-20T17:49Z,,,,,,Myers converted all four of his field-goal attempts and a PAT in the Seahawks' 25-17 win over the Eagles on Saturday.,PK
 2977187,Cooper Kupp,Seattle Seahawks,Active,2026-12-20T02:54Z,,,,,,Kupp brought in six of seven targets for 46 yards and a touchdown in the Seahawks' 25-17 win over the Eagles on Saturday.,WR
-3912547,Sam Darnold,Seattle Seahawks,Active,2026-12-20T02:30Z,,,,,,Darnold completed 21 of 28 passes for 221 yards with two touchdowns and no interceptions and rushed once for minus-1 yard in the Seahawks' 25-17 win over the Eagles on Saturday.,QB
 3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-19T20:47Z,,,,,,Reed (toe) is active for Saturday's game against Philadelphia.,DT
 4245171,Abraham Lucas,Seattle Seahawks,Active,2026-12-17T02:03Z,,,,,,"Lucas (ankle) was a full participant in Wednesday's practice, John Boyle of the Seahawks' official site reports.",OT
 3043107,Alex Anzalone,Tampa Bay Buccaneers,Questionable,2026-12-25T22:53Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Anzalone (ankle) is listed as questionable for Sunday's game against Atlanta.,LB
