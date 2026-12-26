@@ -349,8 +349,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242335,Jonathan Taylor,Indianapolis Colts,Active,2026-12-21T00:00Z,,,,,,Taylor carried the ball 11 times for 16 yards and caught all five of his targets for 30 yards in Sunday's 20-14 loss to Tennessee.,RB
 4695991,Johnathan Edwards,Indianapolis Colts,Active,2026-12-20T16:43Z,,,,,,,CB
 4362523,Will Mallory,Indianapolis Colts,Injured Reserve,2026-12-19T22:35Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,Mallory (hamstring) was placed on IR on Saturday.,TE
+4882093,Bhayshul Tuten,Jacksonville Jaguars,Active,2026-12-26T00:04Z,,,,,,,RB
 4685415,Travis Hunter,Jacksonville Jaguars,Questionable,2026-12-25T22:42Z,Thumb,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Head coach Liam Coen said Friday that he is ""not concerned"" about Hunter's thumb injury ahead of Sunday's game against the Cowboys, John Shipley of SI.com reports.",WR
-4882093,Bhayshul Tuten,Jacksonville Jaguars,Questionable,2026-12-24T21:37Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Tuten (ankle/foot) remained a limited participant in practice Thursday.,RB
 4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Active,2026-12-24T21:17Z,,,,,,Rodriguez (neck) was a full participant in Thursday's practice.,RB
 4360310,Trevor Lawrence,Jacksonville Jaguars,Active,2026-12-24T19:52Z,,,,,,The Jaguars announced Thursday that Lawrence has cleared concussion protocol and will start Sunday's contest at Dallas.,QB
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Active,2026-12-24T01:41Z,,,,,,Merriweather (foot) wasn't listed on Jacksonville's injury report Wednesday.,S
@@ -360,7 +360,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429168,Antonio Johnson,Jacksonville Jaguars,Questionable,2026-12-23T21:18Z,Shoulder,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,S
 2576336,Ameer Abdullah,Jacksonville Jaguars,Active,2026-12-23T01:57Z,,,,,,Abdullah played eight snaps on special teams but did not show up in the box score otherwise during the Jaguars' 16-10 win over the Texans on Sunday.,RB
 4035791,Cole Van Lanen,Jacksonville Jaguars,Injured Reserve,2026-12-22T21:17Z,Ankle,Surgery,Right,2027-01-23,IR,The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday.,OT
-4576129,Jalen McLeod,Jacksonville Jaguars,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,LB
+4576129,Jalen McLeod,Jacksonville Jaguars,Questionable,2026-12-22T12:23Z,,,,,,questionable,LB
 4686361,Cam Little,Jacksonville Jaguars,Active,2026-12-22T02:26Z,,,,,,Little made all three of his field-goal attempts and his sole PAT in the Jaguars' 16-10 win over the Texans on Sunday.,PK
 4241985,J.K. Dobbins,Jacksonville Jaguars,Active,2026-12-22T01:35Z,,,,,,Dobbins rushed 14 times for 53 yards and caught his only target for three yards during Sunday's 16-10 win over the Texans.,RB
 4879194,Josh Cameron,Jacksonville Jaguars,Active,2026-12-22T01:03Z,,,,,,Cameron brought in both of his targets for 25 yards during the Jaguars' 16-10 win over the Texans on Sunday.,WR
@@ -454,7 +454,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431342,Brennan Presley,Los Angeles Rams,Out,2026-12-25T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,WR
 5082391,Maximus Pulley,Los Angeles Rams,Out,2026-12-25T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,S
 4428550,Omar Speights,Los Angeles Rams,Out,2026-12-25T23:52Z,Knee - MCL,Sprain,Not Specified,2027-01-03,INACTIVE,inactive,LB
-4240123,Larrell Murchison,Los Angeles Rams,Out,2026-12-25T23:52Z,Coach's Decision,,,,INACTIVE,inactive,DE
+4240123,Larrell Murchison,Los Angeles Rams,Out,2026-12-25T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,DE
 4362294,Desjuan Johnson,Los Angeles Rams,Out,2026-12-25T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,DE
 4242557,Colby Parkinson,Los Angeles Rams,Active,2026-12-24T15:13Z,,,,,,"Parkinson could again be one of QB Matthew Stafford's top targets Friday versus the Seahawks, as Davante Adams (hamstring) isn't ready to make his return from IR, Nate Atkins of The Athletic reports.",TE
 4710855,Konata Mumpfield,Los Angeles Rams,Active,2026-12-24T15:07Z,,,,,,"Mumpfield is set to continue working as the Rams' top wide receiver Friday against Seattle, as Davante Adams (hamstring) has been ruled out for the contest, Nate Atkins of The Athletic reports.",WR
@@ -699,12 +699,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685397,Jordan James,San Francisco 49ers,Active,2026-12-19T02:04Z,,,,,,James logged five carries for 20 yards and returned two kickoffs for 54 yards during the 49ers' 31-21 win over the Chargers on Thursday.,RB
 16002,Kyle Juszczyk,San Francisco 49ers,Active,2026-12-19T01:54Z,,,,,,Juszczyk brought in both of his passes for six yards and a touchdown during the 49ers' 31-21 win over the Chargers on Sunday.,FB
 4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-12-19T01:50Z,,,,,,Pineiro went 1-for-3 on field-goal attempts and made all four of his extra-point tries during the 49ers' 31-21 win over the Chargers on Thursday.,PK
+3929636,Irv Charles,Seattle Seahawks,Out,2026-12-26T00:00Z,Ribs,Not Specified,Not Specified,2027-01-03,INACTIVE,Charles (ribs) is inactive for Friday's game against the Rams.,WR
 3059989,Nick Mullens,Seattle Seahawks,Out,2026-12-25T23:56Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Rams on Friday.,QB
 4427843,Chase Lundt,Seattle Seahawks,Out,2026-12-25T23:55Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,OT
-2576789,Bobby Hart,Seattle Seahawks,Out,2026-12-25T23:55Z,Coach's Decision,,,,INACTIVE,inactive,OT
+2576789,Bobby Hart,Seattle Seahawks,Out,2026-12-25T23:55Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,OT
 4372020,Josh Jobe,Seattle Seahawks,Out,2026-12-25T23:55Z,Knee - MCL,Sprain,Not Specified,2027-01-03,INACTIVE,inactive,CB
 4426385,Zach Charbonnet,Seattle Seahawks,Out,2026-12-25T23:55Z,Concussion,Concussion,Not Specified,2027-01-03,INACTIVE,inactive,RB
-3929636,Irv Charles,Seattle Seahawks,Out,2026-12-25T23:55Z,Ribs,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,WR
 4609203,Deven Eastern,Seattle Seahawks,Out,2026-12-25T23:55Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,DT
 3116385,Joe Mixon,Seattle Seahawks,Active,2026-12-25T21:52Z,,,,,,The Seahawks elevated Mixon from the practice squad to the active roster ahead of Friday's game against the Rams.,RB
 4684543,Julian Neal,Seattle Seahawks,Injured Reserve,2026-12-24T22:54Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR-R,"Neal (hamstring) has been ruled out for Friday's game against the Rams, John Boyle of the Seahawks' official site reports.",CB
