@@ -185,7 +185,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3040471,Maliek Collins,Cleveland Browns,Active,2026-12-25T19:54Z,,,,,,,DT
 4600415,Mike Hall Jr.,Cleveland Browns,Out,2026-12-25T19:49Z,Concussion,Concussion,Not Specified,2027-01-03,OUT,"Hall (concussion) has been ruled out for Sunday's game against the Ravens, Chris Easterling of the Akron Beacon Journal reports.",DT
 4379397,Tyson Campbell,Cleveland Browns,Out,2026-12-25T19:47Z,Knee,Not Specified,Not Specified,2027-01-03,OUT,"Campbell (knee) has been ruled out for Sunday's game against the Ravens, Chris Easterling of the Akron Beacon Journal reports.",CB
-3110565,Quincy Williams,Cleveland Browns,Questionable,2026-12-25T19:44Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,"Williams (concussion) is listed as questionable for Sunday's game against Baltimore, Chris Easterling of the Akron Beacon Journal reports.",LB
+3110565,Quincy Williams,Cleveland Browns,Active,2026-12-25T19:44Z,,,,,,"Williams (concussion) is listed as questionable for Sunday's game against Baltimore, Chris Easterling of the Akron Beacon Journal reports.",LB
 4685702,Quinshon Judkins,Cleveland Browns,Active,2026-12-25T19:38Z,,,,,,"Judkins (concussion) doesn't have a designation for Sunday's game at Baltimore, Chris Easterling of the Akron Beacon Journal reports.",RB
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-25T19:36Z,,,,,,"Concepcion (knee) doesn't have an injury designation for Sunday's game against the Ravens, Chris Easterling of the Akron Beacon Journal reports.",WR
 4873232,Mason Graham,Cleveland Browns,Active,2026-12-24T23:09Z,,,,,,,DT
@@ -649,6 +649,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4715355,Darius Cooper,Philadelphia Eagles,Out,2026-12-24T23:48Z,Knee,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,WR
 4696203,Ajani Cornelius,Philadelphia Eagles,Out,2026-12-24T23:48Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,OT
 4426331,Nolan Smith Jr.,Philadelphia Eagles,Active,2026-12-23T22:58Z,,,,,,"Smith (elbow) was a limited participant in practice Wednesday, though he does not carry an injury designation for Thursday's game against Houston.",LB
+4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-12-26T17:48Z,,,,,,"Washington will be the Steelers' top tight end against the Panthers on Sunday due to the absence of Pat Freiermuth (knee/hamstring), Chris Halicke of DKPittsburghSports.com reports.",TE
 17372,Chris Boswell,Pittsburgh Steelers,Active,2026-12-26T17:25Z,,,,,,"Boswell (back) no longer has an injury designation for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports.",PK
 4361411,Pat Freiermuth,Pittsburgh Steelers,Out,2026-12-26T17:21Z,Knee,Not Specified,Not Specified,2027-01-03,OUT,"Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports.",TE
 3932886,Sean Murphy-Bunting,Pittsburgh Steelers,Out,2026-12-26T04:39Z,Quadriceps,Not Specified,Not Specified,2027-01-03,OUT,Murphy-Bunting (quadriceps) has been ruled out for Sunday's game against the Panthers.,CB
@@ -663,7 +664,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429955,Will Howard,Pittsburgh Steelers,Active,2026-12-23T15:56Z,,,,,,"The Steelers are expecting Howard to start at quarterback for their next three games in place of the injured Mason Rudolph (hamstring), Ian Rapoport of NFL Network reports.",QB
 4694237,Max Hurleman,Pittsburgh Steelers,Active,2026-12-23T02:25Z,,,,,,Hurleman caught one pass for 11 yards on two targets in Sunday's 13-13 tie with the Ravens.,WR
 4431492,Roman Wilson,Pittsburgh Steelers,Active,2026-12-23T02:22Z,,,,,,Wilson failed to catch either of his two targets in Sunday's 13-13 tie with the Ravens.,WR
-4430802,Darnell Washington,Pittsburgh Steelers,Active,2026-12-22T02:21Z,,,,,,Washington caught one of two targets for 10 yards during Sunday's 13-13 tie versus the Ravens.,TE
 4240759,Esezi Otomewo,Pittsburgh Steelers,Active,2026-12-21T17:41Z,,,,,,,DT
 5081508,Eli Heidenreich,Pittsburgh Steelers,Active,2026-12-21T17:41Z,,,,,,,RB
 5081338,Kaden Wetjen,Pittsburgh Steelers,Active,2026-12-21T17:41Z,,,,,,,WR
@@ -699,6 +699,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685397,Jordan James,San Francisco 49ers,Active,2026-12-19T02:04Z,,,,,,James logged five carries for 20 yards and returned two kickoffs for 54 yards during the 49ers' 31-21 win over the Chargers on Thursday.,RB
 16002,Kyle Juszczyk,San Francisco 49ers,Active,2026-12-19T01:54Z,,,,,,Juszczyk brought in both of his passes for six yards and a touchdown during the 49ers' 31-21 win over the Chargers on Sunday.,FB
 4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-12-19T01:50Z,,,,,,Pineiro went 1-for-3 on field-goal attempts and made all four of his extra-point tries during the 49ers' 31-21 win over the Chargers on Thursday.,PK
+4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-12-26T17:38Z,,,,,,Jones caught his lone target for seven yards and recovered a fumble during the Seahawks' 20-13 win over the Rams on Friday.,RB
 2977187,Cooper Kupp,Seattle Seahawks,Active,2026-12-26T15:42Z,,,,,,Kupp caught one of three passes for 12 yards during the Seahawks' 20-13 win over the Rams on Friday.,WR
 4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-12-26T15:38Z,,,,,,"Shaheed caught both of his targets for 11 yards, turned two carries into nine yards and returned one kickoff for 16 yards during the Seahawks' 20-13 win over the Rams on Friday.",WR
 3116385,Joe Mixon,Seattle Seahawks,Active,2026-12-26T15:08Z,,,,,,Mixon turned seven carries into 13 yards and brought in his lone target for four yards during the Seahawks' 20-13 win over the Rams on Friday.,RB
@@ -723,7 +724,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-12-22T00:25Z,Knee - MCL,Sprain,Not Specified,2027-01-03,IR,"Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports.",RB
 2473037,Jason Myers,Seattle Seahawks,Active,2026-12-20T17:49Z,,,,,,Myers converted all four of his field-goal attempts and a PAT in the Seahawks' 25-17 win over the Eagles on Saturday.,PK
 3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-19T20:47Z,,,,,,Reed (toe) is active for Saturday's game against Philadelphia.,DT
-4245171,Abraham Lucas,Seattle Seahawks,Active,2026-12-17T02:03Z,,,,,,"Lucas (ankle) was a full participant in Wednesday's practice, John Boyle of the Seahawks' official site reports.",OT
 3043107,Alex Anzalone,Tampa Bay Buccaneers,Questionable,2026-12-25T22:53Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Anzalone (ankle) is listed as questionable for Sunday's game against Atlanta.,LB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Out,2026-12-25T22:51Z,Ankle,Not Specified,Not Specified,2027-01-03,OUT,Winfield (ankle) has been ruled out for Sunday's game against the Falcons.,S
 4430871,Sean Tucker,Tampa Bay Buccaneers,Active,2026-12-25T21:12Z,,,,,,Tucker will once again operate as the Buccaneers' top running back after Bucky Irving (personal/ankle) was ruled out for Sunday's game against the Falcons.,RB
