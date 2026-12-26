@@ -74,6 +74,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685526,Adam Randall,Baltimore Ravens,Active,2026-12-21T17:03Z,,,,,,,RB
 2969961,Rayshawn Jenkins,Baltimore Ravens,Active,2026-12-21T17:03Z,,,,,,,S
 5088338,Elijah Sarratt,Baltimore Ravens,Active,2026-12-21T15:55Z,,,,,,Sarratt went without a target while playing 12 of the Ravens' 57 snaps on offense in Sunday's 13-13 tie with the Steelers.,WR
+4385690,Dalton Kincaid,Buffalo Bills,Active,2026-12-26T03:03Z,,,,,,Kincaid caught seven of eight targets for 51 yards and a touchdown in Friday's 24-20 win over Denver.,TE
+4373678,Khalil Shakir,Buffalo Bills,Active,2026-12-26T02:59Z,,,,,,Shakir caught seven of 10 targets for 103 yards and a touchdown in Friday's 24-20 win over the Broncos.,WR
+3915416,DJ Moore,Buffalo Bills,Questionable,2026-12-26T02:55Z,Knee,Not Specified,Left,2027-01-03,QUESTIONABLE,Moore caught three of four targets for 70 yards and a touchdown in Friday's 24-20 win over Denver.,WR
+4379399,James Cook III,Buffalo Bills,Active,2026-12-26T02:23Z,,,,,,Cook carried the ball 16 times for 56 yards and caught all four of his targets for 40 yards in Friday's 24-20 win over the Broncos.,RB
+3918298,Josh Allen,Buffalo Bills,Active,2026-12-26T02:20Z,,,,,,Allen completed 26 of 39 passes for 291 yards and three touchdowns in Friday's 24-20 win over the Broncos. He added 25 yards on four carries.,QB
 4362506,Greg Rousseau,Buffalo Bills,Active,2026-12-25T20:16Z,,,,,,"Rousseau (knee) is active for Friday's game against the Broncos, Chris Brown of the Bills Radio Network reports.",LB
 5076951,Jalon Kilgore,Buffalo Bills,Out,2026-12-25T20:13Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,S
 4869533,Jude Bowry,Buffalo Bills,Out,2026-12-25T20:13Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,OT
@@ -89,11 +94,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3915411,Ty Johnson,Buffalo Bills,Active,2026-12-20T16:19Z,,,,,,Johnson brought in both of his targets for 24 yards during the Bills' 34-28 win over the Bears on Saturday.,RB
 3917232,Tyler Bass,Buffalo Bills,Active,2026-12-20T16:14Z,,,,,,Bass made both of his field-goal attempts and converted two of his three PATs in the Bills' 34-28 win over the Bears on Saturday.,PK
 4635008,Keon Coleman,Buffalo Bills,Active,2026-12-20T15:42Z,,,,,,Coleman caught three of six targets for 23 yards and a touchdown during the Bills' 34-28 win over the Bears on Saturday.,WR
-4385690,Dalton Kincaid,Buffalo Bills,Active,2026-12-20T15:36Z,,,,,,Kincaid caught one of four targets for six yards during the Bills' 34-28 win over the Bears on Saturday.,TE
-4373678,Khalil Shakir,Buffalo Bills,Active,2026-12-20T06:46Z,,,,,,Shakir hauled in all five of his targets for 130 yards and one touchdown and rushed once for 10 yards during Saturday's 34-28 win against the Bears.,WR
-3915416,DJ Moore,Buffalo Bills,Active,2026-12-20T05:37Z,,,,,,Moore secured six of eight targets for 113 yards and two touchdowns in the Bills' 34-28 win over the Bears on Saturday.,WR
-4379399,James Cook III,Buffalo Bills,Active,2026-12-20T05:26Z,,,,,,Cook rushed 20 times for 115 yards in the Bills' 34-28 win over the Bears on Saturday.,RB
-3918298,Josh Allen,Buffalo Bills,Active,2026-12-20T05:14Z,,,,,,Allen completed 17 of 28 passes for 296 yards with four touchdowns and one interception while adding seven rushes for 47 yards in the Bills' 34-28 win over the Bears on Saturday. He added a two-point conversion run.,QB
 4427348,Te'Cory Couch,Buffalo Bills,Active,2026-12-15T20:38Z,,,,,,The Bills signed Couch to the active roster Tuesday.,CB
 4242433,Joshua Palmer,Buffalo Bills,Injured Reserve,2026-12-15T20:18Z,Hamstring,Not Specified,Right,2027-01-03,IR,"Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports.",WR
 4401823,Dee Alford,Buffalo Bills,Injured Reserve,2026-12-15T19:25Z,Forearm,Surgery,Right,2027-02-15,IR,The Bills placed Alford (forearm) on injured reserve Tuesday.,CB
@@ -199,9 +199,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4808839,Isaiah Bond,Cleveland Browns,Active,2026-12-21T17:11Z,,,,,,,WR
 4832800,Denzel Boston,Cleveland Browns,Active,2026-12-21T05:38Z,,,,,,Boston caught one of five targets for 16 yards during Sunday's 21-13 loss to the Giants.,WR
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-12-21T01:31Z,,,,,,"Sanders completed 15 of 25 passes for 208 yards with no touchdowns and two interceptions and rushed eight times for 22 yards in the Browns' 21-13 loss to the Giants on Sunday. He also committed two fumbles, losing one and recovering the other.",QB
+4384549,Cobie Durant,Dallas Cowboys,Active,2026-12-26T02:28Z,,,,,,"Durant has cleared concussion protocol and does not carry an injury designation for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports.",CB
 4808759,Camden Brown,Dallas Cowboys,Out,2026-12-26T02:15Z,Collarbone,Not Specified,Not Specified,2027-01-03,OUT,"Brown (collarbone) is listed as out for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports.",WR
 4429676,Tyler Goodson,Dallas Cowboys,Injured Reserve,2026-12-26T00:32Z,Knee - ACL + MCL,Sprain,Not Specified,2026-12-27,IR-R,"Goodson (knee) is listed as questionable for Sunday's game against the Jaguars, Patrik Walker of the Cowboys' official site reports.",RB
-4384549,Cobie Durant,Dallas Cowboys,Active,2026-12-26T00:19Z,,,,,,,CB
 5095865,Shavon Revel Jr.,Dallas Cowboys,Active,2026-12-26T00:19Z,,,,,,,CB
 4367210,Otito Ogbonnia,Dallas Cowboys,Questionable,2026-12-23T23:19Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,DT
 4360967,Brevyn Spann-Ford,Dallas Cowboys,Active,2026-12-23T20:23Z,,,,,,"Spann-Ford is expected to remain the Cowboys' No. 1 tight end for the final three games of the season after Jake Ferguson (knee) was placed on injured reserve Wednesday, Todd Archer of ESPN.com reports.",TE
@@ -224,6 +224,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685266,Jaishawn Barham,Dallas Cowboys,Active,2026-12-08T12:16Z,,,,,,,LB
 4702577,Devin Moore,Dallas Cowboys,Active,2026-12-08T12:16Z,,,,,,,CB
 4685120,T.J. Bass,Dallas Cowboys,Injured Reserve,2026-12-08T01:09Z,Knee,Surgery,Left,2027-02-15,IR,The Cowboys placed Bass (knee) on injured reserve Monday.,G
+4568490,RJ Harvey,Denver Broncos,Active,2026-12-26T03:21Z,,,,,,Harvey carried the ball eight times for 33 yards and caught five of six targets for 49 yards in Friday's 24-20 loss to Buffalo.,RB
+4702555,Jonah Coleman,Denver Broncos,Active,2026-12-26T03:17Z,,,,,,Coleman carried the ball 10 times for 30 yards and caught all three of his targets for 22 yards in Friday's 24-20 loss to the Bills.,RB
+4426338,Bo Nix,Denver Broncos,Active,2026-12-26T03:13Z,,,,,,Nix completed 28 of 46 passes for 311 yards and one touchdown in Friday's 24-20 loss to the Bills. He also ran in a two-point conversion.,QB
+4600981,Pat Bryant,Denver Broncos,Active,2026-12-26T03:08Z,,,,,,Bryant caught 10 of 11 targets for 131 yards and a touchdown in Friday's 24-20 loss to the Bills. He also lost a fumble.,WR
 4382401,Riley Moss,Denver Broncos,Questionable,2026-12-25T23:10Z,Migraine,Not Specified,Not Specified,2026-12-25,QUESTIONABLE,"Moss (migraine) is questionable to return to Friday's game against the Bills, Zac Stevens of TheDNVR.com reports.",CB
 3052885,Mike McGlinchey,Denver Broncos,Active,2026-12-25T20:20Z,,,,,,McGlinchey (ankle) is active for Friday's game against the Bills.,OT
 4241820,Sam Ehlinger,Denver Broncos,Out,2026-12-25T20:18Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,Ehlinger (coach's decision) is inactive but will operate as the Broncos' emergency third quarterback against the Bills on Friday.,QB
@@ -244,10 +248,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3128429,Courtland Sutton,Denver Broncos,Active,2026-12-21T04:34Z,,,,,,Sutton caught his only target for 26 yards during Sunday's 31-30 win over the Raiders.,WR
 4431280,Troy Franklin,Denver Broncos,Active,2026-12-21T03:47Z,,,,,,Franklin corralled four of five targets for 46 yards and one touchdown during Sunday's 31-30 road win versus the Raiders.,WR
 4372016,Jaylen Waddle,Denver Broncos,Active,2026-12-21T02:47Z,,,,,,"During Sunday's 31-30 road win against the Raiders, Waddle was targeted eight times, which he turned into three catches for 14 yards and one touchdown.",WR
-4568490,RJ Harvey,Denver Broncos,Active,2026-12-21T02:39Z,,,,,,Harvey supplied six carries for 18 yards and six catches (on six targets) for 39 yards during Sunday's 31-30 victory in Las Vegas.,RB
-4600981,Pat Bryant,Denver Broncos,Active,2026-12-21T02:31Z,,,,,,Bryant hauled in seven of nine targets for 84 yards and one touchdown during Sunday's 31-30 victory at Las Vegas.,WR
-4702555,Jonah Coleman,Denver Broncos,Active,2026-12-21T01:26Z,,,,,,Coleman accrued 10 carries for 48 yards and one touchdown and four catches (on as many targets) for 34 yards during Sunday's 31-30 win in Las Vegas.,RB
-4426338,Bo Nix,Denver Broncos,Active,2026-12-21T00:50Z,,,,,,"Nix completed 30 of 42 passes for 326 yards, three touchdowns and two interceptions and took four carries for zero yards during Sunday's 31-30 win at Las Vegas.",QB
 4037559,Devon Key,Denver Broncos,Active,2026-12-17T22:16Z,,,,,,,S
 4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-25T23:24Z,Ankle,Sprain,Not Specified,2026-12-28,QUESTIONABLE,Pacheco (ankle) was listed as limited on Friday's practice estimate.,RB
 4374302,Amon-Ra St. Brown,Detroit Lions,Questionable,2026-12-25T21:27Z,Ribs,Fracture,Not Specified,2026-12-28,QUESTIONABLE,St. Brown (ribs) was listed as limited on Friday's practice estimate.,WR
@@ -399,11 +399,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431196,Jake Briningstool,Kansas City Chiefs,Active,2026-12-16T02:50Z,,,,,,Briningstool didn't garner a target during Sunday's 30-20 loss to Cincinnati.,TE
 4361340,Tyreke Smith,Kansas City Chiefs,Active,2026-12-14T16:37Z,,,,,,,DE
 4566190,Kahlil Benson,Kansas City Chiefs,Active,2026-12-13T17:52Z,,,,,,Benson (coach's decision) is inactive for Sunday's game against the Bengals.,OT
+4043169,Jeremy Chinn,Las Vegas Raiders,Out,2026-12-26T02:57Z,Back,Not Specified,Not Specified,2027-01-03,OUT,Chinn (back) is listed as out for Sunday's game versus the Titans.,S
 3916655,Maxx Crosby,Las Vegas Raiders,Questionable,2026-12-26T01:20Z,Shoulder,Not Specified,Right,2026-12-27,QUESTIONABLE,Crosby (shoulder) did not practice Friday and is listed as questionable for Sunday's game versus the Titans.,DE
 3045172,Folorunso Fatukasi,Las Vegas Raiders,Active,2026-12-26T00:41Z,,,,,,,DT
 2972342,Adam Butler,Las Vegas Raiders,Active,2026-12-26T00:41Z,,,,,,,DT
 4429086,Michael Mayer,Las Vegas Raiders,Out,2026-12-25T23:44Z,Knee,Not Specified,Not Specified,2027-01-03,OUT,"Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports.",TE
-4043169,Jeremy Chinn,Las Vegas Raiders,Out,2026-12-25T23:41Z,Back,Not Specified,Not Specified,2027-01-03,OUT,out,S
 4432665,Brock Bowers,Las Vegas Raiders,Active,2026-12-24T22:04Z,,,,,,"Bowers (ankle) was listed as a full participant in Thursday's practice, Paul Gutierrez of the Raiders' official site reports.",TE
 4612077,Bryce Cabeldue,Las Vegas Raiders,Active,2026-12-24T01:28Z,,,,,,Cabeldue (undisclosed) was not listed on the Raiders' injury report Wednesday.,G
 4685978,Darrell Luter Jr.,Las Vegas Raiders,Active,2026-12-24T01:24Z,,,,,,Luter (hamstring) was a full participant in Las Vegas' practice Wednesday.,CB
