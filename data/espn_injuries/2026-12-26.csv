@@ -99,6 +99,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4401823,Dee Alford,Buffalo Bills,Injured Reserve,2026-12-15T19:25Z,Forearm,Surgery,Right,2027-02-15,IR,The Bills placed Alford (forearm) on injured reserve Tuesday.,CB
 4241476,Tyrell Shavers,Buffalo Bills,Active,2026-12-15T05:59Z,,,,,,Shavers brought in a 10-yard catch for a touchdown on his lone target during Sunday's 40-37 victory against Green Bay.,WR
 4033748,Connor McGovern,Buffalo Bills,Active,2026-12-14T03:32Z,,,,,,"McGovern (ribs) returned to Sunday's game against the Packers, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",C
+4427132,Ikem Ekwonu,Carolina Panthers,Questionable,2026-12-26T18:51Z,Knee,Surgery,Right,2026-12-27,QUESTIONABLE,questionable,OT
 2576925,Darren Waller,Carolina Panthers,Doubtful,2026-12-25T23:12Z,Knee,Soreness,Not Specified,2026-12-27,DOUBTFUL,Waller (knee) is listed as doubtful for Sunday's game at Pittsburgh.,TE
 4036063,Patrick Jones II,Carolina Panthers,Out,2026-12-25T23:04Z,Ankle,Not Specified,Not Specified,2027-01-03,OUT,Jones (ankle) has been ruled out for Sunday's game against the Steelers.,LB
 4243256,Devin Lloyd,Carolina Panthers,Active,2026-12-25T23:00Z,,,,,,Lloyd (groin) does not carry an injury designation for Sunday's game against the Steelers.,LB
@@ -108,8 +109,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685350,Trevor Etienne,Carolina Panthers,Active,2026-12-23T02:32Z,,,,,,Etienne rushed one time for one yard in Sunday's 45-20 win over the Bengals.,RB
 4683243,Mitchell Evans,Carolina Panthers,Active,2026-12-22T03:31Z,,,,,,Evans caught all of his three targets for 19 yards during Sunday's 45-20 win versus the Bengals.,TE
 4568263,Ryan Fitzgerald,Carolina Panthers,Active,2026-12-22T02:57Z,,,,,,Fitzgerald made his only field-goal attempt and went 6-for-6 on extra-point tries during Sunday's 45-20 win over the Bengals.,PK
-4427132,Ikem Ekwonu,Carolina Panthers,Out,2026-12-22T01:42Z,Knee,Surgery,Right,2026-12-27,PUP-R,"Ekwonu (knee) could be activated from the reserve/PUP list for Sunday's game against the Steelers, Mike Kaye of ESPN.com reports.",OT
-4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-21T20:48Z,Quadriceps,Strain,Not Specified,2026-12-27,IR-R,"Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return in Week 16, Mike Kaye of ESPN.com reports.",CB
+4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-21T20:48Z,Quadriceps,Strain,Not Specified,2027-01-03,IR-R,"Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return in Week 16, Mike Kaye of ESPN.com reports.",CB
 4431077,TeRah Edwards,Carolina Panthers,Active,2026-12-21T17:05Z,,,,,,,DT
 4874515,Sam Hecht,Carolina Panthers,Active,2026-12-21T17:05Z,,,,,,,C
 4240703,Kenny Pickett,Carolina Panthers,Active,2026-12-21T15:37Z,,,,,,"Pickett took the field for the Panthers' final eight offensive snaps of Sunday's 45-20 win over the Bengals, completing his lone pass attempt for 17 yards while losing two yards on two kneeldowns.",QB
@@ -149,13 +149,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916577,Cam Lewis,Chicago Bears,Active,2026-12-23T21:39Z,,,,,,Lewis (ankle) was listed as a full participant in Wednesday's practice.,CB
 4683553,Austin Booker,Chicago Bears,Active,2026-12-23T21:30Z,,,,,,Booker (oblique) was listed as a full participant in Wednesday's practice.,DE
 4869748,Zavion Thomas,Chicago Bears,Active,2026-12-23T02:20Z,,,,,,Thomas finished with one catch (one target) for six yards in Saturday's 34-28 loss to Buffalo.,WR
+4362238,Chase Brown,Cincinnati Bengals,Questionable,2026-12-26T19:10Z,Ankle,Sprain,Left,2026-12-26,QUESTIONABLE,"Brown (ankle) is expected to play Saturday against the Colts, Ian Rapoport of NFL Network reports.",RB
 4401811,Kyle Dugger,Cincinnati Bengals,Injured Reserve,2026-12-26T05:11Z,Ankle,Not Specified,Not Specified,2027-01-23,IR,The Bengals placed Dugger (ankle) on injured reserve Friday.,S
 3051746,Oren Burks,Cincinnati Bengals,Questionable,2026-12-26T05:08Z,Groin,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,"Burks (groin) was activated from injured reserve Friday, and he's questionable to suit up against Indianapolis on Saturday.",LB
 4429012,Kendall Milton,Cincinnati Bengals,Active,2026-12-25T23:37Z,,,,,,The Bengals elevated Milton from the practice squad to the active roster Friday.,RB
 5092508,Colbie Young,Cincinnati Bengals,Questionable,2026-12-24T20:31Z,Ribs,Not Specified,Not Specified,2026-12-26,QUESTIONABLE,Young (ribs) is listed as questionable for Saturday's game against the Colts.,WR
 4240754,Boye Mafe,Cincinnati Bengals,Active,2026-12-24T20:28Z,,,,,,Mafe (heel) does not have an injury designation for Saturday's game against Indianapolis.,DE
 3915511,Joe Burrow,Cincinnati Bengals,Active,2026-12-24T20:22Z,,,,,,Burrow (ribs) doesn't carry an injury designation for Saturday's game against the Colts.,QB
-4362238,Chase Brown,Cincinnati Bengals,Questionable,2026-12-24T20:15Z,Ankle,Sprain,Left,2026-12-26,QUESTIONABLE,Brown (ankle) is listed as questionable for Saturday's game against the Colts.,RB
 3116389,Samaje Perine,Cincinnati Bengals,Active,2026-12-24T20:11Z,,,,,,Perine (hip) doesn't have an injury designation for Saturday's game against the Colts.,RB
 3054840,Jonathan Allen,Cincinnati Bengals,Questionable,2026-12-24T20:07Z,Personal,,,2026-12-26,QUESTIONABLE,questionable,DT
 4429946,PJ Jules,Cincinnati Bengals,Active,2026-12-23T22:57Z,,,,,,,S
@@ -201,7 +201,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432762,Shedeur Sanders,Cleveland Browns,Active,2026-12-21T01:31Z,,,,,,"Sanders completed 15 of 25 passes for 208 yards with no touchdowns and two interceptions and rushed eight times for 22 yards in the Browns' 21-13 loss to the Giants on Sunday. He also committed two fumbles, losing one and recovering the other.",QB
 5095865,Shavon Revel Jr.,Dallas Cowboys,Active,2026-12-26T05:25Z,,,,,,"Revel (finger/ribs) does not have an injury designation for Sunday's matchup against Jacksonville, Patrik Walker of the Cowboys' official site reports.",CB
 4384549,Cobie Durant,Dallas Cowboys,Active,2026-12-26T02:28Z,,,,,,"Durant has cleared concussion protocol and does not carry an injury designation for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports.",CB
-4808759,Camden Brown,Dallas Cowboys,Out,2026-12-26T02:15Z,Collarbone,Not Specified,Not Specified,2027-01-03,OUT,"Brown (collarbone) is listed as out for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports.",WR
+4808759,Camden Brown,Dallas Cowboys,Out,2026-12-26T02:15Z,Collarbone,Not Specified,Not Specified,2027-02-15,IR,"Brown (collarbone) is listed as out for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports.",WR
 4429676,Tyler Goodson,Dallas Cowboys,Injured Reserve,2026-12-26T00:32Z,Knee - ACL + MCL,Sprain,Not Specified,2026-12-27,IR-R,"Goodson (knee) is listed as questionable for Sunday's game against the Jaguars, Patrik Walker of the Cowboys' official site reports.",RB
 4367210,Otito Ogbonnia,Dallas Cowboys,Questionable,2026-12-23T23:19Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,DT
 4360967,Brevyn Spann-Ford,Dallas Cowboys,Active,2026-12-23T20:23Z,,,,,,"Spann-Ford is expected to remain the Cowboys' No. 1 tight end for the final three games of the season after Jake Ferguson (knee) was placed on injured reserve Wednesday, Todd Archer of ESPN.com reports.",TE
