@@ -24,6 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4363538,Chad Ryland,Arizona Cardinals,Active,2026-12-22T03:20Z,,,,,,Ryland missed his sole field-goal attempt while making two PATs in the Cardinals' 35-14 loss to the Jets on Sunday.,PK
 4430841,Carson Beck,Arizona Cardinals,Active,2026-12-21T21:42Z,,,,,,"Head coach Mike LaFleur confirmed Monday that Beck will start the Cardinals' Week 16 game against the Saints, Darren Urban of the team's official site reports.",QB
 4427401,Jared Harrison-Hunte,Arizona Cardinals,Active,2026-12-21T17:02Z,,,,,,,DE
+4430411,Jammie Robinson,Atlanta Falcons,Questionable,2026-12-27T18:41Z,Wrist,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Robinson (wrist) is questionable to return for Sunday's matchup versus the Buccaneers, Tori McElhaney of the Falcons' official site reports.",S
 5344782,Jack Strand,Atlanta Falcons,Out,2026-12-27T17:22Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,Strand (coach's decision) is inactive for Sunday's game against the Browns,QB
 4240596,C.J. Henderson,Atlanta Falcons,Out,2026-12-27T17:19Z,Ankle,Not Specified,Not Specified,2027-01-03,INACTIVE,Henderson (ankle) is inactive for Sunday's game against the Buccaneers.,CB
 3043275,Austin Hooper,Atlanta Falcons,Out,2026-12-27T17:17Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,Hooper (coach's decision) is inactive for Sunday's game against the Buccaneers.,TE
@@ -48,7 +49,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 14012,Andy Dalton,Atlanta Falcons,Active,2026-12-22T16:43Z,,,,,,"Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16, Adam Schefter of ESPN reports.",QB
 4369886,Chris Blair,Atlanta Falcons,Active,2026-12-22T03:19Z,,,,,,Blair caught two of four targets for 13 yards during Sunday's 22-21 win at Washington.,WR
 4575860,Robert Longerbeam,Atlanta Falcons,Active,2026-12-21T17:03Z,,,,,,,CB
-4685477,Jam Miller,Atlanta Falcons,Active,2026-12-21T17:03Z,,,,,,,RB
 4694334,Keyon Martin,Baltimore Ravens,Out,2026-12-27T17:14Z,Concussion,Concussion,Not Specified,2026-12-31,INACTIVE,Martin (concussion) is inactive for Sunday's game against Cleveland.,CB
 4685526,Adam Randall,Baltimore Ravens,Out,2026-12-27T16:52Z,Coach's Decision,Not Specified,Not Specified,2026-12-31,INACTIVE,Randall (coach's decision) is inactive for Sunday's game against the Browns.,RB
 3126356,Marlon Humphrey,Baltimore Ravens,Active,2026-12-27T16:47Z,,,,,,Humphrey (concussion) is active for Sunday's game against the Browns.,CB
@@ -599,7 +599,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429148,Theo Johnson,New York Giants,Active,2026-12-20T16:52Z,,,,,,"Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",TE
 4427278,Xavier Gipson,New York Giants,Active,2026-12-19T01:27Z,,,,,,Gipson (knee) does not have an injury designation for Sunday's game against the Browns.,WR
 3115303,Jermaine Eluemunor,New York Giants,Active,2026-12-18T21:54Z,,,,,,,OT
-15864,Geno Smith,New York Jets,Questionable,2026-12-27T18:35Z,Knee,Not Specified,Left,2026-12-27,QUESTIONABLE,questionable,QB
+15864,Geno Smith,New York Jets,Questionable,2026-12-27T18:45Z,Knee,Not Specified,Left,2026-12-27,QUESTIONABLE,Smith (knee) is questionable to return to Sunday's game against the Patriots.,QB
 4243375,Dylan Parham,New York Jets,Out,2026-12-27T17:30Z,Knee,Not Specified,Not Specified,2027-01-03,INACTIVE,Parham (knee) is listed as inactive for Sunday's game versus the Patriots.,G
 4361372,Jeremy Ruckert,New York Jets,Active,2026-12-27T17:10Z,,,,,,Ruckert (elbow) is active for Sunday's game against the Patriots.,TE
 4685248,David Bailey,New York Jets,Active,2026-12-27T17:07Z,,,,,,Bailey (hamstring) is listed as active for Sunday's matchup versus the Patriots.,LB
@@ -724,7 +724,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4247808,Ty Okada,Seattle Seahawks,Active,2026-12-23T01:11Z,,,,,,"Okada (knee) was estimated as a full practice participant Tuesday, John Boyle of the Seahawks' official site reports.",S
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-12-22T00:25Z,Knee - MCL,Sprain,Not Specified,2027-01-03,IR,"Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports.",RB
 3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-19T20:47Z,,,,,,Reed (toe) is active for Saturday's game against Philadelphia.,DT
-5085355,David Walker,Tampa Bay Buccaneers,Questionable,2026-12-27T18:31Z,Neck,,,2026-12-27,QUESTIONABLE,questionable,LB
+5085355,David Walker,Tampa Bay Buccaneers,Questionable,2026-12-27T18:39Z,Neck,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Walker (neck) is questionable to return to Sunday's game against the Falcons.,LB
 3915777,Justin Skule,Tampa Bay Buccaneers,Active,2026-12-27T17:26Z,,,,,,Skule (calf) is active for Sunday's game against the Falcons.,OT
 3120590,Easton Stick,Tampa Bay Buccaneers,Out,2026-12-27T16:57Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,"Stick (coach's decision) is inactive for Sunday's game against the Saints but is available as the emergency third quarterback, Brianna Dix of the Buccaneers' official site reports.",QB
 3043107,Alex Anzalone,Tampa Bay Buccaneers,Active,2026-12-27T16:56Z,,,,,,Anzalone (ankle) is active for Sunday's game against the Falcons.,LB
