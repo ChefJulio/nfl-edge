@@ -149,7 +149,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916577,Cam Lewis,Chicago Bears,Active,2026-12-23T21:39Z,,,,,,Lewis (ankle) was listed as a full participant in Wednesday's practice.,CB
 4683553,Austin Booker,Chicago Bears,Active,2026-12-23T21:30Z,,,,,,Booker (oblique) was listed as a full participant in Wednesday's practice.,DE
 4869748,Zavion Thomas,Chicago Bears,Active,2026-12-23T02:20Z,,,,,,Thomas finished with one catch (one target) for six yards in Saturday's 34-28 loss to Buffalo.,WR
-4426422,Dax Hill,Cincinnati Bengals,Questionable,2026-12-27T00:11Z,Concussion,,Left,2026-12-31,QUESTIONABLE,Hill (shoulder) is being evaluated for a possible concussion and is questionable to return to Saturday's game against the Colts.,CB
+4426422,Dax Hill,Cincinnati Bengals,Questionable,2026-12-27T00:29Z,Concussion,,Left,2026-12-31,QUESTIONABLE,Hill (concussion/shoulder) has been ruled out for the rest of Saturday's game against the Colts.,CB
 4685562,Shemar Stewart,Cincinnati Bengals,Questionable,2026-12-26T23:47Z,Knee,,,2026-12-31,QUESTIONABLE,Stewart (knee) has been ruled out for the remainder of Saturday's contest against Indianapolis.,DE
 3051746,Oren Burks,Cincinnati Bengals,Active,2026-12-26T20:23Z,,,,,,Burks (groin) is active for Saturday's game against Indianapolis.,LB
 5092508,Colbie Young,Cincinnati Bengals,Out,2026-12-26T20:17Z,Ribs,Not Specified,Not Specified,2026-12-26,INACTIVE,Young (ribs) is inactive for Saturday's game against the Colts.,WR
@@ -549,8 +549,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431465,Behren Morton,New England Patriots,Active,2026-12-22T00:17Z,,,,,,"Morton will operate as the Patriots' backup quarterback Monday night against the Chiefs, Evan Lazar of the Patriots' official website reports.",QB
 4921438,Caleb Lomu,New England Patriots,Injured Reserve,2026-12-22T00:15Z,Knee,Not Specified,Not Specified,2027-01-16,IR,The Patriots placed Lomu (knee) on injured reserve Monday.,OT
 4428072,Darius Muasau,New England Patriots,Active,2026-12-19T20:19Z,,,,,,,LB
+4429568,Martin Emerson Jr.,New Orleans Saints,Injured Reserve,2026-12-27T00:43Z,Shin,Not Specified,Not Specified,2027-02-15,IR,"The Saints placed Emerson (shin) on injured reserve Saturday, Katherine Terrell of ESPN.com reports.",CB
+4361777,Zamir White,New Orleans Saints,Active,2026-12-27T00:41Z,,,,,,"The Saints elevated White from the practice squad to the active roster Saturday, Katherine Terrell of ESPN.com reports.",RB
+4426990,Jalen Moreno-Cropper,New Orleans Saints,Active,2026-12-27T00:38Z,,,,,,"The Saints signed Cropper off the practice squad to the active roster Saturday, Katherine Terrell of ESPN.com reports.",WR
 3925350,Anfernee Jennings,New Orleans Saints,Out,2026-12-26T05:03Z,Hamstring,Not Specified,Not Specified,2027-01-03,OUT,Jennings (hamstring) has been ruled out for Sunday's clash against the Cardinals.,LB
-4429568,Martin Emerson Jr.,New Orleans Saints,Injured Reserve,2026-12-25T23:32Z,Shin,Not Specified,Not Specified,2027-02-15,IR,Emerson (shin) has been ruled out for Sunday's game against the Cardinals.,CB
 4241993,Pete Werner,New Orleans Saints,Active,2026-12-25T23:30Z,,,,,,Werner (hamstring) does not have an injury designation for Sunday's game against the Cardinals.,LB
 4257580,Christian Braswell,New Orleans Saints,Active,2026-12-25T22:22Z,,,,,,,CB
 4683813,Jonas Sanker,New Orleans Saints,Active,2026-12-24T20:07Z,,,,,,Sanker (hamstring) was a full practice participant Thursday.,S
@@ -572,14 +574,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361370,Chris Olave,New Orleans Saints,Active,2026-12-21T00:06Z,,,,,,Olave brought in three of six targets for 104 yards and a touchdown in the Saints' 32-20 win over the Buccaneers on Sunday.,WR
 4361194,Isaiah Stalbird,New Orleans Saints,Active,2026-12-20T16:36Z,,,,,,,LB
 4685260,Kelvin Banks Jr.,New Orleans Saints,Active,2026-12-19T02:12Z,,,,,,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.,OT
-4428350,Quincy Riley,New Orleans Saints,Active,2026-12-18T19:04Z,,,,,,,CB
-3918310,Carl Granderson,New Orleans Saints,Active,2026-12-13T17:36Z,,,,,,Granderson (hip) is active for Sunday's game against the Panthers.,DE
+4428328,Deonte Banks,New York Giants,Out,2026-12-27T00:34Z,Concussion,Concussion,Not Specified,2027-01-03,OUT,"Banks (concussion) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports.",CB
 4242547,Paulson Adebo,New York Giants,Out,2026-12-27T00:31Z,Shoulder,Not Specified,Not Specified,2027-01-03,OUT,"Adebo (shoulder) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports.",CB
 4040655,Darnell Mooney,New York Giants,Out,2026-12-26T21:34Z,Knee,Not Specified,Not Specified,2027-01-03,OUT,"Mooney (knee) has been ruled out for Monday night's game against the Lions,  Dan Salomone of the Giants' official site reports.",WR
 4426326,Kayvon Thibodeaux,New York Giants,Active,2026-12-26T21:13Z,,,,,,,LB
 2531358,Chris Manhertz,New York Giants,Active,2026-12-26T21:13Z,,,,,,,TE
 3929936,Jon Runyan,New York Giants,Out,2026-12-26T21:09Z,Ankle,Not Specified,Left,2027-01-03,OUT,out,G
-4428328,Deonte Banks,New York Giants,Out,2026-12-26T21:09Z,Concussion,Concussion,Not Specified,2027-01-03,OUT,out,CB
 4870914,Francis Mauigoa,New York Giants,Active,2026-12-24T22:56Z,,,,,,Mauigoa (shoulder) was a full participant in Thursday's practice.,OT
 4429281,Korie Black,New York Giants,Active,2026-12-24T01:16Z,,,,,,"The Giants activated Black (groin) from injured reserve Wednesday, Dan Salomone and Matt Citak of the Giants' official site report.",CB
 4689114,Jaxson Dart,New York Giants,Injured Reserve,2026-12-23T20:41Z,Knee - Meniscus,Surgery,Left,2027-02-15,IR,"Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.",QB
