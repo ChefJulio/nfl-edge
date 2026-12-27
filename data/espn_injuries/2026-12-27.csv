@@ -49,6 +49,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5344782,Jack Strand,Atlanta Falcons,Active,2026-12-21T17:03Z,,,,,,,QB
 4685590,Cameron Williams,Atlanta Falcons,Active,2026-12-21T17:03Z,,,,,,,OT
 3050916,Mike Ford Jr.,Atlanta Falcons,Active,2026-12-20T19:40Z,,,,,,"Ford (back) has been ruled out for the remainder of Sunday's game against the Commanders, Will McFadden of the Falcons' official site reports.",CB
+2578570,Jacoby Brissett,Baltimore Ravens,Active,2026-12-27T15:16Z,,,,,,"Brissett will remain the Ravens' starting quarterback for Sunday's game against the Browns and could continue to direct the offense for the final two contests of the season with Lamar Jackson (thumb) not expected to return from injured reserve, Adam Schefter of ESPN reports.",QB
 3126356,Marlon Humphrey,Baltimore Ravens,Questionable,2026-12-27T15:11Z,Concussion,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Humphrey (concussion) remains listed questionable but is expected to play in Sunday's game against the Browns, Jamison Hensley of ESPN.com reports.",CB
 4575517,Kyle Hamilton,Baltimore Ravens,Questionable,2026-12-27T15:07Z,Groin,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Hamilton (groin) remains listed questionable but is expected to play in Sunday's game against the Browns, Jamison Hensley of ESPN.com reports.",S
 3916387,Lamar Jackson,Baltimore Ravens,Injured Reserve,2026-12-27T13:06Z,Thumb,Surgery,Right,2027-02-15,IR,"The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN.",QB
@@ -62,7 +63,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 11284,Calais Campbell,Baltimore Ravens,Active,2026-12-24T20:58Z,,,,,,,DE
 4870847,Ja'Kobi Lane,Baltimore Ravens,Active,2026-12-24T15:32Z,,,,,,"Lane is the ""next man up"" at wideout for Baltimore after Rashod Bateman (personal) landed on the Commissioner Exempt List on Tuesday, Jamison Hensley  of ESPN reports.",WR
 4878287,Keondre Jackson,Baltimore Ravens,Questionable,2026-12-23T22:51Z,Foot,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,S
-2578570,Jacoby Brissett,Baltimore Ravens,Active,2026-12-22T21:19Z,,,,,,"Head coach Jesse Minter said that Brissett will remain the Ravens' starting quarterback for Sunday's game against the Browns, Ryan Mink of the Ravens' official site reports.",QB
 4694334,Keyon Martin,Baltimore Ravens,Questionable,2026-12-22T12:23Z,Concussion,Concussion,Not Specified,2026-12-27,QUESTIONABLE,questionable,CB
 4432260,Matt Hibner,Baltimore Ravens,Active,2026-12-22T03:09Z,,,,,,Hibner caught one of two targets for eight yards during Sunday's 13-13 tie at Pittsburgh.,TE
 4697745,Tyler Loop,Baltimore Ravens,Active,2026-12-22T02:52Z,,,,,,Loop made both of his field-goal attempts and a PAT in the Ravens' 13-13 overtime tie with the Steelers on Sunday.,PK
@@ -249,6 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2985659,Wil Lutz,Denver Broncos,Active,2026-12-22T02:13Z,,,,,,Lutz made his sole field-goal attempt and all four PATs in the Broncos' 31-30 win over the Raiders on Sunday.,PK
 4431280,Troy Franklin,Denver Broncos,Active,2026-12-21T03:47Z,,,,,,Franklin corralled four of five targets for 46 yards and one touchdown during Sunday's 31-30 road win versus the Raiders.,WR
 4037559,Devon Key,Denver Broncos,Active,2026-12-17T22:16Z,,,,,,,S
+4373825,Penei Sewell,Detroit Lions,Injured Reserve,2026-12-27T15:09Z,Knee - MCL,Sprain,Right,2027-01-16,IR,"Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report.",OT
 5209589,Giovanni Manu,Detroit Lions,Out,2026-12-27T01:47Z,Knee,Surgery,Not Specified,2027-01-03,NFI-R,Manu (knee) has been ruled out for Monday's game against the Giants.,OT
 4569323,Thomas Harper,Detroit Lions,Injured Reserve,2026-12-27T01:38Z,Ankle,Not Specified,Not Specified,2027-01-03,IR-R,Harper (ankle) has been ruled out for Monday's game against the Giants.,S
 5144894,Trevor Nowaske,Detroit Lions,Questionable,2026-12-26T21:13Z,Illness,,,2026-12-28,QUESTIONABLE,questionable,LB
@@ -273,7 +274,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5093004,Keith Abney II,Detroit Lions,Active,2026-12-14T16:31Z,,,,,,,CB
 4685461,Derrick Moore,Detroit Lions,Active,2026-12-13T17:29Z,,,,,,Moore (ankle) is active for Sunday's game against the Titans.,DE
 4036507,Joe Bachie,Detroit Lions,Injured Reserve,2026-12-13T00:31Z,Knee,Not Specified,Not Specified,2027-01-10,IR,The Lions placed Bachie (knee) on injured reserve Saturday.,LB
-4373825,Penei Sewell,Detroit Lions,Injured Reserve,2026-12-12T23:12Z,Knee - MCL,Sprain,Right,2027-01-10,IR,The Lions placed Sewell (knee) on injured reserve Saturday.,OT
 4429023,MarShawn Lloyd,Green Bay Packers,Active,2026-12-26T16:00Z,,,,,,Lloyd did not play a single snap during the Packers' 21-19 loss to the Bears on Friday.,RB
 3149687,Chris Brooks,Green Bay Packers,Active,2026-12-26T15:56Z,,,,,,Brooks recorded one tackle during the Packers' 21-19 loss to the Bears on Friday.,RB
 3054212,Jonnu Smith,Green Bay Packers,Active,2026-12-26T15:47Z,,,,,,Smith caught five of six targets for 35 yards during the Packers' 21-19 loss to the Bears on Friday.,TE
@@ -524,13 +524,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361508,Keshawn Banks,Minnesota Vikings,Active,2026-12-21T17:33Z,,,,,,,DE
 4044540,Isaiah Rodgers,Minnesota Vikings,Active,2026-12-17T01:30Z,,,,,,Rodgers (thigh) was a full participant at the Vikings' practice Wednesday.,CB
 4361112,Devin Culp,Minnesota Vikings,Active,2026-12-17T00:21Z,,,,,,The Vikings signed Culp off their practice squad Wednesday.,TE
+4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-27T15:46Z,Chest,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"DeVito (chest/ribs) is slated to play Sunday against the Jets, according to Adam Schefter of ESPN.",QB
+4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-27T15:41Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Stevenson (knee) is expected to play Sunday at the Jets, Ian Rapoport of NFL Network reports.",RB
 4431452,Drake Maye,New England Patriots,Out,2026-12-27T12:49Z,Lower Leg,Fracture,Right,2027-01-10,OUT,"Maye (fibula) is likely to practice next week ""in some form pending medical tests,"" per Ian Rapoport of NFL Network, with Week 18 representing a best-case scenario for the QB's return to action.",QB
 4039505,Reggie Gilliam,New England Patriots,Injured Reserve,2026-12-27T00:15Z,Wrist,Not Specified,Not Specified,2027-01-23,IR,The Patriots placed Gilliam (wrist) on injured reserve Saturday.,FB
 4686772,Christian Gonzalez,New England Patriots,Questionable,2026-12-26T18:17Z,Illness,,,2026-12-27,QUESTIONABLE,Gonzalez (illness) has been added to the injury report and is questionable for Sunday's game against the Jets.,CB
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-25T21:46Z,Illness,Not Specified,Not Specified,2027-01-03,IR-R,Henderson (illness) has been ruled out for Sunday's game against the Jets.,RB
 16771,Morgan Moses,New England Patriots,Active,2026-12-25T21:35Z,,,,,,,OT
-4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-25T21:19Z,Knee,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,Stevenson (knee) is listed as questionable for Sunday's contest against the Jets.,RB
-4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-25T17:20Z,Chest,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports.",QB
 4427095,DeMario Douglas,New England Patriots,Active,2026-12-24T21:21Z,,,,,,Douglas (ankle/hip) was a full participant in Thursday's practice.,WR
 4361100,Jack Westover,New England Patriots,Active,2026-12-24T15:41Z,,,,,,The Patriots signed Westover to their 53-man roster Wednesday.,TE
 4431431,Corey Kiner,New England Patriots,Active,2026-12-24T00:06Z,,,,,,Kiner didn't appear on Wednesday's injury report.,RB
