@@ -1,5 +1,5 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
-3693166,Josh Sweat,Arizona Cardinals,Questionable,2026-12-27T20:51Z,Foot,Not Specified,Left,2027-01-03,QUESTIONABLE,questionable,LB
+3693166,Josh Sweat,Arizona Cardinals,Questionable,2026-12-27T21:08Z,Foot,Not Specified,Left,2027-01-03,QUESTIONABLE,Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints.,LB
 4427401,Jared Harrison-Hunte,Arizona Cardinals,Questionable,2026-12-27T20:04Z,Hamstring,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Harrison-Hunte (hamstring) has been ruled out for the remainder of Sunday's game against the Saints.,DE
 4367199,Jon Gaines II,Arizona Cardinals,Questionable,2026-12-27T18:31Z,Ankle,Not Specified,Right,2027-01-03,QUESTIONABLE,Gaines (ankle) has been ruled out for the remainder of Sunday's game against the Saints.,G
 3918331,Andrew Wingard,Arizona Cardinals,Active,2026-12-27T17:08Z,,,,,,Wingard (elbow) is active for Sunday's game against the Saints.,S
@@ -174,6 +174,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567098,Jordan Battle,Cincinnati Bengals,Active,2026-12-23T01:00Z,,,,,,"Battle (neck) was a full participant at practice Tuesday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",S
 4429299,Tahj Brooks,Cincinnati Bengals,Active,2026-12-22T02:40Z,,,,,,"Brooks turned two carries into three yards, returned six kickoffs for 165 yards and tallied one assisted tackle on special teams during the Bengals' 45-20 loss to the Panthers on Sunday.",RB
 4384852,Dohnte Meyers,Cincinnati Bengals,Active,2026-12-22T02:33Z,,,,,,"Meyers caught one of two passes for 11 yards, returned one kickoff for 12 yards and had one punt return for 10 yards during Cincinnati's 45-20 loss to Carolina on Sunday.",WR
+3040471,Maliek Collins,Cleveland Browns,Questionable,2026-12-27T21:23Z,Ankle,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,questionable,DT
 4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-27T20:54Z,Abdomen,Not Specified,Not Specified,2026-12-27,QUESTIONABLE,"Boston (undisclosed) is back in Sunday's game against the Ravens, Daniel Oyefusi of ESPN.com reports.",WR
 3131498,Tytus Howard,Cleveland Browns,Active,2026-12-27T17:21Z,,,,,,Howard (knee) is active for Sunday's game against Baltimore.,OT
 4431325,Taylen Green,Cleveland Browns,Out,2026-12-27T17:03Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,Green (coach's decision) is inactive but will serve as the Browns' emergency third quarterback against the Ravens on Sunday.,QB
@@ -192,7 +193,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4695783,Myles Harden,Cleveland Browns,Active,2026-12-25T19:55Z,,,,,,,CB
 4567242,Sam Williams,Cleveland Browns,Active,2026-12-25T19:55Z,,,,,,,LB
 4837186,Emmanuel McNeil-Warren,Cleveland Browns,Active,2026-12-25T19:55Z,,,,,,,S
-3040471,Maliek Collins,Cleveland Browns,Active,2026-12-25T19:54Z,,,,,,,DT
 4685702,Quinshon Judkins,Cleveland Browns,Active,2026-12-25T19:38Z,,,,,,"Judkins (concussion) doesn't have a designation for Sunday's game at Baltimore, Chris Easterling of the Akron Beacon Journal reports.",RB
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-25T19:36Z,,,,,,"Concepcion (knee) doesn't have an injury designation for Sunday's game against the Ravens, Chris Easterling of the Akron Beacon Journal reports.",WR
 4873232,Mason Graham,Cleveland Browns,Active,2026-12-24T23:09Z,,,,,,,DT
@@ -474,7 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426405,Trent McDuffie,Los Angeles Rams,Active,2026-12-18T23:57Z,,,,,,"McDuffie (ankle) does not carry an injury designation into Sunday's game against the Cowboys, Sarah Barshop of ESPN.com reports.",CB
 4426512,Warren McClendon Jr.,Los Angeles Rams,Injured Reserve,2026-12-17T01:58Z,Triceps,Ruptured,Not Specified,2027-02-15,IR,The Rams placed McClendon (triceps) on injured reserve Wednesday.,OT
 4426515,Puka Nacua,Los Angeles Rams,Injured Reserve,2026-12-14T22:39Z,Knee - MCL,Surgery,Right,2027-02-15,IR,"Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports.",WR
-4373474,Jarrett Kingston,Miami Dolphins,Questionable,2026-12-27T20:29Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Kingston (knee) is questionable to return to Sunday's game against the Chargers.,OT
+4373474,Jarrett Kingston,Miami Dolphins,Questionable,2026-12-27T21:14Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Kingston (knee) did not return to Sunday's 22-20 loss to the Chargers.,OT
 4567225,Jaylin Simpson,Miami Dolphins,Questionable,2026-12-27T20:24Z,Knee,,,2026-12-27,QUESTIONABLE,Simpson (knee) is questionable to return to Sunday's game against the Chargers.,S
 4432730,Jason Marshall Jr.,Miami Dolphins,Active,2026-12-27T19:59Z,,,,,,"Marshall (shoulder) has returned to Sunday's game against the Chargers, Joe Schad of The Palm Beach Post reports.",CB
 4429036,Major Burns,Miami Dolphins,Questionable,2026-12-27T19:41Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,Burns (concussion) has been ruled out for the rest of Sunday's game against the Chargers.,S
@@ -601,7 +601,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3115303,Jermaine Eluemunor,New York Giants,Active,2026-12-18T21:54Z,,,,,,,OT
 4076803,Jordan Meredith,New York Jets,Active,2026-12-27T20:26Z,,,,,,"Meredith (knee) returned to Sunday's game against the Patriots, Brian Costello of the New York Post reports.",C
 4569618,Garrett Wilson,New York Jets,Active,2026-12-27T20:13Z,,,,,,"Wilson (hand) returned to Sunday's game against the Patriots, Brian Costello of the New York Post reports.",WR
-15864,Geno Smith,New York Jets,Questionable,2026-12-27T19:51Z,Knee,Not Specified,Left,2027-01-03,QUESTIONABLE,Smith (knee) won't return to Sunday's game against the Patriots.,QB
+15864,Geno Smith,New York Jets,Questionable,2026-12-27T19:51Z,Knee - MCL,Sprain,Left,2027-01-03,QUESTIONABLE,Smith (knee) won't return to Sunday's game against the Patriots.,QB
 4243375,Dylan Parham,New York Jets,Out,2026-12-27T17:30Z,Knee,Not Specified,Not Specified,2027-01-03,INACTIVE,Parham (knee) is listed as inactive for Sunday's game versus the Patriots.,G
 4361372,Jeremy Ruckert,New York Jets,Active,2026-12-27T17:10Z,,,,,,Ruckert (elbow) is active for Sunday's game against the Patriots.,TE
 4685248,David Bailey,New York Jets,Active,2026-12-27T17:07Z,,,,,,Bailey (hamstring) is listed as active for Sunday's matchup versus the Patriots.,LB
@@ -774,7 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4688380,Cam Ward,Tennessee Titans,Active,2026-12-21T01:02Z,,,,,,Ward completed 25 of 37 passes for 249 yards and two touchdowns in Sunday's 20-14 win over the Colts. He added eight rushing yards on four carries.,QB
 3916148,Tony Pollard,Tennessee Titans,Active,2026-12-21T00:56Z,,,,,,Pollard carried the ball 25 times for 143 yards and caught two of four targets for 15 yards in Sunday's 20-14 win over the Colts.,RB
 4431437,JC Latham,Tennessee Titans,Active,2026-12-20T17:34Z,,,,,,Latham (shoulder) is active for Sunday's game against the Colts.,OT
-4243371,Riley Patterson,Washington Commanders,Active,2026-12-27T18:53Z,,,,,,Patterson converted 1-of-2 field goal attempts and made both of his extra point tries in the Commanders' 17-10 win over Minnesota.,PK
+4243371,Riley Patterson,Washington Commanders,Active,2026-12-27T18:53Z,,,,,,Patterson went 1-of-2 on field goal attempts and made both of his extra point tries in the Commanders' 17-10 win over Minnesota on Saturday.,PK
 2976212,Stefon Diggs,Washington Commanders,Active,2026-12-27T05:25Z,,,,,,Diggs brought in his only target for seven yards in the Commanders' 17-10 win over the Vikings on Saturday.,WR
 5081432,Antonio Williams,Washington Commanders,Active,2026-12-27T04:53Z,,,,,,Williams brought in five of six targets for 103 yards and a touchdown in the Commanders' 17-10 win over the Vikings on Saturday.,WR
 4426348,Jayden Daniels,Washington Commanders,Active,2026-12-27T04:43Z,,,,,,Daniels completed 13 of 19 passes for 218 yards with one touchdown and no interceptions and rushed four times for seven yards in the Commanders' 17-10 win over the Vikings on Saturday.,QB
