@@ -149,7 +149,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683553,Austin Booker,Chicago Bears,Active,2026-12-23T21:30Z,,,,,,Booker (oblique) was listed as a full participant in Wednesday's practice.,DE
 4869748,Zavion Thomas,Chicago Bears,Active,2026-12-23T02:20Z,,,,,,Thomas finished with one catch (one target) for six yards in Saturday's 34-28 loss to Buffalo.,WR
 5160110,Jahdae Walker,Chicago Bears,Active,2026-12-23T02:13Z,,,,,,Walker finished with one reception (one target) for 39 yards in Saturday's 34-28 loss to the Bills.,WR
-4426422,Dax Hill,Cincinnati Bengals,Questionable,2026-12-27T00:29Z,Concussion,,Left,2026-12-31,QUESTIONABLE,Hill (concussion/shoulder) has been ruled out for the rest of Saturday's game against the Colts.,CB
+4426422,Dax Hill,Cincinnati Bengals,Questionable,2026-12-27T00:29Z,Concussion,Concussion,Not Specified,2026-12-31,QUESTIONABLE,Hill (concussion/shoulder) has been ruled out for the rest of Saturday's game against the Colts.,CB
 4685562,Shemar Stewart,Cincinnati Bengals,Questionable,2026-12-26T23:47Z,Knee,,,2026-12-31,QUESTIONABLE,Stewart (knee) has been ruled out for the remainder of Saturday's contest against Indianapolis.,DE
 3051746,Oren Burks,Cincinnati Bengals,Active,2026-12-26T20:23Z,,,,,,Burks (groin) is active for Saturday's game against Indianapolis.,LB
 5092508,Colbie Young,Cincinnati Bengals,Out,2026-12-26T20:17Z,Ribs,Not Specified,Not Specified,2026-12-26,INACTIVE,Young (ribs) is inactive for Saturday's game against the Colts.,WR
@@ -499,6 +499,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4880273,Kyle Louis,Miami Dolphins,Active,2026-12-20T19:10Z,,,,,,,LB
 4433971,Kyle McCord,Miami Dolphins,Active,2026-12-19T18:40Z,,,,,,"McCord will be the Dolphins' QB2 against the Packers on Sunday after Malik Willis (groin) was activated from injured reserve Saturday, Jeremy Fowler of ESPN.com reports.",QB
 4880236,Will Kacmarek,Miami Dolphins,Active,2026-12-19T01:10Z,,,,,,"Kacmarek (ankle) does not have an injury designation for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports.",TE
+4429205,Jordan Addison,Minnesota Vikings,Active,2026-12-27T05:36Z,,,,,,Addison brought in five of seven targets for 24 yards and rushed once for minus-2 yards in the Vikings' 17-10 loss to the Commanders on Saturday.,WR
+4036133,T.J. Hockenson,Minnesota Vikings,Active,2026-12-27T05:32Z,,,,,,Hockenson brought in six of nine targets for 54 yards and lost a fumble in the Vikings' 17-10 loss to the Commanders on Saturday.,TE
 4360569,Jordan Mason,Minnesota Vikings,Active,2026-12-27T05:16Z,,,,,,Mason rushed 10 times for 52 yards and brought in both targets for 13 yards in the Vikings' 17-10 loss to the Commanders on Saturday.,RB
 3042519,Aaron Jones Sr.,Minnesota Vikings,Active,2026-12-27T05:12Z,,,,,,Jones rushed 13 times for 71 yards and brought in all three targets for 24 yards in the Vikings' 17-10 loss to the Commanders on Saturday.,RB
 14880,Kirk Cousins,Minnesota Vikings,Active,2026-12-27T05:07Z,,,,,,Cousins completed 27 of 36 passes for 231 yards with no touchdowns and one interception while adding a one-yard touchdown on his one rush attempt in the Vikings' 17-10 loss to the Commanders on Saturday.,QB
@@ -513,7 +515,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4574008,Kenny Dyson Jr.,Minnesota Vikings,Out,2026-12-26T23:45Z,Coach's Decision,,,,INACTIVE,inactive,LB
 3921690,Josh Oliver,Minnesota Vikings,Injured Reserve,2026-12-24T21:46Z,Biceps,Surgery,Not Specified,2027-01-03,IR-R,"Oliver (biceps) has been ruled out for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports.",TE
 4431520,Chaz Chambliss,Minnesota Vikings,Active,2026-12-24T21:35Z,,,,,,,LB
-4036133,T.J. Hockenson,Minnesota Vikings,Active,2026-12-23T22:22Z,,,,,,Hockenson (chest) practiced fully Wednesday.,TE
 4433959,Ben Yurosek,Minnesota Vikings,Active,2026-12-23T02:58Z,,,,,,Yurosek hauled in his only target for 20 yards during Minnesota's loss to the Lions on Sunday.,TE
 4241983,Cody White,Minnesota Vikings,Active,2026-12-23T02:57Z,,,,,,White caught both of two targets for 16 yards during Sunday's 27-24 loss versus Detroit.,WR
 4565185,Tai Felton,Minnesota Vikings,Active,2026-12-23T02:52Z,,,,,,Felton caught his only target for six yards during Sunday's 27-24 loss versus Detroit.,WR
@@ -521,7 +522,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567104,Will Reichard,Minnesota Vikings,Active,2026-12-22T03:34Z,,,,,,Reichard made his sole field-goal attempt and all three PATs in the Vikings' 27-24 loss to the Lions on Sunday night.,PK
 4710865,Jakobe Thomas,Minnesota Vikings,Active,2026-12-21T17:33Z,,,,,,,S
 4361508,Keshawn Banks,Minnesota Vikings,Active,2026-12-21T17:33Z,,,,,,,DE
-4429205,Jordan Addison,Minnesota Vikings,Active,2026-12-21T05:15Z,,,,,,Addison caught seven of nine targets for 91 yards and a touchdown in Sunday's 27-24 loss to the Lions. He also rushed once for 15 yards.,WR
 4044540,Isaiah Rodgers,Minnesota Vikings,Active,2026-12-17T01:30Z,,,,,,Rodgers (thigh) was a full participant at the Vikings' practice Wednesday.,CB
 4361112,Devin Culp,Minnesota Vikings,Active,2026-12-17T00:21Z,,,,,,The Vikings signed Culp off their practice squad Wednesday.,TE
 4039505,Reggie Gilliam,New England Patriots,Injured Reserve,2026-12-27T00:15Z,Wrist,Not Specified,Not Specified,2027-01-23,IR,The Patriots placed Gilliam (wrist) on injured reserve Saturday.,FB
@@ -774,6 +774,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431437,JC Latham,Tennessee Titans,Active,2026-12-20T17:34Z,,,,,,Latham (shoulder) is active for Sunday's game against the Colts.,OT
 4429100,Peter Skoronski,Tennessee Titans,Active,2026-12-20T17:32Z,,,,,,Skoronski (hamstring) is active for Sunday's game against the Colts.,G
 3916566,K.J. Osborn,Tennessee Titans,Active,2026-12-20T00:20Z,,,,,,"The Titans signed Osborn off the practice squad to the active roster Saturday, Jim Wyatt of the team's official site reports.",WR
+2976212,Stefon Diggs,Washington Commanders,Active,2026-12-27T05:25Z,,,,,,Diggs brought in his only target for seven yards in the Commanders' 17-10 win over the Vikings on Saturday.,WR
 5081432,Antonio Williams,Washington Commanders,Active,2026-12-27T04:53Z,,,,,,Williams brought in five of six targets for 103 yards and a touchdown in the Commanders' 17-10 win over the Vikings on Saturday.,WR
 4426348,Jayden Daniels,Washington Commanders,Active,2026-12-27T04:43Z,,,,,,Daniels completed 13 of 19 passes for 218 yards with one touchdown and no interceptions and rushed four times for seven yards in the Commanders' 17-10 win over the Vikings on Saturday.,QB
 4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-12-27T04:28Z,,,,,,Croskey-Merritt rushed 23 times for 128 yards and a touchdown and brought in his only target for a 14-yard gain in the Commanders' 17-10 win over the Vikings on Saturday.,RB
@@ -792,7 +793,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4568617,Jordan Magee,Washington Commanders,Active,2026-12-24T22:02Z,,,,,,,LB
 4262199,Sam Cosmi,Washington Commanders,Active,2026-12-24T22:02Z,,,,,,,G
 4242205,K'Lavon Chaisson,Washington Commanders,Active,2026-12-24T22:02Z,,,,,,,LB
-2976212,Stefon Diggs,Washington Commanders,Active,2026-12-24T21:11Z,,,,,,Diggs (knee) doesn't have a designation for Sunday's contest in Minnesota.,WR
 4683111,Jaden Bradley,Washington Commanders,Active,2026-12-23T02:42Z,,,,,,Bradley caught one of three passes for eight yards during the Commanders' 22-21 loss to the Falcons on Sunday.,WR
 3930066,Van Jefferson,Washington Commanders,Active,2026-12-23T02:31Z,,,,,,Jefferson failed to bring in his lone target during the Commanders' 22-21 loss to the Falcons on Sunday.,WR
 4697815,Rachaad White,Washington Commanders,Active,2026-12-22T01:54Z,,,,,,White caught two passes on as many targets for 34 yards and returned four kickoffs for 82 yards during the Commanders' 22-21 loss to the Falcons on Sunday.,RB
