@@ -174,6 +174,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429946,PJ Jules,Cincinnati Bengals,Active,2026-12-23T22:57Z,,,,,,,S
 4567098,Jordan Battle,Cincinnati Bengals,Active,2026-12-23T01:00Z,,,,,,"Battle (neck) was a full participant at practice Tuesday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",S
 4429299,Tahj Brooks,Cincinnati Bengals,Active,2026-12-22T02:40Z,,,,,,"Brooks turned two carries into three yards, returned six kickoffs for 165 yards and tallied one assisted tackle on special teams during the Bengals' 45-20 loss to the Panthers on Sunday.",RB
+4258620,Andre Szmyt,Cleveland Browns,Active,2026-12-28T03:40Z,,,,,,Szmyt made both field-goal attempts and both PATs in Sunday's 23-20 overtime loss to the Ravens.,PK
 4241463,Jerry Jeudy,Cleveland Browns,Active,2026-12-28T02:33Z,,,,,,Jeudy caught his lone target for 12 yards in Sunday's 23-20 overtime loss to the Ravens.,WR
 5081397,Dylan Sampson,Cleveland Browns,Active,2026-12-28T02:18Z,,,,,,Sampson rushed eight times for 28 yards and brought in four of five targets for 18 yards in the Browns' 23-20 overtime loss to the Ravens on Sunday.,RB
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-28T00:00Z,,,,,,Concepcion brought in three of seven targets for 25 yards in the Browns' 23-20 overtime loss to the Ravens on Sunday. He also returned one punt for eight yards.,WR
@@ -198,7 +199,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4695783,Myles Harden,Cleveland Browns,Active,2026-12-25T19:55Z,,,,,,,CB
 4567242,Sam Williams,Cleveland Browns,Active,2026-12-25T19:55Z,,,,,,,LB
 4837186,Emmanuel McNeil-Warren,Cleveland Browns,Active,2026-12-25T19:55Z,,,,,,,S
-4873232,Mason Graham,Cleveland Browns,Active,2026-12-24T23:09Z,,,,,,,DT
 4372096,Luke Schoonmaker,Dallas Cowboys,Out,2026-12-28T03:22Z,Ankle,Not Specified,Not Specified,2027-01-03,OUT,"Schoonmaker (ankle) has been ruled out for the rest of Sunday night's contest against the Jaguars, Tommy Yarrish of the Cowboys' official site reports.",TE
 5095865,Shavon Revel Jr.,Dallas Cowboys,Questionable,2026-12-28T02:32Z,Ankle,Not Specified,Left,2027-01-03,QUESTIONABLE,"Revel (ankle) has been ruled out for the remainder of Sunday night's matchup with the Jaguars, Calvin Watkins of The Dallas Morning News reports.",CB
 3121415,Malik Hooker,Dallas Cowboys,Out,2026-12-28T00:11Z,Back,Not Specified,Not Specified,2027-01-03,INACTIVE,"Hooker (back) is inactive for Sunday night's game against the Jaguars, Todd Archer of ESPN.com reports.",S
@@ -349,7 +349,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4058825,Grover Stewart,Indianapolis Colts,Injured Reserve,2026-12-22T19:24Z,Calf,Not Specified,Not Specified,2027-02-15,IR,The Colts placed Stewart (calf) on injured reserve Tuesday.,DT
 4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-12-22T16:45Z,Heel,Not Specified,Left,2027-01-03,IR,"Colts head coach Shane Steichen said Tuesday that Pierce (heel) is ""progressing well"" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports.",WR
 4685970,Kenneth Harris,Indianapolis Colts,Active,2026-12-21T17:18Z,,,,,,,CB
-4334300,Dennis Gardeck,Jacksonville Jaguars,Questionable,2026-12-28T03:35Z,Biceps,,,2027-01-02,QUESTIONABLE,questionable,LB
+3919512,Jessie Bates III,Jacksonville Jaguars,Questionable,2026-12-28T03:46Z,Head,,,2026-12-27,QUESTIONABLE,"Bates (head) is being evaluated for a concussion during Sunday night's contest against Dallas, Calvin Watkins of The Dallas Morning News reports.",S
+4879194,Josh Cameron,Jacksonville Jaguars,Questionable,2026-12-28T03:42Z,Head,,,2026-12-27,QUESTIONABLE,Cameron (head) is being evaluated for a concussion Sunday night against the Cowboys.,WR
+4334300,Dennis Gardeck,Jacksonville Jaguars,Questionable,2026-12-28T03:38Z,Biceps,,,2027-01-02,QUESTIONABLE,Gardeck (biceps) has been ruled out for the remainder of Sunday night's contest against the Cowboys.,LB
 4360964,Daniel Faalele,Jacksonville Jaguars,Out,2026-12-28T00:04Z,Ankle,Not Specified,Not Specified,2027-01-02,INACTIVE,Faalele (ankle) is inactive for Sunday night's contest against the Cowboys.,G
 4685415,Travis Hunter,Jacksonville Jaguars,Out,2026-12-27T23:58Z,Thumb,Not Specified,Not Specified,2027-01-02,INACTIVE,Hunter (thumb) is listed as inactive Sunday in Dallas.,WR
 4836472,Bryan Thomas Jr.,Jacksonville Jaguars,Out,2026-12-27T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-02,INACTIVE,inactive,DE
@@ -368,12 +370,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4035791,Cole Van Lanen,Jacksonville Jaguars,Injured Reserve,2026-12-22T21:17Z,Ankle,Surgery,Right,2027-01-23,IR,The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday.,OT
 4686361,Cam Little,Jacksonville Jaguars,Active,2026-12-22T02:26Z,,,,,,Little made all three of his field-goal attempts and his sole PAT in the Jaguars' 16-10 win over the Texans on Sunday.,PK
 4241985,J.K. Dobbins,Jacksonville Jaguars,Active,2026-12-22T01:35Z,,,,,,Dobbins rushed 14 times for 53 yards and caught his only target for three yards during Sunday's 16-10 win over the Texans.,RB
-4879194,Josh Cameron,Jacksonville Jaguars,Active,2026-12-22T01:03Z,Head,,,2026-12-27,QUESTIONABLE,Cameron brought in both of his targets for 25 yards during the Jaguars' 16-10 win over the Texans on Sunday.,WR
 5085024,CJ Williams,Jacksonville Jaguars,Active,2026-12-21T17:24Z,,,,,,,WR
 4430539,Brenton Strange,Jacksonville Jaguars,Active,2026-12-21T05:13Z,,,,,,Strange caught both of his targets for 20 yards during Sunday's 16-10 win over the Texans.,TE
 3916433,Jakobi Meyers,Jacksonville Jaguars,Active,2026-12-21T05:07Z,,,,,,Meyers failed to catch any of his five targets during Sunday's 16-10 win over Houston.,WR
 4432773,Brian Thomas Jr.,Jacksonville Jaguars,Active,2026-12-21T03:57Z,,,,,,Thomas didn't catch either of his targets during Sunday's 16-10 win over the Texans.,WR
-4432620,Parker Washington,Jacksonville Jaguars,Active,2026-12-21T01:52Z,,,,,,Washington caught five of eight targets for 33 yards in Sunday's 16-10 win over the Texans.,WR
 4832955,Emmett Johnson,Kansas City Chiefs,Active,2026-12-28T02:00Z,,,,,,Johnson rushed four times for 24 yards and caught both of his targets for nine yards in Sunday's 20-9 win over the 49ers.,RB
 4688813,Josh Downs,Kansas City Chiefs,Active,2026-12-28T01:46Z,,,,,,Downs secured two of three targets for 42 yards and returned three punts for 25 yards during Sunday's 20-9 win over the 49ers.,WR
 4683062,Xavier Worthy,Kansas City Chiefs,Active,2026-12-28T01:39Z,,,,,,Worthy failed to catch either of his two targets in Sunday's 20-9 win over the 49ers. He added two rushing yards on one carry.,WR
