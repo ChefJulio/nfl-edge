@@ -99,6 +99,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4401823,Dee Alford,Buffalo Bills,Injured Reserve,2026-12-15T19:25Z,Forearm,Surgery,Right,2027-02-15,IR,The Bills placed Alford (forearm) on injured reserve Tuesday.,CB
 4241476,Tyrell Shavers,Buffalo Bills,Active,2026-12-15T05:59Z,,,,,,Shavers brought in a 10-yard catch for a touchdown on his lone target during Sunday's 40-37 victory against Green Bay.,WR
 4033748,Connor McGovern,Buffalo Bills,Active,2026-12-14T03:32Z,,,,,,"McGovern (ribs) returned to Sunday's game against the Packers, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",C
+4678008,Jonathon Brooks,Carolina Panthers,Active,2026-12-28T01:14Z,,,,,,Brooks rushed six times for 25 yards in Sunday's 16-6 win over the Steelers.,RB
 4362647,Damien Lewis,Carolina Panthers,Questionable,2026-12-27T22:11Z,Knee,Not Specified,Right,2027-01-03,QUESTIONABLE,"Lewis (knee) is set to undergo an MRI after sustaining an injury in Sunday's win over the Steelers, Mike Kaye of ESPN.com reports.",G
 4695883,Jalen Coker,Carolina Panthers,Active,2026-12-27T22:01Z,,,,,,Coker caught five of nine targets for 38 yards and a touchdown in Sunday's 16-6 win over the Steelers.,WR
 4685720,Bryce Young,Carolina Panthers,Active,2026-12-27T21:54Z,,,,,,Young completed 18 of 34 passes for 172 yards and a touchdown in Sunday's 16-6 win over the Steelers.,QB
@@ -118,7 +119,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683243,Mitchell Evans,Carolina Panthers,Active,2026-12-22T03:31Z,,,,,,Evans caught all of his three targets for 19 yards during Sunday's 45-20 win versus the Bengals.,TE
 4568263,Ryan Fitzgerald,Carolina Panthers,Active,2026-12-22T02:57Z,,,,,,Fitzgerald made his only field-goal attempt and went 6-for-6 on extra-point tries during Sunday's 45-20 win over the Bengals.,PK
 4240703,Kenny Pickett,Carolina Panthers,Active,2026-12-21T15:37Z,,,,,,"Pickett took the field for the Panthers' final eight offensive snaps of Sunday's 45-20 win over the Bengals, completing his lone pass attempt for 17 yards while losing two yards on two kneeldowns.",QB
-4678008,Jonathon Brooks,Carolina Panthers,Active,2026-12-21T03:38Z,,,,,,Brooks rushed 10 times for 45 yards during Sunday's 45-20 win over the Bengals.,RB
 4567096,John Metchie III,Carolina Panthers,Active,2026-12-21T02:07Z,,,,,,Metchie caught three of four targets for 83 yards and a touchdown during Sunday's 45-20 win over the Bengals.,WR
 4372780,Tommy Tremble,Carolina Panthers,Active,2026-12-21T01:48Z,,,,,,Tremble secured six of seven targets for 50 yards and a touchdown in the Panthers' 45-20 win over the Bengals on Sunday.,TE
 4034948,Feleipe Franks,Carolina Panthers,Injured Reserve,2026-12-20T00:55Z,Wrist,Not Specified,Not Specified,2027-01-16,IR,"The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports.",TE
@@ -649,6 +649,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4715355,Darius Cooper,Philadelphia Eagles,Out,2026-12-24T23:48Z,Knee,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,WR
 4696203,Ajani Cornelius,Philadelphia Eagles,Out,2026-12-24T23:48Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,OT
 4426331,Nolan Smith Jr.,Philadelphia Eagles,Active,2026-12-23T22:58Z,,,,,,"Smith (elbow) was a limited participant in practice Wednesday, though he does not carry an injury designation for Thursday's game against Houston.",LB
+4035687,Michael Pittman Jr.,Pittsburgh Steelers,Active,2026-12-28T01:19Z,,,,,,Pittman caught one pass for four yards on one target in Sunday's 16-6 loss to the Panthers.,WR
 4685261,Germie Bernard,Pittsburgh Steelers,Active,2026-12-27T23:38Z,,,,,,Bernard caught three of his six targets for 53 yards in the Steelers' 16-6 loss to the Panthers on Sunday.,WR
 4047650,DK Metcalf,Pittsburgh Steelers,Active,2026-12-27T22:32Z,,,,,,Metcalf caught four of 11 targets for 47 yards in Sunday's 16-6 loss to the Panthers.,WR
 4038815,Rico Dowdle,Pittsburgh Steelers,Active,2026-12-27T22:27Z,,,,,,Dowdle carried the ball seven times for 20 yards and caught one of four targets for 11 yards in Sunday's 16-6 loss to the Panthers.,RB
@@ -673,7 +674,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4694237,Max Hurleman,Pittsburgh Steelers,Active,2026-12-23T02:25Z,,,,,,Hurleman caught one pass for 11 yards on two targets in Sunday's 13-13 tie with the Ravens.,WR
 4431492,Roman Wilson,Pittsburgh Steelers,Active,2026-12-23T02:22Z,,,,,,Wilson failed to catch either of his two targets in Sunday's 13-13 tie with the Ravens.,WR
 4240759,Esezi Otomewo,Pittsburgh Steelers,Active,2026-12-21T17:41Z,,,,,,,DT
-4035687,Michael Pittman Jr.,Pittsburgh Steelers,Active,2026-12-21T04:51Z,,,,,,Pittman caught one of three targets for minus-one yard during Sunday's 13-13 tie with the Ravens.,WR
+15818,Keenan Allen,San Francisco 49ers,Active,2026-12-28T01:21Z,,,,,,Allen caught seven of eight targets for 79 yards in Sunday's 20-9 loss to the Chiefs.,WR
+4361741,Brock Purdy,San Francisco 49ers,Active,2026-12-28T01:20Z,,,,,,"Purdy completed 20 of 33 passes for 206 yards, no touchdowns and two interceptions in Sunday's 20-9 loss to the Chiefs. He added two rushing attempts for four yards and lost a fumble.",QB
+3117251,Christian McCaffrey,San Francisco 49ers,Active,2026-12-28T01:18Z,,,,,,McCaffrey rushed 10 times for 20 yards while catching five of seven targets for 27 yards in Sunday's 20-9 loss to the Chiefs.,RB
 3916903,Dre Greenlaw,San Francisco 49ers,Active,2026-12-27T20:05Z,,,,,,"Greenlaw (neck) is active for Sunday's game against the Chiefs, Brooke Evans of the 49ers' official site reports.",LB
 5092959,Dominick Puni,San Francisco 49ers,Out,2026-12-27T20:02Z,Knee,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,G
 4430431,Kurtis Rourke,San Francisco 49ers,Out,2026-12-27T20:02Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,QB
@@ -686,7 +689,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431466,Jordan Watkins,San Francisco 49ers,Active,2026-12-25T22:26Z,,,,,,"Watkins is slated for a larger role in the 49ers offense Sunday against the Chiefs due to the absences of both Deebo Samuel (shoulder) and Mike Evans (Achilles), Nick Wagoner of ESPN.com reports.",WR
 4565200,Upton Stout,San Francisco 49ers,Active,2026-12-25T21:58Z,,,,,,,CB
 3057524,Siran Neal,San Francisco 49ers,Active,2026-12-25T21:57Z,,,,,,,S
-15818,Keenan Allen,San Francisco 49ers,Active,2026-12-25T21:29Z,,,,,,"Allen should step into a larger role on offense against the Chiefs on Sunday due to the absences of both Mike Evans (Achilles) and Deebo Samuel (shoulder), Nick Wagoner of ESPN.com reports.",WR
 4710714,De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,2026-12-23T19:57Z,Ankle,Surgery,Left,2027-01-03,IR,"Head coach Kyle Shanahan said Stribling (ankle) won't practice Wednesday due to soreness, and the 49ers will push back a decision whether to open his 21-day practice window to next week, Cam Inman of The San Jose Mercury News reports.",WR
 4691556,Enrique Cruz Jr.,San Francisco 49ers,Active,2026-12-21T17:42Z,,,,,,,OT
 16731,Brandin Cooks,San Francisco 49ers,Active,2026-12-21T17:42Z,,,,,,,WR
@@ -697,8 +699,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2971282,DeForest Buckner,San Francisco 49ers,Active,2026-12-19T03:16Z,,,,,,"Buckner posted two tackles (one solo), including 1.5 sacks, in Thursday's 31-21 win over the Chargers.",DT
 3138826,Fred Warner,San Francisco 49ers,Active,2026-12-19T03:05Z,,,,,,Warner posted three solo tackles and a pass defense during the 49ers' 31-21 win over the Chargers on Sunday.,LB
 4685397,Jordan James,San Francisco 49ers,Active,2026-12-19T02:04Z,,,,,,James logged five carries for 20 yards and returned two kickoffs for 54 yards during the 49ers' 31-21 win over the Chargers on Thursday.,RB
-16002,Kyle Juszczyk,San Francisco 49ers,Active,2026-12-19T01:54Z,,,,,,Juszczyk brought in both of his passes for six yards and a touchdown during the 49ers' 31-21 win over the Chargers on Sunday.,FB
-4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-12-19T01:50Z,,,,,,Pineiro went 1-for-3 on field-goal attempts and made all four of his extra-point tries during the 49ers' 31-21 win over the Chargers on Thursday.,PK
 2473037,Jason Myers,Seattle Seahawks,Active,2026-12-27T18:34Z,,,,,,Myers made both of his two field goal attempts and went 2-for-2 on extra point tries in the Seahawks' 20-13 win over the Rams on Friday.,PK
 3116385,Joe Mixon,Seattle Seahawks,Active,2026-12-26T22:09Z,,,,,,Mixon reverted to Seattle's practice squad Saturday.,RB
 4035693,Velus Jones Jr.,Seattle Seahawks,Active,2026-12-26T17:38Z,,,,,,Jones caught his lone target for seven yards and recovered a fumble during the Seahawks' 20-13 win over the Rams on Friday.,RB
