@@ -24,7 +24,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4709718,Jayden Williams,Arizona Cardinals,Injured Reserve,2026-12-24T01:00Z,Knee,Surgery,Not Specified,2027-02-15,IR,"The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports.",OT
 3116449,L.J. Collier,Arizona Cardinals,Injured Reserve,2026-12-24T01:00Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"Collier (knee) was placed on injured reserve by the Cardinals on Wednesday, Darren Urban of the team's official site reports.",DE
 3886633,Hjalte Froholdt,Arizona Cardinals,Injured Reserve,2026-12-24T00:58Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports.",C
-4431194,Billy Bowman Jr.,Atlanta Falcons,Injured Reserve,2026-12-29T21:07Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,ir,CB
+4431194,Billy Bowman Jr.,Atlanta Falcons,Injured Reserve,2026-12-29T21:27Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,The Falcons placed Bowman (hamstring) on injured reserve Tuesday.,CB
 4240596,C.J. Henderson,Atlanta Falcons,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
 4369886,Chris Blair,Atlanta Falcons,Active,2026-12-29T01:33Z,,,,,,Blair caught both of his targets for 10 yards during the Falcons' 26-9 loss to the Buccaneers on Sunday. He also added a tackle on special teams.,WR
 4035886,Khalil Herbert,Atlanta Falcons,Active,2026-12-29T01:26Z,,,,,,Herbert caught two of three passes for 12 yards and returned six kickoffs for 161 yards during the Falcons' 26-9 loss to the Buccaneers on Sunday. He also added a tackle on special teams.,RB
@@ -49,7 +49,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429014,Gervon Dexter Sr.,Atlanta Falcons,Active,2026-12-24T18:08Z,,,,,,,DT
 14012,Andy Dalton,Atlanta Falcons,Active,2026-12-22T16:43Z,,,,,,"Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16, Adam Schefter of ESPN reports.",QB
 4575860,Robert Longerbeam,Atlanta Falcons,Active,2026-12-21T17:03Z,,,,,,,CB
-3858276,Jaylinn Hawkins,Baltimore Ravens,Injured Reserve,2026-12-29T20:34Z,Back,Not Specified,Not Specified,2027-02-15,IR,ir,S
+4683188,Mike Green,Baltimore Ravens,Injured Reserve,2026-12-29T21:16Z,Foot,Surgery,Not Specified,2027-02-15,IR,"Coach Jesse Minter said Tuesday that Green (foot) will undergo surgery and should have an ""easy recovery"" during the offseason, Jamison Hensley of ESPN.com reports.",LB
+3858276,Jaylinn Hawkins,Baltimore Ravens,Injured Reserve,2026-12-29T21:08Z,Back,Not Specified,Not Specified,2027-02-15,IR,The Ravens placed Hawkins (back) on injured reserve Tuesday.,S
 4601278,Nate Wiggins,Baltimore Ravens,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2026-12-31,QUESTIONABLE,questionable,CB
 4694334,Keyon Martin,Baltimore Ravens,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2026-12-31,QUESTIONABLE,questionable,CB
 4430831,Trenton Simpson,Baltimore Ravens,Active,2026-12-29T03:55Z,,,,,,Simpson recorded eight total tackles (three solo) during Sunday's 23-20 overtime win against the Browns.,LB
@@ -73,7 +74,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870847,Ja'Kobi Lane,Baltimore Ravens,Active,2026-12-28T00:34Z,,,,,,Lane caught five of seven targets for 78 yards during Sunday's 23-20 overtime win against the Browns.,WR
 5088338,Elijah Sarratt,Baltimore Ravens,Active,2026-12-28T00:32Z,,,,,,Sarratt caught his lone target for a 16-yard touchdown in Sunday's 23-20 overtime win over the Browns.,WR
 2578570,Jacoby Brissett,Baltimore Ravens,Active,2026-12-27T23:54Z,,,,,,Brissett completed 22 of 33 passes for 217 yards with a touchdown and an interception and added four rushes for 13 yards in the Ravens' 23-20 overtime win over the Browns on Sunday. He also committed two fumbles but recovered each.,QB
-4038441,Justice Hill,Baltimore Ravens,Active,2026-12-27T23:24Z,,,,,,Hill rushed 16 times for 102 yards and a touchdown and brought in one of two targets for one yard in the Ravens' 23-20 overtime loss to the Browns on Sunday.,RB
 4688552,Keleki Latu,Buffalo Bills,Questionable,2026-12-29T12:07Z,Thumb,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,TE
 4432715,Landon Jackson,Buffalo Bills,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,questionable,DE
 4746079,Zach Davidson,Buffalo Bills,Active,2026-12-28T21:19Z,,,,,,The Bills signed Davidson to the active roster Monday.,TE
@@ -249,7 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428503,JL Skinner,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,S
 4066109,Eyioma Uwazurike,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,DE
 4037559,Devon Key,Denver Broncos,Active,2026-12-17T22:16Z,,,,,,,S
-16076,Chris Hubbard,Detroit Lions,Out,2026-12-29T20:20Z,Knee,Not Specified,Not Specified,2027-02-15,OUT,"Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports.",G
+16076,Chris Hubbard,Detroit Lions,Out,2026-12-29T20:20Z,Knee - MCL,Sprain,Not Specified,2027-02-15,OUT,"Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports.",G
 5081450,Blake Miller,Detroit Lions,Questionable,2026-12-29T20:11Z,Knee,Not Specified,Left,2027-01-03,QUESTIONABLE,questionable,OT
 4692025,Brian Branch,Detroit Lions,Questionable,2026-12-29T18:40Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Branch avoided a serious back injury Monday night against the Giants but remains in concussion protocol Tuesday, Jeremy Fowler of ESPN.com reports.",S
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-29T18:33Z,,,,,,Saylors rushed one time for three yards in Monday night's 17-10 win over the Giants.,RB
@@ -264,9 +264,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3046779,Jared Goff,Detroit Lions,Active,2026-12-29T05:13Z,,,,,,"Goff was 24-for-32 passing for 275 yards, one touchdown and no interceptions and fumbled twice (one lost) during Monday's 17-10 win against the Giants.",QB
 4426388,Jameson Williams,Detroit Lions,Active,2026-12-29T05:08Z,,,,,,Williams brought in all six targets for 94 yards and rushed once for six yards in the Lions' 17-10 win over the Giants on Monday night.,WR
 4374302,Amon-Ra St. Brown,Detroit Lions,Active,2026-12-29T05:03Z,,,,,,St. Brown brought in five of nine targets for 104 yards in the Lions' 17-10 win over the Giants on Monday night.,WR
-4361861,Tyler Lacy,Detroit Lions,Questionable,2026-12-29T02:01Z,Finger,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Lacy (finger) is questionable to return to Monday night's contest against the Giants.,DT
 4035270,Devin Cochran,Detroit Lions,Questionable,2026-12-29T00:12Z,Knee - Meniscus,Surgery,Not Specified,2027-01-03,QUESTIONABLE,Cochran (knee) is inactive for Monday's game against the Giants.,OT
 4372459,Christian Izien,Detroit Lions,Active,2026-12-29T00:10Z,,,,,,Izien (quadriceps) is active for Monday's game against the Giants.,S
+4361861,Tyler Lacy,Detroit Lions,Questionable,2026-12-29T00:06Z,Finger,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Lacy (shoulder) is active for Monday's game against the Giants.,DT
 4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-28T23:58Z,Ankle,Sprain,Not Specified,2027-01-03,QUESTIONABLE,Pacheco (ankle) is inactive for Monday's game against the Giants.,RB
 5144894,Trevor Nowaske,Detroit Lions,Active,2026-12-28T23:52Z,,,,,,,LB
 4036335,Cedrick Wilson Jr.,Detroit Lions,Active,2026-12-28T21:41Z,,,,,,The Lions elevated Wilson from the practice squad for Monday's game against the Giants.,WR
@@ -349,6 +349,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4058825,Grover Stewart,Indianapolis Colts,Injured Reserve,2026-12-22T19:24Z,Calf,Not Specified,Not Specified,2027-02-15,IR,The Colts placed Stewart (calf) on injured reserve Tuesday.,DT
 4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-12-22T16:45Z,Heel,Not Specified,Left,2027-01-03,IR,"Colts head coach Shane Steichen said Tuesday that Pierce (heel) is ""progressing well"" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports.",WR
 4685970,Kenneth Harris,Indianapolis Colts,Active,2026-12-21T17:18Z,,,,,,,CB
+4334300,Dennis Gardeck,Jacksonville Jaguars,Injured Reserve,2026-12-29T21:20Z,Biceps,Not Specified,Not Specified,2027-01-31,IR,ir,LB
 4360964,Daniel Faalele,Jacksonville Jaguars,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,G
 4911851,LeQuint Allen Jr.,Jacksonville Jaguars,Questionable,2026-12-29T12:07Z,Shoulder,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,RB
 4360502,Kaevon Merriweather,Jacksonville Jaguars,Active,2026-12-28T18:31Z,,,,,,,S
@@ -367,7 +368,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4432773,Brian Thomas Jr.,Jacksonville Jaguars,Questionable,2026-12-28T04:40Z,Hamstring,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Thomas suffered a hamstring injury during Sunday night's 30-24 loss to the Jaguars.,WR
 3919512,Jessie Bates III,Jacksonville Jaguars,Questionable,2026-12-28T03:57Z,Concussion,Concussion,Not Specified,2027-01-02,QUESTIONABLE,Bates (concussion) will not return to Sunday night's game against the Cowboys.,S
 4879194,Josh Cameron,Jacksonville Jaguars,Questionable,2026-12-28T03:42Z,Neck,Stinger,Not Specified,2027-01-02,QUESTIONABLE,Cameron (head) is being evaluated for a concussion Sunday night against the Cowboys.,WR
-4334300,Dennis Gardeck,Jacksonville Jaguars,Questionable,2026-12-28T03:38Z,Biceps,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Gardeck (biceps) has been ruled out for the remainder of Sunday night's contest against the Cowboys.,LB
 5121433,Zach Durfee,Jacksonville Jaguars,Injured Reserve,2026-12-26T05:21Z,Oblique,Not Specified,Not Specified,2027-01-02,IR-R,Durfee (oblique) won't return from injured reserve for Sunday's Week 16 battle against the Cowboys.,DE
 4576129,Jalen McLeod,Jacksonville Jaguars,Active,2026-12-26T05:18Z,,,,,,McLeod (concussion) does not have an injury designation for Sunday's Week 16 tilt against Dallas.,LB
 4889929,Quinn Ewers,Jacksonville Jaguars,Active,2026-12-26T01:52Z,,,,,,Ewers (hip) does not carry an injury designation for Sunday's game versus the Cowboys.,QB
@@ -574,12 +574,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361194,Isaiah Stalbird,New Orleans Saints,Active,2026-12-20T16:36Z,,,,,,,LB
 4685260,Kelvin Banks Jr.,New Orleans Saints,Active,2026-12-19T02:12Z,,,,,,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.,OT
 4428350,Quincy Riley,New Orleans Saints,Active,2026-12-18T19:04Z,,,,,,,CB
+2969939,Jameis Winston,New York Giants,Active,2026-12-29T21:21Z,,,,,,Giants head coach John Harbaugh confirmed that Winston will start Sunday's game against the Cowboys after J.J. McCarthy sustained a right thumb fracture in Monday's 17-10 loss to the Lions.,QB
 4689114,Jaxson Dart,New York Giants,Injured Reserve,2026-12-29T21:02Z,Knee - Meniscus,Surgery,Left,2027-02-15,IR,"Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is ""on schedule"" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports.",QB
 4433970,J.J. McCarthy,New York Giants,Out,2026-12-29T20:42Z,Thumb,Fracture,Right,2027-01-16,OUT,"Head coach John Harbaugh confirmed that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in ""a couple weeks,"" Ryan Dunleavy of the New York Post reports.",QB
 4692590,Jalin Hyatt,New York Giants,Active,2026-12-29T18:25Z,,,,,,Hyatt caught both targets for 45 yards in Monday night's 17-10 loss to the Lions.,WR
 4682648,Malachi Fields,New York Giants,Active,2026-12-29T18:11Z,,,,,,Fields caught one of four targets for nine yards in Monday night's 17-10 loss to the Lions.,WR
 4040761,Devin Singletary,New York Giants,Active,2026-12-29T18:08Z,,,,,,Singletary rushed two times for 10 yards in Monday night's 17-10 loss to the Lions.,RB
-2969939,Jameis Winston,New York Giants,Active,2026-12-29T16:38Z,,,,,,"Winston will step in as the Giants' starting quarterback Week 17 versus the Cowboys after J.J. McCarthy was diagnosed with a fractured right thumb following his exit in Monday's 17-10 loss to the Lions, Mike Garafolo of NFL Network reports.",QB
 3929936,Jon Runyan,New York Giants,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Left,2027-01-03,QUESTIONABLE,questionable,G
 4040655,Darnell Mooney,New York Giants,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,WR
 4242547,Paulson Adebo,New York Giants,Questionable,2026-12-29T12:07Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
