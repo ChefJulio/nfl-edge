@@ -249,15 +249,17 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428503,JL Skinner,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,S
 4066109,Eyioma Uwazurike,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,DE
 4037559,Devon Key,Denver Broncos,Active,2026-12-17T22:16Z,,,,,,,S
+4430027,Sam LaPorta,Detroit Lions,Active,2026-12-29T05:35Z,,,,,,LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday night.,TE
+4692025,Brian Branch,Detroit Lions,Questionable,2026-12-29T05:30Z,Concussion,,,2027-01-03,QUESTIONABLE,"Branch is in concussion protocol, and doctors are ""running studies"" on his torso and back injuries, Jeremy Reisman of PrideOfDetroit.com reports.",S
+5123663,Isaac TeSlaa,Detroit Lions,Out,2026-12-29T05:22Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,"TeSlaa was a healthy scratch for Monday's win over the Giants because he broke a team rule, Jeremy Reisman of PrideOfDetroit.com reports.",WR
+3046779,Jared Goff,Detroit Lions,Active,2026-12-29T05:13Z,,,,,,"Goff was 24-for-32 passing for 275 yards, one touchdown and no interceptions and fumbled twice (one lost) during Monday's 17-10 win against the Giants.",QB
 4426388,Jameson Williams,Detroit Lions,Active,2026-12-29T05:08Z,,,,,,Williams brought in all six targets for 94 yards and rushed once for six yards in the Lions' 17-10 win over the Giants on Monday night.,WR
 4374302,Amon-Ra St. Brown,Detroit Lions,Active,2026-12-29T05:03Z,,,,,,St. Brown brought in five of nine targets for 104 yards in the Lions' 17-10 win over the Giants on Monday night.,WR
 4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2026-12-29T04:55Z,Hip,Bruise,Not Specified,2027-01-03,QUESTIONABLE,Gibbs rushed 25 times for 94 yards and a touchdown and brought in four of six targets for 10 yards and another score in the Lions' 17-10 win over the Giants on Monday night. He also lost a fumble.,RB
-4692025,Brian Branch,Detroit Lions,Out,2026-12-29T03:40Z,Concussion,,,2027-01-03,OUT,Branch (concussion/back) has been ruled out for the remainder of Monday night's contest against the Giants.,S
 16076,Chris Hubbard,Detroit Lions,Questionable,2026-12-29T02:33Z,Knee,,,2026-12-28,QUESTIONABLE,Hubbard (knee) is questionable to return to Monday night's contest against the Giants.,G
 4361861,Tyler Lacy,Detroit Lions,Questionable,2026-12-29T02:01Z,Finger,,,2026-12-28,QUESTIONABLE,Lacy (finger) is questionable to return to Monday night's contest against the Giants.,DT
 4035270,Devin Cochran,Detroit Lions,Out,2026-12-29T00:12Z,Knee - Meniscus,Surgery,Not Specified,2027-01-03,INACTIVE,Cochran (knee) is inactive for Monday's game against the Giants.,OT
 4372459,Christian Izien,Detroit Lions,Active,2026-12-29T00:10Z,,,,,,Izien (quadriceps) is active for Monday's game against the Giants.,S
-5123663,Isaac TeSlaa,Detroit Lions,Out,2026-12-28T23:59Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,TeSlaa (coach's decision) is inactive for Monday's game against the Giants.,WR
 4361529,Isiah Pacheco,Detroit Lions,Out,2026-12-28T23:58Z,Ankle,Sprain,Not Specified,2027-01-03,INACTIVE,Pacheco (ankle) is inactive for Monday's game against the Giants.,RB
 4689333,Tyrus Wheat,Detroit Lions,Out,2026-12-28T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,LB
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Out,2026-12-28T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,CB
@@ -272,8 +274,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361788,Cade Mays,Detroit Lions,Injured Reserve,2026-12-24T00:50Z,Ankle,Sprain,Not Specified,2027-01-16,IR,"Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports.",C
 4912274,Sione Vaki,Detroit Lions,Active,2026-12-22T15:50Z,,,,,,"Lions head coach Dan Campbell said Tuesday that Vaki has cleared concussion protocol, Dave Birkett of the Detroit Free Press reports.",RB
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-22T02:54Z,,,,,,Saylors turned two carries into three yards during the Lions' 27-24 win over the Vikings on Sunday.,RB
-4689936,Jake Bates,Detroit Lions,Active,2026-12-22T02:24Z,,,,,,Bates went 2-for-2 on field-goal attempts and made all three of his PATs during Sunday night's 27-24 win over the Vikings.,PK
-3045463,Chuck Clark,Detroit Lions,Active,2026-12-22T01:30Z,,,,,,"The NFL lifted Clark's one-game suspension Monday, Aaron Wilson of KPRC 2 Houston reports.",S
 4430191,Skyy Moore,Green Bay Packers,Active,2026-12-29T02:11Z,,,,,,Moore caught his only target for 10 yards during Friday's 21-19 loss to the Bears.,WR
 3124005,Zaire Franklin,Green Bay Packers,Active,2026-12-28T23:18Z,,,,,,"The NFL is unlikely to suspend Franklin following his tackle on Kyle Monangai (knee) during the Packers' 21-19 loss to the Bears on Friday, Jonathan Jones of The Athletic reports.",LB
 4427356,Kamal Hadden,Green Bay Packers,Out,2026-12-28T18:29Z,Hamstring,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,out,CB
@@ -574,6 +574,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361194,Isaiah Stalbird,New Orleans Saints,Active,2026-12-20T16:36Z,,,,,,,LB
 4685260,Kelvin Banks Jr.,New Orleans Saints,Active,2026-12-19T02:12Z,,,,,,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.,OT
 4428350,Quincy Riley,New Orleans Saints,Active,2026-12-18T19:04Z,,,,,,,CB
+4360516,Tyrone Tracy Jr.,New York Giants,Active,2026-12-29T05:31Z,,,,,,Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York.,RB
+4696981,Cam Skattebo,New York Giants,Active,2026-12-29T05:27Z,,,,,,Skattebo rushed five times for 16 yards and brought in both targets for seven yards in the Giants' 17-10 loss to the Lions on Monday night.,RB
+4595348,Malik Nabers,New York Giants,Active,2026-12-29T05:22Z,,,,,,Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.,WR
+2969939,Jameis Winston,New York Giants,Active,2026-12-29T05:21Z,,,,,,Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit.,QB
+4361050,Isaiah Likely,New York Giants,Active,2026-12-29T05:16Z,,,,,,Likely brought in seven of 11 targets for 96 yards and a touchdown in the Giants' 17-10 loss to the Lions on Monday night.,TE
 4433970,J.J. McCarthy,New York Giants,Questionable,2026-12-29T05:04Z,Hand,Not Specified,Right,2027-01-03,QUESTIONABLE,"Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the loss to Detroit, Connor Hughes of SNY.tv reports.",QB
 5082424,Dominic Zvada,New York Giants,Out,2026-12-29T00:03Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,"Zvada (coach's decision) is inactive for Monday's game against the Lions, Dan Salomone of the Giants' official site reports.",PK
 3929936,Jon Runyan,New York Giants,Out,2026-12-28T23:56Z,Knee,Not Specified,Left,2027-01-03,INACTIVE,inactive,G
@@ -592,13 +597,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4692590,Jalin Hyatt,New York Giants,Active,2026-12-23T02:13Z,,,,,,"Hyatt played 27 snaps (24 on offense, three on special teams) and failed to haul in his lone target during the Giants' 21-13 win over the Browns on Sunday.",WR
 4682648,Malachi Fields,New York Giants,Active,2026-12-22T02:50Z,,,,,,Fields caught one of two targets for five yards during Sunday's 21-13 win versus the Browns.,WR
 13976,Von Miller,New York Giants,Active,2026-12-21T17:38Z,,,,,,,LB
-4361050,Isaiah Likely,New York Giants,Active,2026-12-21T04:23Z,,,,,,Likely caught two of five targets for 20 yards during Sunday's 21-13 win over Cleveland.,TE
-4360516,Tyrone Tracy Jr.,New York Giants,Active,2026-12-21T02:25Z,,,,,,Tracy rushed 12 times for 52 yards and a touchdown and brought in his only target for nine yards in the Giants' 21-13 win over the Browns on Sunday.,RB
-4595348,Malik Nabers,New York Giants,Active,2026-12-20T23:26Z,,,,,,Nabers brought in six of eight targets for 94 yards and a touchdown in the Giants' 21-13 win over the Browns on Sunday.,WR
-4696981,Cam Skattebo,New York Giants,Active,2026-12-20T23:13Z,,,,,,Skattebo rushed 18 times for 117 yards and a touchdown and brought in his only target for five yards in the Giants' 21-13 win over the Browns on Sunday.,RB
 4373809,Jevon Holland,New York Giants,Active,2026-12-20T20:30Z,,,,,,"Holland (shoulder) has returned to Sunday's game against the Browns, Charlotte Carroll of The Athletic reports.",S
 4429148,Theo Johnson,New York Giants,Active,2026-12-20T16:52Z,,,,,,"Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",TE
-4427278,Xavier Gipson,New York Giants,Active,2026-12-19T01:27Z,,,,,,Gipson (knee) does not have an injury designation for Sunday's game against the Browns.,WR
 4569371,Isaiah Williams,New York Jets,Active,2026-12-29T01:48Z,,,,,,Williams reeled in his only target for a 22-yard touchdown during Sunday's 34-0 win over the Patriots.,WR
 4076803,Jordan Meredith,New York Jets,Injured Reserve,2026-12-29T00:20Z,Knee,Not Specified,Not Specified,2027-02-15,IR,Meredith (knee) was placed on injured reserve by the Jets on Monday.,C
 4905597,Anez Cooper,New York Jets,Questionable,2026-12-29T00:16Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Cooper (shoulder) was activated from injured reserve by the Jets on Monday.,G
