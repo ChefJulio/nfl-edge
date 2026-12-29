@@ -532,7 +532,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431526,Dametrious Crownover,New England Patriots,Active,2026-12-28T18:37Z,,,,,,,OT
 4831959,Eli Raridon,New England Patriots,Active,2026-12-28T17:44Z,,,,,,Raridon did not get any targets or touches Sunday in a blowout loss to the Jets.,TE
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-28T17:01Z,Illness,Not Specified,Not Specified,2027-01-03,IR-R,"Coach Mike Vrabel  noted Monday that there's a chance Henderson (illness) could practice this week, Doug Kyed of the Boston Herald reports.",RB
-4431452,Drake Maye,New England Patriots,Out,2026-12-28T17:00Z,Lower Leg,Fracture,Right,2027-01-10,OUT,"Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports.",QB
+4431452,Drake Maye,New England Patriots,Out,2026-12-28T17:00Z,Lower Leg,Fracture,Right,2027-01-10,OUT,"Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.",QB
 4569923,Andy Borregales,New England Patriots,Active,2026-12-28T04:21Z,,,,,,Borregales did not attempt a kick during Sunday's 34-0 loss to the Jets.,PK
 2991662,Mack Hollins,New England Patriots,Active,2026-12-28T01:41Z,,,,,,Hollins did not garner a target during Sunday's 34-0 loss to the Jets.,WR
 4361432,Romeo Doubs,New England Patriots,Active,2026-12-28T01:29Z,,,,,,Doubs caught one of two targets for seven yards during Sunday's 34-0 loss to the Jets.,WR
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361194,Isaiah Stalbird,New Orleans Saints,Active,2026-12-20T16:36Z,,,,,,,LB
 4685260,Kelvin Banks Jr.,New Orleans Saints,Active,2026-12-19T02:12Z,,,,,,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.,OT
 4428350,Quincy Riley,New Orleans Saints,Active,2026-12-18T19:04Z,,,,,,,CB
+4433970,J.J. McCarthy,New York Giants,Doubtful,2026-12-29T16:29Z,Thumb,Fracture,Right,2027-01-03,DOUBTFUL,"McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports.",QB
 3929936,Jon Runyan,New York Giants,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Left,2027-01-03,QUESTIONABLE,questionable,G
 4040655,Darnell Mooney,New York Giants,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,WR
 4242547,Paulson Adebo,New York Giants,Questionable,2026-12-29T12:07Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
@@ -585,7 +586,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4595348,Malik Nabers,New York Giants,Active,2026-12-29T05:22Z,,,,,,Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.,WR
 2969939,Jameis Winston,New York Giants,Active,2026-12-29T05:21Z,,,,,,Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit.,QB
 4361050,Isaiah Likely,New York Giants,Active,2026-12-29T05:16Z,,,,,,Likely brought in seven of 11 targets for 96 yards and a touchdown in the Giants' 17-10 loss to the Lions on Monday night.,TE
-4433970,J.J. McCarthy,New York Giants,Questionable,2026-12-29T05:04Z,Thumb,Not Specified,Right,2027-01-03,QUESTIONABLE,"Giants head coach John Harbaugh said after Monday's 17-10 loss to Detroit that the team is still awaiting more information on McCarthy, who injured the thumb on his throwing hand late in the game, Connor Hughes of SNY.tv reports.",QB
 5082424,Dominic Zvada,New York Giants,Active,2026-12-29T00:03Z,,,,,,"Zvada (coach's decision) is inactive for Monday's game against the Lions, Dan Salomone of the Giants' official site reports.",PK
 4566158,Ben Sauls,New York Giants,Active,2026-12-28T22:37Z,,,,,,"The Giants elevated Sauls from the practice squad to the active roster ahead of Monday night's game against the Lions, Dan Salomone of the Giants' official site reports.",PK
 4426326,Kayvon Thibodeaux,New York Giants,Active,2026-12-26T21:13Z,,,,,,,LB
@@ -629,7 +629,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2971027,Jonathan Jones,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
 4715355,Darius Cooper,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,WR
 4879250,Cole Payton,Philadelphia Eagles,Active,2026-12-28T20:23Z,,,,,,"Eagles head coach Nick Sirianni said Monday that the offense could run special packages designed for Payton despite his role as QB No. 2, Olivia Reiner of The Philadelphia Inquirer reports.",QB
-4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Doubtful,2026-12-28T19:12Z,Knee,Not Specified,Not Specified,2027-01-03,DOUBTFUL,"Trotter sustained a torn ACL in the Eagles' Thursday night loss to the Texans, Tim McManus of ESPN.com reports.",LB
+4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Out,2026-12-28T19:12Z,Knee - ACL,Surgery,Not Specified,2027-02-15,OUT,"Trotter sustained a torn ACL in the Eagles' Thursday night loss to the Texans, Tim McManus of ESPN.com reports.",LB
 4696203,Ajani Cornelius,Philadelphia Eagles,Active,2026-12-28T18:40Z,,,,,,,OT
 4241374,Grant Calcaterra,Philadelphia Eagles,Active,2026-12-28T18:40Z,,,,,,,TE
 4685759,Jalen Carter,Philadelphia Eagles,Active,2026-12-25T18:27Z,,,,,,Carter finished Thursday's 17-13 loss to Houston with five tackles (four solo).,DT
@@ -725,7 +725,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-12-22T00:25Z,Knee - MCL,Sprain,Not Specified,2027-01-03,IR,"Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports.",RB
 3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-19T20:47Z,,,,,,Reed (toe) is active for Saturday's game against Philadelphia.,DT
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
-4870998,Josiah Trotter,Tampa Bay Buccaneers,Out,2026-12-29T01:21Z,Knee - ACL,Not Specified,Left,2027-02-15,OUT,"Trotter was diagnosed with a torn ACL in his left knee, which he sustained during the Buccaneers' 26-9 win over the Falcons on Sunday, Adam Schefter of ESPN reports.",LB
+4870998,Josiah Trotter,Tampa Bay Buccaneers,Out,2026-12-29T01:21Z,Knee - ACL,Surgery,Left,2027-02-15,OUT,"Trotter was diagnosed with a torn ACL in his left knee, which he sustained during the Buccaneers' 26-9 win over the Falcons on Sunday, Adam Schefter of ESPN reports.",LB
 4837252,Jack Pyburn,Tampa Bay Buccaneers,Active,2026-12-28T18:45Z,,,,,,,LB
 3120590,Easton Stick,Tampa Bay Buccaneers,Active,2026-12-28T18:45Z,,,,,,,QB
 4427140,Trevor Keegan,Tampa Bay Buccaneers,Active,2026-12-28T18:45Z,,,,,,,G
