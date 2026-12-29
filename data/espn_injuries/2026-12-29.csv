@@ -249,8 +249,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428503,JL Skinner,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,S
 4066109,Eyioma Uwazurike,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,DE
 4037559,Devon Key,Denver Broncos,Active,2026-12-17T22:16Z,,,,,,,S
+4036335,Cedrick Wilson Jr.,Detroit Lions,Active,2026-12-29T23:15Z,,,,,,"Wilson reverted to the Lions' practice squad Tuesday, per the NFL's official transaction log.",WR
+5081450,Blake Miller,Detroit Lions,Questionable,2026-12-29T23:12Z,Knee,Not Specified,Left,2027-01-03,QUESTIONABLE,"Coach Dan Campbell said Tuesday that Miller (knee) has an ""outside shot"" at returning for Sunday's game against the Bears, Justin Rogers of Detroit Football Network reports.",OT
 16076,Chris Hubbard,Detroit Lions,Out,2026-12-29T20:20Z,Knee - MCL,Sprain,Not Specified,2027-02-15,OUT,"Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports.",G
-5081450,Blake Miller,Detroit Lions,Questionable,2026-12-29T20:11Z,Knee,Not Specified,Left,2027-01-03,QUESTIONABLE,questionable,OT
 4383429,Jacob Saylors,Detroit Lions,Active,2026-12-29T18:33Z,,,,,,Saylors rushed one time for three yards in Monday night's 17-10 win over the Giants.,RB
 4689936,Jake Bates,Detroit Lions,Active,2026-12-29T18:19Z,,,,,,Bates went 1-for-2 on field-goal attempts and made both PATs in Monday night's 17-10 win over the Giants.,PK
 4912274,Sione Vaki,Detroit Lions,Active,2026-12-29T18:14Z,,,,,,Vaki rushed three times for 10 yards and caught three of four targets for 17 yards in Monday night's 17-10 win over the Giants.,RB
@@ -269,11 +270,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361861,Tyler Lacy,Detroit Lions,Questionable,2026-12-29T00:06Z,Finger,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Lacy (shoulder) is active for Monday's game against the Giants.,DT
 4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-28T23:58Z,Ankle,Sprain,Not Specified,2027-01-03,QUESTIONABLE,Pacheco (ankle) is inactive for Monday's game against the Giants.,RB
 5144894,Trevor Nowaske,Detroit Lions,Active,2026-12-28T23:52Z,,,,,,,LB
-4036335,Cedrick Wilson Jr.,Detroit Lions,Active,2026-12-28T21:41Z,,,,,,The Lions elevated Wilson from the practice squad for Monday's game against the Giants.,WR
-3915802,Lucky Jackson,Detroit Lions,Active,2026-12-28T21:32Z,,,,,,The Lions elevated Jackson from the practice squad to the active roster Monday.,WR
 4373825,Penei Sewell,Detroit Lions,Injured Reserve,2026-12-27T15:09Z,Knee - MCL,Sprain,Right,2027-01-16,IR,"Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report.",OT
 5209589,Giovanni Manu,Detroit Lions,Out,2026-12-27T01:47Z,Knee,Surgery,Not Specified,2027-01-03,NFI-R,Manu (knee) has been ruled out for Monday's game against the Giants.,OT
 4569323,Thomas Harper,Detroit Lions,Injured Reserve,2026-12-27T01:38Z,Ankle,Not Specified,Not Specified,2027-01-03,IR-R,Harper (ankle) has been ruled out for Monday's game against the Giants.,S
+4361788,Cade Mays,Detroit Lions,Injured Reserve,2026-12-24T00:50Z,Ankle,Sprain,Not Specified,2027-01-16,IR,"Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports.",C
 4427356,Kamal Hadden,Green Bay Packers,Questionable,2026-12-29T12:07Z,Hamstring,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,questionable,CB
 5076652,Brandon Cisse,Green Bay Packers,Questionable,2026-12-29T12:07Z,Ankle,Sprain,Left,2027-01-04,QUESTIONABLE,questionable,CB
 4430191,Skyy Moore,Green Bay Packers,Active,2026-12-29T02:11Z,,,,,,Moore caught his only target for 10 yards and recorded 38 kickoff-return yards during Friday's 21-19 loss to the Bears.,WR
@@ -774,6 +774,14 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685555,Nicholas Singleton,Tennessee Titans,Active,2026-12-23T01:34Z,,,,,,Singleton didn't touch the ball in Sunday's 20-14 win over the Colts.,RB
 4361516,Daniel Bellinger,Tennessee Titans,Active,2026-12-22T02:42Z,,,,,,Bellinger caught one of two targets for nine yards during Sunday's 20-14 win versus the Colts.,TE
 4426698,Tatum Bethune,Tennessee Titans,Active,2026-12-21T17:45Z,,,,,,,LB
+4239694,Amik Robertson,Washington Commanders,Questionable,2026-12-29T23:29Z,Ankle,,,2027-01-02,QUESTIONABLE,questionable,CB
+3929956,Tim Settle,Washington Commanders,Questionable,2026-12-29T23:28Z,Knee,,,2027-01-02,QUESTIONABLE,questionable,DT
+2576736,Lucas Patrick,Washington Commanders,Questionable,2026-12-29T23:28Z,Elbow,,,2027-01-02,QUESTIONABLE,questionable,G
+4429185,Austin Keys,Washington Commanders,Questionable,2026-12-29T23:27Z,Neck,,,2027-01-02,QUESTIONABLE,questionable,LB
+4242205,K'Lavon Chaisson,Washington Commanders,Questionable,2026-12-29T23:27Z,Knee,,,2027-01-02,QUESTIONABLE,questionable,LB
+4685030,Brandon Coleman,Washington Commanders,Questionable,2026-12-29T23:27Z,Knee,,,2027-01-02,QUESTIONABLE,questionable,G
+4262199,Sam Cosmi,Washington Commanders,Questionable,2026-12-29T23:27Z,Knee,,,2027-01-02,QUESTIONABLE,questionable,G
+2976212,Stefon Diggs,Washington Commanders,Questionable,2026-12-29T23:18Z,Illness,,,2027-01-02,QUESTIONABLE,Diggs (illness) was listed as a non-participant on Tuesday's injury report.,WR
 2980080,Deatrich Wise Jr.,Washington Commanders,Injured Reserve,2026-12-29T18:50Z,Shoulder,Not Specified,Right,2027-02-15,IR,The Commanders placed Wise (shoulder) on injured reserve Tuesday.,DE
 4567156,Treylon Burks,Washington Commanders,Questionable,2026-12-29T17:04Z,Quadriceps,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,"Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports.",WR
 4360378,Quan Martin,Washington Commanders,Questionable,2026-12-29T17:03Z,Groin,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,S
@@ -789,13 +797,5 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4697815,Rachaad White,Washington Commanders,Active,2026-12-27T23:05Z,,,,,,White caught one of two targets for 22 yards and returned three kickoffs for 85 yards in the Commanders' 17-10 win over the Vikings on Saturday.,RB
 3068267,Austin Ekeler,Washington Commanders,Active,2026-12-27T22:38Z,,,,,,Ekeler rushed six times for nine yards and caught one of his three targets for 16 yards in the Commanders' 17-10 win over the Vikings on Saturday.,RB
 4243371,Riley Patterson,Washington Commanders,Active,2026-12-27T18:53Z,,,,,,Patterson went 1-of-2 on field goal attempts and made both of his extra point tries in the Commanders' 17-10 win over Minnesota on Saturday.,PK
-2976212,Stefon Diggs,Washington Commanders,Active,2026-12-27T05:25Z,,,,,,Diggs brought in his only target for seven yards in the Commanders' 17-10 win over the Vikings on Saturday.,WR
 5081432,Antonio Williams,Washington Commanders,Active,2026-12-27T04:53Z,,,,,,Williams brought in five of six targets for 103 yards and a touchdown in the Commanders' 17-10 win over the Vikings on Saturday.,WR
 4426348,Jayden Daniels,Washington Commanders,Active,2026-12-27T04:43Z,,,,,,Daniels completed 13 of 19 passes for 218 yards with one touchdown and no interceptions and rushed four times for seven yards in the Commanders' 17-10 win over the Vikings on Saturday.,QB
-4575131,Jacory Croskey-Merritt,Washington Commanders,Active,2026-12-27T04:28Z,,,,,,Croskey-Merritt rushed 23 times for 128 yards and a touchdown and brought in his only target for a 14-yard gain in the Commanders' 17-10 win over the Vikings on Saturday.,RB
-4363097,Percy Butler,Washington Commanders,Questionable,2026-12-27T03:33Z,Hamstring,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Butler (hamstring) is questionable to return to Saturday's game against Minnesota.,S
-3127273,Frankie Luvu,Washington Commanders,Active,2026-12-27T00:01Z,,,,,,Luvu (ankle) is active for Saturday's game versus the Vikings.,LB
-4239694,Amik Robertson,Washington Commanders,Active,2026-12-24T22:03Z,,,,,,,CB
-4568617,Jordan Magee,Washington Commanders,Active,2026-12-24T22:02Z,,,,,,,LB
-4262199,Sam Cosmi,Washington Commanders,Active,2026-12-24T22:02Z,,,,,,,G
-4242205,K'Lavon Chaisson,Washington Commanders,Active,2026-12-24T22:02Z,,,,,,,LB
