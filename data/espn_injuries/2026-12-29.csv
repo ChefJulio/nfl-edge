@@ -299,8 +299,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683308,Tanner Arkin,Green Bay Packers,Active,2026-12-21T17:16Z,,,,,,,TE
 4373423,Karl Brooks,Green Bay Packers,Injured Reserve,2026-12-20T00:50Z,Knee,Not Specified,Not Specified,2027-01-16,IR,The Packers placed Brooks (knee) on injured reserve Saturday.,DT
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-19T01:32Z,,,,,,Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.,DE
+4361366,Tommy Togiai,Houston Texans,Out,2026-12-29T17:33Z,Hip,Not Specified,Not Specified,2027-01-10,OUT,out,DT
 4426350,Henry To'oTo'o,Houston Texans,Questionable,2026-12-29T12:07Z,Hand,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,questionable,LB
-4361366,Tommy Togiai,Houston Texans,Questionable,2026-12-29T12:07Z,Hip,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,questionable,DT
 4695705,Marlin Klein,Houston Texans,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2027-01-04,QUESTIONABLE,questionable,TE
 4242227,Ed Ingram,Houston Texans,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,questionable,G
 4366031,Tank Dell,Houston Texans,Questionable,2026-12-29T12:07Z,Abdomen,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,questionable,WR
@@ -599,7 +599,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 13976,Von Miller,New York Giants,Active,2026-12-21T17:38Z,,,,,,,LB
 4373809,Jevon Holland,New York Giants,Active,2026-12-20T20:30Z,,,,,,"Holland (shoulder) has returned to Sunday's game against the Browns, Charlotte Carroll of The Athletic reports.",S
 4429148,Theo Johnson,New York Giants,Active,2026-12-20T16:52Z,,,,,,"Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",TE
-4243375,Dylan Parham,New York Jets,Doubtful,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,DOUBTFUL,doubtful,G
+4243375,Dylan Parham,New York Jets,Doubtful,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,doubtful,G
 4569371,Isaiah Williams,New York Jets,Active,2026-12-29T01:48Z,,,,,,Williams reeled in his only target for a 22-yard touchdown during Sunday's 34-0 win over the Patriots.,WR
 4076803,Jordan Meredith,New York Jets,Injured Reserve,2026-12-29T00:20Z,Knee,Not Specified,Not Specified,2027-02-15,IR,Meredith (knee) was placed on injured reserve by the Jets on Monday.,C
 4905597,Anez Cooper,New York Jets,Questionable,2026-12-29T00:16Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Cooper (shoulder) was activated from injured reserve by the Jets on Monday.,G
@@ -629,7 +629,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2971027,Jonathan Jones,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
 4715355,Darius Cooper,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,WR
 4879250,Cole Payton,Philadelphia Eagles,Active,2026-12-28T20:23Z,,,,,,"Eagles head coach Nick Sirianni said Monday that the offense could run special packages designed for Payton despite his role as QB No. 2, Olivia Reiner of The Philadelphia Inquirer reports.",QB
-4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Out,2026-12-28T19:12Z,Knee - ACL,Surgery,Not Specified,2027-02-15,OUT,"Trotter sustained a torn ACL in the Eagles' Thursday night loss to the Texans, Tim McManus of ESPN.com reports.",LB
+4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Out,2026-12-28T19:12Z,Knee - ACL,Surgery,Not Specified,2027-02-15,OUT,"Trotter (knee) sustained a torn ACL in Thursday's 17-13 loss to the Texans and will miss the remainder of the season, Mike Garafolo of NFL Network reports.",LB
 4696203,Ajani Cornelius,Philadelphia Eagles,Active,2026-12-28T18:40Z,,,,,,,OT
 4241374,Grant Calcaterra,Philadelphia Eagles,Active,2026-12-28T18:40Z,,,,,,,TE
 4685759,Jalen Carter,Philadelphia Eagles,Active,2026-12-25T18:27Z,,,,,,Carter finished Thursday's 17-13 loss to Houston with five tackles (four solo).,DT
@@ -725,7 +725,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-12-22T00:25Z,Knee - MCL,Sprain,Not Specified,2027-01-03,IR,"Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports.",RB
 3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-19T20:47Z,,,,,,Reed (toe) is active for Saturday's game against Philadelphia.,DT
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
-4870998,Josiah Trotter,Tampa Bay Buccaneers,Out,2026-12-29T01:21Z,Knee - ACL,Surgery,Left,2027-02-15,OUT,"Trotter was diagnosed with a torn ACL in his left knee, which he sustained during the Buccaneers' 26-9 win over the Falcons on Sunday, Adam Schefter of ESPN reports.",LB
+4870998,Josiah Trotter,Tampa Bay Buccaneers,Out,2026-12-29T01:21Z,Knee - ACL,Surgery,Left,2027-02-15,OUT,"Trotter was diagnosed with a torn ACL in his left knee after he was forced out of Sunday's 26-9 win over the Falcons, Adam Schefter of ESPN reports.",LB
 4837252,Jack Pyburn,Tampa Bay Buccaneers,Active,2026-12-28T18:45Z,,,,,,,LB
 3120590,Easton Stick,Tampa Bay Buccaneers,Active,2026-12-28T18:45Z,,,,,,,QB
 4427140,Trevor Keegan,Tampa Bay Buccaneers,Active,2026-12-28T18:45Z,,,,,,,G
