@@ -149,6 +149,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242402,Elijah Hicks,Chicago Bears,Injured Reserve,2026-12-24T21:35Z,Toe,Not Specified,Not Specified,2027-01-23,IR,The Bears placed Hicks (toe) on injured reserve Thursday.,S
 4239094,Coby Bryant,Chicago Bears,Injured Reserve,2026-12-24T21:33Z,Knee,Surgery,Left,2027-01-03,IR-R,Bryant (knee) has been ruled out for Friday's game against the Packers.,S
 3916577,Cam Lewis,Chicago Bears,Active,2026-12-23T21:39Z,,,,,,Lewis (ankle) was listed as a full participant in Wednesday's practice.,CB
+4431519,Barrett Carter,Cincinnati Bengals,Active,2026-12-29T05:55Z,,,,,,Carter recorded seven tackles (three solo) Saturday in the Bengals' 41-23 victory over Indianapolis.,LB
+4567098,Jordan Battle,Cincinnati Bengals,Active,2026-12-29T05:48Z,,,,,,"Battle registered two tackles and four defensed passes, including two interceptions, in Saturday's 41-23 victory over the Colts.",S
 4247726,Bryan Cook,Cincinnati Bengals,Active,2026-12-29T04:56Z,,,,,,"Cook posted 10 tackles (nine solo), returned an interception for 18 yards and forced a fumble in Saturday's 47-23 win over Indianapolis.",S
 5085189,Jack Endries,Cincinnati Bengals,Active,2026-12-29T03:00Z,,,,,,Endries caught both of his targets for 12 yards during Saturday's 41-23 victory over the Colts.,TE
 3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-29T02:52Z,,,,,,Sample caught both of his targets for 20 yards during Saturday's 41-23 win over Indianapolis.,TE
@@ -172,8 +174,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360234,Evan McPherson,Cincinnati Bengals,Active,2026-12-27T18:22Z,,,,,,McPherson made both of his field-goal attempts and five PATs in the Bengals' 41-23 win over the Colts on Saturday.,PK
 3116164,Mike Gesicki,Cincinnati Bengals,Active,2026-12-27T06:49Z,,,,,,Gesicki caught one of three targets for an 11-yard touchdown in Saturday's 41-23 win over the Colts.,TE
 4239993,Tee Higgins,Cincinnati Bengals,Active,2026-12-27T06:46Z,,,,,,Higgins caught one of two targets for a three-yard touchdown in Saturday's 41-23 win over the Colts.,WR
-4362628,Ja'Marr Chase,Cincinnati Bengals,Active,2026-12-27T06:35Z,,,,,,Chase caught all five of his targets for 30 yards and a touchdown in Saturday's 41-23 win over the Colts.,WR
-3915511,Joe Burrow,Cincinnati Bengals,Active,2026-12-27T06:31Z,,,,,,Burrow completed 17 of 23 passes for 117 yards and four touchdowns in Saturday's 41-23 win over the Colts. He added eight yards on his only carry.,QB
 4600415,Mike Hall Jr.,Cleveland Browns,Out,2026-12-28T19:35Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Browns' head coach said Monday that Hall (concussion) is expected to return to practice in preparation for Week 17, NFL reporter Andrew Siciliano reports.",DT
 4601080,Raheim Sanders,Cleveland Browns,Active,2026-12-28T18:48Z,,,,,,"Sanders logged one carry for three yards, caught his lone target for one yard and returned one kickoff for 16 yards during the Browns' 23-20 overtime loss to the Ravens on Sunday.",RB
 4379397,Tyson Campbell,Cleveland Browns,Out,2026-12-28T18:27Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,out,CB
@@ -249,6 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428503,JL Skinner,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,S
 4066109,Eyioma Uwazurike,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,DE
 4037559,Devon Key,Denver Broncos,Active,2026-12-17T22:16Z,,,,,,,S
+16076,Chris Hubbard,Detroit Lions,Questionable,2026-12-29T05:41Z,Knee,,,2027-01-03,QUESTIONABLE,"Hubbard (knee) will get an MRI on Tuesday, Richard Silva of The Detroit News reports.",G
 4430027,Sam LaPorta,Detroit Lions,Active,2026-12-29T05:35Z,,,,,,LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday night.,TE
 4692025,Brian Branch,Detroit Lions,Questionable,2026-12-29T05:30Z,Concussion,,,2027-01-03,QUESTIONABLE,"Branch is in concussion protocol, and doctors are ""running studies"" on his torso and back injuries, Jeremy Reisman of PrideOfDetroit.com reports.",S
 5123663,Isaac TeSlaa,Detroit Lions,Out,2026-12-29T05:22Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,"TeSlaa was a healthy scratch for Monday's win over the Giants because he broke a team rule, Jeremy Reisman of PrideOfDetroit.com reports.",WR
@@ -256,7 +257,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4426388,Jameson Williams,Detroit Lions,Active,2026-12-29T05:08Z,,,,,,Williams brought in all six targets for 94 yards and rushed once for six yards in the Lions' 17-10 win over the Giants on Monday night.,WR
 4374302,Amon-Ra St. Brown,Detroit Lions,Active,2026-12-29T05:03Z,,,,,,St. Brown brought in five of nine targets for 104 yards in the Lions' 17-10 win over the Giants on Monday night.,WR
 4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2026-12-29T04:55Z,Hip,Bruise,Not Specified,2027-01-03,QUESTIONABLE,Gibbs rushed 25 times for 94 yards and a touchdown and brought in four of six targets for 10 yards and another score in the Lions' 17-10 win over the Giants on Monday night. He also lost a fumble.,RB
-16076,Chris Hubbard,Detroit Lions,Questionable,2026-12-29T02:33Z,Knee,,,2026-12-28,QUESTIONABLE,Hubbard (knee) is questionable to return to Monday night's contest against the Giants.,G
 4361861,Tyler Lacy,Detroit Lions,Questionable,2026-12-29T02:01Z,Finger,,,2026-12-28,QUESTIONABLE,Lacy (finger) is questionable to return to Monday night's contest against the Giants.,DT
 4035270,Devin Cochran,Detroit Lions,Out,2026-12-29T00:12Z,Knee - Meniscus,Surgery,Not Specified,2027-01-03,INACTIVE,Cochran (knee) is inactive for Monday's game against the Giants.,OT
 4372459,Christian Izien,Detroit Lions,Active,2026-12-29T00:10Z,,,,,,Izien (quadriceps) is active for Monday's game against the Giants.,S
