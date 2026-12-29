@@ -1,4 +1,5 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
+4427401,Jared Harrison-Hunte,Arizona Cardinals,Injured Reserve,2026-12-29T22:16Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,ir,DE
 5099542,Wydett Williams Jr.,Arizona Cardinals,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
 4709695,Karson Sharar,Arizona Cardinals,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
 4428512,Kedon Slovis,Arizona Cardinals,Questionable,2026-12-29T12:07Z,Abdomen,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,QB
@@ -15,7 +16,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361307,Trey McBride,Arizona Cardinals,Active,2026-12-27T23:10Z,,,,,,McBride caught two of nine targets for 22 yards in Sunday's 41-16 loss to the Saints.,TE
 4870808,Jeremiyah Love,Arizona Cardinals,Active,2026-12-27T23:06Z,,,,,,Love carried the ball 13 times for 66 yards and caught all three of his targets for 42 yards in Sunday's 41-16 loss to the Saints.,RB
 3693166,Josh Sweat,Arizona Cardinals,Questionable,2026-12-27T21:08Z,Foot,Not Specified,Left,2027-01-03,QUESTIONABLE,Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints.,LB
-4427401,Jared Harrison-Hunte,Arizona Cardinals,Questionable,2026-12-27T20:04Z,Hamstring,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Harrison-Hunte (hamstring) has been ruled out for the remainder of Sunday's game against the Saints.,DE
 3918331,Andrew Wingard,Arizona Cardinals,Active,2026-12-27T17:08Z,,,,,,Wingard (elbow) is active for Sunday's game against the Saints.,S
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-27T17:06Z,,,,,,Williams (knee) is active for Sunday's game against the Saints.,WR
 11394,Josh Johnson,Arizona Cardinals,Active,2026-12-27T16:47Z,,,,,,Johnson is active as the backup quarterback behind starter Carson Beck in Sunday's game against the Saints.,QB
@@ -374,6 +374,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429168,Antonio Johnson,Jacksonville Jaguars,Active,2026-12-26T00:12Z,,,,,,,S
 2576336,Ameer Abdullah,Jacksonville Jaguars,Active,2026-12-23T01:57Z,,,,,,Abdullah played eight snaps on special teams but did not show up in the box score otherwise during the Jaguars' 16-10 win over the Texans on Sunday.,RB
 4035791,Cole Van Lanen,Jacksonville Jaguars,Injured Reserve,2026-12-22T21:17Z,Ankle,Surgery,Right,2027-01-23,IR,The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday.,OT
+4040432,L'Jarius Sneed,Kansas City Chiefs,Questionable,2026-12-29T21:57Z,Knee,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,CB
 4612387,Felix Anudike-Uzomah,Kansas City Chiefs,Questionable,2026-12-29T18:00Z,Elbow,Dislocated,Left,2027-01-02,QUESTIONABLE,questionable,DE
 4683062,Xavier Worthy,Kansas City Chiefs,Questionable,2026-12-29T17:59Z,Shoulder,Not Specified,Left,2027-01-02,QUESTIONABLE,"Chiefs head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports.",WR
 4591008,Omarr Norman-Lott,Kansas City Chiefs,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,DT
@@ -393,7 +394,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567747,Garrett Nussmeier,Kansas City Chiefs,Active,2026-12-27T20:15Z,,,,,,Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.,QB
 3055899,Harrison Butker,Kansas City Chiefs,Active,2026-12-27T20:14Z,,,,,,Butker (coach's decision) is inactive for Sunday's game against the 49ers.,PK
 4241385,Creed Humphrey,Kansas City Chiefs,Active,2026-12-27T20:08Z,,,,,,,C
-4040432,L'Jarius Sneed,Kansas City Chiefs,Active,2026-12-25T22:07Z,,,,,,,CB
 4431561,Bryson Eason,Kansas City Chiefs,Active,2026-12-24T01:12Z,,,,,,Eason (illness) was a full participant in Kansas City's practice Wednesday.,DT
 4043041,Jaylon Moore,Kansas City Chiefs,Active,2026-12-24T01:05Z,,,,,,Moore (ankle) was a full participant at the Chiefs' practice Wednesday.,OT
 4602389,Jeffrey Bassa,Kansas City Chiefs,Active,2026-12-22T00:19Z,,,,,,Bassa (ankle) is active for Monday's game against the Patriots on Monday.,LB
@@ -624,12 +624,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3117255,Harrison Phillips,New York Jets,Active,2026-12-24T21:47Z,,,,,,,DT
 4695404,Isaiah Davis,New York Jets,Active,2026-12-23T01:37Z,,,,,,Davis played 18 snaps on special teams and recorded three solo tackles during the Jets' 35-14 win over the Cardinals on Sunday.,RB
 4045299,Marcelino McCrary-Ball,New York Jets,Active,2026-12-20T19:50Z,,,,,,McCrary-Ball (ankle) is active for Sunday's game against the Cardinals.,LB
+4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Injured Reserve,2026-12-29T22:08Z,Knee - ACL,Surgery,Not Specified,2027-02-15,IR,ir,LB
 4245185,Riq Woolen,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Quadriceps,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
 4431545,Will Shipley,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Oblique,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,RB
 2971027,Jonathan Jones,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
 4715355,Darius Cooper,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,WR
 4879250,Cole Payton,Philadelphia Eagles,Active,2026-12-28T20:23Z,,,,,,"Eagles head coach Nick Sirianni said Monday that the offense could run special packages for Payton over the final two games of the season, Olivia Reiner of The Philadelphia Inquirer reports.",QB
-4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Out,2026-12-28T19:12Z,Knee - ACL,Surgery,Not Specified,2027-02-15,OUT,"Trotter (knee) sustained a torn ACL in Thursday's 17-13 loss to the Texans and will miss the remainder of the season, Mike Garafolo of NFL Network reports.",LB
 4696203,Ajani Cornelius,Philadelphia Eagles,Active,2026-12-28T18:40Z,,,,,,,OT
 4241374,Grant Calcaterra,Philadelphia Eagles,Active,2026-12-28T18:40Z,,,,,,,TE
 4685759,Jalen Carter,Philadelphia Eagles,Active,2026-12-25T18:27Z,,,,,,Carter finished Thursday's 17-13 loss to Houston with five tackles (four solo).,DT
@@ -749,8 +749,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3134362,Vita Vea,Tampa Bay Buccaneers,Injured Reserve,2026-12-23T16:54Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"Head coach Todd Bowles said that Vea was placed on injured reserve Wednesday due to a knee injury, Brianna Dix of the Buccaneers' official site reports.",DT
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-23T02:29Z,,,,,,"Johnson carried the ball one time for seven yards, hauled in both of his targets for 16 yards and returned one punt for no gain. He also lost a fumble during Tampa Bay's loss to the Saints on Sunday.",WR
 4890373,Bauer Sharp,Tampa Bay Buccaneers,Active,2026-12-23T02:27Z,,,,,,Sharp caught his only target for four yards during Sunday's 32-20 loss versus New Orleans. He also recorded one solo tackle in kickoff coverage.,TE
+4369835,Alontae Taylor,Tennessee Titans,Injured Reserve,2026-12-29T21:54Z,Concussion,Concussion,Not Specified,2027-02-15,IR,The Titans placed Taylor (concussion) on injured reserve Tuesday.,CB
 4360978,David Martin-Robinson,Tennessee Titans,Injured Reserve,2026-12-29T21:15Z,Undisclosed,Not Specified,Not Specified,2027-02-15,IR,ir,TE
-4369835,Alontae Taylor,Tennessee Titans,Injured Reserve,2026-12-29T21:14Z,Concussion,Concussion,Not Specified,2027-02-15,IR,ir,CB
 4871023,Carnell Tate,Tennessee Titans,Questionable,2026-12-29T12:07Z,Ankle,Sprain,Not Specified,2027-01-03,QUESTIONABLE,questionable,WR
 4367828,Truman Jones,Tennessee Titans,Questionable,2026-12-29T12:07Z,Hamstring,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,DE
 3120464,John Franklin-Myers,Tennessee Titans,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,questionable,DE
