@@ -424,6 +424,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4612077,Bryce Cabeldue,Las Vegas Raiders,Active,2026-12-24T01:28Z,,,,,,Cabeldue (undisclosed) was not listed on the Raiders' injury report Wednesday.,G
 4431623,Trey Zuhn III,Las Vegas Raiders,Active,2026-12-24T01:08Z,,,,,,Zuhn (illness) was not listed on the Raiders' official injury report Wednesday.,C
 4260394,Aidan O'Connell,Las Vegas Raiders,Active,2026-12-23T20:04Z,,,,,,"O'Connell and the Raiders agreed Wednesday on a three-year, $20 million extension, Ian Rapoport and Mike Garafolo of NFL Network report.",QB
+4374269,Teair Tart,Los Angeles Chargers,Injured Reserve,2026-12-29T21:09Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,ir,DT
 4429018,RJ Mickens,Los Angeles Chargers,Questionable,2026-12-29T12:07Z,Shin,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,S
 4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-29T12:07Z,Back,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,WR
 4241597,Daiyan Henley,Los Angeles Chargers,Questionable,2026-12-29T12:07Z,Knee,Soreness,Not Specified,2027-01-02,QUESTIONABLE,questionable,LB
@@ -440,7 +441,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4612826,Ladd McConkey,Los Angeles Chargers,Active,2026-12-27T23:09Z,,,,,,McConkey caught five of six targets for 52 yards in Sunday's 22-20 win over the Dolphins.,WR
 4038941,Justin Herbert,Los Angeles Chargers,Active,2026-12-27T23:07Z,,,,,,Herbert completed 21 of 31 passes for 213 yards and one touchdown in Sunday's 22-20 win over the Dolphins. He also rushed three times for 14 yards and a touchdown.,QB
 4685382,Omarion Hampton,Los Angeles Chargers,Active,2026-12-27T22:43Z,,,,,,Hampton rushed 23 times for 73 yards while catching both of his targets for 15 yards in Sunday's 22-20 win over the Dolphins.,RB
-4374269,Teair Tart,Los Angeles Chargers,Questionable,2026-12-27T20:38Z,Hamstring,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Tart (hamstring) is questionable to return to Sunday's game against the Dolphins.,DT
 4430968,Kimani Vidal,Los Angeles Chargers,Active,2026-12-27T16:41Z,,,,,,Vidal (knee) is active for Sunday's Week 16 matchup against the Dolphins.,RB
 5084965,Isaiah World,Los Angeles Chargers,Out,2026-12-26T04:49Z,Knee - ACL,Surgery,Left,2027-01-02,NFI-R,World (knee) has been ruled out for Sunday's matchup against Miami.,OT
 3843769,Donte Jackson,Los Angeles Chargers,Active,2026-12-24T00:45Z,,,,,,Jackson (hamstring) wasn't listed on the Chargers' injury report Wednesday.,CB
@@ -749,6 +749,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3134362,Vita Vea,Tampa Bay Buccaneers,Injured Reserve,2026-12-23T16:54Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"Head coach Todd Bowles said that Vea was placed on injured reserve Wednesday due to a knee injury, Brianna Dix of the Buccaneers' official site reports.",DT
 4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-23T02:29Z,,,,,,"Johnson carried the ball one time for seven yards, hauled in both of his targets for 16 yards and returned one punt for no gain. He also lost a fumble during Tampa Bay's loss to the Saints on Sunday.",WR
 4890373,Bauer Sharp,Tampa Bay Buccaneers,Active,2026-12-23T02:27Z,,,,,,Sharp caught his only target for four yards during Sunday's 32-20 loss versus New Orleans. He also recorded one solo tackle in kickoff coverage.,TE
+4360978,David Martin-Robinson,Tennessee Titans,Injured Reserve,2026-12-29T21:15Z,Undisclosed,Not Specified,Not Specified,2027-02-15,IR,ir,TE
+4369835,Alontae Taylor,Tennessee Titans,Injured Reserve,2026-12-29T21:14Z,Concussion,Concussion,Not Specified,2027-02-15,IR,ir,CB
 4871023,Carnell Tate,Tennessee Titans,Questionable,2026-12-29T12:07Z,Ankle,Sprain,Not Specified,2027-01-03,QUESTIONABLE,questionable,WR
 4367828,Truman Jones,Tennessee Titans,Questionable,2026-12-29T12:07Z,Hamstring,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,DE
 3120464,John Franklin-Myers,Tennessee Titans,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,questionable,DE
@@ -764,7 +766,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4688380,Cam Ward,Tennessee Titans,Active,2026-12-28T02:51Z,,,,,,Ward completed 20 of 35 passes for 225 yards with no touchdowns and one interception and added three carries for 15 yards in the Titans' 16-10 loss to the Raiders on Sunday. He also committed two fumbles but recovered both.,QB
 3916148,Tony Pollard,Tennessee Titans,Active,2026-12-28T02:35Z,,,,,,Pollard rushed 19 times for 51 yards and a touchdown and brought in all five targets for 44 yards in the Titans' 16-10 loss to the Raiders on Sunday.,RB
 4429607,Cor'Dale Flott,Tennessee Titans,Questionable,2026-12-27T22:45Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Flott (concussion) has been ruled out for the remainder of Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports.",CB
-4369835,Alontae Taylor,Tennessee Titans,Questionable,2026-12-27T20:35Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,Taylor (concussion) has been ruled out ahead of Sunday's game against the Raiders.,CB
 4431613,James Williams Sr.,Tennessee Titans,Injured Reserve,2026-12-27T01:33Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR-R,"Williams (hamstring) has been downgraded from questionable to out for Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports.",LB
 3915398,Tommy Townsend,Tennessee Titans,Injured Reserve,2026-12-27T01:31Z,Achilles,Not Specified,Right,2027-01-03,IR-R,"Townsend (knee/Achilles) has been ruled out for Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports.",P
 4876319,Jackson Slater,Tennessee Titans,Injured Reserve,2026-12-24T00:49Z,Foot,Not Specified,Not Specified,2027-02-15,IR,"Slater (foot) will not be activated from injured reserve this season, Jim Wyatt of the Titans' official site reports.",G
@@ -773,7 +774,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361516,Daniel Bellinger,Tennessee Titans,Active,2026-12-22T02:42Z,,,,,,Bellinger caught one of two targets for nine yards during Sunday's 20-14 win versus the Colts.,TE
 4426698,Tatum Bethune,Tennessee Titans,Active,2026-12-21T17:45Z,,,,,,,LB
 4431437,JC Latham,Tennessee Titans,Active,2026-12-20T17:34Z,,,,,,Latham (shoulder) is active for Sunday's game against the Colts.,OT
-4429100,Peter Skoronski,Tennessee Titans,Active,2026-12-20T17:32Z,,,,,,Skoronski (hamstring) is active for Sunday's game against the Colts.,G
 2980080,Deatrich Wise Jr.,Washington Commanders,Injured Reserve,2026-12-29T18:50Z,Shoulder,Not Specified,Right,2027-02-15,IR,The Commanders placed Wise (shoulder) on injured reserve Tuesday.,DE
 4567156,Treylon Burks,Washington Commanders,Questionable,2026-12-29T17:04Z,Quadriceps,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,"Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports.",WR
 4360378,Quan Martin,Washington Commanders,Questionable,2026-12-29T17:03Z,Groin,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,S
