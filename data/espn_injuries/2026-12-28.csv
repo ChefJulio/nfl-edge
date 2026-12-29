@@ -114,7 +114,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685472,Tetairoa McMillan,Carolina Panthers,Active,2026-12-27T21:47Z,,,,,,McMillan caught 10 of 15 targets for 117 yards in Sunday's 16-6 win over the Steelers.,WR
 4241416,Chuba Hubbard,Carolina Panthers,Active,2026-12-27T21:42Z,,,,,,Hubbard carried the ball 27 times for 124 yards and a touchdown and caught two of four targets for 13 yards in Sunday's 16-6 win over the Steelers. He also lost two fumbles.,RB
 4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-26T22:47Z,Quadriceps,Strain,Not Specified,2027-01-03,IR-R,"Horn (quadriceps) has been ruled out for Sunday's matchup versus Pittsburgh, Darin Gantt of the team's official site reports.",CB
-4212909,David Moore,Carolina Panthers,Active,2026-12-26T22:32Z,,,,,,"The Panthers elevated Moore from their practice squad to their active roster Saturday, Darin Gantt of the team's official site reports.",WR
 4243256,Devin Lloyd,Carolina Panthers,Active,2026-12-25T23:00Z,,,,,,Lloyd (groin) does not carry an injury designation for Sunday's game against the Steelers.,LB
 4360763,Brycen Tremayne,Carolina Panthers,Active,2026-12-23T02:41Z,,,,,,Tremayne caught one pass for six yards on one target in Sunday's 45-20 win over the Bengals.,WR
 4685350,Trevor Etienne,Carolina Panthers,Active,2026-12-23T02:32Z,,,,,,Etienne rushed one time for one yard in Sunday's 45-20 win over the Bengals.,RB
@@ -124,6 +123,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4034948,Feleipe Franks,Carolina Panthers,Injured Reserve,2026-12-20T00:55Z,Wrist,Not Specified,Not Specified,2027-01-16,IR,"The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports.",TE
 4035495,Derrick Brown,Carolina Panthers,Active,2026-12-18T22:17Z,,,,,,Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.,DT
 4430034,Xavier Legette,Carolina Panthers,Injured Reserve,2026-12-17T17:28Z,Knee,Not Specified,Not Specified,2027-01-16,IR,"Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports.",WR
+4431588,Ja'Tavion Sanders,Carolina Panthers,Active,2026-12-13T17:32Z,,,,,,"Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports.",TE
 4429067,Clark Phillips III,Chicago Bears,Out,2026-12-28T18:24Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,out,CB
 4240900,Buddy Johnson,Chicago Bears,Out,2026-12-28T18:24Z,Hamstring,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,out,LB
 4361093,Kyler Gordon,Chicago Bears,Out,2026-12-28T18:24Z,Hamstring,Strain,Not Specified,2027-01-03,DOUBTFUL,out,CB
@@ -149,13 +149,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916577,Cam Lewis,Chicago Bears,Active,2026-12-23T21:39Z,,,,,,Lewis (ankle) was listed as a full participant in Wednesday's practice.,CB
 4683553,Austin Booker,Chicago Bears,Active,2026-12-23T21:30Z,,,,,,Booker (oblique) was listed as a full participant in Wednesday's practice.,DE
 4869748,Zavion Thomas,Chicago Bears,Active,2026-12-23T02:20Z,,,,,,Thomas finished with one catch (one target) for six yards in Saturday's 34-28 loss to Buffalo.,WR
-5092508,Colbie Young,Cincinnati Bengals,Out,2026-12-28T18:26Z,Ribs,Not Specified,Not Specified,2026-12-31,QUESTIONABLE,out,WR
+5092508,Colbie Young,Cincinnati Bengals,Out,2026-12-28T18:26Z,,,,,,out,WR
 4570546,Swayze Bozeman,Cincinnati Bengals,Out,2026-12-28T18:26Z,Neck,Not Specified,Not Specified,2026-12-31,QUESTIONABLE,out,LB
 4879478,Jacob Bayer,Cincinnati Bengals,Active,2026-12-28T18:26Z,,,,,,,C
 4689117,Brian Parker II,Cincinnati Bengals,Active,2026-12-28T18:26Z,,,,,,,OT
 5081542,Landon Robinson,Cincinnati Bengals,Active,2026-12-28T18:26Z,,,,,,,DT
 4430065,Cedric Johnson,Cincinnati Bengals,Out,2026-12-28T18:20Z,Shoulder,Not Specified,Not Specified,2026-12-31,QUESTIONABLE,"Head coach Zac Taylor indicated Monday that Johnson is still considered week-to-week due to a shoulder injury, Kelsey Conway of The Cincinnati Enquirer reports.",DE
-4362238,Chase Brown,Cincinnati Bengals,Out,2026-12-28T18:14Z,Ankle,Sprain,Left,2026-12-31,QUESTIONABLE,"Head coach Zac Taylor said Monday that the Bengals are going to take it day-to-day with Brown (ankle) ahead of Thursday night's game against the Ravens, Kelsey Conway of The Cincinnati Enquirer reports.",RB
+4362238,Chase Brown,Cincinnati Bengals,Active,2026-12-28T18:14Z,,,,,,"Head coach Zac Taylor said Monday that the Bengals are going to take it day-to-day with Brown (ankle) ahead of Thursday night's game against the Ravens, Kelsey Conway of The Cincinnati Enquirer reports.",RB
 4368003,Andrei Iosivas,Cincinnati Bengals,Active,2026-12-27T22:19Z,,,,,,Iosivas did not garner a target during Saturday's 41-23 win over the Colts.,WR
 4710752,Cashius Howell,Cincinnati Bengals,Injured Reserve,2026-12-27T19:42Z,Wrist,Surgery,Right,2027-01-16,IR,"The Bengals have optimism that Howell (wrist) will be activated from injured reserve this season, but he appears to be weeks away from a potential return, Ben Baby of ESPN.com report.s",DE
 4685562,Shemar Stewart,Cincinnati Bengals,Doubtful,2026-12-27T18:23Z,Knee,Not Specified,Not Specified,2026-12-31,DOUBTFUL,"Stewart is considered week-to-week with a knee injury and is not expected to play in the Bengals' Week 17 game versus the Ravens, Ian Rapoport of NFL Network reports.",DE
@@ -249,14 +249,14 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428503,JL Skinner,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,S
 4066109,Eyioma Uwazurike,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,DE
 4037559,Devon Key,Denver Broncos,Active,2026-12-17T22:16Z,,,,,,,S
+4361861,Tyler Lacy,Detroit Lions,Active,2026-12-29T00:06Z,,,,,,Lacy (shoulder) is active for Monday's game against the Giants.,DT
+5123663,Isaac TeSlaa,Detroit Lions,Out,2026-12-28T23:59Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,TeSlaa (coach's decision) is inactive for Monday's game against the Giants.,WR
+4361529,Isiah Pacheco,Detroit Lions,Out,2026-12-28T23:58Z,Ankle,Sprain,Not Specified,2027-01-03,INACTIVE,Pacheco (ankle) is inactive for Monday's game against the Giants.,RB
 4689333,Tyrus Wheat,Detroit Lions,Out,2026-12-28T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,LB
 4566092,Ennis Rakestraw Jr.,Detroit Lions,Out,2026-12-28T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,CB
-5123663,Isaac TeSlaa,Detroit Lions,Out,2026-12-28T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,WR
 5081450,Blake Miller,Detroit Lions,Out,2026-12-28T23:52Z,Knee,Not Specified,Left,2027-01-16,INACTIVE,inactive,OT
-4361529,Isiah Pacheco,Detroit Lions,Out,2026-12-28T23:52Z,Ankle,Sprain,Not Specified,2027-01-03,INACTIVE,inactive,RB
 4035270,Devin Cochran,Detroit Lions,Out,2026-12-28T23:52Z,Knee - Meniscus,Surgery,Not Specified,2027-01-03,INACTIVE,inactive,OT
 5144894,Trevor Nowaske,Detroit Lions,Active,2026-12-28T23:52Z,,,,,,,LB
-4361861,Tyler Lacy,Detroit Lions,Active,2026-12-28T23:52Z,,,,,,,DT
 4372459,Christian Izien,Detroit Lions,Active,2026-12-28T23:52Z,,,,,,,S
 5093004,Keith Abney II,Detroit Lions,Out,2026-12-28T23:52Z,Coach's Decision,Not Specified,Not Specified,2027-01-03,INACTIVE,inactive,CB
 4374302,Amon-Ra St. Brown,Detroit Lions,Active,2026-12-28T23:48Z,,,,,,"St. Brown (ribs) is listed as active Monday against the Giants, Eric Woodyard of ESPN.com reports.",WR
