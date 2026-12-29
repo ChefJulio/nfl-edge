@@ -300,7 +300,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4373423,Karl Brooks,Green Bay Packers,Injured Reserve,2026-12-20T00:50Z,Knee,Not Specified,Not Specified,2027-01-16,IR,The Packers placed Brooks (knee) on injured reserve Saturday.,DT
 4361423,Micah Parsons,Green Bay Packers,Active,2026-12-19T01:32Z,,,,,,Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.,DE
 4361366,Tommy Togiai,Houston Texans,Out,2026-12-29T17:33Z,Hip,Not Specified,Not Specified,2027-01-10,OUT,out,DT
-4426350,Henry To'oTo'o,Houston Texans,Questionable,2026-12-29T12:07Z,Hand,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,questionable,LB
+4426350,Henry To'oTo'o,Houston Texans,Questionable,2026-12-29T12:07Z,Hand,Fracture,Not Specified,2027-01-04,QUESTIONABLE,questionable,LB
 4695705,Marlin Klein,Houston Texans,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2027-01-04,QUESTIONABLE,questionable,TE
 4242227,Ed Ingram,Houston Texans,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,questionable,G
 4366031,Tank Dell,Houston Texans,Questionable,2026-12-29T12:07Z,Abdomen,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,questionable,WR
@@ -374,8 +374,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429168,Antonio Johnson,Jacksonville Jaguars,Active,2026-12-26T00:12Z,,,,,,,S
 2576336,Ameer Abdullah,Jacksonville Jaguars,Active,2026-12-23T01:57Z,,,,,,Abdullah played eight snaps on special teams but did not show up in the box score otherwise during the Jaguars' 16-10 win over the Texans on Sunday.,RB
 4035791,Cole Van Lanen,Jacksonville Jaguars,Injured Reserve,2026-12-22T21:17Z,Ankle,Surgery,Right,2027-01-23,IR,The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday.,OT
+4683062,Xavier Worthy,Kansas City Chiefs,Questionable,2026-12-29T17:53Z,Shoulder,Not Specified,Left,2027-01-02,QUESTIONABLE,questionable,WR
 4591008,Omarr Norman-Lott,Kansas City Chiefs,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,DT
-4612387,Felix Anudike-Uzomah,Kansas City Chiefs,Doubtful,2026-12-29T12:07Z,Elbow,Dislocated,Not Specified,2027-01-02,DOUBTFUL,doubtful,DE
+4612387,Felix Anudike-Uzomah,Kansas City Chiefs,Doubtful,2026-12-29T12:07Z,Elbow,Dislocated,Left,2027-01-02,DOUBTFUL,doubtful,DE
 4912218,Cyrus Allen,Kansas City Chiefs,Active,2026-12-29T01:01Z,,,,,,Allen caught one of two targets for seven yards and rushed once for 13 yards during Sunday's 20-9 win over the 49ers.,WR
 4240472,Noah Gray,Kansas City Chiefs,Active,2026-12-29T00:55Z,,,,,,Gray caught his only target for six yards during Sunday's 20-9 win over the 49ers.,TE
 4602984,Diego Pounds,Kansas City Chiefs,Active,2026-12-28T18:32Z,,,,,,,OT
@@ -384,9 +385,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 15683,Justin Tucker,Kansas City Chiefs,Active,2026-12-28T03:54Z,,,,,,Tucker went 2-for-3 on field-goal attempts and made both of his PATs during Sunday's 20-9 win over the 49ers.,PK
 4832955,Emmett Johnson,Kansas City Chiefs,Active,2026-12-28T02:00Z,,,,,,Johnson rushed four times for 24 yards and caught both of his targets for nine yards in Sunday's 20-9 win over the 49ers.,RB
 4688813,Josh Downs,Kansas City Chiefs,Active,2026-12-28T01:46Z,,,,,,Downs secured two of three targets for 42 yards and returned three punts for 25 yards during Sunday's 20-9 win over the 49ers.,WR
-4683062,Xavier Worthy,Kansas City Chiefs,Active,2026-12-28T01:39Z,,,,,,Worthy failed to catch either of his two targets in Sunday's 20-9 win over the 49ers. He added two rushing yards on one carry.,WR
 3139477,Patrick Mahomes,Kansas City Chiefs,Active,2026-12-28T01:36Z,,,,,,"Mahomes completed 23 of 35 passes for 196 yards, two touchdowns and one interception and had no yards on his five carries during Sunday's 20-9 victory versus the 49ers.",QB
-4710706,Jadon Canady,Kansas City Chiefs,Questionable,2026-12-28T01:11Z,Shoulder,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,"Canady suffered a separated shoulder during Sunday's 20-9 win over the 49ers, Pete Sweeney of The Kansas City Star reports.",CB
+4710706,Jadon Canady,Kansas City Chiefs,Questionable,2026-12-28T01:11Z,Shoulder,Dislocated,Right,2027-01-02,QUESTIONABLE,"Canady suffered a separated shoulder during Sunday's 20-9 win over the 49ers, Pete Sweeney of The Kansas City Star reports.",CB
 4428331,Rashee Rice,Kansas City Chiefs,Active,2026-12-28T01:09Z,,,,,,Rice recorded eight catches (on nine targets) for 56 yards and one touchdown during Sunday's 20-9 victory against the 49ers.,WR
 15847,Travis Kelce,Kansas City Chiefs,Active,2026-12-28T01:03Z,,,,,,Kelce gathered in six of 10 targets for 60 yards during Sunday's 20-9 win versus the 49ers.,TE
 4567048,Kenneth Walker III,Kansas City Chiefs,Active,2026-12-28T00:30Z,,,,,,Walker churned out 65 yards on 20 carries and hauled in three of four targets for 16 yards and one touchdown during Sunday's 20-9 win against the 49ers.,RB
@@ -599,7 +599,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 13976,Von Miller,New York Giants,Active,2026-12-21T17:38Z,,,,,,,LB
 4373809,Jevon Holland,New York Giants,Active,2026-12-20T20:30Z,,,,,,"Holland (shoulder) has returned to Sunday's game against the Browns, Charlotte Carroll of The Athletic reports.",S
 4429148,Theo Johnson,New York Giants,Active,2026-12-20T16:52Z,,,,,,"Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",TE
-4243375,Dylan Parham,New York Jets,Doubtful,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,doubtful,G
+4243375,Dylan Parham,New York Jets,Questionable,2026-12-29T17:31Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,G
 4569371,Isaiah Williams,New York Jets,Active,2026-12-29T01:48Z,,,,,,Williams reeled in his only target for a 22-yard touchdown during Sunday's 34-0 win over the Patriots.,WR
 4076803,Jordan Meredith,New York Jets,Injured Reserve,2026-12-29T00:20Z,Knee,Not Specified,Not Specified,2027-02-15,IR,Meredith (knee) was placed on injured reserve by the Jets on Monday.,C
 4905597,Anez Cooper,New York Jets,Questionable,2026-12-29T00:16Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Cooper (shoulder) was activated from injured reserve by the Jets on Monday.,G
