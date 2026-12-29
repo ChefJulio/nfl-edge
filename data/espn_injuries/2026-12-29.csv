@@ -24,8 +24,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4709718,Jayden Williams,Arizona Cardinals,Injured Reserve,2026-12-24T01:00Z,Knee,Surgery,Not Specified,2027-02-15,IR,"The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports.",OT
 3116449,L.J. Collier,Arizona Cardinals,Injured Reserve,2026-12-24T01:00Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"Collier (knee) was placed on injured reserve by the Cardinals on Wednesday, Darren Urban of the team's official site reports.",DE
 3886633,Hjalte Froholdt,Arizona Cardinals,Injured Reserve,2026-12-24T00:58Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports.",C
+4431194,Billy Bowman Jr.,Atlanta Falcons,Injured Reserve,2026-12-29T21:07Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,ir,CB
 4240596,C.J. Henderson,Atlanta Falcons,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
-4431194,Billy Bowman Jr.,Atlanta Falcons,Questionable,2026-12-29T12:07Z,Hamstring,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
 4369886,Chris Blair,Atlanta Falcons,Active,2026-12-29T01:33Z,,,,,,Blair caught both of his targets for 10 yards during the Falcons' 26-9 loss to the Buccaneers on Sunday. He also added a tackle on special teams.,WR
 4035886,Khalil Herbert,Atlanta Falcons,Active,2026-12-29T01:26Z,,,,,,Herbert caught two of three passes for 12 yards and returned six kickoffs for 161 yards during the Falcons' 26-9 loss to the Buccaneers on Sunday. He also added a tackle on special teams.,RB
 3917792,Daniel Jones,Atlanta Falcons,Active,2026-12-28T23:34Z,,,,,,"Jones reverted to the Falcons' practice squad Monday, per the NFL's transaction log.",QB
@@ -474,7 +474,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4875196,Byron Young,Los Angeles Rams,Active,2026-12-24T00:33Z,,,,,,Young (thigh) was a full participant in Wednesday's practice.,LB
 4426405,Trent McDuffie,Los Angeles Rams,Active,2026-12-18T23:57Z,,,,,,"McDuffie (ankle) does not carry an injury designation into Sunday's game against the Cowboys, Sarah Barshop of ESPN.com reports.",CB
 4426512,Warren McClendon Jr.,Los Angeles Rams,Injured Reserve,2026-12-17T01:58Z,Triceps,Ruptured,Not Specified,2027-02-15,IR,The Rams placed McClendon (triceps) on injured reserve Wednesday.,OT
-4567225,Jaylin Simpson,Miami Dolphins,Injured Reserve,2026-12-29T20:23Z,Knee,Not Specified,Not Specified,2027-02-15,IR,ir,S
+4567225,Jaylin Simpson,Miami Dolphins,Injured Reserve,2026-12-29T20:46Z,Knee,Not Specified,Not Specified,2027-02-15,IR,The Dolphins placed Simpson (knee) on injured reserve Tuesday.,S
 4242512,Malik Willis,Miami Dolphins,Injured Reserve,2026-12-29T20:22Z,Abdomen,Surgery,Not Specified,2027-02-15,IR,The Dolphins placed Willis (core) on injured reserve Tuesday.,QB
 4241802,Jalen Reagor,Miami Dolphins,Questionable,2026-12-29T12:07Z,Groin,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,WR
 4819257,Jonah Savaiinaea,Miami Dolphins,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,G
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4361194,Isaiah Stalbird,New Orleans Saints,Active,2026-12-20T16:36Z,,,,,,,LB
 4685260,Kelvin Banks Jr.,New Orleans Saints,Active,2026-12-19T02:12Z,,,,,,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.,OT
 4428350,Quincy Riley,New Orleans Saints,Active,2026-12-18T19:04Z,,,,,,,CB
+4689114,Jaxson Dart,New York Giants,Injured Reserve,2026-12-29T21:02Z,Knee - Meniscus,Surgery,Left,2027-02-15,IR,"Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is ""on schedule"" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports.",QB
 4433970,J.J. McCarthy,New York Giants,Out,2026-12-29T20:42Z,Thumb,Fracture,Right,2027-01-16,OUT,"Head coach John Harbaugh confirmed that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in ""a couple weeks,"" Ryan Dunleavy of the New York Post reports.",QB
 4692590,Jalin Hyatt,New York Giants,Active,2026-12-29T18:25Z,,,,,,Hyatt caught both targets for 45 yards in Monday night's 17-10 loss to the Lions.,WR
 4682648,Malachi Fields,New York Giants,Active,2026-12-29T18:11Z,,,,,,Fields caught one of four targets for nine yards in Monday night's 17-10 loss to the Lions.,WR
@@ -595,7 +596,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2531358,Chris Manhertz,New York Giants,Active,2026-12-26T21:13Z,,,,,,,TE
 4870914,Francis Mauigoa,New York Giants,Active,2026-12-24T22:56Z,,,,,,Mauigoa (shoulder) was a full participant in Thursday's practice.,OT
 4429281,Korie Black,New York Giants,Active,2026-12-24T01:16Z,,,,,,"The Giants activated Black (groin) from injured reserve Wednesday, Dan Salomone and Matt Citak of the Giants' official site report.",CB
-4689114,Jaxson Dart,New York Giants,Injured Reserve,2026-12-23T20:41Z,Knee - Meniscus,Surgery,Left,2027-02-15,IR,"Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.",QB
 13976,Von Miller,New York Giants,Active,2026-12-21T17:38Z,,,,,,,LB
 4373809,Jevon Holland,New York Giants,Active,2026-12-20T20:30Z,,,,,,"Holland (shoulder) has returned to Sunday's game against the Browns, Charlotte Carroll of The Athletic reports.",S
 4429148,Theo Johnson,New York Giants,Active,2026-12-20T16:52Z,,,,,,"Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",TE
