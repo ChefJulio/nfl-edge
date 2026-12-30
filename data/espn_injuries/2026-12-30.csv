@@ -374,6 +374,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5121433,Zach Durfee,Jacksonville Jaguars,Injured Reserve,2026-12-26T05:21Z,Oblique,Not Specified,Not Specified,2027-01-02,IR-R,Durfee (oblique) won't return from injured reserve for Sunday's Week 16 battle against the Cowboys.,DE
 4576129,Jalen McLeod,Jacksonville Jaguars,Active,2026-12-26T05:18Z,,,,,,McLeod (concussion) does not have an injury designation for Sunday's Week 16 tilt against Dallas.,LB
 4889929,Quinn Ewers,Jacksonville Jaguars,Active,2026-12-26T01:52Z,,,,,,Ewers (hip) does not carry an injury designation for Sunday's game versus the Cowboys.,QB
+4362921,Tyquan Thornton,Kansas City Chiefs,Injured Reserve,2026-12-30T15:27Z,Ankle,Surgery,Left,2027-01-16,IR,"Chiefs head coach Andy Reid said Tuesday that Thornton is ""doing good"" as he works his way back from left ankle surgery and has ""just a little bit to go"" in the recovery process, Nate Taylor of ESPN.com reports.",WR
 4040432,L'Jarius Sneed,Kansas City Chiefs,Questionable,2026-12-29T21:57Z,Knee,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,CB
 4612387,Felix Anudike-Uzomah,Kansas City Chiefs,Questionable,2026-12-29T18:00Z,Elbow,Dislocated,Left,2027-01-02,QUESTIONABLE,questionable,DE
 4683062,Xavier Worthy,Kansas City Chiefs,Questionable,2026-12-29T17:59Z,Shoulder,Not Specified,Left,2027-01-02,QUESTIONABLE,"Chiefs head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports.",WR
@@ -398,7 +399,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4043041,Jaylon Moore,Kansas City Chiefs,Active,2026-12-24T01:05Z,,,,,,Moore (ankle) was a full participant at the Chiefs' practice Wednesday.,OT
 4602389,Jeffrey Bassa,Kansas City Chiefs,Active,2026-12-22T00:19Z,,,,,,Bassa (ankle) is active for Monday's game against the Patriots on Monday.,LB
 4685489,Jaydn Ott,Kansas City Chiefs,Active,2026-12-19T23:45Z,,,,,,"Ott (illness) doesn't have a designation for Monday's Week 15 matchup against New England, Matt McMullen of the Chiefs' official site reports.",RB
-5278708,Melvin Smith Jr.,Kansas City Chiefs,Injured Reserve,2026-12-17T01:53Z,Hand,Not Specified,Not Specified,2027-01-16,IR,"The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports.",CB
 4360499,Tyler Linderbaum,Las Vegas Raiders,Injured Reserve,2026-12-30T00:38Z,Biceps,Surgery,Left,2027-02-15,IR,Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday.,C
 4431414,Tim Keenan III,Las Vegas Raiders,Injured Reserve,2026-12-30T00:07Z,Knee,Not Specified,Not Specified,2027-01-03,IR-R,"The Raiders designated Keenan (knee) for return from injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",DT
 4429086,Michael Mayer,Las Vegas Raiders,Injured Reserve,2026-12-30T00:02Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",TE
@@ -424,10 +424,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2972342,Adam Butler,Las Vegas Raiders,Active,2026-12-26T00:41Z,,,,,,,DT
 4612077,Bryce Cabeldue,Las Vegas Raiders,Active,2026-12-24T01:28Z,,,,,,Cabeldue (undisclosed) was not listed on the Raiders' injury report Wednesday.,G
 4431623,Trey Zuhn III,Las Vegas Raiders,Active,2026-12-24T01:08Z,,,,,,Zuhn (illness) was not listed on the Raiders' official injury report Wednesday.,C
+4685553,Brenen Thompson,Los Angeles Chargers,Injured Reserve,2026-12-30T15:46Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,"Thompson (hamstring) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",WR
+4383351,Trey Lance,Los Angeles Chargers,Injured Reserve,2026-12-30T15:40Z,Groin,Not Specified,Not Specified,2027-02-15,IR,"Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",QB
 4430870,KeAndre Lambert-Smith,Los Angeles Chargers,Active,2026-12-30T01:04Z,,,,,,Lambert-Smith caught his only target for five yards during Sunday's 22-20 win over the Dolphins.,WR
 4362477,Derius Davis,Los Angeles Chargers,Active,2026-12-30T00:59Z,,,,,,Davis failed to catch either of his targets but added 60 yards as a kick returner during Sunday's 22-20 win over Miami.,WR
 4430968,Kimani Vidal,Los Angeles Chargers,Active,2026-12-30T00:51Z,,,,,,Vidal didn't record any stats over 12 offensive snaps during Sunday's 22-20 win over the Dolphins.,RB
-4242283,Rashawn Slater,Los Angeles Chargers,Injured Reserve,2026-12-30T00:19Z,Ankle,Surgery,Not Specified,2027-02-15,IR,"Slater (ankle) won't return to action before the end of the 2026 season, Noah Furtado of The Athletic reports.",OT
+4242283,Rashawn Slater,Los Angeles Chargers,Injured Reserve,2026-12-30T00:19Z,Ankle,Surgery,Not Specified,2027-02-15,IR,"Chargers head coach Jim Harbaugh confirmed Tuesday that Slater (ankle) will remain on injured reserve for the final two games of the season, Noah Furtado of The Athletic reports.",OT
 4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-29T23:47Z,Back,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Harris (back) was limited in Tuesday's practice.,WR
 4690171,Deane Leonard,Los Angeles Chargers,Injured Reserve,2026-12-29T21:49Z,Groin,Not Specified,Not Specified,2027-01-02,IR-R,The Chargers designated Leonard (hand) to return from injured reserve Tuesday.,CB
 4374269,Teair Tart,Los Angeles Chargers,Injured Reserve,2026-12-29T21:42Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,The Chargers placed Tart (hamstring) on injured reserve Tuesday.,DT
@@ -447,8 +449,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4038941,Justin Herbert,Los Angeles Chargers,Active,2026-12-27T23:07Z,,,,,,Herbert completed 21 of 31 passes for 213 yards and one touchdown in Sunday's 22-20 win over the Dolphins. He also rushed three times for 14 yards and a touchdown.,QB
 4685382,Omarion Hampton,Los Angeles Chargers,Active,2026-12-27T22:43Z,,,,,,Hampton rushed 23 times for 73 yards while catching both of his targets for 15 yards in Sunday's 22-20 win over the Dolphins.,RB
 5084965,Isaiah World,Los Angeles Chargers,Out,2026-12-26T04:49Z,Knee - ACL,Surgery,Left,2027-01-02,NFI-R,World (knee) has been ruled out for Sunday's matchup against Miami.,OT
-3843769,Donte Jackson,Los Angeles Chargers,Active,2026-12-24T00:45Z,,,,,,Jackson (hamstring) wasn't listed on the Chargers' injury report Wednesday.,CB
-4574105,Isas Waxter,Los Angeles Chargers,Active,2026-12-21T17:31Z,,,,,,,CB
 4428550,Omar Speights,Los Angeles Rams,Doubtful,2026-12-29T12:07Z,Knee - MCL,Sprain,Not Specified,2027-01-03,DOUBTFUL,doubtful,LB
 15946,David Quessenberry,Los Angeles Rams,Questionable,2026-12-29T00:45Z,Shin,,,2027-01-03,QUESTIONABLE,"Quessenberry suffered a shin contusion during Friday's 20-13 loss to the Seahawks, Cameron DaSilva of Rams Wire reports.",OT
 4242557,Colby Parkinson,Los Angeles Rams,Questionable,2026-12-28T23:06Z,Hip,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today reports.",TE
