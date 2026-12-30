@@ -1,4 +1,5 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
+4361307,Trey McBride,Arizona Cardinals,Questionable,2026-12-30T22:25Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,TE
 4367199,Jon Gaines II,Arizona Cardinals,Injured Reserve,2026-12-30T21:51Z,Ankle,Not Specified,Right,2027-02-15,IR,The Cardinals placed Gaines (ankle) on injured reserve Wednesday.,G
 4426844,Elijah Higgins,Arizona Cardinals,Active,2026-12-30T01:01Z,,,,,,Higgins wasn't targeted in Sunday's 41-16 loss to the Saints.,TE
 4427728,Bam Knight,Arizona Cardinals,Active,2026-12-30T00:55Z,,,,,,Knight didn't play any offensive snaps in Sunday's 41-16 loss to the Saints.,RB
@@ -15,7 +16,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4363538,Chad Ryland,Arizona Cardinals,Active,2026-12-28T03:06Z,,,,,,Ryland went 3-for-3 on field-goal tries and he made his only extra-point attempt during Sunday's 41-16 loss to the Saints.,PK
 4373626,Tyler Allgeier,Arizona Cardinals,Active,2026-12-27T23:46Z,,,,,,Allgeier carried the ball 10 times for 71 yards and a touchdown and caught both his targets for four yards in Sunday's 41-16 loss to the Saints.,RB
 4699354,Harrison Wallace III,Arizona Cardinals,Active,2026-12-27T23:29Z,,,,,,Wallace caught four of seven targets for 42 yards during Sunday's 41-16 loss to the Saints.,WR
-4361307,Trey McBride,Arizona Cardinals,Active,2026-12-27T23:10Z,,,,,,McBride caught two of nine targets for 22 yards in Sunday's 41-16 loss to the Saints.,TE
 4870808,Jeremiyah Love,Arizona Cardinals,Active,2026-12-27T23:06Z,,,,,,Love carried the ball 13 times for 66 yards and caught all three of his targets for 42 yards in Sunday's 41-16 loss to the Saints.,RB
 3693166,Josh Sweat,Arizona Cardinals,Questionable,2026-12-27T21:08Z,Foot,Not Specified,Left,2027-01-03,QUESTIONABLE,Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints.,LB
 3918331,Andrew Wingard,Arizona Cardinals,Active,2026-12-27T17:08Z,,,,,,Wingard (elbow) is active for Sunday's game against the Saints.,S
@@ -269,7 +269,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4035270,Devin Cochran,Detroit Lions,Questionable,2026-12-29T00:12Z,Knee - Meniscus,Surgery,Not Specified,2027-01-03,QUESTIONABLE,Cochran (knee) is inactive for Monday's game against the Giants.,OT
 4372459,Christian Izien,Detroit Lions,Active,2026-12-29T00:10Z,,,,,,Izien (quadriceps) is active for Monday's game against the Giants.,S
 4361861,Tyler Lacy,Detroit Lions,Questionable,2026-12-29T00:06Z,Finger,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Lacy (shoulder) is active for Monday's game against the Giants.,DT
-4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-28T23:58Z,Ankle,Sprain,Not Specified,2027-01-03,QUESTIONABLE,Pacheco (ankle) is inactive for Monday's game against the Giants.,RB
+4361529,Isiah Pacheco,Detroit Lions,Questionable,2026-12-28T23:58Z,,,,,,Pacheco (ankle) is inactive for Monday's game against the Giants.,RB
 5144894,Trevor Nowaske,Detroit Lions,Active,2026-12-28T23:52Z,,,,,,,LB
 4373825,Penei Sewell,Detroit Lions,Injured Reserve,2026-12-27T15:09Z,Knee - MCL,Sprain,Right,2027-01-16,IR,"Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report.",OT
 5209589,Giovanni Manu,Detroit Lions,Out,2026-12-27T01:47Z,Knee,Surgery,Not Specified,2027-01-03,NFI-R,Manu (knee) has been ruled out for Monday's game against the Giants.,OT
@@ -324,7 +324,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4374066,Dylan Horton,Houston Texans,Injured Reserve,2026-12-22T20:26Z,Achilles,Surgery,Not Specified,2027-02-15,IR,"Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports.",DE
 4244300,Dominique Robinson,Houston Texans,Injured Reserve,2026-12-22T00:59Z,Knee,Not Specified,Left,2027-02-15,IR,Robinson (knee) was placed on injured reserve by the Texans on Monday.,DE
 3043109,Trent Brown,Houston Texans,Active,2026-12-20T17:42Z,,,,,,Brown (finger) is active for Sunday's game against the Jaguars.,OT
-4362580,Bernhard Raimann,Indianapolis Colts,Out,2026-12-30T20:55Z,Hip - Labrum,Surgery,Not Specified,2027-02-15,OUT,"Raimann will need surgery on his injured hip and will miss the remainder of the season, James Boyd of The Athletic reports.",OT
+4362580,Bernhard Raimann,Indianapolis Colts,Injured Reserve,2026-12-30T20:55Z,Hip - Labrum,Surgery,Not Specified,2027-02-15,IR,"Raimann will need surgery on his injured hip and will miss the remainder of the season, James Boyd of The Athletic reports.",OT
 4566154,Jaylahn Tuimoloau,Indianapolis Colts,Questionable,2026-12-30T20:42Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,DE
 4430957,Tanor Bortolini,Indianapolis Colts,Questionable,2026-12-30T20:42Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,C
 4682909,Justin Walley,Indianapolis Colts,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
@@ -675,6 +675,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4431590,Jack Sawyer,Pittsburgh Steelers,Active,2026-12-24T20:59Z,,,,,,"Sawyer (knee) was a full participant in Thursday's practice, Mike DeFabo of The Athletic reports.",LB
 4426694,Keeanu Benton,Pittsburgh Steelers,Injured Reserve,2026-12-23T21:01Z,Lower Leg,Not Specified,Right,2027-01-23,IR,"The Steelers placed Benton (lower leg) on injured reserve Wednesday, Teresa Varley of the Steelers' official site reports.",DT
 4432244,Romello Height,San Francisco 49ers,Injured Reserve,2026-12-30T22:02Z,Knee - MCL,Sprain,Not Specified,2027-01-31,IR,ir,DE
+4368468,Titus Leo,San Francisco 49ers,Active,2026-12-30T22:02Z,,,,,,,DE
 4569497,Sam Okuayinonu,San Francisco 49ers,Injured Reserve,2026-12-30T20:51Z,Foot,Surgery,Not Specified,2027-01-16,IR,"49ers head coach Kyle Shanahan said Wednesday that Okuayinonu (foot) still isn't ready for his practice window to be opened, Nick Wagoner of ESPN.com reports.",DT
 16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-30T19:38Z,Achilles,Tendinitis,Not Specified,2027-01-03,QUESTIONABLE,"Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports.",WR
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-30T19:33Z,Shoulder,Not Specified,Right,2027-01-03,QUESTIONABLE,"San Francisco head coach Kyle Shanahan said that Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports.",WR
@@ -698,7 +699,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3916903,Dre Greenlaw,San Francisco 49ers,Active,2026-12-27T20:05Z,,,,,,"Greenlaw (neck) is active for Sunday's game against the Chiefs, Brooke Evans of the 49ers' official site reports.",LB
 4372561,Isaac Guerendo,San Francisco 49ers,Out,2026-12-26T23:40Z,Pectoral,Surgery,Not Specified,2027-01-03,PUP-R,Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City.,RB
 4565200,Upton Stout,San Francisco 49ers,Active,2026-12-25T21:58Z,,,,,,,CB
-3057524,Siran Neal,San Francisco 49ers,Active,2026-12-25T21:57Z,,,,,,,S
 4259606,Chris Stoll,Seattle Seahawks,Injured Reserve,2026-12-30T21:56Z,Neck,Stinger,Not Specified,2027-01-03,IR-R,"The Seahawks designated Stoll (neck) to return from injured reserve Wednesday, John Boyle of the Seahawks' official site  reports.",LS
 4426385,Zach Charbonnet,Seattle Seahawks,Questionable,2026-12-30T20:45Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Seahawks head coach Mike Macdonald said that Charbonnet (concussion) is expected to practice in some capacity Wednesday, Brady Henderson of ESPN.com reports.",RB
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-12-30T19:41Z,Knee - MCL,Sprain,Not Specified,2027-01-03,IR-R,"The Seahawks opened Holani's (knee) 21-day practice window Wednesday, John Boyle of the team's official site reports.",RB
