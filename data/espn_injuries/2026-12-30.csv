@@ -199,10 +199,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241463,Jerry Jeudy,Cleveland Browns,Active,2026-12-28T02:33Z,,,,,,Jeudy caught his lone target for 12 yards in Sunday's 23-20 overtime loss to the Ravens.,WR
 5081397,Dylan Sampson,Cleveland Browns,Active,2026-12-28T02:18Z,,,,,,Sampson rushed eight times for 28 yards and brought in four of five targets for 18 yards in the Browns' 23-20 overtime loss to the Ravens on Sunday.,RB
 4870653,KC Concepcion,Cleveland Browns,Active,2026-12-28T00:00Z,,,,,,Concepcion brought in three of seven targets for 25 yards in the Browns' 23-20 overtime loss to the Ravens on Sunday. He also returned one punt for eight yards.,WR
+4429676,Tyler Goodson,Dallas Cowboys,Questionable,2026-12-30T22:58Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Goodson (knee) was deemed a limited participant in for Wednesday's practice walkthrough, Tommy Yarrish of the Cowboys' official site reports.",RB
 4040982,Quinnen Williams,Dallas Cowboys,Questionable,2026-12-30T21:53Z,Ribs,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,DT
 4609048,Tyler Guyton,Dallas Cowboys,Questionable,2026-12-30T21:53Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,OT
 4427816,Marist Liufau,Dallas Cowboys,Questionable,2026-12-30T21:52Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
-4429676,Tyler Goodson,Dallas Cowboys,Questionable,2026-12-30T21:52Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,RB
 4240608,James Houston,Dallas Cowboys,Questionable,2026-12-30T21:51Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
 4426354,George Pickens,Dallas Cowboys,Active,2026-12-30T21:49Z,,,,,,"The NFL fined Pickens $100,000 on Wednesday for repeated violations of the league media policy, Nick Harris of the Fort Worth Star-Telegram reports.",WR
 4241389,CeeDee Lamb,Dallas Cowboys,Questionable,2026-12-30T19:46Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Lamb (concussion) didn't take part in Wednesday's walkthrough, Todd Archer of ESPN.com reports.",WR
@@ -249,8 +249,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4039064,Malcolm Roach,Denver Broncos,Active,2026-12-25T20:15Z,,,,,,,DT
 3894915,D.J. Jones,Denver Broncos,Active,2026-12-24T21:41Z,,,,,,,DT
 4428503,JL Skinner,Denver Broncos,Active,2026-12-23T23:19Z,,,,,,,S
+4912274,Sione Vaki,Detroit Lions,Questionable,2026-12-30T22:48Z,Ribs,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Vaki didn't participate in Wednesday's walkthrough practice due to an injury to his ribs.,RB
 4361529,Isiah Pacheco,Detroit Lions,Active,2026-12-30T22:42Z,,,,,,Pacheco (ankle) was a full participant in Wednesday's practice.,RB
-4912274,Sione Vaki,Detroit Lions,Questionable,2026-12-30T22:36Z,Ribs,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,RB
 15035,Kelvin Beachum,Detroit Lions,Questionable,2026-12-30T22:36Z,Triceps,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,OT
 4241217,Larry Borom,Detroit Lions,Questionable,2026-12-30T22:36Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,OT
 4429795,Jahmyr Gibbs,Detroit Lions,Active,2026-12-30T22:10Z,,,,,,Gibbs (hip) wasn't listed on Wednesday's injury report.,RB
@@ -399,6 +399,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4043041,Jaylon Moore,Kansas City Chiefs,Active,2026-12-24T01:05Z,,,,,,Moore (ankle) was a full participant at the Chiefs' practice Wednesday.,OT
 4602389,Jeffrey Bassa,Kansas City Chiefs,Active,2026-12-22T00:19Z,,,,,,Bassa (ankle) is active for Monday's game against the Patriots on Monday.,LB
 4685489,Jaydn Ott,Kansas City Chiefs,Active,2026-12-19T23:45Z,,,,,,"Ott (illness) doesn't have a designation for Monday's Week 15 matchup against New England, Matt McMullen of the Chiefs' official site reports.",RB
+3045172,Folorunso Fatukasi,Las Vegas Raiders,Questionable,2026-12-30T23:00Z,Toe,,,2027-01-03,QUESTIONABLE,questionable,DT
 4045305,Ian Thomas,Las Vegas Raiders,Questionable,2026-12-30T20:42Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Thomas isn't at practice Wednesday, as he's in concussion protocol, Sam Warren of The Athletic reports.",TE
 4686658,Mike Washington Jr.,Las Vegas Raiders,Questionable,2026-12-30T20:35Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Washington is still in concussion protocol and didn't practice Wednesday, Sam Warren of The Athletic reports.",RB
 3916655,Maxx Crosby,Las Vegas Raiders,Questionable,2026-12-30T19:56Z,Shoulder,Not Specified,Right,2027-01-03,QUESTIONABLE,"Raiders head coach Klint Kubiak said that Crosby (shoulder) will not practice Wednesday, but added he is nearing a return, Levi Edwards of the Raiders' official site reports.",DE
@@ -420,7 +421,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428718,Tre Tucker,Las Vegas Raiders,Active,2026-12-28T01:49Z,,,,,,Tucker caught one of two targets for eight yards during Sunday's 16-10 win over the Titans.,WR
 4258194,Kwity Paye,Las Vegas Raiders,Active,2026-12-27T23:57Z,,,,,,Paye (oblique) has returned to action in Sunday's contest against the Titans.,DE
 3121003,Taron Johnson,Las Vegas Raiders,Questionable,2026-12-27T22:08Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Johnson (concussion) has been ruled out for the remainder of Sunday's game against the Titans, Sam Warren of The Athletic reports.",CB
-3045172,Folorunso Fatukasi,Las Vegas Raiders,Active,2026-12-26T00:41Z,,,,,,,DT
 2972342,Adam Butler,Las Vegas Raiders,Active,2026-12-26T00:41Z,,,,,,,DT
 4612077,Bryce Cabeldue,Las Vegas Raiders,Active,2026-12-24T01:28Z,,,,,,Cabeldue (undisclosed) was not listed on the Raiders' injury report Wednesday.,G
 4431623,Trey Zuhn III,Las Vegas Raiders,Active,2026-12-24T01:08Z,,,,,,Zuhn (illness) was not listed on the Raiders' official injury report Wednesday.,C
@@ -524,8 +524,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3042519,Aaron Jones Sr.,Minnesota Vikings,Active,2026-12-27T05:12Z,,,,,,Jones rushed 13 times for 71 yards and brought in all three targets for 24 yards in the Vikings' 17-10 loss to the Commanders on Saturday.,RB
 14880,Kirk Cousins,Minnesota Vikings,Active,2026-12-27T05:07Z,,,,,,Cousins completed 27 of 36 passes for 231 yards with no touchdowns and one interception while adding a one-yard touchdown on his one rush attempt in the Vikings' 17-10 loss to the Commanders on Saturday.,QB
 4262921,Justin Jefferson,Minnesota Vikings,Active,2026-12-27T04:21Z,,,,,,Jefferson brought in six of 10 targets for 59 yards in the Vikings' 17-10 loss to the Commanders on Saturday.,WR
+4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-30T22:56Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Stevenson (knee) was officially listed as a limited participant in Wednesday's practice.,RB
+16771,Morgan Moses,New England Patriots,Questionable,2026-12-30T22:51Z,Knee,,,2027-01-03,QUESTIONABLE,questionable,OT
+4240042,Cory Durden,New England Patriots,Active,2026-12-30T22:51Z,,,,,,,DT
+4890074,Erick Hunter,New England Patriots,Questionable,2026-12-30T22:50Z,Shoulder,,,2027-01-03,QUESTIONABLE,questionable,LB
+4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-30T22:50Z,Chest,,,2027-01-03,QUESTIONABLE,questionable,QB
+5085407,Namdi Obiazor,New England Patriots,Questionable,2026-12-30T22:49Z,Ankle,,,2027-01-03,QUESTIONABLE,questionable,LB
 4245273,Christian Elliss,New England Patriots,Questionable,2026-12-30T19:47Z,Head,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Elliss (head) will not practice Wednesday, Andrew Callahan of the Boston Herald reports.",LB
-4569173,Rhamondre Stevenson,New England Patriots,Questionable,2026-12-30T19:45Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Stevenson (knee) wasn't present for Wednesday's practice, Evan Lazar of the Patriots' official site reports.",RB
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-30T18:32Z,Illness,Not Specified,Not Specified,2027-01-03,IR-R,"Coach Mike Vrabel said that Henderson (illness) won't practice Wednesday, Taylor Kyles of CLNS Media reports.",RB
 4695193,Efton Chism III,New England Patriots,Active,2026-12-30T01:36Z,,,,,,Chism caught his only target for three yards during Sunday's 34-0 loss to the Jets.,WR
 4613202,Kyle Williams,New England Patriots,Active,2026-12-30T01:33Z,,,,,,Williams did not garner a target during Sunday's 34-0 loss to the Jets.,WR
@@ -542,13 +547,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2991662,Mack Hollins,New England Patriots,Active,2026-12-28T01:41Z,,,,,,Hollins did not garner a target during Sunday's 34-0 loss to the Jets.,WR
 4361432,Romeo Doubs,New England Patriots,Active,2026-12-28T01:29Z,,,,,,Doubs caught one of two targets for seven yards during Sunday's 34-0 loss to the Jets.,WR
 3046439,Hunter Henry,New England Patriots,Active,2026-12-28T00:53Z,,,,,,Henry caught two of three targets for 17 yards in Sunday's 34-0 loss to the Jets.,TE
-4240391,Tommy DeVito,New England Patriots,Active,2026-12-28T00:36Z,Chest,,,2027-01-03,QUESTIONABLE,DeVito completed nine of 13 passes for 49 yards in Sunday's 34-0 loss to the Jets.,QB
-4240042,Cory Durden,New England Patriots,Questionable,2026-12-27T21:02Z,,,,,,Durden (chest) is questionable to return to Sunday's game against the Jets.,DT
 4428072,Darius Muasau,New England Patriots,Questionable,2026-12-27T20:33Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Muasau (shoulder) has been ruled out for the remainder of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports.",LB
 4686772,Christian Gonzalez,New England Patriots,Active,2026-12-27T17:06Z,,,,,,Gonzalez (illness) is active for Sunday's game against the Jets.,CB
-4039505,Reggie Gilliam,New England Patriots,Injured Reserve,2026-12-27T00:15Z,Wrist,Not Specified,Not Specified,2027-01-23,IR,The Patriots placed Gilliam (wrist) on injured reserve Saturday.,FB
-16771,Morgan Moses,New England Patriots,Active,2026-12-25T21:35Z,Knee,,,2027-01-03,QUESTIONABLE,,OT
-4361100,Jack Westover,New England Patriots,Active,2026-12-24T15:41Z,,,,,,The Patriots signed Westover to their 53-man roster Wednesday.,TE
 4569682,Audric Estime,New Orleans Saints,Questionable,2026-12-30T22:45Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Estime didn't take part in Wednesday's walkthrough due to an illness.,RB
 3917660,David Edwards,New Orleans Saints,Questionable,2026-12-30T22:20Z,Elbow,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,G
 4698597,Barion Brown,New Orleans Saints,Questionable,2026-12-30T22:19Z,Knee,Not Specified,Left,2027-01-03,QUESTIONABLE,questionable,WR
@@ -574,7 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3124890,Kaden Elliss,New Orleans Saints,Active,2026-12-24T20:05Z,,,,,,Elliss (knee) was a full participant in Thursday's practice.,LB
 4361194,Isaiah Stalbird,New Orleans Saints,Active,2026-12-20T16:36Z,,,,,,,LB
 4685260,Kelvin Banks Jr.,New Orleans Saints,Active,2026-12-19T02:12Z,,,,,,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.,OT
-4689114,Jaxson Dart,New York Giants,Injured Reserve,2026-12-30T22:45Z,Knee - Meniscus,Surgery,Left,2027-02-15,IR,"Giants head coach John Harbaugh said Wednesday that it would be a ""stretch"" for Dart to play again this season, Connor Hughes of SNY.tv reports.",QB
+4689114,Jaxson Dart,New York Giants,Injured Reserve,2026-12-30T22:45Z,Knee - Meniscus,Surgery,Left,2027-02-15,IR,"Giants head coach John Harbaugh said Wednesday that it would be a ""stretch"" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports.",QB
 4696981,Cam Skattebo,New York Giants,Active,2026-12-30T22:31Z,,,,,,"Giants head coach John Harbaugh downplayed Skattebo's reduced playing time in Monday's 17-10 loss to the Lions and reiterated that the second-year player remains atop the depth chart, Jordan Raanan of ESPN.com reports. ""He's our starting running back. We plan on leaning on him a ton,"" Harbaugh said.",RB
 4429148,Theo Johnson,New York Giants,Active,2026-12-30T02:38Z,,,,,,Johnson did not garner a target during Monday night's 17-10 loss to the Lions.,TE
 4427278,Xavier Gipson,New York Giants,Active,2026-12-30T02:33Z,,,,,,Gipson caught his only target for three yards during Monday night's 17-10 loss to the Lions.,WR
@@ -624,9 +624,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685248,David Bailey,New York Jets,Active,2026-12-27T17:07Z,,,,,,Bailey (hamstring) is listed as active for Sunday's matchup versus the Patriots.,LB
 4692555,Tyler Baron,New York Jets,Out,2026-12-26T04:25Z,Knee,Not Specified,Not Specified,2027-01-03,PUP-R,Baron (knee) has been ruled out for Sunday's battle against New England.,DE
 3117255,Harrison Phillips,New York Jets,Active,2026-12-24T21:47Z,,,,,,,DT
+4241478,DeVonta Smith,Philadelphia Eagles,Questionable,2026-12-30T22:53Z,Calf,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Smith didn't practice Wednesday due to a calf injury.,WR
 4715355,Darius Cooper,Philadelphia Eagles,Questionable,2026-12-30T20:33Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Cooper (knee) wasn't spotted on the field for Wednesday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",WR
 4431545,Will Shipley,Philadelphia Eagles,Questionable,2026-12-30T20:31Z,Oblique,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Shipley (oblique) wasn't spotted on the field for Wednesday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",RB
-4241478,DeVonta Smith,Philadelphia Eagles,Active,2026-12-30T20:25Z,,,,,,"Smith wasn't spotted on the field during the open portion of Wednesday's practice, Martin Frank of The Delaware News Journal reports.",WR
 4432777,Jeremiah Trotter Jr.,Philadelphia Eagles,Injured Reserve,2026-12-29T22:37Z,Knee - ACL,Surgery,Not Specified,2027-02-15,IR,The Eagles placed Trotter (Knee) on injured reserve Tuesday.,LB
 4245185,Riq Woolen,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Quadriceps,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
 2971027,Jonathan Jones,Philadelphia Eagles,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
