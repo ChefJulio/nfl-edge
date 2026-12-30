@@ -399,7 +399,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4602389,Jeffrey Bassa,Kansas City Chiefs,Active,2026-12-22T00:19Z,,,,,,Bassa (ankle) is active for Monday's game against the Patriots on Monday.,LB
 4685489,Jaydn Ott,Kansas City Chiefs,Active,2026-12-19T23:45Z,,,,,,"Ott (illness) doesn't have a designation for Monday's Week 15 matchup against New England, Matt McMullen of the Chiefs' official site reports.",RB
 5278708,Melvin Smith Jr.,Kansas City Chiefs,Injured Reserve,2026-12-17T01:53Z,Hand,Not Specified,Not Specified,2027-01-16,IR,"The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports.",CB
-4429086,Michael Mayer,Las Vegas Raiders,Questionable,2026-12-29T12:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,TE
+4429086,Michael Mayer,Las Vegas Raiders,Injured Reserve,2026-12-29T23:51Z,Knee,Not Specified,Not Specified,2027-02-15,IR,ir,TE
 4043169,Jeremy Chinn,Las Vegas Raiders,Questionable,2026-12-29T12:07Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
 3916655,Maxx Crosby,Las Vegas Raiders,Questionable,2026-12-29T12:07Z,Shoulder,Not Specified,Right,2027-01-03,QUESTIONABLE,questionable,DE
 4366963,Dylan Laube,Las Vegas Raiders,Active,2026-12-29T01:58Z,,,,,,Laube caught his only target for nine yards during Sunday's 16-10 win over the Titans.,RB
@@ -424,10 +424,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4612077,Bryce Cabeldue,Las Vegas Raiders,Active,2026-12-24T01:28Z,,,,,,Cabeldue (undisclosed) was not listed on the Raiders' injury report Wednesday.,G
 4431623,Trey Zuhn III,Las Vegas Raiders,Active,2026-12-24T01:08Z,,,,,,Zuhn (illness) was not listed on the Raiders' official injury report Wednesday.,C
 4260394,Aidan O'Connell,Las Vegas Raiders,Active,2026-12-23T20:04Z,,,,,,"O'Connell and the Raiders agreed Wednesday on a three-year, $20 million extension, Ian Rapoport and Mike Garafolo of NFL Network report.",QB
+4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-29T23:47Z,Back,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Harris (back) was limited in Tuesday's practice.,WR
 4690171,Deane Leonard,Los Angeles Chargers,Injured Reserve,2026-12-29T21:49Z,Groin,Not Specified,Not Specified,2027-01-02,IR-R,The Chargers designated Leonard (hand) to return from injured reserve Tuesday.,CB
 4374269,Teair Tart,Los Angeles Chargers,Injured Reserve,2026-12-29T21:42Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,The Chargers placed Tart (hamstring) on injured reserve Tuesday.,DT
 4429018,RJ Mickens,Los Angeles Chargers,Questionable,2026-12-29T12:07Z,Shin,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,S
-4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-29T12:07Z,Back,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,WR
 4241597,Daiyan Henley,Los Angeles Chargers,Questionable,2026-12-29T12:07Z,Knee,Soreness,Not Specified,2027-01-02,QUESTIONABLE,questionable,LB
 3123076,David Njoku,Los Angeles Chargers,Active,2026-12-29T01:10Z,,,,,,Njoku finished Sunday's 22-20 win over the Dolphins with two catches (on five targets) for 21 yards.,TE
 4595342,Oronde Gadsden,Los Angeles Chargers,Active,2026-12-29T01:04Z,,,,,,Gadsden brought in his lone target for 38 yards during the Chargers' 22-20 win over the Dolphins on Sunday.,TE
@@ -774,7 +774,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685555,Nicholas Singleton,Tennessee Titans,Active,2026-12-23T01:34Z,,,,,,Singleton didn't touch the ball in Sunday's 20-14 win over the Colts.,RB
 4361516,Daniel Bellinger,Tennessee Titans,Active,2026-12-22T02:42Z,,,,,,Bellinger caught one of two targets for nine yards during Sunday's 20-14 win versus the Colts.,TE
 4426698,Tatum Bethune,Tennessee Titans,Active,2026-12-21T17:45Z,,,,,,,LB
-4239694,Amik Robertson,Washington Commanders,Questionable,2026-12-29T23:29Z,Ankle,,,2027-01-02,QUESTIONABLE,questionable,CB
+4239694,Amik Robertson,Washington Commanders,Questionable,2026-12-29T23:38Z,Ankle,,,2027-01-02,QUESTIONABLE,Robertson (ankle) was limited in Tuesday's practice.,CB
+4567156,Treylon Burks,Washington Commanders,Questionable,2026-12-29T23:33Z,Quadriceps,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Burks (quadriceps) did not practice Tuesday.,WR
 3929956,Tim Settle,Washington Commanders,Questionable,2026-12-29T23:28Z,Knee,,,2027-01-02,QUESTIONABLE,questionable,DT
 2576736,Lucas Patrick,Washington Commanders,Questionable,2026-12-29T23:28Z,Elbow,,,2027-01-02,QUESTIONABLE,questionable,G
 4429185,Austin Keys,Washington Commanders,Questionable,2026-12-29T23:27Z,Neck,,,2027-01-02,QUESTIONABLE,questionable,LB
@@ -783,7 +784,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4262199,Sam Cosmi,Washington Commanders,Questionable,2026-12-29T23:27Z,Knee,,,2027-01-02,QUESTIONABLE,questionable,G
 2976212,Stefon Diggs,Washington Commanders,Questionable,2026-12-29T23:18Z,Illness,,,2027-01-02,QUESTIONABLE,Diggs (illness) was listed as a non-participant on Tuesday's injury report.,WR
 2980080,Deatrich Wise Jr.,Washington Commanders,Injured Reserve,2026-12-29T18:50Z,Shoulder,Not Specified,Right,2027-02-15,IR,The Commanders placed Wise (shoulder) on injured reserve Tuesday.,DE
-4567156,Treylon Burks,Washington Commanders,Questionable,2026-12-29T17:04Z,Quadriceps,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,"Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports.",WR
 4360378,Quan Martin,Washington Commanders,Questionable,2026-12-29T17:03Z,Groin,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,S
 3929865,Charles Omenihu,Washington Commanders,Questionable,2026-12-29T12:07Z,Calf,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,DE
 4048228,John Bates,Washington Commanders,Active,2026-12-29T03:12Z,,,,,,Bates wasn't targeted in Saturday's 17-10 win over the Vikings.,TE
