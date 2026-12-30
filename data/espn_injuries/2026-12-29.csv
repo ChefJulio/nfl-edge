@@ -349,7 +349,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4058825,Grover Stewart,Indianapolis Colts,Injured Reserve,2026-12-22T19:24Z,Calf,Not Specified,Not Specified,2027-02-15,IR,The Colts placed Stewart (calf) on injured reserve Tuesday.,DT
 4360078,Alec Pierce,Indianapolis Colts,Injured Reserve,2026-12-22T16:45Z,Heel,Not Specified,Left,2027-01-03,IR,"Colts head coach Shane Steichen said Tuesday that Pierce (heel) is ""progressing well"" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports.",WR
 4685970,Kenneth Harris,Indianapolis Colts,Active,2026-12-21T17:18Z,,,,,,,CB
-4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Questionable,2026-12-30T00:29Z,Neck,,,2027-01-02,QUESTIONABLE,questionable,RB
+4362619,Chris Rodriguez Jr.,Jacksonville Jaguars,Questionable,2026-12-30T00:37Z,Neck,,,2027-01-02,QUESTIONABLE,Rodriguez (neck) was estimated as a limited participant on Tuesday's practice report.,RB
+4879194,Josh Cameron,Jacksonville Jaguars,Questionable,2026-12-30T00:35Z,Neck,Stinger,Not Specified,2027-01-02,QUESTIONABLE,Cameron (neck) was estimated as limited on Tuesday's practice report.,WR
 4240610,Ventrell Miller,Jacksonville Jaguars,Questionable,2026-12-30T00:29Z,Knee,,,2027-01-02,QUESTIONABLE,questionable,LB
 4431463,Wyatt Milum,Jacksonville Jaguars,Questionable,2026-12-30T00:29Z,Ankle,,,2027-01-02,QUESTIONABLE,questionable,G
 4429168,Antonio Johnson,Jacksonville Jaguars,Questionable,2026-12-30T00:28Z,Shoulder,,,2027-01-02,QUESTIONABLE,questionable,S
@@ -370,7 +371,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4430539,Brenton Strange,Jacksonville Jaguars,Active,2026-12-28T05:09Z,,,,,,Strange caught three of five targets for 40 yards during Sunday night's 30-24 win over the Cowboys.,TE
 4432773,Brian Thomas Jr.,Jacksonville Jaguars,Questionable,2026-12-28T04:40Z,Hamstring,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Thomas suffered a hamstring injury during Sunday night's 30-24 loss to the Jaguars.,WR
 3919512,Jessie Bates III,Jacksonville Jaguars,Questionable,2026-12-28T03:57Z,Concussion,Concussion,Not Specified,2027-01-02,QUESTIONABLE,Bates (concussion) will not return to Sunday night's game against the Cowboys.,S
-4879194,Josh Cameron,Jacksonville Jaguars,Questionable,2026-12-28T03:42Z,Neck,Stinger,Not Specified,2027-01-02,QUESTIONABLE,Cameron (head) is being evaluated for a concussion Sunday night against the Cowboys.,WR
 5121433,Zach Durfee,Jacksonville Jaguars,Injured Reserve,2026-12-26T05:21Z,Oblique,Not Specified,Not Specified,2027-01-02,IR-R,Durfee (oblique) won't return from injured reserve for Sunday's Week 16 battle against the Cowboys.,DE
 4576129,Jalen McLeod,Jacksonville Jaguars,Active,2026-12-26T05:18Z,,,,,,McLeod (concussion) does not have an injury designation for Sunday's Week 16 tilt against Dallas.,LB
 4889929,Quinn Ewers,Jacksonville Jaguars,Active,2026-12-26T01:52Z,,,,,,Ewers (hip) does not carry an injury designation for Sunday's game versus the Cowboys.,QB
@@ -399,7 +399,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4602389,Jeffrey Bassa,Kansas City Chiefs,Active,2026-12-22T00:19Z,,,,,,Bassa (ankle) is active for Monday's game against the Patriots on Monday.,LB
 4685489,Jaydn Ott,Kansas City Chiefs,Active,2026-12-19T23:45Z,,,,,,"Ott (illness) doesn't have a designation for Monday's Week 15 matchup against New England, Matt McMullen of the Chiefs' official site reports.",RB
 5278708,Melvin Smith Jr.,Kansas City Chiefs,Injured Reserve,2026-12-17T01:53Z,Hand,Not Specified,Not Specified,2027-01-16,IR,"The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports.",CB
-4360499,Tyler Linderbaum,Las Vegas Raiders,Injured Reserve,2026-12-30T00:22Z,Biceps,Surgery,Left,2027-02-15,IR,ir,C
+4360499,Tyler Linderbaum,Las Vegas Raiders,Injured Reserve,2026-12-30T00:38Z,Biceps,Surgery,Left,2027-02-15,IR,Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday.,C
 4431414,Tim Keenan III,Las Vegas Raiders,Injured Reserve,2026-12-30T00:07Z,Knee,Not Specified,Not Specified,2027-01-03,IR-R,"The Raiders designated Keenan (knee) for return from injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",DT
 4429086,Michael Mayer,Las Vegas Raiders,Injured Reserve,2026-12-30T00:02Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",TE
 4043169,Jeremy Chinn,Las Vegas Raiders,Questionable,2026-12-29T12:07Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
@@ -724,6 +724,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4247808,Ty Okada,Seattle Seahawks,Active,2026-12-23T01:11Z,,,,,,"Okada (knee) was estimated as a full practice participant Tuesday, John Boyle of the Seahawks' official site reports.",S
 4429835,George Holani,Seattle Seahawks,Injured Reserve,2026-12-22T00:25Z,Knee - MCL,Sprain,Not Specified,2027-01-03,IR,"Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports.",RB
 3115312,Jarran Reed,Seattle Seahawks,Active,2026-12-19T20:47Z,,,,,,Reed (toe) is active for Saturday's game against Philadelphia.,DT
+4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-30T00:30Z,,,,,,Johnson caught his lone target for minus-four yards in Sunday's 26-9 win over the Falcons.,WR
 4568024,Josh Williams,Tampa Bay Buccaneers,Active,2026-12-30T00:21Z,,,,,,Williams rushed four times for five yards in Sunday's 26-9 win over the Falcons.,RB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,2026-12-29T12:07Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
 4870998,Josiah Trotter,Tampa Bay Buccaneers,Out,2026-12-29T01:21Z,Knee - ACL,Surgery,Left,2027-02-15,OUT,"Trotter was diagnosed with a torn ACL in his left knee after he was forced out of Sunday's 26-9 win over the Falcons, Adam Schefter of ESPN reports.",LB
@@ -748,7 +749,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4240589,Tristan Wirfs,Tampa Bay Buccaneers,Injured Reserve,2026-12-23T19:50Z,Knee,Soreness,Not Specified,2027-02-15,IR,The Buccaneers placed Wirfs (knee) on injured reserve Wednesday.,OT
 5097554,Kameron Johnson,Tampa Bay Buccaneers,Injured Reserve,2026-12-23T19:39Z,Ankle,Fracture,Left,2027-02-15,IR,The Buccaneers placed Johnson (ankle) on injured reserve Wednesday.,WR
 3134362,Vita Vea,Tampa Bay Buccaneers,Injured Reserve,2026-12-23T16:54Z,Knee,Not Specified,Not Specified,2027-02-15,IR,"Head coach Todd Bowles said that Vea was placed on injured reserve Wednesday due to a knee injury, Brianna Dix of the Buccaneers' official site reports.",DT
-4608810,Tez Johnson,Tampa Bay Buccaneers,Active,2026-12-23T02:29Z,,,,,,"Johnson carried the ball one time for seven yards, hauled in both of his targets for 16 yards and returned one punt for no gain. He also lost a fumble during Tampa Bay's loss to the Saints on Sunday.",WR
 4912052,Justin Joly,Tennessee Titans,Active,2026-12-29T22:22Z,,,,,,"The Titans claimed Joly off waivers Tuesday, Jim Wyatt of the team's official site reports.",TE
 4360978,David Martin-Robinson,Tennessee Titans,Injured Reserve,2026-12-29T22:04Z,Undisclosed,Not Specified,Not Specified,2027-02-15,IR,"The Titans placed Martin-Robinson (undisclosed) on injured reserve Tuesday, Jim Wyatt of the team's official site reports.",TE
 4369835,Alontae Taylor,Tennessee Titans,Injured Reserve,2026-12-29T21:54Z,Concussion,Concussion,Not Specified,2027-02-15,IR,The Titans placed Taylor (concussion) on injured reserve Tuesday.,CB
