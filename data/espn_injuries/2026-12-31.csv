@@ -1,6 +1,6 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-31T04:00Z,,,,,,Baker made eight tackles (three solo) in the Cardinals' 41-16 loss to the Saints on Sunday.,S
-3918331,Andrew Wingard,Arizona Cardinals,Questionable,2026-12-31T00:15Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Wingard (back/elbow) was a limited participant in Wednesday's practice, Darren Urban of the Cardinals' official site reports.",S
+3918331,Andrew Wingard,Arizona Cardinals,Questionable,2026-12-31T00:15Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Wingard (back/elbow) was estimated to be a limited participant in Wednesday's walkthrough, Darren Urban of the Cardinals' official site reports.",S
 4428512,Kedon Slovis,Arizona Cardinals,Questionable,2026-12-30T23:34Z,Chest,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Slovis (chest) was estimated as a non-participant for Wednesday's walkthrough, Darren Urban of the Cardinals' official site reports.",QB
 4241482,Jedrick Wills Jr.,Arizona Cardinals,Questionable,2026-12-30T23:06Z,Foot,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,OT
 4429071,Cody Simon,Arizona Cardinals,Questionable,2026-12-30T23:06Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
@@ -599,11 +599,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360516,Tyrone Tracy Jr.,New York Giants,Active,2026-12-29T05:31Z,,,,,,Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York.,RB
 4595348,Malik Nabers,New York Giants,Active,2026-12-29T05:22Z,,,,,,Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.,WR
 4361050,Isaiah Likely,New York Giants,Active,2026-12-29T05:16Z,,,,,,Likely brought in seven of 11 targets for 96 yards and a touchdown in the Giants' 17-10 loss to the Lions on Monday night.,TE
+15864,Geno Smith,New York Jets,Questionable,2026-12-31T18:26Z,Knee - MCL,Sprain,Left,2027-01-03,QUESTIONABLE,"Smith (knee) was spotted participating in individual drills during Thursday's practice, Zack Rosenblatt of The Athletic reports.",QB
 4361331,Jamien Sherwood,New York Jets,Active,2026-12-31T03:48Z,,,,,,Sherwood recorded six tackles (three solo) during the Jets' 34-0 win over the Patriots on Sunday.,LB
 4362840,Kingsley Enagbare,New York Jets,Active,2026-12-31T03:44Z,,,,,,"Enagbare posted three solo tackles, including 2.0 sacks, during the Jets' 34-0 win over the Patriots on Sunday.",LB
 4905597,Anez Cooper,New York Jets,Active,2026-12-31T01:13Z,,,,,,Cooper (shoulder) was not listed on Wednesday's injury report.,G
 4242000,Josh Myers,New York Jets,Questionable,2026-12-30T22:17Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,C
-15864,Geno Smith,New York Jets,Questionable,2026-12-30T17:06Z,Knee - MCL,Sprain,Left,2027-01-03,QUESTIONABLE,"Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn.",QB
 4695404,Isaiah Davis,New York Jets,Active,2026-12-30T01:45Z,,,,,,Davis didn't record any stats during Sunday's 34-0 win over the Patriots.,RB
 4243375,Dylan Parham,New York Jets,Questionable,2026-12-29T17:31Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,G
 4569371,Isaiah Williams,New York Jets,Active,2026-12-29T01:48Z,,,,,,Williams reeled in his only target for a 22-yard touchdown during Sunday's 34-0 win over the Patriots.,WR
@@ -727,7 +727,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4596448,Bucky Irving,Tampa Bay Buccaneers,Out,2026-12-31T17:04Z,Personal,Not Specified,Not Specified,2027-01-10,OUT,"Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports.",RB
 4428522,Tykee Smith,Tampa Bay Buccaneers,Active,2026-12-31T03:31Z,,,,,,Smith finished Sunday's 26-9 win over the Falcons with seven tackles (four solo) and one pass defense.,S
 5085355,David Walker,Tampa Bay Buccaneers,Active,2026-12-31T01:10Z,,,,,,Walker (neck) was a full participant in Wednesday's walkthrough practice.,LB
-4912847,Jacob Parrish,Tampa Bay Buccaneers,Questionable,2026-12-30T23:16Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,Parrish (concussion) was estimated as a non-participant in Wednesday's practice walkthrough.,CB
+4912847,Jacob Parrish,Tampa Bay Buccaneers,Questionable,2026-12-30T23:16Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,Parrish (concussion) was estimated as a nonparticipant in Wednesday's practice walkthrough.,CB
 3051942,Al-Quadin Muhammad,Tampa Bay Buccaneers,Questionable,2026-12-30T21:57Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Injured Reserve,2026-12-30T19:19Z,Ankle,Not Specified,Not Specified,2027-02-15,IR,"Winfield (ankle) was placed on injured reserve Wednesday, Scott Smith of the team's official site reports.",S
 4870998,Josiah Trotter,Tampa Bay Buccaneers,Injured Reserve,2026-12-30T19:12Z,Knee - ACL,Surgery,Left,2027-02-15,IR,"The Buccaneers placed Trotter (knee - ACL) on injured reserve Wednesday, Scott Smith of the team's official site reports.",LB
@@ -774,13 +774,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4688380,Cam Ward,Tennessee Titans,Active,2026-12-28T02:51Z,,,,,,Ward completed 20 of 35 passes for 225 yards with no touchdowns and one interception and added three carries for 15 yards in the Titans' 16-10 loss to the Raiders on Sunday. He also committed two fumbles but recovered both.,QB
 3916148,Tony Pollard,Tennessee Titans,Active,2026-12-28T02:35Z,,,,,,Pollard rushed 19 times for 51 yards and a touchdown and brought in all five targets for 44 yards in the Titans' 16-10 loss to the Raiders on Sunday.,RB
 4429607,Cor'Dale Flott,Tennessee Titans,Questionable,2026-12-27T22:45Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Flott (concussion) has been ruled out for the remainder of Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports.",CB
-4567156,Treylon Burks,Washington Commanders,Out,2026-12-31T17:46Z,Quadriceps,Not Specified,Not Specified,2027-01-10,OUT,out,WR
-4363097,Percy Butler,Washington Commanders,Out,2026-12-31T17:45Z,Hamstring,Not Specified,Not Specified,2027-01-10,OUT,out,S
+4567156,Treylon Burks,Washington Commanders,Out,2026-12-31T17:50Z,Quadriceps,Not Specified,Not Specified,2027-01-10,OUT,"Commanders head coach Dan Quinn said that Burks (quadriceps) has been ruled out for Saturday's game at Jacksonville, Nicki Jhabvala of The Athletic reports.",WR
+4360378,Quan Martin,Washington Commanders,Out,2026-12-31T17:49Z,Groin,Not Specified,Not Specified,2027-01-10,OUT,"Martin (groin) has been ruled out for Saturday's game against Jacksonville, Nicki Jhabvala of The Athletic reports.",S
+4363097,Percy Butler,Washington Commanders,Out,2026-12-31T17:47Z,Hamstring,Not Specified,Not Specified,2027-01-10,OUT,"Butler (hamstring) has been ruled out for Saturday's game against the Jaguars, Nicki Jhabvala of The Athletic reports.",S
 2976212,Stefon Diggs,Washington Commanders,Questionable,2026-12-31T16:23Z,Illness,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,"Diggs (illness) was on the field for the start of practice Thursday, Martenzie Johnson of WashingtonSun.com reports.",WR
 5081807,Sonny Styles,Washington Commanders,Active,2026-12-31T02:13Z,,,,,,Styles totaled nine tackles (four solo) and one forced fumble in the Commanders' 17-10 win over the Vikings on Saturday.,LB
 3127273,Frankie Luvu,Washington Commanders,Active,2026-12-31T02:05Z,,,,,,"Luvu (ankle) logged seven tackles (three solo), including 1.0 sacks, in the Commanders' 17-10 win over the Vikings on Saturday.",LB
 4426403,Nick Cross,Washington Commanders,Active,2026-12-31T01:47Z,,,,,,Cross accumulated 11 tackles (nine solo) and one pass defensed in the Commanders' 17-10 win over the Vikings on Saturday.,S
-4360378,Quan Martin,Washington Commanders,Questionable,2026-12-30T22:07Z,Groin,Not Specified,Not Specified,2027-01-10,OUT,Martin (groin) did not practice Wednesday.,S
 4239694,Amik Robertson,Washington Commanders,Questionable,2026-12-30T21:56Z,Ankle,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Robertson (ankle) was a limited practice participant Wednesday.,CB
 4242205,K'Lavon Chaisson,Washington Commanders,Active,2026-12-30T21:41Z,,,,,,,LB
 3929956,Tim Settle,Washington Commanders,Questionable,2026-12-29T23:28Z,Knee,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,DT
