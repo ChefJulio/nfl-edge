@@ -74,6 +74,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4697745,Tyler Loop,Baltimore Ravens,Active,2026-12-28T02:59Z,,,,,,Loop made all three field-goal attempts and both PATs in Sunday's 23-20 overtime win over the Browns.,PK
 3116365,Mark Andrews,Baltimore Ravens,Active,2026-12-28T02:08Z,,,,,,Andrews caught five of six targets for 39 yards in Sunday's 23-20 overtime win over the Browns.,TE
 4870847,Ja'Kobi Lane,Baltimore Ravens,Active,2026-12-28T00:34Z,,,,,,Lane caught five of seven targets for 78 yards during Sunday's 23-20 overtime win against the Browns.,WR
+4426883,DeWayne Carter,Buffalo Bills,Questionable,2026-12-31T13:23Z,Calf,,,2027-01-03,QUESTIONABLE,questionable,DT
 3930086,Dawson Knox,Buffalo Bills,Questionable,2026-12-30T21:40Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Knox (ankle) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports.",TE
 4385690,Dalton Kincaid,Buffalo Bills,Questionable,2026-12-30T21:35Z,Hip,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Kincaid (hip) was listed as a limited participant in Wednesday's walk-through, David Furones of the South Florida Sun Sentinel reports.",TE
 4362506,Greg Rousseau,Buffalo Bills,Questionable,2026-12-30T21:28Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
@@ -98,7 +99,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4685347,Zane Durant,Buffalo Bills,Injured Reserve,2026-12-24T23:08Z,Neck,Not Specified,Not Specified,2027-01-03,IR-R,Durant (neck) has been ruled out for Friday's game against the Broncos.,DT
 3127294,Greg Gaines,Buffalo Bills,Injured Reserve,2026-12-24T22:44Z,Ankle,Not Specified,Not Specified,2027-01-23,IR,The Bills placed Gaines (ankle) on injured reserve Thursday.,DT
 4684527,T.J. Sanders,Buffalo Bills,Active,2026-12-21T17:04Z,,,,,,,DT
-4427348,Te'Cory Couch,Buffalo Bills,Active,2026-12-15T20:38Z,,,,,,The Bills signed Couch to the active roster Tuesday.,CB
 4427132,Ikem Ekwonu,Carolina Panthers,Active,2026-12-31T01:38Z,,,,,,"Ekwonu is set to move to left guard for Sunday's game against the Seahawks, Darin Gantt of the Panthers' official site reports.",OT
 2576925,Darren Waller,Carolina Panthers,Questionable,2026-12-31T00:16Z,Knee,Soreness,Not Specified,2027-01-03,QUESTIONABLE,Waller (knee) was deemed a limited participant in Wednesday's practice walkthrough.,TE
 4696902,Torricelli Simpkins III,Carolina Panthers,Questionable,2026-12-30T23:42Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,G
@@ -424,6 +424,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4428718,Tre Tucker,Las Vegas Raiders,Active,2026-12-28T01:49Z,,,,,,Tucker caught one of two targets for eight yards during Sunday's 16-10 win over the Titans.,WR
 4258194,Kwity Paye,Las Vegas Raiders,Active,2026-12-27T23:57Z,,,,,,Paye (oblique) has returned to action in Sunday's contest against the Titans.,DE
 3121003,Taron Johnson,Las Vegas Raiders,Questionable,2026-12-27T22:08Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Johnson (concussion) has been ruled out for the remainder of Sunday's game against the Titans, Sam Warren of The Athletic reports.",CB
+4429018,RJ Mickens,Los Angeles Chargers,Active,2026-12-31T13:21Z,,,,,,,S
 4240528,Del'Shawn Phillips,Los Angeles Chargers,Active,2026-12-31T02:26Z,,,,,,Phillips tallied five tackles (one solo) and an interception during the Chargers' win over the Dolphins on Sunday.,LB
 3691739,Derwin James Jr.,Los Angeles Chargers,Active,2026-12-31T02:12Z,,,,,,"James totaled seven tackles (five solo), including 2.5 sacks, during the Chargers' win over the Dolphins on Sunday.",S
 4686612,Tre' Harris,Los Angeles Chargers,Questionable,2026-12-30T22:38Z,Back,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,Harris (back) was listed as a limited participant in Wednesday's practice.,WR
@@ -436,7 +437,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4242283,Rashawn Slater,Los Angeles Chargers,Injured Reserve,2026-12-30T00:19Z,Ankle,Surgery,Right,2027-02-15,IR,"Chargers head coach Jim Harbaugh confirmed Tuesday that Slater (ankle) will remain on injured reserve for the final two games of the season, Noah Furtado of The Athletic reports.",OT
 4690171,Deane Leonard,Los Angeles Chargers,Injured Reserve,2026-12-29T21:49Z,Groin,Not Specified,Not Specified,2027-01-02,IR-R,The Chargers designated Leonard (hand) to return from injured reserve Tuesday.,CB
 4374269,Teair Tart,Los Angeles Chargers,Injured Reserve,2026-12-29T21:42Z,Hamstring,Not Specified,Not Specified,2027-02-15,IR,The Chargers placed Tart (hamstring) on injured reserve Tuesday.,DT
-4429018,RJ Mickens,Los Angeles Chargers,Questionable,2026-12-29T12:07Z,Shin,Not Specified,Not Specified,2027-01-02,QUESTIONABLE,questionable,S
 4241597,Daiyan Henley,Los Angeles Chargers,Questionable,2026-12-29T12:07Z,Knee,Soreness,Not Specified,2027-01-02,QUESTIONABLE,questionable,LB
 3123076,David Njoku,Los Angeles Chargers,Active,2026-12-29T01:10Z,,,,,,Njoku finished Sunday's 22-20 win over the Dolphins with two catches (on five targets) for 21 yards.,TE
 4595342,Oronde Gadsden,Los Angeles Chargers,Active,2026-12-29T01:04Z,,,,,,Gadsden brought in his lone target for 38 yards during the Chargers' 22-20 win over the Dolphins on Sunday.,TE
@@ -481,7 +481,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4711533,Ollie Gordon II,Miami Dolphins,Questionable,2026-12-30T21:26Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Gordon (ankle) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports.",RB
 4426374,Tyrique Stevenson Sr.,Miami Dolphins,Active,2026-12-30T20:32Z,,,,,,The Dolphins signed Stevenson from their practice squad to their active roster Wednesday.,CB
 4242512,Malik Willis,Miami Dolphins,Injured Reserve,2026-12-30T16:54Z,Abdomen,Surgery,Not Specified,2027-02-15,IR,"According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as ""all encompassing"" between the core and the groin, Travis Wingfield of the Dolphins' official site reports.",QB
-4566094,Jacob Rodriguez,Miami Dolphins,Questionable,2026-12-30T16:43Z,Quadriceps,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Dolphins head coach Jeff Hafley said that Rodriguez (quadriceps) is ""feeling good"" and will be a limited participant in Wednesday's practice, C. Isaiah Smalls II of the Miami Herald reports.",LB
+4566094,Jacob Rodriguez,Miami Dolphins,Questionable,2026-12-30T16:43Z,Hand,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Dolphins head coach Jeff Hafley said that Rodriguez (hand/quadriceps) is ""feeling good"" and will be a limited participant in Wednesday's practice, C. Isaiah Smalls II of the Miami Herald reports.",LB
 4249417,Jalen Tolbert,Miami Dolphins,Active,2026-12-30T01:10Z,,,,,,Tolbert did not garner a target during Sunday's 22-20 loss to the Chargers.,WR
 4383391,Jayden Price,Miami Dolphins,Active,2026-12-29T22:41Z,,,,,,The Dolphins signed Price off the Saints' practice squad Tuesday.,CB
 4567225,Jaylin Simpson,Miami Dolphins,Injured Reserve,2026-12-29T20:46Z,Knee,Not Specified,Not Specified,2027-02-15,IR,The Dolphins placed Simpson (knee) on injured reserve Tuesday.,S
@@ -530,7 +530,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 16771,Morgan Moses,New England Patriots,Questionable,2026-12-30T22:51Z,Knee,,,2027-01-03,QUESTIONABLE,questionable,OT
 4890074,Erick Hunter,New England Patriots,Questionable,2026-12-30T22:50Z,Shoulder,,,2027-01-03,QUESTIONABLE,questionable,LB
 5085407,Namdi Obiazor,New England Patriots,Questionable,2026-12-30T22:49Z,Ankle,,,2027-01-03,QUESTIONABLE,questionable,LB
-4245273,Christian Elliss,New England Patriots,Questionable,2026-12-30T19:47Z,Head,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Elliss (head) will not practice Wednesday, Andrew Callahan of the Boston Herald reports.",LB
+4245273,Christian Elliss,New England Patriots,Questionable,2026-12-30T19:47Z,Concussion,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Elliss (concussion) will not practice Wednesday, Andrew Callahan of the Boston Herald reports.",LB
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2026-12-30T18:32Z,Illness,Not Specified,Not Specified,2027-01-03,IR-R,"Coach Mike Vrabel said that Henderson (illness) won't practice Wednesday, Taylor Kyles of CLNS Media reports.",RB
 4695193,Efton Chism III,New England Patriots,Active,2026-12-30T01:36Z,,,,,,Chism caught his only target for three yards during Sunday's 34-0 loss to the Jets.,WR
 4613202,Kyle Williams,New England Patriots,Active,2026-12-30T01:33Z,,,,,,Williams did not garner a target during Sunday's 34-0 loss to the Jets.,WR
