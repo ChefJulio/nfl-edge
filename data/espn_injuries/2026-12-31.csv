@@ -124,13 +124,13 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-26T22:47Z,Quadriceps,Strain,Not Specified,2027-01-03,IR-R,"Horn (quadriceps) has been ruled out for Sunday's matchup versus Pittsburgh, Darin Gantt of the team's official site reports.",CB
 4240703,Kenny Pickett,Carolina Panthers,Active,2026-12-21T15:37Z,,,,,,"Pickett took the field for the Panthers' final eight offensive snaps of Sunday's 45-20 win over the Bengals, completing his lone pass attempt for 17 yards while losing two yards on two kneeldowns.",QB
 4034948,Feleipe Franks,Carolina Panthers,Injured Reserve,2026-12-20T00:55Z,Wrist,Not Specified,Not Specified,2027-01-16,IR,"The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports.",TE
+4685504,Sam Roush,Chicago Bears,Questionable,2026-12-31T20:33Z,Abdomen,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Roush (kidney) didn't practice Thursday.,TE
 3116729,Garrett Bradbury,Chicago Bears,Questionable,2026-12-31T20:28Z,Elbow,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,C
 4243253,Jaylon Johnson,Chicago Bears,Active,2026-12-31T20:28Z,,,,,,,CB
 3916577,Cam Lewis,Chicago Bears,Questionable,2026-12-31T15:39Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Lewis registered six tackles (three solo) and two pass defenses (including an interception) during the Bears' 21-19 win over the Packers on Christmas Day.,CB
 4035369,Jeffery Simmons,Chicago Bears,Active,2026-12-31T15:35Z,,,,,,"Simmons recorded nine tackles (two solo), including 1.0 sacks, during the Bears' 21-19 win over the Packers on Christmas Day.",DT
 4429067,Clark Phillips III,Chicago Bears,Questionable,2026-12-31T01:14Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Phillips (knee) was a limited participant in Wednesday's practice.,CB
 3930040,Jonah Jackson,Chicago Bears,Questionable,2026-12-31T01:06Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Jackson (Back) did not participate in Wednesday's practice.,G
-4685504,Sam Roush,Chicago Bears,Questionable,2026-12-30T20:49Z,Abdomen,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Roush was a non-participant in practice Wednesday due to a kidney issue.,TE
 4426358,Darnell Wright,Chicago Bears,Questionable,2026-12-30T20:42Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,OT
 4954445,Dillon Thieneman,Chicago Bears,Questionable,2026-12-30T20:42Z,Hamstring,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
 4239094,Coby Bryant,Chicago Bears,Injured Reserve,2026-12-30T19:33Z,Knee,Surgery,Left,2027-01-03,IR-R,"Bears head coach Ben Johnson said Wednesday that Bryant (knee) could ""potentially"" return Sunday against the Lions, Sean Hammond of the Chicago Tribune reports.",S
@@ -174,10 +174,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4368003,Andrei Iosivas,Cincinnati Bengals,Active,2026-12-27T22:19Z,,,,,,Iosivas did not garner a target during Saturday's 41-23 win over the Colts.,WR
 4710752,Cashius Howell,Cincinnati Bengals,Injured Reserve,2026-12-27T19:42Z,Wrist,Surgery,Right,2027-01-16,IR,"The Bengals have optimism that Howell (wrist) will be activated from injured reserve this season, but he appears to be weeks away from a potential return, Ben Baby of ESPN.com report.s",DE
 4360234,Evan McPherson,Cincinnati Bengals,Active,2026-12-27T18:22Z,,,,,,McPherson made both of his field-goal attempts and five PATs in the Bengals' 41-23 win over the Colts on Saturday.,PK
+3110565,Quincy Williams,Cleveland Browns,Active,2026-12-31T20:43Z,,,,,,,LB
+4360677,Mekhi Blackmon,Cleveland Browns,Questionable,2026-12-31T20:42Z,Hamstring,,,2027-01-03,QUESTIONABLE,questionable,CB
+4832800,Denzel Boston,Cleveland Browns,Questionable,2026-12-31T20:42Z,Hamstring,,,2027-01-03,QUESTIONABLE,questionable,WR
 3915535,Denzel Ward,Cleveland Browns,Active,2026-12-31T04:01Z,,,,,,"Ward posted four tackles (two solo), one pass defense and returned a fumble for a touchdown during Cleveland's 23-20 overtime loss to Baltimore on Sunday.",CB
 5085888,Easton Mascarenas-Arnold,Cleveland Browns,Active,2026-12-31T03:57Z,,,,,,"Mascarenas-Arnold posted seven tackles (three solo), including 1.0 sacks, one pass defense and one forced fumble during the Browns' 23-20 overtime loss to the Ravens on Sunday.",LB
 4578085,Jared Verse,Cleveland Browns,Questionable,2026-12-31T03:52Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Verse (knee) posted 10 tackles (five solo), including 1.0 sacks, and one forced fumble during the Browns' 23-20 overtime loss to the Ravens on Sunday.",DE
-3110565,Quincy Williams,Cleveland Browns,Questionable,2026-12-30T20:55Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
 4837186,Emmanuel McNeil-Warren,Cleveland Browns,Questionable,2026-12-30T20:54Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
 3131498,Tytus Howard,Cleveland Browns,Questionable,2026-12-30T20:54Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,OT
 3115485,Elgton Jenkins,Cleveland Browns,Questionable,2026-12-30T20:54Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,C
@@ -197,8 +199,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5150249,Justin Jefferson,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,LB
 3115336,Derek Barnett,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,DE
 4808839,Isaiah Bond,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,WR
-4258620,Andre Szmyt,Cleveland Browns,Active,2026-12-28T03:40Z,,,,,,Szmyt made both field-goal attempts and both PATs in Sunday's 23-20 overtime loss to the Ravens.,PK
-4241463,Jerry Jeudy,Cleveland Browns,Active,2026-12-28T02:33Z,,,,,,Jeudy caught his lone target for 12 yards in Sunday's 23-20 overtime loss to the Ravens.,WR
 5095865,Shavon Revel Jr.,Dallas Cowboys,Injured Reserve,2026-12-31T20:19Z,Ankle,Surgery,Left,2027-02-15,IR,ir,CB
 4372096,Luke Schoonmaker,Dallas Cowboys,Injured Reserve,2026-12-31T20:19Z,Ankle,Sprain,Not Specified,2027-02-15,IR,ir,TE
 4426485,Jonathan Mingo,Dallas Cowboys,Injured Reserve,2026-12-31T20:19Z,Ankle,Surgery,Not Specified,2027-02-15,IR,ir,WR
@@ -374,11 +374,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4360310,Trevor Lawrence,Jacksonville Jaguars,Active,2026-12-28T05:44Z,,,,,,"Lawrence (concussion) completed 12 of 24 passes for 141 yards, two touchdowns and one interception in Sunday's 30-24 win over the Cowboys. He also rushed four times for 20 yards.",QB
 4686361,Cam Little,Jacksonville Jaguars,Active,2026-12-28T05:29Z,,,,,,Little went 3-for-3 on field-goal attempts and made all three of his PATs during Sunday night's 30-24 win over Dallas.,PK
 4882093,Bhayshul Tuten,Jacksonville Jaguars,Active,2026-12-28T05:28Z,,,,,,Tuten rushed 15 times for 55 yards and a touchdown but wasn't targeted in Sunday's 30-24 win over the Cowboys.,RB
+4683062,Xavier Worthy,Kansas City Chiefs,Out,2026-12-31T20:36Z,Shoulder,Not Specified,Left,2027-01-10,OUT,Worthy (shoulder) won't play Saturday against the Chargers.,WR
 4710706,Jadon Canady,Kansas City Chiefs,Out,2026-12-31T20:30Z,Shoulder,Dislocated,Right,2027-01-10,OUT,out,CB
 4612387,Felix Anudike-Uzomah,Kansas City Chiefs,Out,2026-12-31T20:30Z,Elbow,Dislocated,Left,2027-01-10,OUT,out,DE
 5081927,R Mason Thomas,Kansas City Chiefs,Questionable,2026-12-31T20:29Z,Ankle,,,2027-01-02,QUESTIONABLE,questionable,DE
 4591008,Omarr Norman-Lott,Kansas City Chiefs,Out,2026-12-31T20:29Z,Knee,Not Specified,Not Specified,2027-01-10,OUT,out,DT
-4683062,Xavier Worthy,Kansas City Chiefs,Out,2026-12-31T20:20Z,Shoulder,Not Specified,Left,2027-01-10,OUT,out,WR
 4362887,Justin Fields,Kansas City Chiefs,Active,2026-12-31T15:39Z,,,,,,Fields was listed as a full participant at Wednesday's practice after sitting out Tuesday's session due to a personal matter.,QB
 4684432,Ashton Gillotte,Kansas City Chiefs,Active,2026-12-31T01:53Z,,,,,,"Gillotte recorded four tackles (two solo), including 2.0 sacks, one pass defense and a forced fumble during the Chiefs' 20-9 win over the 49ers on Sunday.",DE
 3129310,Drue Tranquill,Kansas City Chiefs,Active,2026-12-31T01:47Z,,,,,,"Tranquill finished Sunday's 20-9 win over the 49ers with seven tackles (four solo), one interception and one fumble recovery.",LB
