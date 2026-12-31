@@ -199,6 +199,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5150249,Justin Jefferson,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,LB
 3115336,Derek Barnett,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,DE
 4808839,Isaiah Bond,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,WR
+4594749,Michael Trigg,Dallas Cowboys,Active,2026-12-31T23:17Z,,,,,,"The Cowboys signed Trigg from their practice squad to their active roster Thursday, Tommy Yarrish of the Cowboys' official site reports.",TE
 4372096,Luke Schoonmaker,Dallas Cowboys,Injured Reserve,2026-12-31T23:04Z,Ankle,Sprain,Not Specified,2027-02-15,IR,"The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports.",TE
 4427816,Marist Liufau,Dallas Cowboys,Active,2026-12-31T21:45Z,,,,,,,LB
 4240608,James Houston,Dallas Cowboys,Active,2026-12-31T21:45Z,,,,,,,LB
@@ -223,7 +224,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5083754,Ryan Flournoy,Dallas Cowboys,Active,2026-12-28T05:22Z,,,,,,Flournoy failed to catch either of his targets during Sunday night's 30-24 loss to the Jaguars.,WR
 4361579,Javonte Williams,Dallas Cowboys,Active,2026-12-28T05:22Z,,,,,,Williams rushed 11 times for 42 yards while catching one of two targets for seven yards in Sunday's 30-24 loss to the Jaguars.,RB
 3121415,Malik Hooker,Dallas Cowboys,Questionable,2026-12-28T00:11Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Hooker (back) is inactive for Sunday night's game against the Jaguars, Todd Archer of ESPN.com reports.",S
-4808759,Camden Brown,Dallas Cowboys,Injured Reserve,2026-12-26T19:13Z,Collarbone,Not Specified,Not Specified,2027-02-15,IR,ir,WR
 4693373,Jordan Turner,Denver Broncos,Active,2026-12-31T16:28Z,,,,,,Turner recorded 10 tackles (six solo) and one forced fumble during the Broncos' 24-20 loss to the Bills on Christmas.,LB
 4603189,Sai'vion Jones,Denver Broncos,Injured Reserve,2026-12-31T01:24Z,Hamstring,Not Specified,Not Specified,2027-01-03,IR-R,"The Broncos designated Jones (hamstring) to return from injured reserve Wednesday, Aric DiLalla of the team's official site reports.",DE
 4368033,Nick Gargiulo,Denver Broncos,Out,2026-12-31T01:07Z,Knee - ACL,Surgery,Right,2027-01-03,PUP-R,"The Broncos opened Gargiulo's (knee) 21-day practice window Wednesday, Aric DiLalla of the team's official site reports.",G
@@ -674,7 +674,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4714771,Drew Allar,Pittsburgh Steelers,Active,2026-12-27T22:10Z,,,,,,"Steelers head coach Mike McCarthy said after Sunday's 16-6 loss to the Panthers that Allar will start Week 17 versus the Titans, Nick Farabaugh of PennLive.com reports.",QB
 3873935,Jamel Dean,Pittsburgh Steelers,Questionable,2026-12-27T20:56Z,Quadriceps,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Dean (quadriceps) has been ruled out for the remainder of Sunday's game against the Panthers, Alan Saunders of SteelersNow.com reports.",CB
 3932886,Sean Murphy-Bunting,Pittsburgh Steelers,Injured Reserve,2026-12-27T02:09Z,Quadriceps,Not Specified,Not Specified,2027-01-23,IR,"The Steelers placed Murphy-Bunting (quadriceps) on injured reserve Saturday, Teresa Varley of the team's official site reports.",CB
-3117251,Christian McCaffrey,San Francisco 49ers,Questionable,2026-12-31T22:42Z,Abdomen,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"McCaffrey didn't practice Thursday due to a listed 'kidney' concern, Matt Maiocco of NBC Sports Bay Area reports.",RB
+4427325,Renardo Green,San Francisco 49ers,Questionable,2026-12-31T23:33Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
+3117251,Christian McCaffrey,San Francisco 49ers,Doubtful,2026-12-31T23:25Z,Abdomen,Not Specified,Not Specified,2027-01-03,DOUBTFUL,"McCaffrey (kidney) is expected to miss Sunday's game against the Eagles, Ian Rapoport of NFL Network reports.",RB
 16737,Mike Evans,San Francisco 49ers,Questionable,2026-12-31T21:19Z,Achilles,Tendinitis,Not Specified,2027-01-03,QUESTIONABLE,"Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports.",WR
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2026-12-31T21:16Z,Shoulder,Not Specified,Right,2027-01-03,QUESTIONABLE,"Samuel (shoulder) remained sidelined at practice Thursday, Matt Maiocco of NBC Sports Bay Area reports.",WR
 3138826,Fred Warner,San Francisco 49ers,Active,2026-12-31T03:03Z,,,,,,Warner finished Sunday's 20-9 loss to the Chiefs with 10 tackles (six solo) and one interception.,LB
@@ -698,7 +699,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3043116,Demarcus Robinson,San Francisco 49ers,Active,2026-12-28T01:24Z,,,,,,Robinson caught five of nine targets for 74 yards in Sunday's 20-9 loss to the Chiefs.,WR
 3040151,George Kittle,San Francisco 49ers,Active,2026-12-28T01:22Z,,,,,,Kittle caught two of four targets for 27 yards in Sunday's 20-9 loss to the Chiefs.,TE
 15818,Keenan Allen,San Francisco 49ers,Active,2026-12-28T01:21Z,,,,,,Allen caught seven of eight targets for 79 yards in Sunday's 20-9 loss to the Chiefs.,WR
-4361741,Brock Purdy,San Francisco 49ers,Active,2026-12-28T01:20Z,,,,,,"Purdy completed 20 of 33 passes for 206 yards, no touchdowns and two interceptions in Sunday's 20-9 loss to the Chiefs. He added two rushing attempts for four yards and lost a fumble.",QB
 4575431,Devon Witherspoon,Seattle Seahawks,Active,2026-12-31T02:51Z,,,,,,Witherspoon logged five tackles (three solo) and one pass defensed for an interception in the Seahawks' 20-13 win over the Rams on Friday.,CB
 4247808,Ty Okada,Seattle Seahawks,Active,2026-12-31T02:40Z,,,,,,Okada totalled five tackles (two solo) and one pass defensed for an interception in the Seahawks' 20-13 win over the Rams on Friday.,S
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-12-31T02:36Z,,,,,,Jones logged 13 tackles (five solo) in the Seahawks' 20-13 win over the Rams on Friday.,LB
