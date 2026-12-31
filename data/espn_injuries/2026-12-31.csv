@@ -274,6 +274,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4035270,Devin Cochran,Detroit Lions,Questionable,2026-12-29T00:12Z,Knee - Meniscus,Surgery,Not Specified,2027-01-03,QUESTIONABLE,Cochran (knee) is inactive for Monday's game against the Giants.,OT
 4372459,Christian Izien,Detroit Lions,Active,2026-12-29T00:10Z,,,,,,Izien (quadriceps) is active for Monday's game against the Giants.,S
 4361861,Tyler Lacy,Detroit Lions,Questionable,2026-12-29T00:06Z,Finger,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Lacy (shoulder) is active for Monday's game against the Giants.,DT
+4361423,Micah Parsons,Green Bay Packers,Active,2026-12-31T16:38Z,,,,,,"Parsons recorded six tackles (three solo), including 2.0 sacks, and a forced fumble during Green Bay's 21-19 loss to Chicago on Christmas Day.",DE
+4428863,Evan Williams,Green Bay Packers,Active,2026-12-31T16:34Z,,,,,,"Williams recorded 11 tackles (six solo), including 1.0 sacks, during the Packers' 21-19 loss to the Bears on Christmas Day.",S
 4242390,Aaron Banks,Green Bay Packers,Injured Reserve,2026-12-31T01:20Z,Undisclosed,Not Specified,Not Specified,2027-01-31,IR,The Packers placed Banks (undisclosed) on injured reserve Wednesday.,G
 4683059,Collin Oliver,Green Bay Packers,Active,2026-12-31T01:17Z,,,,,,The Packers activated Oliver (calf) from injured reserve Wednesday.,DE
 4427356,Kamal Hadden,Green Bay Packers,Questionable,2026-12-29T12:07Z,Hamstring,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,questionable,CB
@@ -297,8 +299,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429136,Warren Brinson,Green Bay Packers,Active,2026-12-25T16:42Z,,,,,,Brinson (groin) is active for Friday's Week 16 clash against Chicago.,DT
 4686906,Lukas Van Ness,Green Bay Packers,Active,2026-12-24T19:13Z,,,,,,,DE
 4683308,Tanner Arkin,Green Bay Packers,Active,2026-12-21T17:16Z,,,,,,,TE
-4373423,Karl Brooks,Green Bay Packers,Injured Reserve,2026-12-20T00:50Z,Knee,Not Specified,Not Specified,2027-01-16,IR,The Packers placed Brooks (knee) on injured reserve Saturday.,DT
-4361423,Micah Parsons,Green Bay Packers,Active,2026-12-19T01:32Z,,,,,,Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.,DE
 4361366,Tommy Togiai,Houston Texans,Out,2026-12-29T18:45Z,Hip,Not Specified,Not Specified,2027-01-10,OUT,"Texans head coach DeMeco Ryans said Tuesday that Togiai (hip) won't play Week 17 versus the Packers, Aaron Wilson of KPRC 2 Houston reports.",DT
 4426350,Henry To'oTo'o,Houston Texans,Questionable,2026-12-29T12:07Z,Hand,Fracture,Not Specified,2027-01-04,QUESTIONABLE,questionable,LB
 4695705,Marlin Klein,Houston Texans,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2027-01-04,QUESTIONABLE,questionable,TE
@@ -724,11 +724,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4032473,Rashid Shaheed,Seattle Seahawks,Active,2026-12-26T15:38Z,,,,,,"Shaheed caught both of his targets for 11 yards, turned two carries into nine yards and returned one kickoff for 16 yards during the Seahawks' 20-13 win over the Rams on Friday.",WR
 4576297,AJ Barner,Seattle Seahawks,Active,2026-12-26T06:25Z,,,,,,Barner brought in all three targets for 12 yards and recorded a one-yard rushing touchdown on his only carry in the Seahawks' 20-13 win over the Rams on Friday.,TE
 3912547,Sam Darnold,Seattle Seahawks,Active,2026-12-26T06:10Z,,,,,,Darnold completed 19 of 23 passes for 173 yards with one touchdown and no interceptions and rushed twice for three yards in the Seahawks' 20-13 win over the Rams on Friday.,QB
+4596448,Bucky Irving,Tampa Bay Buccaneers,Out,2026-12-31T17:04Z,Personal,Not Specified,Not Specified,2027-01-10,OUT,"Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports.",RB
 4428522,Tykee Smith,Tampa Bay Buccaneers,Active,2026-12-31T03:31Z,,,,,,Smith finished Sunday's 26-9 win over the Falcons with seven tackles (four solo) and one pass defense.,S
 5085355,David Walker,Tampa Bay Buccaneers,Active,2026-12-31T01:10Z,,,,,,Walker (neck) was a full participant in Wednesday's walkthrough practice.,LB
 4912847,Jacob Parrish,Tampa Bay Buccaneers,Questionable,2026-12-30T23:16Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,Parrish (concussion) was estimated as a non-participant in Wednesday's practice walkthrough.,CB
 3051942,Al-Quadin Muhammad,Tampa Bay Buccaneers,Questionable,2026-12-30T21:57Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
-4596448,Bucky Irving,Tampa Bay Buccaneers,Out,2026-12-30T21:34Z,Personal,Not Specified,Not Specified,2027-02-15,OUT,"Irving (ankle/personal) was absent from Wednesday's walkthrough, Brianna Dix of the Buccaneers' official site reports.",RB
 4034790,Antoine Winfield Jr.,Tampa Bay Buccaneers,Injured Reserve,2026-12-30T19:19Z,Ankle,Not Specified,Not Specified,2027-02-15,IR,"Winfield (ankle) was placed on injured reserve Wednesday, Scott Smith of the team's official site reports.",S
 4870998,Josiah Trotter,Tampa Bay Buccaneers,Injured Reserve,2026-12-30T19:12Z,Knee - ACL,Surgery,Left,2027-02-15,IR,"The Buccaneers placed Trotter (knee - ACL) on injured reserve Wednesday, Scott Smith of the team's official site reports.",LB
 5225091,Yasir Holmes,Tampa Bay Buccaneers,Active,2026-12-30T01:50Z,,,,,,"Holmes was signed to the Buccaneers' active roster Tuesday, Greg Auman of Fox Sports reports.",LB
