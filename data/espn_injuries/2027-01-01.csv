@@ -524,15 +524,16 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4567104,Will Reichard,Minnesota Vikings,Active,2026-12-27T19:03Z,,,,,,Reichard made his sole field-goal attempt and PAT in the Vikings' 17-10 loss to the Commanders on Saturday.,PK
 4429205,Jordan Addison,Minnesota Vikings,Active,2026-12-27T05:36Z,,,,,,Addison brought in five of seven targets for 24 yards and rushed once for minus-2 yards in the Vikings' 17-10 loss to the Commanders on Saturday.,WR
 4036133,T.J. Hockenson,Minnesota Vikings,Active,2026-12-27T05:32Z,,,,,,Hockenson brought in six of nine targets for 54 yards and lost a fumble in the Vikings' 17-10 loss to the Commanders on Saturday.,TE
+4368113,Charles Woods,New England Patriots,Questionable,2027-01-01T21:50Z,Ankle,,,2027-01-03,QUESTIONABLE,questionable,CB
+4613202,Kyle Williams,New England Patriots,Active,2027-01-01T21:49Z,,,,,,,WR
+16771,Morgan Moses,New England Patriots,Active,2027-01-01T21:49Z,,,,,,,OT
 4428072,Darius Muasau,New England Patriots,Out,2027-01-01T18:28Z,Shoulder,Not Specified,Not Specified,2027-01-10,OUT,out,LB
 4567171,Eric Gregory,New England Patriots,Out,2027-01-01T18:28Z,Ankle,,,2027-01-10,OUT,out,DT
 4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2027-01-01T18:25Z,Illness,Not Specified,Not Specified,2027-01-10,IR-R,"Patriots head coach Mike Vrabel noted Friday that Henderson (illness) will be ruled out for Sunday's game against the Broncos, Doug Kyed of the Boston Herald reports.",RB
 4569173,Rhamondre Stevenson,New England Patriots,Questionable,2027-01-01T17:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Stevenson (knee) was present for practice Friday, Doug Kyed of the Boston Herald reports.",RB
-4613202,Kyle Williams,New England Patriots,Active,2027-01-01T03:21Z,,,,,,Williams (knee) was limited in practice Thursday.,WR
 4240042,Cory Durden,New England Patriots,Questionable,2026-12-31T22:23Z,Illness,,,2027-01-03,QUESTIONABLE,questionable,DT
 2574056,Kevin Byard,New England Patriots,Active,2026-12-31T16:20Z,,,,,,"Byard recorded 15 tackles (eight solo), including 1.0 sacks, and one fumble recovery during the Patriots' 34-0 loss to the Jets in Week 16.",S
 4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-30T23:09Z,Chest,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,DeVito (chest) was listed as a limited participant in Wednesday's practice.,QB
-16771,Morgan Moses,New England Patriots,Questionable,2026-12-30T22:51Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,OT
 4890074,Erick Hunter,New England Patriots,Questionable,2026-12-30T22:50Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
 5085407,Namdi Obiazor,New England Patriots,Questionable,2026-12-30T22:49Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
 4245273,Christian Elliss,New England Patriots,Questionable,2026-12-30T19:47Z,Concussion,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Elliss (concussion) will not practice Wednesday, Andrew Callahan of the Boston Herald reports.",LB
@@ -548,7 +549,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569923,Andy Borregales,New England Patriots,Active,2026-12-28T04:21Z,,,,,,Borregales did not attempt a kick during Sunday's 34-0 loss to the Jets.,PK
 2991662,Mack Hollins,New England Patriots,Active,2026-12-28T01:41Z,,,,,,Hollins did not garner a target during Sunday's 34-0 loss to the Jets.,WR
 4361432,Romeo Doubs,New England Patriots,Active,2026-12-28T01:29Z,,,,,,Doubs caught one of two targets for seven yards during Sunday's 34-0 loss to the Jets.,WR
-3046439,Hunter Henry,New England Patriots,Active,2026-12-28T00:53Z,,,,,,Henry caught two of three targets for 17 yards in Sunday's 34-0 loss to the Jets.,TE
 4698597,Barion Brown,New Orleans Saints,Active,2027-01-01T20:40Z,,,,,,,WR
 3917660,David Edwards,New Orleans Saints,Active,2027-01-01T20:40Z,,,,,,,G
 4569682,Audric Estime,New Orleans Saints,Questionable,2027-01-01T19:23Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Estime (illness) is listed as questionable for Sunday's game against the Falcons, Matthew Paras of The New Orleans Times-Picayune reports.",RB
@@ -574,6 +574,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241993,Pete Werner,New Orleans Saints,Active,2026-12-25T23:30Z,,,,,,Werner (hamstring) does not have an injury designation for Sunday's game against the Cardinals.,LB
 4257580,Christian Braswell,New Orleans Saints,Active,2026-12-25T22:22Z,,,,,,,CB
 4683813,Jonas Sanker,New Orleans Saints,Active,2026-12-24T20:07Z,,,,,,Sanker (hamstring) was a full practice participant Thursday.,S
+4433970,J.J. McCarthy,New York Giants,Injured Reserve,2027-01-01T21:52Z,Thumb,Fracture,Right,2027-01-31,IR,"McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports.",QB
+2573079,Carson Wentz,New York Giants,Active,2027-01-01T21:26Z,,,,,,"The Giants have claimed Wentz off waivers from the Vikinngs, Evan Barnes of Newsday reports.",QB
 4428328,Deonte Banks,New York Giants,Questionable,2027-01-01T02:18Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Banks (concussion) was limited in practice Thursday, Dan Salomone of the Giants' official site reports.",CB
 4040655,Darnell Mooney,New York Giants,Questionable,2027-01-01T00:45Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Mooney (knee) was limited at practice Thursday.,WR
 3932901,Elijah Campbell,New York Giants,Questionable,2026-12-31T21:49Z,Calf,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
@@ -590,7 +592,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4427278,Xavier Gipson,New York Giants,Active,2026-12-30T02:33Z,,,,,,Gipson caught his only target for three yards during Monday night's 17-10 loss to the Lions.,WR
 4566158,Ben Sauls,New York Giants,Active,2026-12-29T22:52Z,,,,,,"Sauls reverted to the Giants' practice squad Tuesday, per the NFL's transaction log.",PK
 2969939,Jameis Winston,New York Giants,Active,2026-12-29T21:21Z,,,,,,Giants head coach John Harbaugh confirmed that Winston will start Sunday's game against the Cowboys after J.J. McCarthy sustained a right thumb fracture in Monday's 17-10 loss to the Lions.,QB
-4433970,J.J. McCarthy,New York Giants,Out,2026-12-29T20:42Z,Thumb,Fracture,Right,2027-01-31,IR,"Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in ""a couple weeks,"" Ryan Dunleavy of the New York Post reports.",QB
 4692590,Jalin Hyatt,New York Giants,Active,2026-12-29T18:25Z,,,,,,Hyatt caught both targets for 45 yards in Monday night's 17-10 loss to the Lions.,WR
 4682648,Malachi Fields,New York Giants,Active,2026-12-29T18:11Z,,,,,,Fields caught one of four targets for nine yards in Monday night's 17-10 loss to the Lions.,WR
 4040761,Devin Singletary,New York Giants,Active,2026-12-29T18:08Z,,,,,,Singletary rushed two times for 10 yards in Monday night's 17-10 loss to the Lions.,RB
@@ -598,7 +599,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5082353,J.C. Davis,New York Giants,Active,2026-12-29T12:06Z,,,,,,,OT
 4590292,Thomas Fidone II,New York Giants,Active,2026-12-29T12:06Z,,,,,,,TE
 4360516,Tyrone Tracy Jr.,New York Giants,Active,2026-12-29T05:31Z,,,,,,Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York.,RB
-4595348,Malik Nabers,New York Giants,Active,2026-12-29T05:22Z,,,,,,Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.,WR
 15864,Geno Smith,New York Jets,Questionable,2027-01-01T16:25Z,Knee - MCL,Sprain,Left,2027-01-03,QUESTIONABLE,"Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site.",QB
 4242000,Josh Myers,New York Jets,Active,2026-12-31T21:19Z,,,,,,,C
 4361331,Jamien Sherwood,New York Jets,Active,2026-12-31T03:48Z,,,,,,Sherwood recorded six tackles (three solo) during the Jets' 34-0 win over the Patriots on Sunday.,LB
@@ -676,7 +676,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3873935,Jamel Dean,Pittsburgh Steelers,Questionable,2026-12-27T20:56Z,Quadriceps,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Dean (quadriceps) has been ruled out for the remainder of Sunday's game against the Panthers, Alan Saunders of SteelersNow.com reports.",CB
 16737,Mike Evans,San Francisco 49ers,Questionable,2027-01-01T21:02Z,Achilles,Tendinitis,Not Specified,2027-01-03,QUESTIONABLE,"Evans (Achilles) wasn't present for Friday's practice, Matt Barrows of The Athletic reports.",WR
 3126486,Deebo Samuel Sr.,San Francisco 49ers,Questionable,2027-01-01T20:57Z,Shoulder,Not Specified,Right,2027-01-03,QUESTIONABLE,"Samuel (shoulder) worked on the side during the portion of Friday's practice open to the media, Nick Wagoner of ESPN.com reports.",WR
-3117251,Christian McCaffrey,San Francisco 49ers,Doubtful,2027-01-01T20:52Z,Abdomen,Not Specified,Not Specified,2027-01-03,DOUBTFUL,"McCaffrey (abdomen) wasn't spotted during the portion of Friday's practice open to the media, Matt Barrows of The Athletic reports.",RB
+3117251,Christian McCaffrey,San Francisco 49ers,Out,2027-01-01T20:52Z,Abdomen,Not Specified,Not Specified,2027-01-10,OUT,"McCaffrey (abdomen) wasn't spotted during the portion of Friday's practice open to the media, Matt Barrows of The Athletic reports.",RB
 4427325,Renardo Green,San Francisco 49ers,Questionable,2027-01-01T04:28Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Green (knee) was limited in practice Thursday.,CB
 4372561,Isaac Guerendo,San Francisco 49ers,Out,2027-01-01T04:19Z,Pectoral,Surgery,Not Specified,2027-01-03,PUP-R,Guerendo (pectoral) practiced in full Thursday.,RB
 4685397,Jordan James,San Francisco 49ers,Active,2027-01-01T00:14Z,,,,,,"James is one of two healthy running backs currently on San Francisco's active roster in the wake of Christian McCaffrey dealing with a kidney issue that is expected to sideline him for Week 17, David Lombardi of SFStandard.com reports.",RB
