@@ -74,10 +74,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 15846,John Jenkins,Baltimore Ravens,Injured Reserve,2026-12-29T00:34Z,Undisclosed,Not Specified,Not Specified,2027-02-15,IR,Jenkins (undisclosed) was placed on injured reserve by the Ravens on Monday.,DT
 5083656,Bilhal Kone,Baltimore Ravens,Active,2026-12-29T00:29Z,,,,,,Kone (quadriceps) was activated from injured reserve by the Ravens on Monday.,CB
 3916387,Lamar Jackson,Baltimore Ravens,Injured Reserve,2026-12-28T23:47Z,Thumb,Surgery,Right,2027-02-15,IR,"Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.",QB
+3930086,Dawson Knox,Buffalo Bills,Out,2027-01-01T20:28Z,Ankle,Not Specified,Not Specified,2027-01-10,OUT,Knox (ankle/knee) has been ruled out for Sunday's game against the Dolphins.,TE
 4362506,Greg Rousseau,Buffalo Bills,Active,2027-01-01T19:37Z,,,,,,,LB
 4385690,Dalton Kincaid,Buffalo Bills,Questionable,2027-01-01T19:02Z,Hip,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Kincaid (hip) is listed as questionable for Sunday's game against the Dolphins, Joe Buscaglia of The Athletic reports.",TE
 3915416,DJ Moore,Buffalo Bills,Out,2027-01-01T18:37Z,Knee,Not Specified,Left,2027-01-10,OUT,"Head coach Joe Brady said that Moore (knee) will be ruled out for Sunday's game against the Dolphins, Katherine Fitzgerald of The Buffalo News reports.",WR
-3930086,Dawson Knox,Buffalo Bills,Out,2027-01-01T18:31Z,Ankle,Not Specified,Not Specified,2027-01-10,OUT,out,TE
 4688552,Keleki Latu,Buffalo Bills,Out,2027-01-01T18:31Z,Thumb,Not Specified,Not Specified,2027-01-10,OUT,out,TE
 4259166,Terrel Bernard,Buffalo Bills,Active,2026-12-31T21:53Z,,,,,,,LB
 4426883,DeWayne Carter,Buffalo Bills,Questionable,2026-12-31T13:23Z,Calf,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,DT
@@ -124,16 +124,16 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4362847,Jaycee Horn,Carolina Panthers,Injured Reserve,2026-12-26T22:47Z,Quadriceps,Strain,Not Specified,2027-01-03,IR-R,"Horn (quadriceps) has been ruled out for Sunday's matchup versus Pittsburgh, Darin Gantt of the team's official site reports.",CB
 4240703,Kenny Pickett,Carolina Panthers,Active,2026-12-21T15:37Z,,,,,,"Pickett took the field for the Panthers' final eight offensive snaps of Sunday's 45-20 win over the Bengals, completing his lone pass attempt for 17 yards while losing two yards on two kneeldowns.",QB
 4034948,Feleipe Franks,Carolina Panthers,Injured Reserve,2026-12-20T00:55Z,Wrist,Not Specified,Not Specified,2027-01-16,IR,"The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports.",TE
+4954445,Dillon Thieneman,Chicago Bears,Active,2027-01-01T20:23Z,,,,,,,S
+4429067,Clark Phillips III,Chicago Bears,Active,2027-01-01T20:22Z,,,,,,,CB
+3930040,Jonah Jackson,Chicago Bears,Active,2027-01-01T20:22Z,,,,,,,G
+3916577,Cam Lewis,Chicago Bears,Active,2027-01-01T20:22Z,,,,,,,CB
 4361093,Kyler Gordon,Chicago Bears,Out,2027-01-01T20:21Z,Hamstring,Strain,Not Specified,2027-01-10,OUT,out,CB
 4240900,Buddy Johnson,Chicago Bears,Out,2027-01-01T20:21Z,Hamstring,Not Specified,Not Specified,2027-01-10,OUT,out,LB
 3116729,Garrett Bradbury,Chicago Bears,Active,2027-01-01T20:21Z,,,,,,,C
-4954445,Dillon Thieneman,Chicago Bears,Questionable,2027-01-01T00:23Z,Hamstring,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Thieneman (hamstring) was limited in practice Thursday.,S
 4685504,Sam Roush,Chicago Bears,Out,2026-12-31T20:33Z,Abdomen,Not Specified,Not Specified,2027-01-10,OUT,Roush (kidney) didn't practice Thursday.,TE
 4243253,Jaylon Johnson,Chicago Bears,Active,2026-12-31T20:28Z,,,,,,,CB
-3916577,Cam Lewis,Chicago Bears,Questionable,2026-12-31T15:39Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Lewis registered six tackles (three solo) and two pass defenses (including an interception) during the Bears' 21-19 win over the Packers on Christmas Day.,CB
 4035369,Jeffery Simmons,Chicago Bears,Active,2026-12-31T15:35Z,,,,,,"Simmons recorded nine tackles (two solo), including 1.0 sacks, during the Bears' 21-19 win over the Packers on Christmas Day.",DT
-4429067,Clark Phillips III,Chicago Bears,Questionable,2026-12-31T01:14Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Phillips (knee) was a limited participant in Wednesday's practice.,CB
-3930040,Jonah Jackson,Chicago Bears,Questionable,2026-12-31T01:06Z,,,,,,Jackson (Back) did not participate in Wednesday's practice.,G
 4426358,Darnell Wright,Chicago Bears,Questionable,2026-12-30T20:42Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,OT
 4239094,Coby Bryant,Chicago Bears,Injured Reserve,2026-12-30T19:33Z,Knee,Surgery,Left,2027-01-03,IR-R,"Bears head coach Ben Johnson said Wednesday that Bryant (knee) could ""potentially"" return Sunday against the Lions, Sean Hammond of the Chicago Tribune reports.",S
 4608686,Kyle Monangai,Chicago Bears,Out,2026-12-29T21:36Z,Knee - MCL,Sprain,Left,2027-01-10,OUT,"Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) ""will miss some time"" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports.",RB
@@ -249,7 +249,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4600981,Pat Bryant,Denver Broncos,Active,2026-12-26T03:08Z,,,,,,Bryant caught 10 of 11 targets for 131 yards and a touchdown in Friday's 24-20 loss to the Bills. He also lost a fumble.,WR
 3052885,Mike McGlinchey,Denver Broncos,Active,2026-12-25T20:20Z,,,,,,McGlinchey (ankle) is active for Friday's game against the Bills.,OT
 4039064,Malcolm Roach,Denver Broncos,Active,2026-12-25T20:15Z,,,,,,,DT
-4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2027-01-01T19:18Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Gibbs (ankle) is practicing Friday, and Lions coach Dan Campbell said the running back is ""good to go"" for Sunday's game against the Bears, Nolan Bianchi of The Detroit News reports.",RB
+4429795,Jahmyr Gibbs,Detroit Lions,Questionable,2027-01-01T20:22Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Gibbs (ankle) said Friday that he isn't dealing with any soreness in his ankle and that his absence from Thursday's practice was purely precautionary, Jeremy Reisman of PrideOfDetroit.com reports.",RB
 4035270,Devin Cochran,Detroit Lions,Active,2027-01-01T05:37Z,,,,,,Cochran (knee) was a full participant in practice Thursday.,OT
 5081450,Blake Miller,Detroit Lions,Active,2027-01-01T05:25Z,,,,,,Miller (knee) was a full practice participant Thursday.,OT
 4038849,DJ Wonnum,Detroit Lions,Questionable,2026-12-31T22:48Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
@@ -299,7 +299,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429136,Warren Brinson,Green Bay Packers,Active,2026-12-25T16:42Z,,,,,,Brinson (groin) is active for Friday's Week 16 clash against Chicago.,DT
 4686906,Lukas Van Ness,Green Bay Packers,Active,2026-12-24T19:13Z,,,,,,,DE
 4683308,Tanner Arkin,Green Bay Packers,Active,2026-12-21T17:16Z,,,,,,,TE
-4429059,Woody Marks,Houston Texans,Questionable,2027-01-01T17:41Z,Ankle,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,"Marks (ankle) was present for Friday's practice, Jonathan M. Alexander of the Houston Chronicle reports.",RB
+4429059,Woody Marks,Houston Texans,Questionable,2027-01-01T20:20Z,Ankle,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,"Marks (ankle) did not practice Friday, Jonathan M. Alexander of the Houston Chronicle reports.",RB
 4695705,Marlin Klein,Houston Texans,Questionable,2027-01-01T03:40Z,Concussion,Concussion,Not Specified,2027-01-04,QUESTIONABLE,Klein (concussion) practiced in full Thursday.,TE
 4372716,Nikko Remigio,Houston Texans,Questionable,2027-01-01T03:31Z,Concussion,,,2027-01-04,QUESTIONABLE,Remigio (concussion) didn't practice Thursday.,WR
 4366031,Tank Dell,Houston Texans,Questionable,2026-12-31T22:57Z,Abdomen,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,Dell (abdomen) didn't practice Thursday.,WR
@@ -449,15 +449,15 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4596334,Keaton Mitchell,Los Angeles Chargers,Active,2026-12-28T02:44Z,,,,,,Mitchell rushed four times for seven yards and failed to catch his only target during Sunday's 22-20 win over the Dolphins.,RB
 4241263,Charlie Kolar,Los Angeles Chargers,Active,2026-12-27T23:53Z,,,,,,Kolar secured three of his four targets for 44 yards in the Chargers' 22-20 win over the Dolphins on Sunday.,TE
 4429025,Quentin Johnston,Los Angeles Chargers,Active,2026-12-27T23:11Z,,,,,,Johnston caught six of seven targets for 34 yards and a touchdown in Sunday's 22-20 win over the Dolphins.,WR
+4428550,Omar Speights,Los Angeles Rams,Out,2027-01-01T20:29Z,Knee - MCL,Sprain,Not Specified,2027-01-10,OUT,out,LB
+4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Active,2027-01-01T20:29Z,,,,,,,CB
 15946,David Quessenberry,Los Angeles Rams,Active,2027-01-01T05:44Z,,,,,,"Quessenberry (shin) was a full participant in practice Thursday, Blaine Grisak of SI.com reports.",OT
-3122132,Myles Garrett,Los Angeles Rams,Questionable,2027-01-01T00:55Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Garrett (knee) didn't take part in Thursday's practice.,DE
-4242557,Colby Parkinson,Los Angeles Rams,Questionable,2027-01-01T00:03Z,Hip,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Parkinson (hip) didn't practice Thursday, Greg Beacham of the Associated Press reports.",TE
+3122132,Myles Garrett,Los Angeles Rams,Questionable,2027-01-01T00:55Z,Knee,Not Specified,Not Specified,2027-01-10,OUT,Garrett (knee) didn't take part in Thursday's practice.,DE
+4242557,Colby Parkinson,Los Angeles Rams,Active,2027-01-01T00:03Z,,,,,,"Parkinson (hip) didn't practice Thursday, Greg Beacham of the Associated Press reports.",TE
 4249128,Quentin Lake,Los Angeles Rams,Active,2026-12-31T03:08Z,,,,,,Lake made six tackles (four solo) and logged one pass defensed in the Rams' 20-13 loss to the Seahawks on Friday.,S
 4685522,Ty Simpson,Los Angeles Rams,Active,2026-12-30T21:02Z,,,,,,"Simpson will be the Rams' backup quarterback behind Matthew Stafford for the final two weeks of the regular season, Adam Grosbard of The Orange County Register reports.",QB
 4259553,Stetson Bennett IV,Los Angeles Rams,Suspension,2026-12-30T21:01Z,Suspension,Not Specified,Not Specified,2027-01-16,RESERVE-SUS,"The NFL announced Wednesday that Bennett has been suspended for the final two weeks of the 2026 regular season for violating the league's performance-enhancing substance policy, Greg Beacham of the Associated Press reports.",QB
 16800,Davante Adams,Los Angeles Rams,Injured Reserve,2026-12-30T21:00Z,Hamstring,Surgery,Left,2027-01-10,IR-R,"Head coach Sean McVay said Wednesday that Adams (hamstring) won't practice this week, Adam Grosbard of The Orange County Register reports.",WR
-4428550,Omar Speights,Los Angeles Rams,Doubtful,2026-12-29T12:07Z,Knee - MCL,Sprain,Not Specified,2027-01-03,DOUBTFUL,doubtful,LB
-4429767,Emmanuel Forbes Jr.,Los Angeles Rams,Questionable,2026-12-28T22:38Z,Elbow,Dislocated,Not Specified,2027-01-03,QUESTIONABLE,"Forbes sustained a dislocated elbow in Friday's 20-13 loss to the Seahawks, Cameron DaSilva of Rams Wire reports.",CB
 5082391,Maximus Pulley,Los Angeles Rams,Active,2026-12-28T18:34Z,,,,,,,S
 4240123,Larrell Murchison,Los Angeles Rams,Active,2026-12-28T18:34Z,,,,,,,DE
 4431342,Brennan Presley,Los Angeles Rams,Active,2026-12-28T18:34Z,,,,,,,WR
