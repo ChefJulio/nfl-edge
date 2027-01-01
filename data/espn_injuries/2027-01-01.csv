@@ -1,5 +1,5 @@
 espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,comment,pos
-4361307,Trey McBride,Arizona Cardinals,Active,2027-01-01T17:58Z,,,,,,"Cardinals coach Mike LaFleur said McBride (knee) will be a full practice participant Friday, according to Darren Urban of the Cardinals&#39; official site.",TE
+4361307,Trey McBride,Arizona Cardinals,Active,2027-01-01T21:29Z,,,,,,"McBride (knee) doesn't have a designation for Sunday's game against the Raiders, Tyler Drake of ArizonaSports.com reports.",TE
 4428512,Kedon Slovis,Arizona Cardinals,Questionable,2026-12-31T23:51Z,Chest,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Slovis (chest) didn't practice Thursday, Zach Gershman of the Cardinals' official site reports.",QB
 3127287,Budda Baker,Arizona Cardinals,Active,2026-12-31T04:00Z,,,,,,Baker made eight tackles (three solo) in the Cardinals' 41-16 loss to the Saints on Sunday.,S
 3918331,Andrew Wingard,Arizona Cardinals,Questionable,2026-12-31T00:15Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Wingard (back/elbow) was estimated to be a limited participant in Wednesday's walkthrough, Darren Urban of the Cardinals' official site reports.",S
@@ -199,7 +199,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4816090,Parker Brailsford,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,C
 5150249,Justin Jefferson,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,LB
 3115336,Derek Barnett,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,DE
-4241389,CeeDee Lamb,Dallas Cowboys,Doubtful,2027-01-01T16:59Z,Concussion,Concussion,Not Specified,2027-01-03,DOUBTFUL,"Cowboys coach Brian Schottenheimer doesn't expect Lamb (concussion) to play Sunday against the Giants, Tommy Yarrish of the Cowboys&#39; official site reports.",WR
+4241389,CeeDee Lamb,Dallas Cowboys,Doubtful,2027-01-01T21:28Z,Concussion,Concussion,Not Specified,2027-01-03,DOUBTFUL,"Lamb (concussion) is listed as doubtful for Week 17 against the Giants, Jon Machota of The Athletic reports.",WR
 4040982,Quinnen Williams,Dallas Cowboys,Questionable,2027-01-01T02:14Z,Ribs,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Williams (ribs) logged a limited practice session Thursday, Patrik Walker of the Cowboys' official site reports.",DT
 4429676,Tyler Goodson,Dallas Cowboys,Questionable,2027-01-01T00:52Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Goodson (knee/ankle) didn't practice Thursday due to an illness.,RB
 5095865,Shavon Revel Jr.,Dallas Cowboys,Injured Reserve,2026-12-31T23:40Z,Ankle,Surgery,Left,2027-02-15,IR,"Dallas moved Revel (ankle) to injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports.",CB
@@ -299,7 +299,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429136,Warren Brinson,Green Bay Packers,Active,2026-12-25T16:42Z,,,,,,Brinson (groin) is active for Friday's Week 16 clash against Chicago.,DT
 4686906,Lukas Van Ness,Green Bay Packers,Active,2026-12-24T19:13Z,,,,,,,DE
 4683308,Tanner Arkin,Green Bay Packers,Active,2026-12-21T17:16Z,,,,,,,TE
-4429059,Woody Marks,Houston Texans,Questionable,2027-01-01T20:20Z,Ankle,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,"Marks (ankle) did not practice Friday, Jonathan M. Alexander of the Houston Chronicle reports.",RB
+4429059,Woody Marks,Houston Texans,Questionable,2027-01-01T20:20Z,Ankle,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,"Marks (ankle) didn't practice Friday, Jonathan M. Alexander of the Houston Chronicle reports.",RB
 4695705,Marlin Klein,Houston Texans,Questionable,2027-01-01T03:40Z,Concussion,Concussion,Not Specified,2027-01-04,QUESTIONABLE,Klein (concussion) practiced in full Thursday.,TE
 4372716,Nikko Remigio,Houston Texans,Questionable,2027-01-01T03:31Z,Concussion,,,2027-01-04,QUESTIONABLE,Remigio (concussion) didn't practice Thursday.,WR
 4366031,Tank Dell,Houston Texans,Questionable,2026-12-31T22:57Z,Abdomen,Not Specified,Not Specified,2027-01-04,QUESTIONABLE,Dell (abdomen) didn't practice Thursday.,WR
@@ -624,7 +624,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4569618,Garrett Wilson,New York Jets,Active,2026-12-27T21:23Z,,,,,,Wilson caught seven of eight targets for 126 yards and a touchdown in Sunday's 34-0 win over the Patriots.,WR
 4361372,Jeremy Ruckert,New York Jets,Active,2026-12-27T17:10Z,,,,,,Ruckert (elbow) is active for Sunday's game against the Patriots.,TE
 4685248,David Bailey,New York Jets,Active,2026-12-27T17:07Z,,,,,,Bailey (hamstring) is listed as active for Sunday's matchup versus the Patriots.,LB
-4241478,DeVonta Smith,Philadelphia Eagles,Out,2027-01-01T17:23Z,Calf,Not Specified,Not Specified,2027-01-10,OUT,"Smith wasn't spotted during the media-access portion of Friday's practice, Martin Frank of The Delaware News Journal reports.",WR
+4241478,DeVonta Smith,Philadelphia Eagles,Out,2027-01-01T21:19Z,Calf,Not Specified,Not Specified,2027-01-10,OUT,Smith (calf) has been ruled out for Sunday's game at San Francisco.,WR
 4245185,Riq Woolen,Philadelphia Eagles,Active,2027-01-01T04:10Z,,,,,,Woolen (quadriceps) was a full participant in practice Thursday.,CB
 4426331,Nolan Smith Jr.,Philadelphia Eagles,Questionable,2027-01-01T04:03Z,Elbow,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Smith (elbow) was limited in practice Thursday.,LB
 4685759,Jalen Carter,Philadelphia Eagles,Questionable,2027-01-01T03:59Z,Neck,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Carter (neck/hand) was a limited participant in practice Thursday.,DT
@@ -699,9 +699,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4034949,Eddy Pineiro,San Francisco 49ers,Active,2026-12-28T03:11Z,,,,,,Pineiro made all three field-goal attempts in Sunday's 20-9 loss to the Chiefs.,PK
 3043116,Demarcus Robinson,San Francisco 49ers,Active,2026-12-28T01:24Z,,,,,,Robinson caught five of nine targets for 74 yards in Sunday's 20-9 loss to the Chiefs.,WR
 3040151,George Kittle,San Francisco 49ers,Active,2026-12-28T01:22Z,,,,,,Kittle caught two of four targets for 27 yards in Sunday's 20-9 loss to the Chiefs.,TE
+4426385,Zach Charbonnet,Seattle Seahawks,Active,2027-01-01T21:35Z,,,,,,,RB
 4567226,Derick Hall,Seattle Seahawks,Active,2027-01-01T00:27Z,,,,,,,LB
 4887558,Emanuel Wilson,Seattle Seahawks,Active,2027-01-01T00:04Z,,,,,,"Wilson (shoulder) practiced fully Thursday, John Boyle of the Seahawks' official site reports.",RB
-4426385,Zach Charbonnet,Seattle Seahawks,Questionable,2027-01-01T00:00Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Charbonnet (concussion) was a full practice participant Thursday, John Boyle of the Seahawks' official site reports.",RB
 4575431,Devon Witherspoon,Seattle Seahawks,Active,2026-12-31T02:51Z,,,,,,Witherspoon logged five tackles (three solo) and one pass defensed for an interception in the Seahawks' 20-13 win over the Rams on Friday.,CB
 4247808,Ty Okada,Seattle Seahawks,Active,2026-12-31T02:40Z,,,,,,Okada totalled five tackles (two solo) and one pass defensed for an interception in the Seahawks' 20-13 win over the Rams on Friday.,S
 4362851,Ernest Jones IV,Seattle Seahawks,Active,2026-12-31T02:36Z,,,,,,Jones logged 13 tackles (five solo) in the Seahawks' 20-13 win over the Rams on Friday.,LB
