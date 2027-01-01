@@ -74,15 +74,15 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 15846,John Jenkins,Baltimore Ravens,Injured Reserve,2026-12-29T00:34Z,Undisclosed,Not Specified,Not Specified,2027-02-15,IR,Jenkins (undisclosed) was placed on injured reserve by the Ravens on Monday.,DT
 5083656,Bilhal Kone,Baltimore Ravens,Active,2026-12-29T00:29Z,,,,,,Kone (quadriceps) was activated from injured reserve by the Ravens on Monday.,CB
 3916387,Lamar Jackson,Baltimore Ravens,Injured Reserve,2026-12-28T23:47Z,Thumb,Surgery,Right,2027-02-15,IR,"Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.",QB
+3930086,Dawson Knox,Buffalo Bills,Out,2027-01-01T18:31Z,Ankle,Not Specified,Not Specified,2027-01-10,OUT,out,TE
+4688552,Keleki Latu,Buffalo Bills,Out,2027-01-01T18:31Z,Thumb,Not Specified,Not Specified,2027-01-10,OUT,out,TE
 4385690,Dalton Kincaid,Buffalo Bills,Questionable,2027-01-01T17:37Z,Hip,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Kincaid (hip) was on the practice field Friday after missing Thursday's session, Joe Buscaglia of The Athletic reports.",TE
-3915416,DJ Moore,Buffalo Bills,Questionable,2027-01-01T17:35Z,Knee,Not Specified,Left,2027-01-03,QUESTIONABLE,"Moore (knee) wasn't spotted at Friday's practice, Joe Buscaglia of The Athletic reports.",WR
+3915416,DJ Moore,Buffalo Bills,Out,2027-01-01T17:35Z,Knee,Not Specified,Left,2027-01-10,OUT,"Moore (knee) wasn't spotted at Friday's practice, Joe Buscaglia of The Athletic reports.",WR
 4259166,Terrel Bernard,Buffalo Bills,Active,2026-12-31T21:53Z,,,,,,,LB
 4426883,DeWayne Carter,Buffalo Bills,Questionable,2026-12-31T13:23Z,Calf,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,DT
-3930086,Dawson Knox,Buffalo Bills,Questionable,2026-12-30T21:40Z,Ankle,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Knox (ankle) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports.",TE
 4362506,Greg Rousseau,Buffalo Bills,Questionable,2026-12-30T21:28Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
 4428548,Javon Solomon,Buffalo Bills,Questionable,2026-12-30T21:28Z,Groin,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
 4242433,Joshua Palmer,Buffalo Bills,Injured Reserve,2026-12-30T19:12Z,Hamstring,Not Specified,Right,2027-01-10,IR,"Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",WR
-4688552,Keleki Latu,Buffalo Bills,Questionable,2026-12-29T12:07Z,Thumb,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,TE
 4432715,Landon Jackson,Buffalo Bills,Questionable,2026-12-29T12:07Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,questionable,DE
 4746079,Zach Davidson,Buffalo Bills,Active,2026-12-28T21:19Z,,,,,,The Bills signed Davidson to the active roster Monday.,TE
 3915487,Mike Danna,Buffalo Bills,Active,2026-12-28T18:21Z,,,,,,,DE
@@ -524,10 +524,11 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4429205,Jordan Addison,Minnesota Vikings,Active,2026-12-27T05:36Z,,,,,,Addison brought in five of seven targets for 24 yards and rushed once for minus-2 yards in the Vikings' 17-10 loss to the Commanders on Saturday.,WR
 4036133,T.J. Hockenson,Minnesota Vikings,Active,2026-12-27T05:32Z,,,,,,Hockenson brought in six of nine targets for 54 yards and lost a fumble in the Vikings' 17-10 loss to the Commanders on Saturday.,TE
 4360569,Jordan Mason,Minnesota Vikings,Active,2026-12-27T05:16Z,,,,,,Mason rushed 10 times for 52 yards and brought in both targets for 13 yards in the Vikings' 17-10 loss to the Commanders on Saturday.,RB
+4428072,Darius Muasau,New England Patriots,Out,2027-01-01T18:28Z,Shoulder,Not Specified,Not Specified,2027-01-10,OUT,out,LB
+4567171,Eric Gregory,New England Patriots,Out,2027-01-01T18:28Z,Ankle,,,2027-01-10,OUT,out,DT
+4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2027-01-01T18:25Z,Illness,Not Specified,Not Specified,2027-01-10,IR-R,"Patriots head coach Mike Vrabel noted Friday that Henderson (illness) will be ruled out for Sunday's game against the Broncos, Doug Kyed of the Boston Herald reports.",RB
 4569173,Rhamondre Stevenson,New England Patriots,Questionable,2027-01-01T17:07Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Stevenson (knee) was present for practice Friday, Doug Kyed of the Boston Herald reports.",RB
-4432710,TreVeyon Henderson,New England Patriots,Injured Reserve,2027-01-01T17:06Z,Illness,Not Specified,Not Specified,2027-01-10,IR-R,"Henderson (illness) was not spotted during the media-access portion of Friday's practice, Doug Kyed of the Boston Herald reports.",RB
 4613202,Kyle Williams,New England Patriots,Questionable,2027-01-01T03:21Z,Knee,,,2027-01-03,QUESTIONABLE,Williams (knee) was limited in practice Thursday.,WR
-4567171,Eric Gregory,New England Patriots,Questionable,2026-12-31T22:23Z,Ankle,,,2027-01-03,QUESTIONABLE,questionable,DT
 4240042,Cory Durden,New England Patriots,Questionable,2026-12-31T22:23Z,Illness,,,2027-01-03,QUESTIONABLE,questionable,DT
 2574056,Kevin Byard,New England Patriots,Active,2026-12-31T16:20Z,,,,,,"Byard recorded 15 tackles (eight solo), including 1.0 sacks, and one fumble recovery during the Patriots' 34-0 loss to the Jets in Week 16.",S
 4240391,Tommy DeVito,New England Patriots,Questionable,2026-12-30T23:09Z,Chest,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,DeVito (chest) was listed as a limited participant in Wednesday's practice.,QB
@@ -548,7 +549,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 2991662,Mack Hollins,New England Patriots,Active,2026-12-28T01:41Z,,,,,,Hollins did not garner a target during Sunday's 34-0 loss to the Jets.,WR
 4361432,Romeo Doubs,New England Patriots,Active,2026-12-28T01:29Z,,,,,,Doubs caught one of two targets for seven yards during Sunday's 34-0 loss to the Jets.,WR
 3046439,Hunter Henry,New England Patriots,Active,2026-12-28T00:53Z,,,,,,Henry caught two of three targets for 17 yards in Sunday's 34-0 loss to the Jets.,TE
-4428072,Darius Muasau,New England Patriots,Questionable,2026-12-27T20:33Z,Shoulder,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Muasau (shoulder) has been ruled out for the remainder of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports.",LB
 3925350,Anfernee Jennings,New Orleans Saints,Active,2027-01-01T05:05Z,,,,,,Jennings (hamstring) participated fully in practice Thursday.,LB
 4569682,Audric Estime,New Orleans Saints,Questionable,2026-12-31T21:55Z,Illness,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Estime (illness) was a non-participant at Thursday's practice.,RB
 4683215,Danny Stutsman,New Orleans Saints,Active,2026-12-31T15:58Z,,,,,,Stutsman recorded 10 tackles (five solo) and a fumble recovery during the Saints' 41-16 win over the Cardinals in Week 16.,LB
