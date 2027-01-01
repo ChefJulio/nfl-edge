@@ -24,12 +24,12 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870808,Jeremiyah Love,Arizona Cardinals,Active,2026-12-27T23:06Z,,,,,,Love carried the ball 13 times for 66 yards and caught all three of his targets for 42 yards in Sunday's 41-16 loss to the Saints.,RB
 3693166,Josh Sweat,Arizona Cardinals,Questionable,2026-12-27T21:08Z,Foot,Not Specified,Left,2027-01-03,QUESTIONABLE,Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints.,LB
 4570738,Ke'Shawn Williams,Arizona Cardinals,Active,2026-12-27T17:06Z,,,,,,Williams (knee) is active for Sunday's game against the Saints.,WR
+4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2027-01-01T18:31Z,,,,,,"Pitts (foot) doesn't have a designation for Sunday's game versus the Saints, Tori McElhaney of the Falcons' official site reports.",TE
 4426502,Drake London,Atlanta Falcons,Active,2027-01-01T18:19Z,,,,,,"London (concussion) doesn't have a designation for Sunday's game against the Saints, Tori McElhaney of the Falcons' official site reports.",WR
 4430807,Bijan Robinson,Atlanta Falcons,Active,2027-01-01T18:16Z,,,,,,Robinson (knee) has been cleared to play in Sunday's game against the Saints.,RB
 4595343,Kendal Daniels,Atlanta Falcons,Questionable,2027-01-01T01:28Z,Achilles,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Daniels was limited in practice Thursday due to an Achilles injury, Tori McElhaney of the Falcons' official site reports.",LB
 3043168,Za'Darius Smith,Atlanta Falcons,Questionable,2026-12-31T21:31Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,DE
 4361510,Cameron Thomas,Atlanta Falcons,Questionable,2026-12-31T21:31Z,Groin,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,DE
-4360248,Kyle Pitts Sr.,Atlanta Falcons,Active,2026-12-31T21:04Z,,,,,,"Pitts (foot) practiced in a limited capacity Thursday, Tori McElhaney of the Falcons' official site reports.",TE
 4430411,Jammie Robinson,Atlanta Falcons,Active,2026-12-31T01:04Z,,,,,,"Robinson (wrist) was not listed on Wednesday's injury report, Tori McElhaney of the Falcons' official site reports.",S
 4567111,DeMarcco Hellams,Atlanta Falcons,Questionable,2026-12-30T22:19Z,Foot,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Hellams (foot) was limited in practice Wednesday, Tori McElhaney of the Falcons' official site reports.",S
 4240596,C.J. Henderson,Atlanta Falcons,Active,2026-12-30T22:14Z,,,,,,"Henderson (ankle) was a full participant in practice Wednesday, Tori McElhaney of the Falcons' official site reports.",CB
@@ -74,10 +74,10 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 15846,John Jenkins,Baltimore Ravens,Injured Reserve,2026-12-29T00:34Z,Undisclosed,Not Specified,Not Specified,2027-02-15,IR,Jenkins (undisclosed) was placed on injured reserve by the Ravens on Monday.,DT
 5083656,Bilhal Kone,Baltimore Ravens,Active,2026-12-29T00:29Z,,,,,,Kone (quadriceps) was activated from injured reserve by the Ravens on Monday.,CB
 3916387,Lamar Jackson,Baltimore Ravens,Injured Reserve,2026-12-28T23:47Z,Thumb,Surgery,Right,2027-02-15,IR,"Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.",QB
+3915416,DJ Moore,Buffalo Bills,Out,2027-01-01T18:37Z,Knee,Not Specified,Left,2027-01-10,OUT,"Head coach Joe Brady said that Moore (knee) will be ruled out for Sunday's game against the Dolphins, Katherine Fitzgerald of The Buffalo News reports.",WR
 3930086,Dawson Knox,Buffalo Bills,Out,2027-01-01T18:31Z,Ankle,Not Specified,Not Specified,2027-01-10,OUT,out,TE
 4688552,Keleki Latu,Buffalo Bills,Out,2027-01-01T18:31Z,Thumb,Not Specified,Not Specified,2027-01-10,OUT,out,TE
 4385690,Dalton Kincaid,Buffalo Bills,Questionable,2027-01-01T17:37Z,Hip,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Kincaid (hip) was on the practice field Friday after missing Thursday's session, Joe Buscaglia of The Athletic reports.",TE
-3915416,DJ Moore,Buffalo Bills,Out,2027-01-01T17:35Z,Knee,Not Specified,Left,2027-01-10,OUT,"Moore (knee) wasn't spotted at Friday's practice, Joe Buscaglia of The Athletic reports.",WR
 4259166,Terrel Bernard,Buffalo Bills,Active,2026-12-31T21:53Z,,,,,,,LB
 4426883,DeWayne Carter,Buffalo Bills,Questionable,2026-12-31T13:23Z,Calf,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,DT
 4362506,Greg Rousseau,Buffalo Bills,Questionable,2026-12-30T21:28Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,LB
@@ -174,7 +174,9 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5092508,Colbie Young,Cincinnati Bengals,Active,2026-12-29T00:32Z,,,,,,Young (ribs) was a full participant in Monday's walkthrough practice.,WR
 4879478,Jacob Bayer,Cincinnati Bengals,Active,2026-12-28T18:26Z,,,,,,,C
 4368003,Andrei Iosivas,Cincinnati Bengals,Active,2026-12-27T22:19Z,,,,,,Iosivas did not garner a target during Saturday's 41-23 win over the Colts.,WR
-4832800,Denzel Boston,Cleveland Browns,Questionable,2027-01-01T17:12Z,Hamstring,,,2027-01-03,QUESTIONABLE,"Boston (hamstring) was on the field for Friday's practice, Chris Easterling of the Akron Beacon Journal reports.",WR
+4362018,Blake Whiteheart,Cleveland Browns,Questionable,2027-01-01T18:51Z,Illness,,,2027-01-03,QUESTIONABLE,questionable,TE
+4379397,Tyson Campbell,Cleveland Browns,Out,2027-01-01T18:51Z,Knee,Not Specified,Not Specified,2027-01-10,OUT,out,CB
+4832800,Denzel Boston,Cleveland Browns,Active,2027-01-01T17:12Z,,,,,,"Boston (hamstring) was on the field for Friday's practice, Chris Easterling of the Akron Beacon Journal reports.",WR
 3110565,Quincy Williams,Cleveland Browns,Active,2026-12-31T20:43Z,,,,,,,LB
 4360677,Mekhi Blackmon,Cleveland Browns,Questionable,2026-12-31T20:42Z,Hamstring,,,2027-01-03,QUESTIONABLE,questionable,CB
 3915535,Denzel Ward,Cleveland Browns,Active,2026-12-31T04:01Z,,,,,,"Ward posted four tackles (two solo), one pass defense and returned a fumble for a touchdown during Cleveland's 23-20 overtime loss to Baltimore on Sunday.",CB
@@ -187,7 +189,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4695783,Myles Harden,Cleveland Browns,Questionable,2026-12-30T20:53Z,Hamstring,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,CB
 4569620,Ronnie Hickman,Cleveland Browns,Questionable,2026-12-30T20:53Z,Back,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
 4242208,Grant Delpit,Cleveland Browns,Questionable,2026-12-30T20:52Z,Ribs,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,questionable,S
-4379397,Tyson Campbell,Cleveland Browns,Doubtful,2026-12-30T19:24Z,Knee,Not Specified,Not Specified,2027-01-03,DOUBTFUL,"Browns head coach Todd Monken said that Campbell (knee) will not practice Wednesday, and he doesn't expect him to play Sunday versus the Colts, Chris Easterling of the Akron Beacon Journal reports.",CB
 4613104,Malachi Corley,Cleveland Browns,Active,2026-12-30T02:01Z,,,,,,Corley caught one pass for 17 yards on two targets in Sunday's 23-20 overtime loss to the Ravens.,WR
 4241424,Tylan Wallace,Cleveland Browns,Active,2026-12-30T01:58Z,,,,,,Wallace failed to catch either of his two targets in Sunday's 23-20 overtime loss to the Ravens.,WR
 4035817,Krys Barnes,Cleveland Browns,Active,2026-12-29T19:23Z,,,,,,The Browns signed Barnes off their practice squad Tuesday.,LB
@@ -198,7 +199,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4816090,Parker Brailsford,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,C
 5150249,Justin Jefferson,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,LB
 3115336,Derek Barnett,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,DE
-4808839,Isaiah Bond,Cleveland Browns,Active,2026-12-28T18:27Z,,,,,,,WR
 4241389,CeeDee Lamb,Dallas Cowboys,Doubtful,2027-01-01T16:59Z,Concussion,Concussion,Not Specified,2027-01-03,DOUBTFUL,"Cowboys coach Brian Schottenheimer doesn't expect Lamb (concussion) to play Sunday against the Giants, Tommy Yarrish of the Cowboys&#39; official site reports.",WR
 4040982,Quinnen Williams,Dallas Cowboys,Questionable,2027-01-01T02:14Z,Ribs,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Williams (ribs) logged a limited practice session Thursday, Patrik Walker of the Cowboys' official site reports.",DT
 4429676,Tyler Goodson,Dallas Cowboys,Questionable,2027-01-01T00:52Z,Knee,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,Goodson (knee/ankle) didn't practice Thursday due to an illness.,RB
