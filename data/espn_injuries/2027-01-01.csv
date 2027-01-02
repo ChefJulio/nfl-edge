@@ -49,6 +49,8 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4870612,Zachariah Branch,Atlanta Falcons,Active,2026-12-28T16:26Z,,,,,,Branch caught four of five targets for 39 yards in Sunday's loss to Tampa Bay. He added two punt returns for 42 yards and one kickoff return for 31 yards.,WR
 4372066,Jake Moody,Atlanta Falcons,Active,2026-12-28T03:20Z,,,,,,Moody made all three field-goal attempts in Sunday's 26-9 loss to the Bucs.,PK
 4361409,Jahan Dotson,Atlanta Falcons,Active,2026-12-27T22:30Z,,,,,,Dotson secured five of seven targets for 77 yards in the Falcons' 26-9 loss to the Buccaneers on Sunday.,WR
+3915189,Roquan Smith,Baltimore Ravens,Active,2027-01-02T01:36Z,,,,,,Smith registered nine tackles (four solo) during the Ravens' 37-30 overtime loss to the Bengals on Thursday.,LB
+4877203,Gage Larvadain,Baltimore Ravens,Active,2027-01-02T01:22Z,,,,,,"Larvadain reverted to the Ravens' practice squad Friday, per the NFL's transaction log.",WR
 4870847,Ja'Kobi Lane,Baltimore Ravens,Active,2027-01-01T22:20Z,,,,,,Lane caught two of three passes for 26 yards during the Ravens' 37-30 overtime loss to the Bengals on Thursday.,WR
 5088338,Elijah Sarratt,Baltimore Ravens,Active,2027-01-01T22:14Z,,,,,,Sarratt played 18 snaps on offense but didn't show up in the box score otherwise in Baltimore's 37-30 overtime loss to Cincinnati on Thursday.,WR
 4697745,Tyler Loop,Baltimore Ravens,Active,2027-01-01T22:09Z,,,,,,Loop made all three of his field-goal attempts and each of his three point-after tries during the Ravens' 37-30 overtime loss to the Bengals on Thursday.,PK
@@ -63,7 +65,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4575517,Kyle Hamilton,Baltimore Ravens,Out,2026-12-31T23:48Z,Groin,Not Specified,Not Specified,2027-01-10,INACTIVE,inactive,S
 3126356,Marlon Humphrey,Baltimore Ravens,Out,2026-12-31T23:48Z,Neck,Stinger,Not Specified,2027-01-10,INACTIVE,inactive,CB
 4432661,Rayshaun Benny,Baltimore Ravens,Out,2026-12-31T23:48Z,Coach's Decision,Not Specified,Not Specified,2027-01-10,INACTIVE,inactive,DT
-4877203,Gage Larvadain,Baltimore Ravens,Active,2026-12-31T22:14Z,,,,,,The Ravens elevated Larvadain from their practice squad to their active roster Thursday.,WR
 3052101,Chidobe Awuzie,Baltimore Ravens,Out,2026-12-31T00:59Z,Neck,Not Specified,Not Specified,2027-01-10,INACTIVE,Awuzie (neck) has been ruled out ahead of Thursday night's game against the Bengals.,CB
 4694334,Keyon Martin,Baltimore Ravens,Out,2026-12-31T00:38Z,Coach's Decision,Not Specified,Not Specified,2027-01-10,INACTIVE,Martin (concussion) does not have an injury designation for Thursday's game against the Bengals.,CB
 2980153,Ronnie Stanley,Baltimore Ravens,Out,2026-12-31T00:35Z,Ankle,Not Specified,Not Specified,2027-01-10,INACTIVE,Stanley (ankle) has been ruled out for Thursday's game against the Bengals.,OT
@@ -72,7 +73,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4683188,Mike Green,Baltimore Ravens,Injured Reserve,2026-12-29T21:16Z,Foot,Surgery,Not Specified,2027-02-15,IR,"Coach Jesse Minter said Tuesday that Green (foot) will undergo surgery and should have an ""easy recovery"" during the offseason, Jamison Hensley of ESPN.com reports.",LB
 3858276,Jaylinn Hawkins,Baltimore Ravens,Injured Reserve,2026-12-29T21:08Z,Back,Not Specified,Not Specified,2027-02-15,IR,The Ravens placed Hawkins (back) on injured reserve Tuesday.,S
 4430831,Trenton Simpson,Baltimore Ravens,Active,2026-12-29T03:55Z,,,,,,Simpson recorded eight total tackles (three solo) during Sunday's 23-20 overtime win against the Browns.,LB
-3915189,Roquan Smith,Baltimore Ravens,Active,2026-12-29T03:47Z,,,,,,Smith recorded 11 total tackles (five solo) during Sunday's 23-20 overtime win against the Browns.,LB
 11284,Calais Campbell,Baltimore Ravens,Active,2026-12-29T03:31Z,,,,,,"Campbell recorded four solo tackles, including 3.0 sacks, while also adding a pass defensed and a forced fumble during Sunday's 23-20 overtime win against Cleveland.",DE
 4362506,Greg Rousseau,Buffalo Bills,Active,2027-01-01T23:01Z,,,,,,Rousseau (knee) does not have an injury designation for Sunday's game against the Dolphins.,LB
 4688552,Keleki Latu,Buffalo Bills,Out,2027-01-01T22:38Z,Thumb,Not Specified,Not Specified,2027-01-10,OUT,Latu (thumb) has been ruled out for Sunday's game against the Dolphins.,TE
@@ -149,6 +149,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4723086,Colston Loveland,Chicago Bears,Active,2026-12-25T22:25Z,,,,,,Loveland caught three of five targets for 22 yards in Friday's 21-19 win over the Packers.,TE
 4685278,Luther Burden III,Chicago Bears,Active,2026-12-25T22:20Z,,,,,,Burden caught three of four targets for 22 yards in Friday's 21-19 win over Green Bay.,WR
 4431299,Rome Odunze,Chicago Bears,Active,2026-12-25T22:17Z,,,,,,Odunze caught both his targets for 16 yards and a touchdown in Friday's 21-19 win over the Packers.,WR
+4362502,DJ Ivey,Cincinnati Bengals,Active,2027-01-02T01:26Z,,,,,,Ivey logged 11 tackles (seven solo) and one pass defense during the Bengals' 37-30 overtime win over the Ravens on Thursday.,CB
 4429299,Tahj Brooks,Cincinnati Bengals,Active,2027-01-01T22:30Z,,,,,,Brooks logged one tackle during Cincinnati's 37-30 overtime win over Baltimore on Thursday.,RB
 4368003,Andrei Iosivas,Cincinnati Bengals,Active,2027-01-01T22:25Z,,,,,,Iosivas caught two of three targets for 15 yards and a touchdown during the Bengals' 37-30 overtime win over the Ravens on Thursday.,WR
 4360234,Evan McPherson,Cincinnati Bengals,Active,2027-01-01T22:06Z,,,,,,McPherson went 3-for-4 on field-goal attempts and 4-for-4 on extra-point tries during the Bengals' 37-30 overtime win over the Ravens on Thursday.,PK
@@ -172,7 +173,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 5085189,Jack Endries,Cincinnati Bengals,Active,2026-12-29T03:00Z,,,,,,Endries caught both of his targets for 12 yards during Saturday's 41-23 victory over the Colts.,TE
 3127310,Drew Sample,Cincinnati Bengals,Active,2026-12-29T02:52Z,,,,,,Sample caught both of his targets for 20 yards during Saturday's 41-23 win over Indianapolis.,TE
 4384852,Dohnte Meyers,Cincinnati Bengals,Active,2026-12-29T02:44Z,,,,,,Meyers caught his only target for two yards and rushed once for three yards while also adding 76 yards as a kick returner and 17 yards as a punt returner during Saturday's 41-23 win over the Colts.,WR
-4362502,DJ Ivey,Cincinnati Bengals,Active,2026-12-29T02:16Z,,,,,,"Ivey played 23 defensive snaps in Saturday's win over the Colts, many of which came after Dax Hill left with a concussion/shoulder injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports. He finished with two tackles, his most since Week 8 against Tennessee.",CB
 5092508,Colbie Young,Cincinnati Bengals,Active,2026-12-29T00:32Z,,,,,,Young (ribs) was a full participant in Monday's walkthrough practice.,WR
 4362018,Blake Whiteheart,Cleveland Browns,Questionable,2027-01-01T22:56Z,Illness,,,2027-01-03,QUESTIONABLE,"Whiteheart (illness) did not practice Friday and is listed as questionable for Sunday's game against the Colts, Chris Easterling of the Akron Beacon Journal reports.",TE
 4242208,Grant Delpit,Cleveland Browns,Questionable,2027-01-01T22:48Z,Ribs,Not Specified,Not Specified,2027-01-03,QUESTIONABLE,"Delpit (ribs) is listed as questionable for Sunday's game against the Colts, Chris Easterling of the Akron Beacon Journal reports.",S
@@ -574,6 +574,7 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 4241993,Pete Werner,New Orleans Saints,Active,2026-12-25T23:30Z,,,,,,Werner (hamstring) does not have an injury designation for Sunday's game against the Cardinals.,LB
 4257580,Christian Braswell,New Orleans Saints,Active,2026-12-25T22:22Z,,,,,,,CB
 4683813,Jonas Sanker,New Orleans Saints,Active,2026-12-24T20:07Z,,,,,,Sanker (hamstring) was a full practice participant Thursday.,S
+4428328,Deonte Banks,New York Giants,Questionable,2027-01-02T01:25Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,Banks (concussion) is questionable for Sunday's game against the Cowboys.,CB
 4040655,Darnell Mooney,New York Giants,Active,2027-01-01T22:37Z,,,,,,Mooney (knee) doesn't have an injury designation for Sunday's game at Dallas.,WR
 3929936,Jon Runyan,New York Giants,Active,2027-01-01T22:32Z,,,,,,,G
 3042476,Dawuane Smoot,New York Giants,Doubtful,2027-01-01T22:31Z,Hip,Not Specified,Not Specified,2027-01-03,DOUBTFUL,doubtful,LB
@@ -583,7 +584,6 @@ espn_id,name,team,status,updated,type,detail,side,return_date,fantasy_status,com
 3932901,Elijah Campbell,New York Giants,Doubtful,2027-01-01T22:30Z,Calf,Not Specified,Not Specified,2027-01-03,DOUBTFUL,doubtful,S
 4433970,J.J. McCarthy,New York Giants,Injured Reserve,2027-01-01T21:52Z,Thumb,Fracture,Right,2027-01-31,IR,"McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports.",QB
 2573079,Carson Wentz,New York Giants,Active,2027-01-01T21:26Z,,,,,,"The Giants have claimed Wentz off waivers from the Vikings, Evan Barnes of Newsday reports.",QB
-4428328,Deonte Banks,New York Giants,Questionable,2027-01-01T02:18Z,Concussion,Concussion,Not Specified,2027-01-03,QUESTIONABLE,"Banks (concussion) was limited in practice Thursday, Dan Salomone of the Giants' official site reports.",CB
 4371961,Micah McFadden,New York Giants,Active,2026-12-31T02:58Z,,,,,,McFadden registered three tackles (two solo) during the Giants loss to the Lions on Monday.,LB
 4373809,Jevon Holland,New York Giants,Active,2026-12-31T02:47Z,,,,,,"Holland recorded 10 tackles (eight solo), including 1.0 sacks, and a forced fumble during the Giants' loss versus the Lions on Monday.",S
 4950400,Arvell Reese,New York Giants,Active,2026-12-31T02:38Z,,,,,,"Reese totaled 11 tackles (seven solo), including 1.0 sacks, during the Giants loss Monday versus the Lions.",LB
